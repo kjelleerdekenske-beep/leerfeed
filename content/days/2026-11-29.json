@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:45:52Z",
+ "updated": "2026-11-29T05:45:54Z",
  "cards": [
   {
    "cat": "psychologie",
@@ -996,6 +996,326 @@
     }
    ],
    "date": "2026-11-29T05:45:52Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Waarom een ETF-koers zelden ver van zijn inhoud zit",
+   "body": "Een ETF verhandel je op de beurs, maar nieuwe ETF-aandelen ontstaan elders. Grote handelaars, authorized participants (AP's), leveren een mandje van de onderliggende aandelen aan de fondsbeheerder en krijgen er een groot blok ETF-aandelen voor terug, of omgekeerd. Wijkt de beurskoers af van de waarde van het mandje, dan verdienen zij aan het rechtzetten.",
+   "take": "Koop of verkoop een ETF terwijl de onderliggende beurzen open zijn, en gebruik een limietorder zodat je geen vreemde koers betaalt.",
+   "deep": "## Hoe het werkt\n\nEen ETF is een fonds dat een mandje aandelen of obligaties bezit, bijvoorbeeld alle bedrijven uit een wereldindex. Jij koopt en verkoopt de ETF gewoon op de beurs, van en aan andere beleggers. Het fonds zelf merkt daar niets van.\n\nHet aantal ETF-aandelen kan wel groeien of krimpen, maar dat gebeurt achter de schermen. Alleen een kleine groep grote financiële instellingen, de authorized participants of AP's, mag rechtstreeks zaken doen met de fondsbeheerder. Ze doen dat in grote blokken, creation units genoemd, van typisch tienduizenden ETF-aandelen. Bij een creatie levert de AP het mandje onderliggende effecten (of cash) en krijgt hij nieuwe ETF-aandelen. Bij een terugname gebeurt het omgekeerde: de AP levert ETF-aandelen in en krijgt het mandje terug.\n\nDat recht houdt de koers in toom. Is de ETF op de beurs duurder dan de waarde van wat erin zit (een premie), dan koopt de AP goedkoop het mandje, ruilt het voor nieuwe ETF-aandelen en verkoopt die duur. Is de ETF goedkoper (een korting), dan koopt hij ETF-aandelen op en ruilt die in voor het duurdere mandje. Zo duwt winstzucht de koers terug richting de intrinsieke waarde, de NAV.\n\n## Een voorbeeld\n\nStel dat je in Brussel een wereld-ETF koopt. Veel beleggers kopen tegelijk, waardoor de koers even boven de waarde van de onderliggende aandelen stijgt. Een AP ziet dat, koopt die aandelen op de beurzen, ruilt ze in voor nieuwe ETF-aandelen en verkoopt die. Het extra aanbod drukt de premie weg, vaak zonder dat jij er iets van merkt.\n\n## Wat onderzoek zegt\n\nSchwab Asset Management beschrijft creation units als blokken van doorgaans minstens 25.000 ETF-aandelen. VanEck spreekt van meestal 50.000 aandelen of een veelvoud, afhankelijk van fonds en uitgever. Beide uitgevers leggen uit dat net de mogelijkheid om met het fonds te ruilen de AP's ertoe brengt de beurskoers dicht bij de NAV te houden. Omdat de ruil vaak in natura gebeurt, hoeft het fonds bovendien minder effecten te verkopen.\n\n## Nuance of misverstand\n\nHet mechanisme werkt niet altijd perfect. Als de onderliggende markt dicht is, bijvoorbeeld Aziatische aandelen tijdens de Europese middag, of als de onderliggende effecten moeilijk verhandelbaar zijn, kunnen premies en kortingen groter worden. Ook betekent het niet dat AP's verplicht zijn om in te grijpen: ze doen het omdat het rendabel is. En het voordeel van ruil in natura is geen garantie op fiscale voordelen in elk land.\n\n## Wat je ermee doet\n\nKijk bij een ETF naar de spread tussen bied- en laatprijs en naar de gepubliceerde NAV. Handel bij voorkeur als de belangrijkste onderliggende beurzen open zijn, niet vlak na de opening. Gebruik een limietorder, zodat je nooit per ongeluk een tijdelijke premie betaalt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Creatie en terugname van ETF-aandelen</text><rect x=\"15\" y=\"80\" width=\"95\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"62\" y=\"105\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">mandje</text><text x=\"62\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aandelen</text><rect x=\"135\" y=\"80\" width=\"90\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"105\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">AP</text><text x=\"180\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">grote handelaar</text><rect x=\"250\" y=\"80\" width=\"95\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"297\" y=\"105\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ETF-</text><text x=\"297\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">beheerder</text><line x1=\"110\" y1=\"95\" x2=\"133\" y2=\"95\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M133 95 L127 91 L127 99 Z\" fill=\"#fff\"/><line x1=\"225\" y1=\"95\" x2=\"248\" y2=\"95\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M248 95 L242 91 L242 99 Z\" fill=\"#06d6a0\"/><line x1=\"248\" y1=\"125\" x2=\"227\" y2=\"125\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M227 125 L233 121 L233 129 Z\" fill=\"#ff6b9d\"/><text x=\"237\" y=\"72\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mandje in</text><text x=\"237\" y=\"158\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ETF-blok uit</text><circle r=\"5\" fill=\"#06d6a0\"><animateMotion dur=\"4\" begin=\"0s\" repeatCount=\"indefinite\" path=\"M62 95 L297 95\"/></circle><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion dur=\"4\" begin=\"2s\" repeatCount=\"indefinite\" path=\"M297 125 L180 125\"/></circle><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Koers boven waarde: AP maakt nieuwe ETF-aandelen</text><text x=\"180\" y=\"207\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Koers onder waarde: AP levert ETF-aandelen in</text></svg>",
+   "quiz": {
+    "q": "Wat doet een authorized participant als een ETF op de beurs duurder is dan zijn inhoud?",
+    "o": [
+     "Hij koopt het mandje aandelen en ruilt het voor nieuwe ETF-aandelen",
+     "Hij vraagt de beurs om de handel stil te leggen",
+     "Hij verkoopt de onderliggende aandelen aan de fondsbeheerder voor cash"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Schwab Asset Management: ETF creation and redemption",
+     "u": "https://www.schwabassetmanagement.com/content/understanding-etf-creation-and-redemption-mechanism?render=print"
+    },
+    {
+     "t": "VanEck: How ETF creations and redemptions work",
+     "u": "https://www.vaneck.com/us/en/blogs/thematic-investing/etf-102-how-etf-creations-and-redemptions-work/"
+    }
+   ],
+   "date": "2026-11-29T05:45:54Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Het oudste aandeel ter wereld is eigenlijk een kwitantie",
+   "body": "In 1602 kocht Pieter Harmensz, bode van de stad Enkhuizen, voor 150 gulden een deel in de pas opgerichte VOC. Hij betaalde in termijnen. Het bewijs van zijn laatste betaling, gedateerd 9 september 1606, werd in 2010 teruggevonden in het Westfries Archief in Hoorn. Het geldt als het oudst bekende aandeel ter wereld.",
+   "take": "Beleg je zelf? Kijk wanneer en hoe vaak er dividend uitgekeerd wordt. Harmensz moest tien jaar wachten op zijn eerste uitkering.",
+   "deep": "## Hoe het werkt\n\nOp 20 maart 1602 kreeg de Verenigde Oost-Indische Compagnie haar octrooi, voor 21 jaar. Ze ontstond uit een fusie van kleinere compagnieën en was georganiseerd in kamers in verschillende steden, waaronder Amsterdam en Enkhuizen. Nieuw was dat iedereen kon inschrijven en dat het kapitaal voor lange tijd vastlag. Wie zijn geld terug wilde, kon zijn deel niet zomaar bij de compagnie opeisen, maar moest het verkopen aan iemand anders.\n\nDat maakte de delen verhandelbaar. In Amsterdam, waar het grootste deel van het kapitaal van 6,4 miljoen gulden vandaan kwam, groeide rond die handel de eerste aandelenbeurs. Het papier dat een inschrijver kreeg, was geen fraai certificaat zoals later, maar een kwitantie: een bewijs dat alle termijnen betaald waren.\n\n## Een voorbeeld\n\nPieter Harmensz was bode van Enkhuizen en hielp de burgemeester met dagelijkse zaken. Hij schreef in 1602 in bij de Enkhuizer kamer voor 150 gulden en betaalde in delen. Op 9 september 1606 deed hij zijn laatste betaling en kreeg hij het bewijs dat nu het oudste aandeel ter wereld heet. Hij verkocht het nooit. Na zijn dood in 1638 ging het naar zijn weduwe en dochter Ada.\n\n## Wat onderzoek zegt\n\nGeschiedenisstudent Ruben Schalk vond het document in 2010 in het oud-archief van Enkhuizen, dat bewaard wordt in het Westfries Archief in Hoorn. Het is bijna drie weken ouder dan het vorige recordstuk, gedateerd 27 september 1606. Op de binnenkant staan aantekeningen over dividenden tot 1650. Harmensz kreeg zijn eerste dividend pas in 1612. Guinness World Records noemt het document het oudste aandeelcertificaat, maar wijst er ook op dat het eigenlijk een kwitantie is.\n\n## Nuance of misverstand\n\n'Het eerste aandeel' en 'het oudste bewaarde aandeel' zijn niet hetzelfde. Er waren in 1602 honderden inschrijvers, maar van de meesten bleef geen papier over. Het stuk uit Enkhuizen is gewoon het oudste dat we kennen. Ook de term 'eerste beursgenoteerde onderneming' is een vereenvoudiging: er was nog geen beurs zoals vandaag, eerder een levendige handel op straat en in het VOC-huis.\n\n## Wat je ermee doet\n\nHet idee van Harmensz' deel leeft nog in elk aandeel: je bezit een stukje van een onderneming, je kunt het doorverkopen, en je krijgt een deel van de winst als die wordt uitgekeerd. Kijk bij je eigen beleggingen naar dat laatste: niet elk bedrijf keert snel of regelmatig dividend uit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Het aandeel van Pieter Harmensz</text><text x=\"180\" y=\"52\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">VOC-kamer Enkhuizen</text><line x1=\"40\" y1=\"110\" x2=\"320\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"110\" r=\"10\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.3;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"60\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1602</text><text x=\"60\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">inschrijving</text><circle cx=\"180\" cy=\"110\" r=\"10\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.3;1\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1606</text><text x=\"180\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">laatste termijn</text><circle cx=\"300\" cy=\"110\" r=\"10\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.3;1\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1612</text><text x=\"300\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1e dividend</text><rect x=\"95\" y=\"160\" width=\"170\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"180\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">150 gulden in termijnen</text><text x=\"180\" y=\"193\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kwitantie 9 sept. 1606</text></svg>",
+   "quiz": {
+    "q": "Waarom noemen historici het oudste VOC-aandeel eigenlijk een kwitantie?",
+    "o": [
+     "Omdat het op perkament in plaats van papier geschreven is",
+     "Omdat het pas in 1650 werd uitgegeven",
+     "Omdat het een bewijs is dat alle termijnen betaald waren"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Westfries Archief: The world's oldest share",
+     "u": "https://westfriesarchief.nl/historie/thema-s/geld-en-handel/the-oldest-share"
+    },
+    {
+     "t": "Guinness World Records: Oldest share certificate",
+     "u": "https://www.guinnessworldrecords.com/world-records/oldest-share-certificate"
+    },
+    {
+     "t": "Euronews: VOC en de eerste beurs",
+     "u": "https://www.euronews.com/2025/04/13/how-a-dutch-trading-company-started-the-worlds-first-stock-exchange"
+    }
+   ],
+   "date": "2026-11-29T05:45:54Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Waarom echte cijfers vaker met een 1 beginnen",
+   "body": "In veel echte reeksen getallen, zoals factuurbedragen, oppervlaktes van rivieren of bevolkingscijfers, begint ongeveer 30% met een 1 en maar 4,6% met een 9. Dat heet de wet van Benford. Simon Newcomb merkte het al op in 1881, Frank Benford toetste het in 1938 op 20.229 getallen. Wie cijfers verzint, wijkt er vaak van af.",
+   "take": "Twijfel je aan een lange lijst bedragen? Tel hoe vaak het eerste cijfer een 1 is. Ver onder 30% verdient een tweede blik.",
+   "deep": "## Hoe het werkt\n\nNeem een lange lijst bedragen die vrij groeien over verschillende groottes heen: van tientallen tot tienduizenden euro. Je zou denken dat elk eerste cijfer van 1 tot 9 even vaak voorkomt. Dat klopt niet. De kans dat een getal met cijfer d begint, is log10(1 + 1/d). Voor 1 is dat 30,1%, voor 2 ongeveer 17,6% en voor 9 maar 4,6%.\n\nEen intuïtieve uitleg: om van 1.000 naar 2.000 te gaan moet een bedrag verdubbelen, terwijl het van 9.000 naar 10.000 maar ruim 11% hoeft te stijgen. Getallen die groeien of over veel grootteordes verspreid zijn, blijven dus langer 'hangen' bij een 1 vooraan.\n\n## Een voorbeeld\n\nStel: een boekhouder in een kmo bekijkt alle onkostennota's van een jaar. Normaal begint zo'n 30% met een 1. Bij één werknemer beginnen de meeste nota's met een 4: telkens net onder de grens van 500 euro waarboven een handtekening van de baas nodig is. Dat bewijst nog niets, maar het is een duidelijke reden om die nota's van dichterbij te bekijken.\n\n## Wat onderzoek zegt\n\nAstronoom Simon Newcomb zag in 1881 dat de eerste bladzijden van logaritmetabellen, met getallen die met 1 beginnen, veel meer versleten waren. Natuurkundige Frank Benford publiceerde in 1938 'The Law of Anomalous Numbers', met 20.229 waarnemingen uit onder meer rivieroppervlaktes, honkbalstatistieken en atoomgewichten.\n\nAccountant Mark Nigrini maakte de wet in de jaren 1990 bekend als hulpmiddel bij audits. In het Journal of Accountancy legde hij uit dat verzonnen getallen zelden de verwachte verdeling volgen. In een geval van chequefraude begonnen meer dan 90% van de bedragen met een 7, 8 of 9, bijna het omgekeerde van Benford. Durtschi, Hillison en Pacini concludeerden in 2004 dat digitale analyse auditors kan helpen fraude te vinden, mits correct gebruikt.\n\n## Nuance of misverstand\n\nNiet elke reeks volgt Benford. Getallen met een vaste ondergrens of bovengrens, toegewezen nummers zoals telefoonnummers of factuurnummers, prijzen die op 9,99 eindigen of kleine datasets wijken van nature af. Een afwijking is dus geen bewijs van fraude, maar een signaal om verder te zoeken. Omgekeerd kan een slimme fraudeur zich aan de verdeling aanpassen.\n\n## Wat je ermee doet\n\nGebruik Benford als snelle eerste test bij grote reeksen bedragen die natuurlijk ontstaan: uitgaven, verkopen, betalingen. Kijk of het patroon ongeveer klopt en zoek bij grote afwijkingen eerst naar een onschuldige verklaring, zoals een vaste prijs of goedkeuringsgrens.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Hoe vaak is dit het eerste cijfer?</text><line x1=\"25\" y1=\"180\" x2=\"345\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"60\" width=\"24\" height=\"120\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;120;120\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;60;60\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"42\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1</text><rect x=\"65\" y=\"110\" width=\"24\" height=\"70\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;70;70\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;110;110\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"77\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2</text><rect x=\"100\" y=\"130\" width=\"24\" height=\"50\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;50;50\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;130;130\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"112\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3</text><rect x=\"135\" y=\"141\" width=\"24\" height=\"39\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;39;39\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;141;141\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"147\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4</text><rect x=\"170\" y=\"148\" width=\"24\" height=\"32\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;32;32\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;148;148\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"182\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">5</text><rect x=\"205\" y=\"153\" width=\"24\" height=\"27\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;27;27\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;153;153\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"217\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">6</text><rect x=\"240\" y=\"157\" width=\"24\" height=\"23\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;23;23\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;157;157\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"252\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">7</text><rect x=\"275\" y=\"160\" width=\"24\" height=\"20\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;20;20\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;160;160\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"287\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">8</text><rect x=\"310\" y=\"162\" width=\"24\" height=\"18\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;18;18\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;162;162\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"322\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">9</text><text x=\"42\" y=\"48\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">30%</text><text x=\"322\" y=\"155\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4,6%</text><text x=\"180\" y=\"214\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Wet van Benford: log10(1 + 1/cijfer)</text></svg>",
+   "quiz": {
+    "q": "Welk aandeel van de getallen begint volgens de wet van Benford met een 1?",
+    "o": [
+     "Ongeveer 11%, net als elk ander cijfer",
+     "Ongeveer 30%",
+     "Ongeveer 50%"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Durtschi, Hillison & Pacini: Benford's Law and fraud",
+     "u": "https://researchgate.net/profile/Cindy-Durtschi-2/publication/241401706_The_Effective_Use_of_Benford's_Law_to_Assist_in_Detecting_Fraud_in_Accounting_Data/links/54982f4a0cf2c5a7e342a59e/The-Effective-Use-of-Benfords-Law-to-Assist-in-Detecting-Fraud-in-Accounting-Data.pdf"
+    },
+    {
+     "t": "Nigrini, Journal of Accountancy 1999",
+     "u": "https://www.journalofaccountancy.com/issues/1999/may/nigrini.html"
+    },
+    {
+     "t": "Scientific American: What is Benford's law?",
+     "u": "https://www.scientificamerican.com/article/what-is-benfords-law-why-this-unexpected-pattern-of-numbers-is-everywhere/"
+    }
+   ],
+   "date": "2026-11-29T05:45:54Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Een euro per dag voelt kleiner dan een jaarbedrag",
+   "body": "Marketeers rekenen prijzen graag om naar 'maar zoveel per dag'. John Gourville toonde in 1998 in het Journal of Consumer Research dat mensen eerder wilden doneren bij een vraag van 1 dollar per dag dan bij 350 dollar per jaar. Een klein dagbedrag doet denken aan een koffie, een jaarbedrag aan een grote aankoop.",
+   "take": "Zie je 'slechts zoveel per dag'? Vermenigvuldig met 365 en vraag je af of je dat jaarbedrag er echt voor over hebt.",
+   "deep": "## Hoe het werkt\n\nEen bedrag beoordeel je nooit in het luchtledige. Je hoofd zoekt automatisch een vergelijking: waar lijkt dit op? Gourville noemde dat de eerste stap, het ophalen van een vergelijking. Daarna volgt de tweede stap: je beoordeelt of de aankoop het waard is, met die vergelijking als maatstaf.\n\nEen dagbedrag van een euro roept kleine, alledaagse uitgaven op: een koffie, een krant, een busticket. Daarnaast lijkt een abonnement of een gift onschuldig. Een jaarbedrag van 365 euro roept iets heel anders op: een nieuwe gsm, een weekendje weg. Daarnaast lijkt dezelfde uitgave zwaar. Het totaal is exact hetzelfde, alleen de vergelijking in je hoofd verschilt.\n\n## Een voorbeeld\n\nEen goed doel belt aan of vraagt via een folder om 'minder dan een koffie per dag'. Of een streamingdienst, sportclub of krant vermeldt de prijs per dag of per week in grote letters, en het maandelijkse of jaarlijkse bedrag in kleine druk. Ook een leasewagen 'voor slechts zoveel per dag' werkt zo.\n\n## Wat onderzoek zegt\n\nJohn Gourville publiceerde 'Pennies-a-Day: The Effect of Temporal Reframing on Transaction Evaluation' in maart 1998 in het Journal of Consumer Research. In zijn experimenten moesten deelnemers zich voorstellen dat ze een bepaald salaris verdienden en gevraagd werden om bij te dragen aan een liefdadigheidsactie van hun bedrijf. Wie de vraag kreeg als 1 dollar per dag, was meer geneigd om te geven dan wie hetzelfde bedrag als 350 dollar per jaar las. Gourville verklaarde dat met het verschil in de vergelijking die mensen ophalen.\n\nIn een vervolgstudie uit 2003 in Marketing Letters toonde hij dat het effect omdraait bij grote bedragen. Mensen verkozen 1 dollar per dag boven 365 dollar per jaar, maar 4.200 dollar per jaar boven 11,50 dollar per dag. Atlas en Bartels kwamen in 2018 tot een gelijkaardige conclusie.\n\n## Nuance of misverstand\n\nPer-dag-framing is dus geen toverformule. Bij kleine bedragen maakt ze een uitgave lichter, maar bij grote dagbedragen kan ze net afschrikken: 11,50 per dag klinkt als een stevige dagelijkse kost. De vergelijking die opkomt, bepaalt alles. Ook het onderzoek ging vooral over hypothetische keuzes; in het echte leven spelen ook vertrouwen en noodzaak mee.\n\n## Wat je ermee doet\n\nReken voor elk terugkerend bedrag om naar een jaartotaal en vergelijk het met een andere aankoop die je voor dat geld zou kunnen doen. Wil je zelf iemand overtuigen om een klein bedrag te geven of te sparen, dan helpt het net om het als dagbedrag te tonen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wat komt er in je hoofd op?</text><rect x=\"20\" y=\"50\" width=\"140\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"90\" y=\"72\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1 dollar per dag</text><text x=\"90\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">klein, dagelijks</text><rect x=\"200\" y=\"50\" width=\"140\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"270\" y=\"72\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">350 dollar per jaar</text><text x=\"270\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">groot, zeldzaam</text><line x1=\"90\" y1=\"100\" x2=\"90\" y2=\"128\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M90 128 L86 122 L94 122 Z\" fill=\"#06d6a0\"/><line x1=\"270\" y1=\"100\" x2=\"270\" y2=\"128\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M270 128 L266 122 L274 122 Z\" fill=\"#ff6b9d\"/><circle cx=\"90\" cy=\"160\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"14;20;14\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koffie</text><circle cx=\"270\" cy=\"160\" r=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"22;28;22\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"270\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tv-toestel</text><text x=\"180\" y=\"208\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Zelfde bedrag, andere vergelijking (Gourville 1998)</text></svg>",
+   "quiz": {
+    "q": "Wat vond Gourville in 2003 bij grote bedragen?",
+    "o": [
+     "Dat het per-dag-effect omdraait: het jaarbedrag werd verkozen",
+     "Dat het per-dag-effect nog sterker werd",
+     "Dat mensen geen verschil meer zagen tussen de twee"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Gourville 1998, Journal of Consumer Research (RePEc)",
+     "u": "https://ideas.repec.org/a/oup/jconrs/v24y1998i4p395-408.html"
+    },
+    {
+     "t": "Gourville 2003, Marketing Letters",
+     "u": "https://link.springer.com/article/10.1023/A:1025467002310"
+    },
+    {
+     "t": "Chicago Booth Review: Why the dollars-a-day pitch works",
+     "u": "https://www.chicagobooth.edu/review/why-dollars-day-pitch-works"
+    }
+   ],
+   "date": "2026-11-29T05:45:54Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Trage muziek in de supermarkt deed klanten trager winkelen",
+   "body": "Ronald Milliman liet in 1982 in een Amerikaanse supermarkt negen weken lang afwisselend trage en snelle achtergrondmuziek spelen. Bij trage muziek liepen klanten trager door de gangen en lag de omzet hoger, volgens veelgeciteerde cijfers zo'n 38% boven die bij snelle muziek. Hij publiceerde zijn studie in het Journal of Marketing.",
+   "take": "Wil je snel en zonder impulsaankopen boodschappen doen? Hou je aan een lijstje, of zet je eigen snelle muziek op.",
+   "deep": "## Hoe het werkt\n\nMensen passen hun bewegingen onbewust aan aan een ritme in hun omgeving. Klinkt er trage muziek, dan vertraagt je wandeltempo een beetje. In een supermarkt betekent trager lopen: langer in de gangen, meer producten zien en dus meer kans dat er iets extra in de kar belandt.\n\nMilliman wilde weten of winkels dat konden sturen. Hij hield het simpel: dezelfde winkel, dezelfde klanten, alleen het tempo van de achtergrondmuziek wisselde. Hij mat hoe snel klanten van het ene punt naar het andere liepen en hoeveel de winkel per dag verkocht.\n\n## Een voorbeeld\n\nDenk aan je eigen grote supermarkt op zaterdagochtend: zachte, rustige muziek, brede gangen, de geur van brood. Niets jaagt je op. Vergelijk dat met een kledingwinkel voor jongeren met luide, snelle beats, waar het eerder om sfeer en snelle wissel van klanten gaat. Winkels kiezen hun muziek niet zomaar.\n\n## Wat onderzoek zegt\n\nRonald E. Milliman publiceerde 'Using Background Music to Affect the Behavior of Supermarket Shoppers' in juli 1982 in het Journal of Marketing (jaargang 46, nummer 3). De studie liep negen weken in één supermarkt in het zuiden van de Verenigde Staten. Bij trage muziek bewogen klanten significant trager door de winkel en lag de verkoop hoger. Samenvattingen van de studie vermelden vaak ongeveer 38% meer omzet met trage dan met snelle muziek.\n\nLatere onderzoekers nuanceerden het effect. Knöferle en collega's vonden in 2012 in een veldstudie dat het voordeel van traag tempo afhing van de toonsoort: het werkte bij muziek in mineur, maar verdween bij muziek in majeur.\n\n## Nuance of misverstand\n\nHet ging om één winkel in één periode, en het precieze percentage hangt af van hoe je de omzet vergelijkt. Andere winkels, andere klanten of andere muziek kunnen andere resultaten geven. Ook is het geen bewijs dat trage muziek je hersens 'hackt': het effect is klein per klant en werkt vooral via de tijd die je in de winkel doorbrengt. En te trage of saaie muziek kan klanten ook ergeren.\n\n## Wat je ermee doet\n\nWeet dat de muziek in een winkel bewust gekozen is om je tempo te sturen. Merk je dat je blijft hangen, kijk dan even op je lijstje of je horloge. Heb je zelf een zaak of horecagelegenheid, test dan eens verschillende muziek op verschillende dagen en vergelijk je cijfers.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Muziektempo en wandeltempo in de winkel</text><rect x=\"20\" y=\"40\" width=\"320\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"58\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">snelle muziek</text><line x1=\"30\" y1=\"80\" x2=\"330\" y2=\"80\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion dur=\"2.5s\" begin=\"0s\" repeatCount=\"indefinite\" path=\"M30 80 L330 80\"/></circle><rect x=\"20\" y=\"115\" width=\"320\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"133\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">trage muziek</text><text x=\"330\" y=\"133\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">trager lopen, meer zien</text><line x1=\"30\" y1=\"155\" x2=\"330\" y2=\"155\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/><circle r=\"6\" fill=\"#06d6a0\"><animateMotion dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\" path=\"M30 155 L330 155\"/></circle><text x=\"180\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Milliman 1982: trager tempo, hogere omzet</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er volgens Milliman (1982) bij trage achtergrondmuziek?",
+    "o": [
+     "Klanten verlieten de winkel sneller",
+     "Klanten liepen trager en de omzet lag hoger",
+     "Klanten kochten vooral minder impulsproducten"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Milliman 1982, Journal of Marketing",
+     "u": "https://colab.ws/articles/10.1177%2F002224298204600313"
+    },
+    {
+     "t": "Wageningen UR: The Influence of Music on consumers",
+     "u": "https://edepot.wur.nl/389468"
+    },
+    {
+     "t": "HubSpot: music psychology in marketing",
+     "u": "https://blog.hubspot.com/marketing/music-psychology-marketing"
+    }
+   ],
+   "date": "2026-11-29T05:45:54Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Nike's 'Just Do It' komt uit een executie",
+   "body": "In 1988 zocht reclamemaker Dan Wieden van bureau Wieden+Kennedy een slogan voor Nike. Hij herinnerde zich Gary Gilmore, die op 17 januari 1977 in Utah door een vuurpeloton werd terechtgesteld. Diens laatste woorden waren 'Let's do it.' Wieden vond dat niets en maakte er 'Just do it' van. De eerste spot toonde de 80-jarige loper Walt Stack.",
+   "take": "Zoek je een slogan? Noteer zinnen die je ergens raakten en schaaf ze bij tot ze kort zijn en voor iedereen werken.",
+   "deep": "## Hoe het werkt\n\nEen goede slogan is kort, actief en past op veel situaties. 'Just do it' is drie woorden, een bevel, en iedereen kan er zijn eigen verhaal in leggen: de eerste keer lopen, een marathon, of gewoon opstaan van de bank. De zin zegt niets over schoenen, en net daardoor kan hij overal op passen.\n\nWieden vertrok van een zin uit het nieuws die hij al jaren had onthouden. Hij veranderde één woord, en daarmee verdween de duistere context. Wat overbleef, was een zin over durven en beginnen.\n\n## Een voorbeeld\n\nKijk naar de eerste reclame uit 1988: een 80-jarige loper, Walt Stack, die gewoon zijn kilometers maakt. Geen topatleet, geen glamour. De boodschap: sport is voor iedereen die gewoon begint. Datzelfde idee zie je vandaag nog in reclames die een gewone hobbyloper of een recreatieve voetbalploeg tonen in plaats van een ster.\n\n## Wat onderzoek zegt\n\nGary Gilmore werd op 17 januari 1977 in de gevangenis van Utah gefusilleerd. Hij had zelf voor het vuurpeloton gekozen en zijn executie maakte een einde aan een feitelijke stop op de doodstraf in de VS van bijna tien jaar. Zijn laatste woorden, 'Let's do it', werden daarna veel geciteerd.\n\nDan Wieden vertelde het verhaal zelf in interviews, onder meer zoals Dezeen in 2015 optekende. 'Ik hield niet van Let's do it, dus veranderde ik het in Just do it,' zei hij. Volgens Wieden was Nike er eerst helemaal niet van overtuigd. NPR beschreef bij zijn overlijden in 2022 hoe de slogan zijn carrière bepaalde.\n\n## Nuance of misverstand\n\nSommige bronnen beweren dat Gilmore iets anders zei, zoals 'Let's do this'. De meest geciteerde versie is 'Let's do it'. Belangrijk: de slogan verwijst niet bewust naar Gilmore, en Nike zelf heeft de oorsprong nooit gepromoot. Voormalig marketingdirecteur Liz Dolan zei dat er intern weinig over gesproken werd. Het is dus geen verborgen boodschap, maar een anekdote van de bedenker.\n\n## Wat je ermee doet\n\nAls je een slogan of titel moet bedenken, verzamel dan eerst zinnen die je onthoudt: uit gesprekken, nieuws, boeken. Vraag je af wat ze krachtig maakt, verander één woord en kijk of de betekenis breder wordt. Test daarna of de zin ook werkt zonder uitleg en zonder je product te noemen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van laatste woorden naar slogan</text><g opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/><rect x=\"20\" y=\"70\" width=\"100\" height=\"80\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"92\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1977</text><text x=\"70\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">'Let's do it.'</text><text x=\"70\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Gilmore, Utah</text></g><g opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/><rect x=\"135\" y=\"70\" width=\"100\" height=\"80\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"185\" y=\"92\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1988</text><text x=\"185\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">'Just do it.'</text><text x=\"185\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Wieden herschrijft</text></g><g opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/><rect x=\"250\" y=\"70\" width=\"100\" height=\"80\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"300\" y=\"92\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1988</text><text x=\"300\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">eerste spot</text><text x=\"300\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">loper Walt Stack</text></g><line x1=\"120\" y1=\"110\" x2=\"133\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M133 110 L127 106 L127 114 Z\" fill=\"#fff\"/><line x1=\"235\" y1=\"110\" x2=\"248\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M248 110 L242 106 L242 114 Z\" fill=\"#fff\"/><text x=\"180\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Eén woord veranderd, wereldwijd herkend</text></svg>",
+   "quiz": {
+    "q": "Welke woorden van Gary Gilmore inspireerden Dan Wieden?",
+    "o": [
+     "'I did it my way.'",
+     "'Do it now.'",
+     "'Let's do it.'"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Dezeen: Wieden over 'Just do it'",
+     "u": "https://www.dezeen.com/2015/03/14/nike-just-do-it-slogan-last-words-murderer-gary-gilmore-dan-wieden-kennedy/"
+    },
+    {
+     "t": "NPR: How 'Just Do It' built Dan Wieden's career",
+     "u": "https://www.npr.org/2022/10/06/1127032721/nike-just-do-it-slogan-success-dan-wieden-kennedy-dies"
+    },
+    {
+     "t": "History.com: The execution of Gary Gilmore",
+     "u": "https://www.history.com/this-day-in-history/january-17/the-execution-of-gary-gilmore"
+    }
+   ],
+   "date": "2026-11-29T05:45:54Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Tiffany-blauw is een kleur die je niet kunt bestellen",
+   "body": "Charles Lewis Tiffany koos de blauwgroene kleur in 1845 voor de kaft van zijn juwelencatalogus, het Blue Book. Sinds 1998 is ze geregistreerd als kleurmerk. In 2001 maakte Pantone er een eigen kleur van: '1837 Blue', naar het oprichtingsjaar van Tiffany & Co. Die kleur is niet publiek beschikbaar zoals andere Pantone-kleuren.",
+   "take": "Bouw je een merk of vereniging uit? Kies één herkenbare kleur en gebruik die overal consequent, jarenlang.",
+   "deep": "## Hoe het werkt\n\nEen kleur kan een merk worden als mensen haar meteen met één bedrijf verbinden. Daarvoor moet het bedrijf die kleur lang en consequent gebruiken, op verpakkingen, winkels en reclame. Pas als klanten het bedrijf herkennen aan de kleur alleen, kan ze juridisch beschermd worden als kleurmerk. Dat is moeilijk: een gewone kleur hoort in principe van iedereen.\n\nDaarnaast zorgt standaardisatie ervoor dat de kleur overal exact dezelfde is, of ze nu gedrukt wordt in New York of Antwerpen. Pantone is een systeem dat kleuren een code geeft, zodat drukkers en ontwerpers precies dezelfde tint kunnen maken.\n\n## Een voorbeeld\n\nStel dat je in een winkelstraat een klein lichtblauw doosje met een wit lint ziet. Zonder logo weten veel mensen al welk juweliershuis erachter zit. Dat is precies wat een kleurmerk moet doen: herkenning zonder woorden. Vergelijk het met het paars van Milka-chocolade, dat je ook in de supermarkt meteen opvalt.\n\n## Wat onderzoek zegt\n\nTiffany & Co. werd in 1837 in New York opgericht door Charles Lewis Tiffany en John Young. Volgens het bedrijf zelf koos Tiffany de kenmerkende tint in 1845 voor de kaft van het Blue Book, de catalogus met juwelen. Daarna verscheen de kleur ook op de bekende doosjes en tasjes. Sinds 1998 is Tiffany Blue geregistreerd als kleurmerk. In 2001 werd ze door Pantone gestandaardiseerd als eigen kleur, '1837 Blue', vernoemd naar het oprichtingsjaar en exclusief voor Tiffany gemaakt.\n\n## Nuance of misverstand\n\nJe leest soms dat Tiffany de kleur 'al in 1845 claimde'. In 1845 koos het bedrijf de kleur voor een catalogus; de juridische bescherming kwam pas anderhalve eeuw later. Volgens sommige bronnen was de eerste kaft bovendien groener dan de tint die we nu kennen. En een kleurmerk betekent niet dat niemand die kleur nog mag gebruiken: de bescherming gaat over gebruik als merk, vooral in dezelfde sector, zoals juwelen en verpakkingen.\n\n## Wat je ermee doet\n\nWil je dat mensen je organisatie, zaak of project herkennen, kies dan één kleur en hou je eraan, in je logo, je website, je flyers en je kleding. Leg de exacte kleurcode vast, zodat elke drukker hetzelfde resultaat levert. Herkenning bouw je niet in een jaar op, maar door het lang hetzelfde te doen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Hoe een kleur een merk werd</text><line x1=\"30\" y1=\"120\" x2=\"330\" y2=\"120\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"120\" r=\"12\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.3;1\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><text x=\"50\" y=\"98\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1837</text><text x=\"50\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oprichting</text><circle cx=\"137\" cy=\"120\" r=\"12\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.3;1\" dur=\"6s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><text x=\"137\" y=\"98\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1845</text><text x=\"137\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Blue Book</text><circle cx=\"224\" cy=\"120\" r=\"12\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.3;1\" dur=\"6s\" begin=\"3.0s\" repeatCount=\"indefinite\"/></circle><text x=\"224\" y=\"98\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1998</text><text x=\"224\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kleurmerk</text><circle cx=\"311\" cy=\"120\" r=\"12\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.3;1\" dur=\"6s\" begin=\"4.5s\" repeatCount=\"indefinite\"/></circle><text x=\"311\" y=\"98\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2001</text><text x=\"311\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Pantone 1837</text><rect x=\"110\" y=\"170\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1837 Blue</text></svg>",
+   "quiz": {
+    "q": "Waarnaar is de Pantone-kleur '1837 Blue' van Tiffany vernoemd?",
+    "o": [
+     "Naar het jaar waarin de kleur geregistreerd werd",
+     "Naar het oprichtingsjaar van Tiffany & Co.",
+     "Naar het nummer van de eerste Blue Book-catalogus"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Tiffany & Co.: The Tiffany Blue Box",
+     "u": "https://www.tiffany.com/world-of-tiffany/blue-box-story.html"
+    },
+    {
+     "t": "Tiffany & Co. pers: Tiffany Blue",
+     "u": "https://press.tiffany.com/?p=197"
+    },
+    {
+     "t": "Irish Times: Design moment, Tiffany blue 1845",
+     "u": "https://www.irishtimes.com/life-and-style/homes-and-property/interiors/design-moment-tiffany-blue-1845-1.3773501"
+    }
+   ],
+   "date": "2026-11-29T05:45:54Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Starbucks heet naar een stuurman die nooit koffie dronk",
+   "body": "Toen Starbucks in 1971 in Seattle begon, stelde medeoprichter Gordon Bowker eerst 'Pequod' voor, het walvisschip uit Moby-Dick. Dat werd het niet. Via 'Starbo', een mijnstadje op een oude kaart, kwamen ze bij Starbuck, de eerste stuurman van de Pequod. Starbucks zegt zelf dat de naam de zeevaart van vroege koffiehandelaren moet oproepen.",
+   "take": "Zoek je een naam? Test klank en sfeer bij een paar mensen. Hij hoeft niet letterlijk over je product te gaan.",
+   "deep": "## Hoe het werkt\n\nEen merknaam moet makkelijk uit te spreken zijn, goed blijven hangen en een gevoel oproepen. De oprichters van Starbucks zochten een naam die paste bij hun havenstad Seattle en bij het idee van koffie die van ver over zee kwam. Ze kozen niet voor een beschrijvende naam als 'Seattle Coffee', maar voor een naam met een verhaal.\n\nHet proces liep via klank. Toen het team op een oude kaart van de Cascade-bergen het mijnstadje Starbo zag, deed dat hen denken aan Starbuck uit Melvilles roman. Daarmee waren ze terug bij Moby-Dick, het boek waaruit ook het eerste idee, Pequod, kwam.\n\n## Een voorbeeld\n\nBij je volgende koffie in een station of luchthaven: het logo toont geen stuurman, maar een zeemeermin met twee staarten, een sirene. Ook dat beeld komt uit de zeevaart: ontwerper Terry Heckler vond haar in een oude houtsnede. Naam en logo vertellen samen hetzelfde verhaal over de zee, zonder dat er ook maar één koffieboon op staat.\n\n## Wat onderzoek zegt\n\nVolgens de eigen merkgeschiedenis van Starbucks heette de eerste stuurman van de Pequod in Moby-Dick 'Starbuck', en zo 'werd een merk geboren'. Het bedrijf zegt dat de naam de romantiek van de zee en de zeevaarttraditie van de vroege koffiehandelaren oproept. Gordon Bowker vertelde later dat de roman eigenlijk niets met koffie te maken had: het was toeval dat de klank goed voelde.\n\n## Nuance of misverstand\n\nEen hardnekkig verhaal is dat Starbuck de koffieliefhebber aan boord was. Vroege reclame van het bedrijf zou hem zo hebben voorgesteld, maar volgens berichten wees de Herman Melville Society erop dat Starbuck in het boek nergens koffie drinkt. De naam is dus vooral gekozen om de klank en de sfeer, niet omdat het personage iets met koffie had.\n\n## Wat je ermee doet\n\nAls je een naam zoekt voor een bedrijf, vereniging of project: maak een lange lijst, zeg de namen luidop en kijk welke beelden ze oproepen. Een naam met een verhaal of klank die blijft hangen, werkt vaak beter dan een saaie beschrijving. Check daarna altijd of de naam vrij is als merk en als website.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van roman naar koffiemerk</text><rect x=\"15\" y=\"60\" width=\"95\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"62\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Moby-Dick</text><text x=\"62\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Melville 1851</text><rect x=\"132\" y=\"60\" width=\"95\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"180\" y=\"82\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">'Pequod'</text><text x=\"180\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">afgewezen</text><rect x=\"250\" y=\"60\" width=\"95\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"297\" y=\"82\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Starbuck</text><text x=\"297\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eerste stuurman</text><line x1=\"110\" y1=\"85\" x2=\"130\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M130 85 L124 81 L124 89 Z\" fill=\"#fff\"/><line x1=\"227\" y1=\"85\" x2=\"248\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M248 85 L242 81 L242 89 Z\" fill=\"#fff\"/><rect x=\"132\" y=\"140\" width=\"95\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"158\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">'Starbo'</text><text x=\"180\" y=\"173\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mijnstadje op kaart</text><path d=\"M227 160 L297 160 L297 116\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M297 110 L293 117 L301 117 Z\" fill=\"#ffd166\"/><text x=\"180\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Klank gaf de doorslag, niet koffie</text></svg>",
+   "quiz": {
+    "q": "Welke naam stelde Gordon Bowker eerst voor?",
+    "o": [
+     "Pequod",
+     "Moby",
+     "Ishmael"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Starbucks: About us (merkgeschiedenis)",
+     "u": "https://about.starbucks.com/?p=268477"
+    },
+    {
+     "t": "Culinary Lore: How did Starbucks get its name?",
+     "u": "https://culinarylore.com/food-history:how-did-starbucks-coffee-get-its-name/"
+    },
+    {
+     "t": "Creative Bloq: The Starbucks logo, a history",
+     "u": "https://www.creativebloq.com/features/starbucks-logo-history"
+    }
+   ],
+   "date": "2026-11-29T05:45:54Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Incognito verbergt je surfgedrag vooral voor je huisgenoten",
+   "body": "In een incognitovenster bewaart Chrome na het sluiten geen geschiedenis, cookies of ingevulde formulieren op je toestel. Maar Google zegt zelf dat websites, je werkgever, je school en je internetprovider je activiteit nog kunnen zien. In april 2024 schikte Google een rechtszaak hierover en beloofde het miljarden verzamelde browsergegevens te wissen.",
+   "take": "Gebruik incognito om een cadeau op te zoeken op de gezinslaptop, niet om iets te verbergen voor je werkgever of provider.",
+   "deep": "## Hoe het werkt\n\nEen browser onthoudt normaal veel: welke pagina's je bezocht, cookies waarmee sites je herkennen, wachtwoorden en wat je in formulieren typte. In een incognito- of privévenster gebeurt dat tijdelijk. Zodra je alle incognitovensters sluit, gooit de browser die gegevens weg. Wie na jou dezelfde computer gebruikt, ziet je zoektocht dus niet.\n\nMaar je verkeer reist nog altijd over het internet. Elke website die je opent, ontvangt je verzoek en kan zien wat je daar doet. Het netwerk waarover je surft, dat van je werk, school of internetprovider, ziet welke sites je contacteert. En log je in op een account, zoals Gmail of een webshop, dan weet die dienst gewoon wie je bent. Incognito wist dus sporen op je eigen toestel, niet onderweg of aan de andere kant.\n\n## Een voorbeeld\n\nJe zoekt op de gedeelde laptop thuis een verjaardagscadeau voor je partner. Incognito is daar perfect: geen verdachte suggesties in de adresbalk of reclame voor dat cadeau bij het volgende gebruik. Maar surf je incognito op de wifi van je werkgever naar vacatures, dan kan de IT-dienst dat verkeer nog altijd zien.\n\n## Wat onderzoek zegt\n\nDe hulppagina van Google Chrome zegt expliciet dat incognito niet verandert hoe websites, ook die van Google, gegevens verzamelen, en dat organisaties die je netwerk beheren, zoals je school, werkgever of internetprovider, je activiteit kunnen zien. Google paste begin 2024 de tekst op het incognitoscherm aan.\n\nDat gebeurde in de context van de Amerikaanse groepsvordering Brown tegen Google, waarin eisers stelden dat Google ook in incognito gegevens bleef verzamelen. In de schikking die op 1 april 2024 openbaar werd, beloofde Google miljarden gegevens over privé-surfen te wissen of te anonimiseren en vijf jaar lang externe cookies standaard te blokkeren in incognito. Er was geen schadevergoeding voor de groep, al konden individuen nog zelf procederen.\n\n## Nuance of misverstand\n\nIncognito is niet nutteloos: het beschermt goed tegen pottenkijkers op hetzelfde toestel en voorkomt dat je zoektocht je eigen aanbevelingen beïnvloedt. Het misverstand is dat 'privé' anoniem betekent. Bestanden die je downloadt en bladwijzers die je maakt, blijven bovendien gewoon bewaard.\n\n## Wat je ermee doet\n\nGebruik incognito voor gedeelde toestellen, voor even inloggen op een ander account of om prijzen te vergelijken zonder je gewone cookies. Wil je echt niet gevolgd worden door je netwerk of door websites, dan heb je andere middelen nodig en moet je ook opletten met inloggen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wie ziet je incognito surfen?</text><rect x=\"10\" y=\"85\" width=\"80\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"50\" y=\"107\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">jouw</text><text x=\"50\" y=\"123\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">toestel</text><rect x=\"130\" y=\"85\" width=\"90\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"175\" y=\"107\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">netwerk</text><text x=\"175\" y=\"123\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">werk / provider</text><rect x=\"265\" y=\"85\" width=\"85\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"307\" y=\"107\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">website</text><text x=\"307\" y=\"123\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bv. Google</text><line x1=\"90\" y1=\"110\" x2=\"128\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M128 110 L122 106 L122 114 Z\" fill=\"#fff\"/><line x1=\"220\" y1=\"110\" x2=\"263\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M263 110 L257 106 L257 114 Z\" fill=\"#fff\"/><circle r=\"5\" fill=\"#ffd166\"><animateMotion dur=\"4\" begin=\"0s\" repeatCount=\"indefinite\" path=\"M50 110 L307 110\"/></circle><text x=\"50\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wist na sluiten</text><text x=\"175\" y=\"160\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ziet verkeer</text><text x=\"307\" y=\"160\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ziet bezoek</text><text x=\"180\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Incognito wist lokaal, niet onderweg</text></svg>",
+   "quiz": {
+    "q": "Wat verbergt de incognitomodus van Chrome wél?",
+    "o": [
+     "Je activiteit voor je werkgever en internetprovider",
+     "Je bezoek voor de websites die je opent",
+     "Je geschiedenis en cookies op je eigen toestel na het sluiten"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Google Chrome Help: Browse in Incognito mode",
+     "u": "https://support.google.com/chrome/answer/95464"
+    },
+    {
+     "t": "Google Chrome Help: How Chrome Incognito keeps your browsing private",
+     "u": "https://support.google.com/chrome/answer/9845881"
+    },
+    {
+     "t": "NPR: Google incognito settlement (2024)",
+     "u": "https://www.npr.org/2024/04/01/1242019127/google-incognito-mode-settlement-search-history"
+    },
+    {
+     "t": "The Register: Google will delete Incognito data",
+     "u": "https://www.theregister.com/2024/04/01/google_will_delete_data_incognito/"
+    }
+   ],
+   "date": "2026-11-29T05:45:54Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een LCD-scherm is een raam dat elektrisch dichtdraait",
+   "body": "Achter een LCD-scherm brandt een lamp die altijd aanstaat. Ervoor zitten twee polarisatiefilters die haaks op elkaar staan en samen normaal al het licht tegenhouden. Vloeibare kristallen ertussen draaien het licht een kwartslag, zodat het toch doorkomt. Drie tot vijf volt zet de kristallen recht: het licht wordt geblokkeerd en de pixel wordt donker.",
+   "take": "Draai een gepolariseerde zonnebril voor een LCD-scherm: bij een bepaalde hoek wordt het beeld donker. Dat is het filter aan het werk.",
+   "deep": "## Hoe het werkt\n\nLicht trilt in alle richtingen. Een polarisatiefilter laat alleen licht door dat in één richting trilt, zoals een hek met verticale spijlen. Zet je een tweede filter haaks op het eerste, dan komt er bijna niets meer door: het licht dat door het eerste kwam, trilt precies in de verkeerde richting voor het tweede.\n\nTussen die twee filters zit in een klassiek LCD-scherm een dun laagje vloeibare kristallen: staafvormige moleculen die zich laten richten. Groefjes in de glasplaten zorgen ervoor dat de moleculen aan de ene kant in de ene richting liggen en aan de andere kant haaks daarop, met een geleidelijke draai ertussen. Licht volgt die wenteltrap en draait zo 90 graden mee. Daardoor past het precies door het tweede filter: de pixel is licht.\n\nZet je spanning over het laagje, dan richten de moleculen zich naar het elektrische veld en verdwijnt de draai. Het licht draait niet meer mee en botst op het tweede filter: de pixel wordt donker. Met een tussenliggende spanning komt een deel van het licht door, wat grijstinten geeft. Kleur ontstaat doordat elke pixel uit drie subpixels met een rood, groen of blauw kleurfilter bestaat.\n\n## Een voorbeeld\n\nEen rekenmachine of een digitale wekker zonder achtergrondverlichting werkt met hetzelfde principe, maar dan met omgevingslicht. Waar het scherm zwarte cijfers toont, staat spanning op de kristallen. Bij een LCD-tv of computerscherm brandt achteraan een ledverlichting die nooit uitgaat, ook niet bij een zwart beeld.\n\n## Wat onderzoek zegt\n\nVolgens Britannica nemen de kristallen in een twisted nematic cel zonder spanning een gedraaide stand aan tussen twee haaks geplaatste uitlijnlagen. De cel lijkt dan doorzichtig, omdat die draai past bij de gekruiste polarisatiefilters. Een spanning van drie tot vijf volt verbreekt de draai, de moleculen gaan loodrecht op de platen staan en de cel wordt donker. Het twisted-nematic-effect werd rond 1970 beschreven door Martin Schadt en Wolfgang Helfrich.\n\n## Nuance of misverstand\n\nNiet elk LCD-scherm werkt precies zo. Er bestaan ook ontwerpen waarbij de pixel net zonder spanning donker is, en moderne types zoals IPS en VA ordenen de kristallen anders. Het basisidee blijft: kristallen sturen de draairichting van licht tussen twee filters. En omdat de lamp altijd brandt, is zwart op een LCD nooit helemaal zwart.\n\n## Wat je ermee doet\n\nHoud een gepolariseerde zonnebril voor je laptop- of gsm-scherm met LCD en draai hem langzaam. Bij een bepaalde hoek wordt het beeld donker. Weet ook dat je scherm minder stroom verbruikt als je de achtergrondverlichting lager zet, want die lamp is de grote verbruiker.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"18\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eén LCD-pixel van opzij</text><rect x=\"10\" y=\"60\" width=\"50\" height=\"80\" rx=\"6\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"35\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lamp</text><line x1=\"90\" y1=\"50\" x2=\"90\" y2=\"150\" stroke=\"#fff\" stroke-width=\"4\"/><text x=\"90\" y=\"42\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">filter 1</text><rect x=\"130\" y=\"60\" width=\"100\" height=\"80\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"168\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vloeibare kristallen</text><g transform=\"translate(180 100)\"><line x1=\"-30\" y1=\"0\" x2=\"30\" y2=\"0\" stroke=\"#06d6a0\" stroke-width=\"4\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0;90;90;0;0\" keyTimes=\"0;0.2;0.5;0.7;1\" dur=\"8s\" repeatCount=\"indefinite\"/></line></g><line x1=\"270\" y1=\"50\" x2=\"270\" y2=\"150\" stroke=\"#fff\" stroke-width=\"4\" stroke-dasharray=\"3 3\"/><text x=\"270\" y=\"42\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">filter 2 (haaks)</text><line x1=\"60\" y1=\"100\" x2=\"308\" y2=\"100\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1s\" repeatCount=\"indefinite\"/></line><circle cx=\"325\" cy=\"100\" r=\"12\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"1;1;0.1;0.1;1;1\" keyTimes=\"0;0.2;0.25;0.5;0.55;1\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><text x=\"325\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pixel</text><text x=\"180\" y=\"196\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Gedraaid: licht door. Spanning aan: donker.</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er in een klassieke LCD-pixel als je spanning op de kristallen zet?",
+    "o": [
+     "De lamp achter de pixel gaat uit",
+     "De draai van de kristallen verdwijnt en het licht wordt tegengehouden",
+     "De polarisatiefilters draaien een kwartslag"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Britannica: Liquid crystal display",
+     "u": "https://www.britannica.com/technology/liquid-crystal-display"
+    },
+    {
+     "t": "Britannica: Twisted nematic cell",
+     "u": "https://www.britannica.com/technology/twisted-nematic-cell"
+    },
+    {
+     "t": "Kent State: Twisted nematic LCD",
+     "u": "https://www.personal.kent.edu/~mgu/LCD/tn.htm"
+    }
+   ],
+   "date": "2026-11-29T05:45:54Z"
   }
  ],
  "dives": [
