@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:44:05Z",
+ "updated": "2026-11-30T05:44:52Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -924,6 +924,42 @@
     }
    ],
    "date": "2026-11-30T05:44:05Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Je product krijgt de vorm van je organigram",
+   "body": "In 1968 schreef programmeur Melvin Conway dat organisaties systemen ontwerpen die hun eigen communicatiestructuur kopiëren. Drie teams die weinig praten, leveren een product in drie slecht passende stukken. Onderzoekers van Harvard en MIT vonden in 2012 steun: losjes georganiseerde opensourceteams maakten software die tot zes keer modulairder was.",
+   "take": "Schets bij een nieuw project eerst hoe je het resultaat wil opdelen, en organiseer pas daarna wie met wie samenwerkt.",
+   "deep": "## Hoe het werkt\n\nWie samen iets ontwerpt, moet afspraken maken op de plekken waar onderdelen elkaar raken. Die afspraken volgen de lijnen waarlangs mensen al met elkaar praten. Collega's in hetzelfde team stemmen veel en snel af, dus hun onderdelen worden sterk met elkaar verweven. Tussen teams die elkaar zelden spreken, ontstaan smalle, formele koppelingen. Zo komt de structuur van de organisatie ongemerkt in het product terecht: elk team zijn eigen blok, met naden waar de teamgrenzen lopen.\n\n## Een voorbeeld\n\nDenk aan een website van een stad of een grote organisatie waar je per dienst een ander inlogsysteem, een andere stijl en een ander formulier krijgt. Voor de bezoeker is het één loket, maar je ziet de afdelingen erdoorheen. Hetzelfde gebeurt in kleinere projecten: als marketing, verkoop en IT elk hun deel van een nieuwe webshop bouwen zonder vast overleg, voelt de klant de overgangen.\n\n## Wat onderzoek zegt\n\nConway stuurde zijn artikel 'How Do Committees Invent?' eerst naar Harvard Business Review, dat het weigerde omdat de stelling niet bewezen was. Het verscheen in april 1968 in het vakblad Datamation. Fred Brooks noemde het idee later in The Mythical Man-Month de wet van Conway. Alan MacCormack, John Rusnak en Carliss Baldwin vergeleken in Research Policy (2012) gekoppelde paren softwareproducten met een vergelijkbare functie. In alle paren was het product van de losjes georganiseerde opensourcegemeenschap duidelijk modulairder dan dat van het strak georganiseerde bedrijf, met verschillen tot een factor zes in hoe ver een wijziging zich door het systeem kon verspreiden.\n\n## Nuance of misverstand\n\nHet is geen natuurwet. Lyra Colfer en Carliss Baldwin bekeken in 2016 142 empirische studies: in bedrijven en sectoren is zo'n spiegeling een veelvoorkomend patroon, maar niet universeel. Bij open samenwerkingsprojecten, vooral software, vonden de meeste studies het verband net niet; moderne communicatiemiddelen laten mensen ook over teamgrenzen heen nauw samenwerken. En in snel veranderende sectoren werkt gedeeltelijke spiegeling volgens hen vaak beter dan volledige.\n\n## Wat je ermee doet\n\nGebruik de wet bewust in plaats van ze te ondergaan. Wil je dat twee onderdelen naadloos samenwerken, zorg dan dat de mensen erachter dagelijks contact hebben of in één team zitten. Wil je net losse, vervangbare blokken, geef dan elk blok een eigen team met een duidelijke afspraak over de koppeling. Ziet je product er rommelig uit, kijk dan ook naar je organigram.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Teams worden onderdelen</text><text x=\"85\" y=\"46\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">organisatie</text><text x=\"275\" y=\"46\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">product</text><circle cx=\"50\" cy=\"80\" r=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"80\" r=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"150\" r=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"50\" y=\"84\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">A</text><text x=\"120\" y=\"84\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">B</text><text x=\"85\" y=\"154\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">C</text><line x1=\"66\" y1=\"80\" x2=\"104\" y2=\"80\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"58\" y1=\"94\" x2=\"77\" y2=\"136\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"3 5\"/><line x1=\"150\" y1=\"110\" x2=\"200\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"0;-28\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M207 110 l-8 -5 v10 z\" fill=\"#fff\"/><rect x=\"225\" y=\"60\" width=\"44\" height=\"40\" fill=\"rgba(255,209,102,0.3)\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"281\" y=\"60\" width=\"44\" height=\"40\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><rect x=\"253\" y=\"130\" width=\"44\" height=\"40\" fill=\"rgba(255,107,157,0.3)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><line x1=\"269\" y1=\"80\" x2=\"281\" y2=\"80\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"250\" y1=\"100\" x2=\"268\" y2=\"130\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"3 5\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">wie veel praat, bouwt verweven delen</text><text x=\"180\" y=\"213\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\">Conway, 1968</text></svg>",
+   "quiz": {
+    "q": "Wat vonden MacCormack, Rusnak en Baldwin bij vergelijkbare softwareproducten?",
+    "o": [
+     "Bedrijfssoftware was altijd modulairder",
+     "Software van losjes georganiseerde teams was modulairder",
+     "De organisatievorm maakte geen verschil"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "MacCormack, Baldwin & Rusnak, Harvard DASH",
+     "u": "https://dash.harvard.edu/handle/1/34403525"
+    },
+    {
+     "t": "Research Policy (2012) via EconPapers",
+     "u": "https://econpapers.repec.org/RePEc:eee:respol:v:41:y:2012:i:8:p:1309-1324"
+    },
+    {
+     "t": "Colfer & Baldwin (2016), Harvard DASH",
+     "u": "https://dash.harvard.edu/entities/publication/73120379-10f0-6bd4-e053-0100007fdf3b"
+    },
+    {
+     "t": "Martin Fowler, Conway's Law",
+     "u": "https://www.martinfowler.com/bliki/ConwaysLaw.html"
+    }
+   ],
+   "date": "2026-11-30T05:44:52Z"
   }
  ],
  "dives": [
