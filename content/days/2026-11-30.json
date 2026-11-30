@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:47:39Z",
+ "updated": "2026-11-30T05:49:27Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -1536,6 +1536,66 @@
     }
    ],
    "date": "2026-11-30T05:47:39Z"
+  },
+  {
+   "cat": "tech",
+   "title": "FIFA gehackt doordat iemand zich als medewerker voordeed",
+   "body": "FIFA bevestigde op 26 november een criminele cyberaanval waarbij persoonlijke en zakelijke gegevens werden buitgemaakt. Volgens een bron bij FIFA, geciteerd door The Athletic en ESPN, kwamen de daders binnen door zich voor te doen als personeel, niet via een technisch lek. Het zou om minder dan 0,1 procent van alle FIFA-data gaan.",
+   "take": "Vraagt iemand 'van IT' of 'een collega' om een code of wachtwoord? Bel zelf terug via een nummer dat je al kent.",
+   "deep": "## Hoe het werkt\nVeel inbraken in computersystemen beginnen niet met slimme code, maar met een overtuigend verhaal. Bij 'social engineering' doet een aanvaller zich voor als een collega, leverancier of helpdesk. Hij belt, mailt of stuurt een bericht met een dringende vraag: een wachtwoord resetten, een inlogcode doorgeven, toegang verlenen. Wie daarop ingaat, opent de deur van binnenuit. Firewalls en versleuteling helpen dan weinig, want het systeem ziet een geldige gebruiker binnenkomen. Daarna zoekt de indringer bestanden die hij kan kopiëren en eventueel gebruiken voor afpersing.\n\n## Een voorbeeld\nStel: je krijgt op het werk een telefoontje van 'Kevin van IT'. Hij kent je naam en afdeling, zegt dat je account geblokkeerd wordt en vraagt de code die je net per sms kreeg. Die code is precies wat hij nodig heeft om in te loggen als jou. Alles klinkt geloofwaardig, omdat hij vooraf informatie verzamelde via LinkedIn of de bedrijfswebsite.\n\n## Wat onderzoek zegt\nFIFA meldde op 26 november ongeoorloofde toegang tot 'een beperkte set' persoonlijke en zakelijke informatie en werkt samen met de politie, schreef Al Jazeera. Bronnen vertelden ESPN dat het om minder dan 0,1 procent van de FIFA-data ging. Een FIFA-bron zei aan The Athletic dat de indringers binnenkwamen door personeel na te bootsen, niet door een falend systeem. Een groep die zich de Handsome Boy Hacking Club noemt, claimde op 20 november meer dan 12 gigabyte te hebben gestolen en FIFA te hebben proberen af te persen; FIFA bevestigde die claims niet.\n\n## Nuance of misverstand\nFIFA heeft niet gezegd wiens gegevens getroffen zijn, hoeveel mensen het betreft of wanneer de inbraak gebeurde. De claims van de hackers zijn niet onafhankelijk bevestigd. En 'menselijke fout' betekent niet dat één medewerker de schuld krijgt: goede procedures moeten zulke trucs juist opvangen, bijvoorbeeld door identiteit altijd via een tweede kanaal te controleren.\n\n## Wat je ermee doet\nGeef nooit een sms-code, wachtwoord of toegang door op vraag van iemand die jou contacteert, hoe dringend het ook klinkt. Hang op en bel zelf terug via het officiële nummer. Gebruik waar mogelijk een authenticator-app of beveiligingssleutel. En meld vreemde verzoeken aan je IT-dienst: één melding kan een hele aanval stoppen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Inbreken via een mens, niet via de code</text><circle cx=\"50\" cy=\"110\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"50\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aanvaller</text><text x=\"50\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">doet zich voor</text><circle cx=\"180\" cy=\"110\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">medewerker</text><text x=\"180\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">of helpdesk</text><rect x=\"270\" y=\"80\" width=\"70\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"305\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">systemen</text><path d=\"M70,110 L160,110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M155,105 L163,110 L155,115 Z\" fill=\"#fff\"/><path d=\"M200,110 L268,110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M262,105 L270,110 L262,115 Z\" fill=\"#fff\"/><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M70,100 L180,90 L300,100\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"115\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vertrouwen</text><text x=\"235\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">toegang</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geen technisch lek nodig</text></svg>",
+   "quiz": {
+    "q": "Hoe kwamen de indringers volgens een FIFA-bron binnen?",
+    "o": [
+     "Via een fout in de ticketsite van het WK",
+     "Door een wachtwoord te kraken met brute kracht",
+     "Door zich voor te doen als FIFA-personeel"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Al Jazeera",
+     "u": "https://www.aljazeera.com/sports/2026/11/26/fifa-says-personal-and-business-information-stolen-in-cyberattack"
+    },
+    {
+     "t": "ESPN",
+     "u": "https://www.espn.com/soccer/story/_/id/50603612/fifa-cyber-attack"
+    },
+    {
+     "t": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/"
+    }
+   ],
+   "date": "2026-11-30T05:49:27Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Amerikaanse groei bijgesteld van 3,4 naar 4,3 procent",
+   "body": "De Amerikaanse economie groeide in het derde kwartaal van 2026 tegen een jaartempo van 4,3 procent, niet 3,4 procent zoals eerst geraamd. Dat meldde het statistiekbureau BEA op 25 november in zijn tweede schatting. Investeringen en consumentenbestedingen werden opwaarts herzien.",
+   "take": "Lees je een eerste groeicijfer, beschouw het als voorlopig: het kan weken later nog stevig verschuiven.",
+   "deep": "## Hoe het werkt\nHet bruto binnenlands product (bbp) meet alles wat een land in een periode produceert. Om snel een cijfer te hebben, publiceert het Amerikaanse Bureau of Economic Analysis (BEA) een eerste raming kort na het einde van een kwartaal. Dan ontbreken nog veel gegevens, dus vult het bureau gaten op met schattingen. Een maand later komen er meer volledige cijfers binnen, bijvoorbeeld over investeringen van bedrijven en uitgaven van gezinnen. Dat levert een tweede schatting op, en nog een maand later een derde. Elke versie is nauwkeuriger, maar later.\n\n## Een voorbeeld\nVergelijk het met de verkiezingsavond. Na de eerste getelde stembureaus is er al een tussenstand, maar die kan nog flink kantelen als de grote steden binnenkomen. Het eerste bbp-cijfer is zo'n tussenstand: nuttig om snel te reageren, maar niet het eindresultaat.\n\n## Wat onderzoek zegt\nVolgens de BEA-publicatie van 25 november groeide het reële bbp in het derde kwartaal met 4,3 procent op jaarbasis, 0,9 procentpunt meer dan de eerste raming van 3,4 procent. De herziening kwam vooral door hogere cijfers voor investeringen en consumentenbestedingen. In het tweede kwartaal was de groei 2,2 procent. Het reële bruto binnenlands inkomen, dat de economie meet via inkomens in plaats van productie, steeg met 4,4 procent. De bedrijfswinsten uit lopende productie namen met 206 miljard dollar toe, na 384 miljard in het tweede kwartaal. De derde schatting volgt op 23 december.\n\n## Nuance of misverstand\nAmerikaanse groeicijfers worden uitgedrukt als jaartempo: de groei van één kwartaal wordt omgerekend alsof ze een heel jaar aanhoudt. Europese cijfers vergelijken meestal met het vorige kwartaal zonder die omrekening, waardoor ze er veel kleiner uitzien. Een herziening van 0,9 procentpunt op jaarbasis is dus ongeveer een kwart daarvan op kwartaalbasis.\n\n## Wat je ermee doet\nReageer als belegger niet te sterk op één eerste raming. Vergelijk groeicijfers alleen als ze op dezelfde manier berekend zijn. En kijk naar de onderdelen: groei gedragen door investeringen zegt iets anders dan groei door overheidsuitgaven of voorraden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eerste schatting wordt bijgesteld</text><path d=\"M40,190 L330,190\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"70\" y=\"105\" width=\"60\" height=\"85\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3,4%</text><text x=\"100\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eerste raming</text><rect x=\"210\" y=\"190\" width=\"60\" height=\"0\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"85;107;107;85\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"105;83;83;105\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"240\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">4,3%</text><text x=\"240\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tweede raming</text><text x=\"170\" y=\"55\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+ nieuwe data over</text><text x=\"170\" y=\"69\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">investeringen</text><path d=\"M140,140 L195,140\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M190,135 L198,140 L190,145 Z\" fill=\"#ffd166\"/></svg>",
+   "quiz": {
+    "q": "Waarom werd het Amerikaanse groeicijfer van 3,4 naar 4,3% bijgesteld?",
+    "o": [
+     "De overheid veranderde de definitie van bbp",
+     "Er kwamen vollediger gegevens over investeringen en bestedingen",
+     "De dollar werd plots meer waard"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "BEA",
+     "u": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+    },
+    {
+     "t": "BEA-persbericht (pdf)",
+     "u": "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"
+    }
+   ],
+   "date": "2026-11-30T05:49:27Z"
   }
  ],
  "dives": [
