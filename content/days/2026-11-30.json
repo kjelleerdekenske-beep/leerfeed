@@ -1,6 +1,331 @@
 {
- "updated": "2026-11-30T05:39:55Z",
- "cards": [],
+ "updated": "2026-11-30T05:43:29Z",
+ "cards": [
+  {
+   "cat": "wetenschap",
+   "title": "Een zalm ruikt de weg naar zijn geboortebeek",
+   "body": "Jonge zalmen prenten zich de geur van hun beek in voor ze naar zee trekken. Jaren later volgen ze die geurherinnering stroomopwaarts terug. Arthur Hasler en Warren Wisby stelden dat in 1951 voor. In 1976 lokten onderzoekers coho-zalmen in het Michiganmeer zelfs naar beken met een kunstmatig geurtje.",
+   "take": "Vertel het bij je volgende wandeling langs een rivier: trekvissen navigeren het laatste stuk niet op zicht, maar op een geurgeheugen van jaren oud.",
+   "deep": "## Hoe het werkt\n\nElke beek heeft een eigen chemische vingerafdruk: opgeloste stoffen uit de bodem, planten en organismen. Een jonge zalm leert die geurmix kennen in een gevoelige periode, vlak voor of tijdens de trek naar zee. Dat inprenten gebeurt in het reukorgaan zelf: de reukcellen raken als het ware afgestemd op de geurstoffen van de thuisbeek, en hormonen sturen dat proces. Daarna volgt een lang verblijf in zee, zonder dat de vis die geur nog ruikt. Wanneer hij paairijp is en terug een riviermonding binnenzwemt, vergelijkt hij aan elke splitsing het water met zijn herinnering en kiest hij de tak die naar huis ruikt.\n\n## Een voorbeeld\n\nHet sterkste voorbeeld is een proef rond het Michiganmeer in de Verenigde Staten. Onderzoekers lieten jonge coho-zalmen opgroeien in water met een spoortje morfoline of fenethylalcohol, twee stoffen die in de natuur niet in die beken voorkomen. Daarna gingen de vissen het meer in. Achttien maanden later, tijdens de paaitrek, druppelden de onderzoekers elk geurtje in een andere beek. De vissen die met morfoline waren opgegroeid, werden vooral in de morfolinebeek gevangen, en de fenethylalcohol-vissen vooral in hun beek. Ze volgden dus een geur die ze als jonkie hadden geleerd.\n\n## Wat onderzoek zegt\n\nArthur Hasler en Warren Wisby lanceerden de geurhypothese in 1951, op basis van proeven waarin vissen het water van verschillende beken uit elkaar konden houden. De proef met kunstmatige geurstoffen verscheen in 1976 in Science, van Allan Scholz, Hasler en collega's. Later onderzoek toonde dat het moment van inprenten per soort verschilt. Coho-zalmen doen het rond de omschakeling naar zeevis. Roze zalm en ketazalm verlaten het grind al heel vroeg en leren de thuisgeur vermoedelijk al in het ei of net na het uitkomen, zo bleek uit een studie in Scientific Reports uit 2016.\n\n## Nuance of misverstand\n\nVeel bewijs komt van kweekvissen die met kunstmatige geurstoffen zijn getraind. Reviews waarschuwen dat dit de complexiteit van inprenten bij wilde vissen kan onderschatten. Geur verklaart bovendien vooral de keuze tussen beken in het riviersysteem; het betekent niet dat een zalm vanuit de open oceaan zijn beek kan ruiken. En niet elke vis komt exact thuis: in de proeven belandden ook vissen in andere beken.\n\n## Wat je ermee doet\n\nOnthoud dat een rivier voor een vis meer is dan water: het is een geurkaart. Wie vervuiling, dammen of omleidingen bekijkt, ziet zo waarom die ook de weg naar huis kunnen verstoren. En de volgende keer dat een geur je plots terugbrengt naar je kindertijd, weet je dat je niet de enige bent met een sterk geurgeheugen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 190 C90 170 120 120 170 110 S260 60 340 40\" stroke=\"#06d6a0\" stroke-width=\"10\" fill=\"none\" opacity=\"0.5\"/><path d=\"M20 190 C90 170 120 120 170 110 S260 60 340 40\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 8\"><animate attributeName=\"stroke-dashoffset\" from=\"0\" to=\"-56\" dur=\"3s\" repeatCount=\"indefinite\"/></path><circle cx=\"330\" cy=\"44\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"10;22;10\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><g><path d=\"M-10 0 L8 -6 L14 0 L8 6 Z M-10 0 L-18 -6 L-18 6 Z\" fill=\"#ff6b9d\"/><animateMotion dur=\"6s\" repeatCount=\"indefinite\" rotate=\"auto\" path=\"M20 190 C90 170 120 120 170 110 S260 60 340 40\"/></g><text x=\"40\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zee</text><text x=\"300\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geboortebeek</text><text x=\"200\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">volgt geurherinnering</text><text x=\"90\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">jong: geur inprenten</text></svg>",
+   "quiz": {
+    "q": "Hoe vond men aan dat zalmen hun thuisbeek op geur kiezen?",
+    "o": [
+     "Vissen gekweekt met een kunstmatig geurtje zwommen later naar de beek met die geur",
+     "Zalmen bleken alleen 's nachts stroomopwaarts te zwemmen",
+     "Zalmen volgen altijd de koudste waterstroom"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Scholz e.a. 1976, Science (PubMed)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/1273590/"
+    },
+    {
+     "t": "Review geurinprenting zalm (Ifremer)",
+     "u": "https://archimer.ifremer.fr/doc/00000/6053"
+    },
+    {
+     "t": "Scientific Reports 2016",
+     "u": "https://dx.doi.org/10.1038/srep36393"
+    }
+   ],
+   "date": "2026-11-30T05:43:29Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een hagelsteen groeit zolang de storm hem omhooghoudt",
+   "body": "Hagel begint als een ijs- of stofdeeltje dat in een onweerswolk door sterke opwaartse wind wordt rondgedragen, terwijl onderkoelde druppels erop bevriezen. Hoe sterker die luchtstroom, hoe groter de steen: voor hagel als een golfbal (4,4 cm) is zo'n 100 km/u nodig. Het Amerikaanse record viel in 2010: 20 centimeter.",
+   "take": "Waarschuwt het weerbericht voor grote hagel? Dan zit er een krachtige opwaartse motor in de wolken: zet auto, fiets en plantenbakken tijdig onder dak.",
+   "deep": "## Hoe het werkt\n\nVolgens het Amerikaanse National Severe Storms Laboratory (NSSL) zijn er drie ingrediënten nodig. Eén: een kern, zoals een ijskristal, sneeuwvlokje of stofje. Twee: veel onderkoeld water, druppels die kouder zijn dan nul graden maar nog vloeibaar. Drie: een opwaartse wind die sterk genoeg is om het groeiende bolletje lang genoeg in de lucht te houden. Botst de kern op onderkoelde druppels, dan bevriezen die meteen vast. Zo wordt de steen laag na laag groter. Hij valt pas wanneer hij zo zwaar is dat de opwaartse wind hem niet meer kan dragen.\n\n## Een voorbeeld\n\nOp een broeierige zomerdag bouwen zich boven het land torenhoge stapelwolken op. Een buienradar toont een felle kern, en even later tikt hagel op de veranda. Kleine korrels betekenen een gematigde opwaartse stroom. Stenen zo groot als knikkers of groter wijzen op een veel krachtigere motor in de wolk. Een vergelijkingstabel die NOAA gebruikt, koppelt hagel zo groot als een golfbal aan een opwaartse wind van ongeveer 64 mijl per uur, zo'n 100 km/u.\n\n## Wat onderzoek zegt\n\nMeteorologen van Penn State noemen een opwaartse wind van minstens 10 tot 15 meter per seconde nodig voordat hagel zich überhaupt kan ontwikkelen. NSSL schat dat stenen van 2,5 tot 4,4 centimeter tussen ongeveer 40 en 65 km/u vallen. Het grootste officieel gemeten Amerikaanse exemplaar viel op 23 juli 2010 in Vivian, South Dakota: 20,3 centimeter doorsnede en 879 gram, bevestigd door een NOAA-comité. Het zwaarste ooit geregistreerde exemplaar, ongeveer 1 kilo, viel in 1986 in Bangladesh.\n\n## Nuance of misverstand\n\nVaak hoor je dat de laagjes in een hagelsteen tellen hoeveel keer hij op en neer ging, zoals de jaarringen van een boom. NSSL nuanceert dat. Heldere en troebele lagen ontstaan door wisselende temperatuur en hoeveelheid vloeibaar water rond de steen, en die omstandigheden veranderen ook als de steen zijwaarts door of langs de opwaartse stroom beweegt. Het ui-model is dus te simpel. Daarnaast zijn de snelheidstabellen ruwe vuistregels: hagelgrootte precies voorspellen blijft erg moeilijk.\n\n## Wat je ermee doet\n\nGebruik hagelgrootte als graadmeter voor de kracht van een onweer. Bij een waarschuwing voor grote hagel heb je meestal weinig tijd: zet voertuigen binnen en blijf zelf weg van ramen. En snijd na een bui eens een grote hagelsteen door: de heldere en melkwitte lagen tonen hoe wisselend het in de wolk was.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60 70 Q80 30 130 40 Q170 10 220 35 Q280 30 290 70 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M175 200 L175 90\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" from=\"0\" to=\"28\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M169 96 L175 84 L181 96 Z\" fill=\"#06d6a0\"/><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"4;12;12;4\" dur=\"6s\" repeatCount=\"indefinite\"/><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M175 160 C120 140 120 80 175 60 C230 80 230 140 175 160 L175 205\"/></circle><text x=\"60\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">opwaartse</text><text x=\"60\" y=\"164\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">wind</text><text x=\"250\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">onderkoeld water</text><text x=\"250\" y=\"154\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">bevriest erop</text><text x=\"175\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">onweerswolk</text><text x=\"250\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">te zwaar: valt</text></svg>",
+   "quiz": {
+    "q": "Wat bepaalt vooral hoe groot een hagelsteen kan worden?",
+    "o": [
+     "Hoe koud het aan de grond is",
+     "Hoe sterk de opwaartse wind in de onweerswolk is",
+     "Hoe lang de bui boven één plek blijft hangen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "NOAA NSSL Severe Weather 101: Hail",
+     "u": "https://nssl.noaa.gov/education/svrwx101/hail"
+    },
+    {
+     "t": "NWS Aberdeen: Vivian-hagelsteen",
+     "u": "https://www.weather.gov/abr/vivianhailstone"
+    },
+    {
+     "t": "Penn State METEO 3",
+     "u": "https://courses.ems.psu.edu/meteo3/node/2029"
+    }
+   ],
+   "date": "2026-11-30T05:43:29Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Cash betalen? De kassa rondt af op 5 cent",
+   "body": "Sinds 1 december 2019 moeten Belgische handelaars contante betalingen afronden op een veelvoud van 5 cent. Eindigt het totaal op 1, 2, 6 of 7 cent, dan gaat het naar beneden; op 3, 4, 8 of 9 cent naar boven. Bij kaartbetaling mag de winkel afronden, maar hoeft niet. Muntjes van 1 en 2 cent blijven geldig.",
+   "take": "Betaal je cash, check dan je laatste cijfer: bij 1, 2, 6 of 7 betaal je minder, bij 3, 4, 8 of 9 meer.",
+   "deep": "## Hoe het werkt\n\nDe regel staat sinds een wet van 2 mei 2019 in het Wetboek van economisch recht en geldt vanaf 1 december 2019. Belangrijk: niet elk artikel wordt afgerond, alleen het totaalbedrag van je aankoop, en alleen het deel dat je contant betaalt. Eindigt dat totaal op 0 of 5 cent, dan verandert er niets. Op 1 of 2 cent gaat het naar het lagere veelvoud van 5, op 3 of 4 naar het hogere. Hetzelfde patroon herhaalt zich voor 6 en 7 (omlaag) en 8 en 9 (omhoog). De afronding is symmetrisch: er zijn evenveel eindcijfers die omlaag als omhoog gaan.\n\n## Een voorbeeld\n\nJe koopt in de bakkerij brood en koffiekoeken voor 12,37 euro en betaalt met een briefje van twintig. Je betaalt dan 12,35 euro en krijgt 7,65 euro terug. Kost je boodschap 12,38 euro, dan wordt dat 12,40 euro. Betaal je dezelfde boodschap met je bankkaart of smartphone, dan mag de winkel ook afronden, maar meestal betaal je dan het exacte bedrag. Deel je de betaling op, bijvoorbeeld een deel met een cadeaubon en de rest cash, dan wordt enkel dat cashdeel afgerond.\n\n## Wat onderzoek zegt\n\nBelgië was niet de eerste. Nederland voerde symmetrische afronding op 5 cent al in 2004 in, als vrijwillige regel voor winkels die het met stickers aangeven. Een document van de Nationale Bank van België vermeldt dat in een eerdere peiling 80 procent van de handelaars en 78 procent van de consumenten voorstander waren, vooral omdat het wachten aan de kassa korter wordt. Ook de Finse centrale bank schrijft dat winkelbetalingen daar in principe op 5 cent worden afgerond. De FOD Economie publiceert de officiële afrondingsregels.\n\n## Nuance of misverstand\n\nAfronden betekent niet dat de muntjes van 1 en 2 cent zijn afgeschaft. Ze blijven wettig betaalmiddel, en een handelaar kan je niet verbieden ermee te betalen. Je verliest ook niet systematisch geld: afhankelijk van het eindcijfer betaal je soms iets meer en soms iets minder. Prijzen op het rek blijven gewoon tot op de cent vermeld.\n\n## Wat je ermee doet\n\nCheck bij cash het eindbedrag op je ticket en tel mee. Heb je nog een potje kleine muntjes thuis? Je mag ze nog altijd gebruiken, of breng ze naar de bank. En wie liever geen kleingeld meer in de portemonnee heeft, weet nu waarom er bij cashbetalingen steeds minder 1- en 2-centstukken terugkomen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Cash: afronden op 5 cent</text><rect x=\"40\" y=\"39\" width=\"90\" height=\"26\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"57\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">€ 12,31</text><g opacity=\"0.2\"><path d=\"M140 52 L210 52\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M210 47 L220 52 L210 57 Z\" fill=\"#06d6a0\"/><rect x=\"230\" y=\"39\" width=\"90\" height=\"26\" rx=\"6\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"275\" y=\"57\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">€ 12,30</text><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.15;0.8;1\" dur=\"6s\" begin=\"1.0s\" repeatCount=\"indefinite\"/></g><rect x=\"40\" y=\"79\" width=\"90\" height=\"26\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"97\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">€ 12,33</text><g opacity=\"0.2\"><path d=\"M140 92 L210 92\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M210 87 L220 92 L210 97 Z\" fill=\"#ffd166\"/><rect x=\"230\" y=\"79\" width=\"90\" height=\"26\" rx=\"6\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"275\" y=\"97\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">€ 12,35</text><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.15;0.8;1\" dur=\"6s\" begin=\"2.2s\" repeatCount=\"indefinite\"/></g><rect x=\"40\" y=\"119\" width=\"90\" height=\"26\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"137\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">€ 12,37</text><g opacity=\"0.2\"><path d=\"M140 132 L210 132\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M210 127 L220 132 L210 137 Z\" fill=\"#06d6a0\"/><rect x=\"230\" y=\"119\" width=\"90\" height=\"26\" rx=\"6\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"275\" y=\"137\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">€ 12,35</text><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.15;0.8;1\" dur=\"6s\" begin=\"3.4s\" repeatCount=\"indefinite\"/></g><rect x=\"40\" y=\"159\" width=\"90\" height=\"26\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"177\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">€ 12,39</text><g opacity=\"0.2\"><path d=\"M140 172 L210 172\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M210 167 L220 172 L210 177 Z\" fill=\"#ffd166\"/><rect x=\"230\" y=\"159\" width=\"90\" height=\"26\" rx=\"6\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"275\" y=\"177\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">€ 12,40</text><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.15;0.8;1\" dur=\"6s\" begin=\"4.6s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1, 2, 6, 7: omlaag · 3, 4, 8, 9: omhoog</text></svg>",
+   "quiz": {
+    "q": "Je betaalt cash voor een totaal van 8,43 euro. Wat betaal je?",
+    "o": [
+     "8,40 euro",
+     "8,43 euro",
+     "8,45 euro"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "FOD Economie: verplichte afronding",
+     "u": "https://economie.fgov.be/en/themes/sales/mandatory-rounding-1-december"
+    },
+    {
+     "t": "Nationale Bank van België: afronding",
+     "u": "https://www.nbb.be/doc/ts/publications/other/principle_rounding_up_down131206nl.pdf"
+    },
+    {
+     "t": "Test-Aankoop",
+     "u": "https://www.test-aankoop.be/geld/betalen/nieuws/afronding-5-cent-elektronisch"
+    }
+   ],
+   "date": "2026-11-30T05:43:29Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Op Yap betaalde men met stenen die nooit verhuisden",
+   "body": "Op het eiland Yap in Micronesië dienden grote stenen schijven, rai, als geld. Ze werden zo'n 400 kilometer verderop in Palau uitgehakt en per kano of vlot aangevoerd. Bij een betaling bleef de steen meestal gewoon liggen: de gemeenschap onthield wie de nieuwe eigenaar was. Eén steen lag zelfs op de zeebodem en telde nog mee.",
+   "take": "Denk bij je volgende overschrijving aan Yap: ook jouw geld verhuist niet, alleen de gedeelde boekhouding van wie wat bezit verandert.",
+   "deep": "## Hoe het werkt\n\nEen rai-steen is een ronde schijf met een gat in het midden. De stenen werden niet op Yap zelf gemaakt, maar in Palau gehouwen en over zee aangevoerd, eerst met kano's en vlotten, later ook met Europese schepen. Net omdat ze zo zwaar en moeilijk te verplaatsen waren, verhuisden ze zelden. Wie een steen 'betaalde', liet hem staan waar hij stond. De overdracht bestond uit erkenning: de gemeenschap wist en onthield mondeling dat de steen nu van iemand anders was. Eigendom rustte dus op een gedeelde afspraak, niet op wie de steen fysiek vasthield.\n\n## Een voorbeeld\n\nHet bekendste verhaal gaat over een steen die tijdens het transport verloren ging en naar de zeebodem zonk. Niemand kon hem nog zien of aanraken. Toch besloot men dat het bewijs van de tocht, het uithakken en het verlies volstond: de familie bleef eigenaar en kon met die onzichtbare steen betalen. Vergelijk het met je bankapp. Wanneer je 50 euro overschrijft naar een vriend, gaan er geen biljetten van jouw kluis naar de zijne. Er verandert alleen een getal in een boekhouding die iedereen vertrouwt.\n\n## Wat onderzoek zegt\n\nDe Amerikaan William Henry Furness verbleef in 1903 op Yap en beschreef het systeem, inclusief de gezonken steen, in een boek uit 1910. Econoom Milton Friedman maakte het in 1991 wereldberoemd met zijn essay 'The Island of Stone Money'. NPR's Planet Money gebruikte Yap in 2011 om de vraag te stellen wat geld eigenlijk is: iets waarvan iedereen afspreekt dat je er mee kunt betalen. Recent trokken commentatoren zelfs de vergelijking met blockchain, een gedeeld register zonder centrale bank.\n\n## Nuance of misverstand\n\nEen artikel in het vakblad Finance and Society waarschuwt dat westerse auteurs, van Furness over Keynes tot Friedman, Yap vaak vereenvoudigd of zelfs vertekend hebben om hun eigen punt te maken. De stenen waren geen wisselgeld voor dagelijkse boodschappen en hun waarde hing samen met hun geschiedenis en sociale betekenis. Zie het verhaal dus als een krachtige illustratie van een idee, niet als een volledig beeld van de Yapese economie.\n\n## Wat je ermee doet\n\nGebruik Yap als denkkader: geld is in de eerste plaats vertrouwen en administratie. Dat helpt je begrijpen waarom een bankrekening, een betaalapp of een cryptomunt alleen werkt zolang mensen de boekhouding erachter geloven. En vraag je bij elke nieuwe betaalvorm af: wie houdt het register bij, en waarom vertrouw ik die?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"180\" cy=\"110\" r=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"110\" r=\"12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">rai-steen blijft liggen</text><circle cx=\"50\" cy=\"60\" r=\"16\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"50\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">A</text><circle cx=\"310\" cy=\"60\" r=\"16\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"310\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">B</text><path d=\"M70 50 Q180 0 290 50\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"0\" to=\"-48\" dur=\"3s\" repeatCount=\"indefinite\"/></path><path d=\"M284 42 L294 52 L280 54 Z\" fill=\"#ffd166\"/><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">eigendom verschuift</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">iedereen onthoudt: nu van B<animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"3s\" repeatCount=\"indefinite\"/></text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er meestal met een rai-steen als hij van eigenaar wisselde?",
+    "o": [
+     "Hij bleef liggen; iedereen onthield wie de nieuwe eigenaar was",
+     "Hij werd in stukken gebroken en verdeeld",
+     "Hij werd naar het huis van de nieuwe eigenaar gerold"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "NPR Planet Money: The island of stone money",
+     "u": "https://www.npr.org/sections/money/2011/02/15/131934618/The-island-of-stone-money"
+    },
+    {
+     "t": "Finance and Society (Cambridge)",
+     "u": "https://cambridge.org/core/journals/finance-and-society/article/bitcoin-and-stone-money-anglophone-use-of-yapese-economic-cultures-19102020/BE26078E3B8A244832D550D70B9380C3"
+    },
+    {
+     "t": "Houston Museum of Natural Science",
+     "u": "https://blog.hmns.org/2015/05/hard-currency-stone-money-of-the-yap-islands"
+    }
+   ],
+   "date": "2026-11-30T05:43:29Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "De 'Chileense zeebaars' is geen baars en heette anders",
+   "body": "In 1977 zocht visgroothandelaar Lee Lantz een verkoopbare naam voor de Patagonische tandvis, een diepzeevis uit de zuidelijke oceanen. Het werd 'Chilean sea bass', hoewel het geen baars is. De vis werd een restauranthit. In de jaren 1990 kelderde het bestand in de Zuidelijke Oceaan door de stijgende vraag met zo'n 60 procent.",
+   "take": "Kijk op het visetiket naar de Latijnse soortnaam en het vangstgebied: die zeggen meer dan een smakelijke handelsnaam.",
+   "deep": "## Hoe het werkt\n\nEen naam is het eerste wat een klant 'proeft'. 'Patagonische tandvis' roept een vis met tanden op, uit een ver en onbekend gebied. 'Chileense zeebaars' plaatst hetzelfde dier in een vertrouwde categorie: zeebaars kennen mensen als witte, malse vis. Daar komt een herkomstlabel bij dat exotisch maar geloofwaardig klinkt. Lee Lantz overwoog volgens de verhalen ook 'Pacific sea bass' en 'South American sea bass', maar koos de versie die het best bleef hangen. Er veranderde niets aan de vis zelf; alleen de verwachting van de koper werd bijgestuurd.\n\n## Een voorbeeld\n\nStel dat je in een restaurant de kaart leest. 'Gebakken tandvis met venkel' of 'gebakken Chileense zeebaars met venkel': de tweede klinkt duurder en vertrouwder, al gaat het om exact hetzelfde bord. Dat is precies het effect waar Lantz op mikte. In de Verenigde Staten aanvaardde de Food and Drug Administration in 1994 'Chilean seabass' officieel als alternatieve handelsnaam voor de Patagonische tandvis, waardoor de naam ook op etiketten mocht.\n\n## Wat onderzoek zegt\n\nDe naam werd een succes, met een keerzijde. Discover Magazine schrijft dat de vraag van Amerikaanse restaurantgasten in de jaren 1990 het tandvisbestand in de Zuidelijke Oceaan met ongeveer 60 procent deed slinken. Illegale visserij kwam daar nog bovenop. Later certificeerde de Marine Stewardship Council een visserij bij Zuid-Georgië als duurzaam. Toch toonde een studie in Current Biology uit 2011 dat er een kans van één op twaalf was dat 'gecertificeerde Chileense zeebaars' in werkelijkheid een andere soort was, zoals tonijn of makreel.\n\n## Nuance of misverstand\n\nEr bestaat geen hard onderzoek dat precies meet hoeveel van de groei aan de nieuwe naam te danken was; ook smaak, chefs en de vraag naar witte vis speelden mee. En hernoemen is niet per definitie bedrog: handelsnamen zijn normaal. Het probleem ontstaat wanneer een naam verbergt wat je koopt, waar het vandaan komt of hoe het gevangen is. Het vangstgebied 'Chileens' klopt overigens vaak niet: veel tandvis komt uit wateren rond Antarctica.\n\n## Wat je ermee doet\n\nAls consument: zoek naar de wetenschappelijke naam en het vangstgebied op het etiket. Als marketeer: besef dat een naam de categorie bepaalt waarin klanten je plaatsen. Kies die bewust, maar eerlijk, want een naam die later misleidend blijkt, kost vertrouwen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M90 110 Q140 60 210 110 Q140 160 90 110 Z M210 110 L240 85 L240 135 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"115\" cy=\"105\" r=\"4\" fill=\"#fff\"/><g><rect x=\"70\" y=\"20\" width=\"220\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"180\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Patagonische tandvis</text><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g opacity=\"0\"><rect x=\"70\" y=\"20\" width=\"220\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Chileense zeebaars</text><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><rect x=\"40\" y=\"185\" width=\"0\" height=\"14\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"0;0;0;280;280\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"40\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">vraag</text><text x=\"180\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zelfde vis</text></svg>",
+   "quiz": {
+    "q": "Wat veranderde Lee Lantz in 1977 aan de Patagonische tandvis?",
+    "o": [
+     "De manier van vangen",
+     "De naam waaronder hij verkocht werd",
+     "Het land waar hij gekweekt werd"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Discover Magazine",
+     "u": "https://www.discovermagazine.com/eco-labelled-fish-may-be-unsustainably-fished-or-the-wrong-species-8422"
+    },
+    {
+     "t": "Scientific American blog",
+     "u": "https://www.scientificamerican.com/blog/guilty-planet/mislabeled-msc-certified-fish/"
+    },
+    {
+     "t": "Chowhound",
+     "u": "https://chowhound.com/1449896/what-is-chilean-sea-bass-actually-misleading"
+    }
+   ],
+   "date": "2026-11-30T05:43:29Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Tupperware verkocht beter zonder winkel, via de huiskamer",
+   "body": "Earl Tuppers plastic bewaardozen met luchtdicht deksel verkochten via winkels niet spectaculair. Verkoopster Brownie Wise toonde ze op party's bij mensen thuis, met veel meer succes. In 1951 haalde Tupper zijn product uit de winkels: voortaan kon je Tupperware alleen nog op een thuisparty kopen, met Wise aan het hoofd van de verkoop.",
+   "take": "Is je product uitleg nodig? Toon het in actie, in een vertrouwde omgeving, door iemand die de klant al kent.",
+   "deep": "## Hoe het werkt\n\nEen thuisparty combineert een paar sterke verkoopprikkels. Eerst de demonstratie: je ziet hoe een deksel 'boert' en luchtdicht sluit, in plaats van een doos in een rek te bekijken. Dan de gastvrouw: zij nodigt vriendinnen en buren uit, en die komen voor haar, niet voor een verkoper. Wie bij een vriendin op bezoek is, voelt zich eerder geneigd iets te kopen, ook uit sympathie of beleefdheid. Ten slotte zien gasten elkaar kopen, wat het product normaal en gewild doet lijken. De verkoopster verdient aan elke party, en gastvrouwen krijgen geschenken.\n\n## Een voorbeeld\n\nMisschien ken je het zelf: een avond bij een tante of collega waar iemand kookgerei, cosmetica of kaarsen demonstreert, met koffie en taart erbij. Je kwam voor het gezelschap, maar gaat naar huis met een bestelbon. Dat format is in de jaren 1950 rond Tupperware geperfectioneerd. Het Amerikaanse televisieprogramma American Experience van PBS noemt de Tupperware-party de gouden standaard van thuisverkoop, later nagevolgd door bedrijven als Mary Kay Cosmetics.\n\n## Wat onderzoek zegt\n\nVolgens historische bronnen trok het succes van Wise' thuisverkoop de aandacht van Tupper. In 1951 haalde hij Tupperware uit de warenhuizen en ijzerwinkels en richtte hij Tupperware Home Parties op, met Wise in een leidende rol; de bronnen noemen haar vicepresident of algemeen verkoopmanager. In 1954 startte ze de jaarlijkse Homecoming Jubilee, een groot feest om verkoopsters te belonen en te motiveren. De archieven van Wise worden bewaard in het Smithsonian National Museum of American History.\n\n## Nuance of misverstand\n\nHet verhaal van Wise eindigt niet als een sprookje: in januari 1958 ontsloeg Tupper haar, en ze verdween lange tijd grotendeels uit de bedrijfsgeschiedenis. Het partymodel heeft ook een schaduwkant: de sociale druk die verkoop stimuleert, kan aanvoelen als vriendschap die je moet betalen. En het werkt vooral voor producten die je moet zien werken; niet elk product wordt beter verkocht in een woonkamer.\n\n## Wat je ermee doet\n\nKijk bij je eigen product of dienst: snappen mensen het meteen, of moeten ze het zien? Is dat laatste zo, investeer dan in demonstraties en in mensen die klanten al vertrouwen, zoals tevreden gebruikers. En sta je zelf op zo'n avondje met een bestelbon in je hand, vraag je dan af of je het product koopt of de gezelligheid.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M180 30 L260 80 L260 170 L100 170 L100 80 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"62\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">huiskamer</text><rect x=\"160\" y=\"110\" width=\"40\" height=\"24\" rx=\"4\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"156\" y=\"104\" width=\"48\" height=\"8\" rx=\"3\" fill=\"#ffd166\"/><g fill=\"none\" stroke-width=\"2\"><circle cx=\"130\" cy=\"125\" r=\"8\" stroke=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"230\" cy=\"125\" r=\"8\" stroke=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><circle cx=\"150\" cy=\"155\" r=\"8\" stroke=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"210\" cy=\"155\" r=\"8\" stroke=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"3s\" repeatCount=\"indefinite\"/></circle></g><rect x=\"290\" y=\"110\" width=\"50\" height=\"60\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" opacity=\"0.6\"/><text x=\"315\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">winkel</text><path d=\"M285 105 L345 175\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"180\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">demonstratie bij vrienden</text></svg>",
+   "quiz": {
+    "q": "Wat deed Earl Tupper in 1951 met Tupperware?",
+    "o": [
+     "Hij verlaagde de prijs met de helft",
+     "Hij liet het verkopen via postorder",
+     "Hij haalde het uit de winkels en verkocht alleen via thuisparty's"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "PBS American Experience: Tupperware parties",
+     "u": "https://www.pbs.org/wgbh/americanexperience/features/tupperware-parties/"
+    },
+    {
+     "t": "Smithsonian: Brownie Wise Papers",
+     "u": "https://si.edu/object/archives/sova-nmah-ac-0509"
+    },
+    {
+     "t": "History.com",
+     "u": "https://www.history.com/news/tupperware-parties-brownie-wise"
+    }
+   ],
+   "date": "2026-11-30T05:43:29Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Probeer eens níét aan een witte beer te denken",
+   "body": "In 1987 vroeg Daniel Wegner proefpersonen vijf minuten hardop te denken, maar níét aan een witte beer, en te bellen als die toch opdook. Wie daarna wél aan de beer mocht denken, deed dat vaker dan wie dat van in het begin mocht. Een vaste vervanggedachte, een rode Volkswagen, deed dat effect verdwijnen.",
+   "take": "Wil je een gedachte loslaten? Kies vooraf één concrete vervanggedachte, in plaats van jezelf alleen te verbieden eraan te denken.",
+   "deep": "## Hoe het werkt\n\nEen gedachte onderdrukken vraagt twee dingen tegelijk. Je moet je aandacht ergens anders op richten, en je moet in de gaten houden of de verboden gedachte toch terugkomt. Dat toezicht zoekt dus voortdurend naar precies datgene wat je wil vermijden. Wegner wees nog op een tweede mechanisme: als je jezelf afleidt met wat er toevallig rondom je ligt, worden die voorwerpen ongemerkt gekoppeld aan de verboden gedachte. Zodra je ze later terugziet, roepen ze die gedachte net op.\n\n## Een voorbeeld\n\nJe ligt 's avonds in bed en wil niet meer aan het examen of de lastige vergadering van morgen denken. Hoe harder je jezelf zegt 'stop ermee', hoe vaker het onderwerp terugkomt. Je kijkt naar het plafond, de wekker, de gordijnen om je af te leiden, en een uur later doet de wekker je weer aan dat examen denken. Wie zich in plaats daarvan bewust op één concrete, neutrale gedachte richt, bijvoorbeeld een wandelroute die hij goed kent, heeft meer kans om tot rust te komen.\n\n## Wat onderzoek zegt\n\nDaniel Wegner en collega's publiceerden hun experiment in 1987 in het Journal of Personality and Social Psychology. Deelnemers die eerst de beer moesten onderdrukken, hadden daarna meer beergedachten dan deelnemers die meteen aan de beer mochten denken: het zogenaamde reboundeffect. Een meta-analyse van Abramowitz en collega's uit 2001 vond een klein tot matig reboundeffect, dat sterk afhing van het soort gedachte en de meetmethode. Een meta-analyse uit 2020 concludeerde dat het effect na het onderdrukken wel vaak gevonden wordt, maar dat een toename tijdens het onderdrukken grotendeels ontbreekt.\n\n## Nuance of misverstand\n\nDe populaire versie, 'onderdrukken werkt nooit', gaat te ver. Een review uit 2025 in Psychonomic Bulletin and Review stelt dat onderdrukken bij gezonde mensen best kan lukken, en dat de paradoxale effecten minder overtuigend zijn aangetoond dan vaak wordt gezegd. Onderzoek met de zogenaamde think/no-think-methode toont zelfs dat bewust niet terugdenken herinneringen kan verzwakken. Het effect is dus reëel maar klein en wisselend.\n\n## Wat je ermee doet\n\nVerbied jezelf een gedachte niet alleen, maar geef je hoofd een alternatief: één duidelijke vervanger werkte in de originele studie al. Schrijf piekergedachten eventueel even op, zodat je toezicht minder hard hoeft te werken. En wees mild: dat een gedachte terugkomt, betekent niet dat je faalt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M110 150 Q60 150 60 105 Q60 55 115 55 Q130 25 175 35 Q220 20 245 55 Q300 60 295 110 Q295 150 250 150 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><g><circle cx=\"180\" cy=\"100\" r=\"18\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"166\" cy=\"84\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"194\" cy=\"84\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"4s\" repeatCount=\"indefinite\"/></g><path d=\"M150 70 L210 130 M210 70 L150 130\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.3;1\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">\"denk niet aan een witte beer\"</text><path d=\"M30 200 L330 200\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/><circle cx=\"0\" cy=\"200\" r=\"5\" fill=\"#ffd166\"><animate attributeName=\"cx\" values=\"30;330\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"30\" y=\"216\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">toezicht zoekt de beer</text></svg>",
+   "quiz": {
+    "q": "Wat nam in Wegners proef het reboundeffect weg?",
+    "o": [
+     "Eén vaste vervanggedachte, zoals een rode Volkswagen",
+     "Harder je best doen om niet aan de beer te denken",
+     "De ogen sluiten tijdens de proef"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Wegner e.a. 1987 (Harvard)",
+     "u": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Wegner,Schneider,Carter,&White%201987.pdf"
+    },
+    {
+     "t": "Abramowitz e.a. 2001 (PubMed)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/11434226/"
+    },
+    {
+     "t": "Psychonomic Bulletin & Review 2025",
+     "u": "https://link.springer.com/article/10.3758/s13423-025-02763-w"
+    }
+   ],
+   "date": "2026-11-30T05:43:29Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "787 gokken samen wogen een os bijna perfect",
+   "body": "Op een veebeurs in Plymouth schatten 787 bezoekers, voor zes pence per kaartje, het gewicht van een geslachte os. Francis Galton analyseerde de kaartjes in 1907 in Nature. De middelste schatting was 1207 pond, het echte gewicht 1198 pond: slechts 0,8 procent ernaast. Hij noemde het 'Vox Populi', de stem van het volk.",
+   "take": "Moet je met je team iets schatten? Laat iedereen eerst apart en anoniem een getal noteren en neem dan de middelste waarde.",
+   "deep": "## Hoe het werkt\n\nElke individuele schatting bestaat uit twee delen: wat iemand echt weet, en een persoonlijke fout. De ene overschat, de andere onderschat. Zolang die fouten onafhankelijk zijn, dus niet allemaal dezelfde kant op duwen, heffen ze elkaar grotendeels op wanneer je veel schattingen samenneemt. De mediaan, de middelste waarde als je alle gokken ordent, is daarbij extra robuust: een paar extreme of grappig bedoelde antwoorden trekken hem nauwelijks weg. Wat overblijft, ligt vaak verrassend dicht bij de waarheid.\n\n## Een voorbeeld\n\nOp een schoolfeest staat een pot met snoepjes: wie het aantal raadt, wint hem. Bijna niemand zit er exact op. Maar verzamel je alle briefjes en neem je de middelste waarde, dan kom je vaak dichter bij het echte aantal dan de meeste deelnemers afzonderlijk. Dat is hetzelfde principe als bij Galtons os, toegepast op iets wat je zelf kunt testen.\n\n## Wat onderzoek zegt\n\nGalton publiceerde zijn analyse op 7 maart 1907 in Nature. De wedstrijd vond plaats op de West of England Fat Stock and Poultry Exhibition in Plymouth. Volgens Galton schrikte het inschrijfgeld van zes pence grappenmakers af, en waren veel deelnemers slagers en boeren met ervaring. Een lezer, Hooker, vroeg kort daarna in Nature ook het gewone gemiddelde: dat lag rond 1196 pond, nog dichter bij het echte gewicht. Een heranalyse door econoom Kenneth Wallis uit 2014 vond kleine rekenfouten: de mediaan zou 1208 pond zijn en het echte gewicht 1197 pond, wellicht door een overschrijffout.\n\n## Nuance of misverstand\n\nHet effect is geen magie. Het werkt alleen als mensen onafhankelijk schatten en er enige kennis in de groep zit. Krijgt iedereen dezelfde misleidende hint, of zegt de baas eerst luidop zijn getal, dan duwen de fouten allemaal dezelfde kant op en middelen ze niet meer uit. Bovendien was Galtons publiek geen willekeurige groep: het waren vaak kenners van vee. En de exacte cijfers in zijn artikel blijken dus niet helemaal te kloppen, al blijft de conclusie overeind.\n\n## Wat je ermee doet\n\nGebruik het bij planningen, budgetten of verkoopprognoses. Laat iedereen eerst stil en apart schatten, verzamel de getallen en neem de mediaan. Bespreek daarna pas de grote verschillen: daar zit vaak de informatie die je nog miste.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">787 schattingen van het gewicht</text><path d=\"M30 160 L330 160\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"34\" y=\"150\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;10;10\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;150;150\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"64\" y=\"142\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;18;18\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;142;142\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"89\" y=\"132\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;28;28\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;132;132\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"114\" y=\"120\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;40;40\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;120;120\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"144\" y=\"100\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;60;60\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;100;100\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"169\" y=\"80\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;80;80\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;80;80\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"179\" y=\"70\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;90;90\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;70;70\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"194\" y=\"82\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;78;78\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;82;82\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"209\" y=\"98\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;62;62\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;98;98\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"234\" y=\"118\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;42;42\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;118;118\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"264\" y=\"134\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;26;26\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;134;134\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"294\" y=\"144\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;16;16\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;144;144\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"319\" y=\"152\" width=\"12\" height=\"0\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;8;8\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;152;152\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><path d=\"M187 50 L187 165\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M183 50 L183 165\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"150\" y=\"185\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">midden: 1207</text><text x=\"225\" y=\"185\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">echt: 1198</text><text x=\"180\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">pond, slechts 0,8% verschil</text></svg>",
+   "quiz": {
+    "q": "Waarom kwam de groep zo dicht bij het echte gewicht van de os?",
+    "o": [
+     "Er deden alleen professionele weegmeesters mee",
+     "Onafhankelijke over- en onderschattingen hieven elkaar grotendeels op",
+     "Galton koos achteraf de beste schatting uit"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Galton 1907, Vox Populi (galton.org)",
+     "u": "https://galton.org/cgi-bin/searchImages/search/essays/pages/galton-1907-vox-populi_1.htm"
+    },
+    {
+     "t": "Wallis: Revisiting Galton's competition (arXiv)",
+     "u": "https://arxiv.org/pdf/1410.3989"
+    },
+    {
+     "t": "Ken Wallis, University of Manchester",
+     "u": "https://hummedia.manchester.ac.uk/schools/soss/economics/conference/Ken%20Wallis.pdf"
+    }
+   ],
+   "date": "2026-11-30T05:43:29Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Eerst alleen brainstormen levert meer ideeën op dan samen",
+   "body": "Reclameman Alex Osborn beweerde dat mensen in groep tot twee keer meer ideeën bedenken. Al in 1958 bleek aan Yale het omgekeerde: evenveel mensen die apart werkten, kwamen samen op bijna dubbel zoveel verschillende ideeën. Diehl en Stroebe vonden in 1987 de hoofdoorzaak: in een groep moet je wachten tot je aan het woord bent.",
+   "take": "Laat iedereen eerst vijf minuten stil en alleen ideeën noteren; verzamel, bespreek en combineer ze pas daarna samen.",
+   "deep": "## Hoe het werkt\n\nIn een klassieke brainstorm kan maar één persoon tegelijk praten. De rest luistert en wacht. Psychologen noemen dat productieblokkering. Terwijl je wacht, vergeet je je idee, vind je het intussen toch niet goed genoeg, of word je meegetrokken in de gedachtegang van wie aan het woord is. Je kunt ook moeilijk tegelijk luisteren en nieuwe ideeën bedenken. Onderzoekers vergelijken daarom echte groepen met 'nominale groepen': evenveel mensen die apart werken, waarna je alle unieke ideeën optelt.\n\n## Een voorbeeld\n\nEen team van zes collega's moet een naam bedenken voor een nieuw product. In de vergaderzaal domineren twee spraakzame mensen, de anderen knikken mee en houden hun twijfelachtige ideeën voor zich. Na een half uur staan er twaalf voorstellen op het bord. Laat hetzelfde team eerst tien minuten elk apart op post-its schrijven, en je hebt er vaak een veelvoud van, ook van de stille collega's. Daarna kan de groep samen selecteren en combineren.\n\n## Wat onderzoek zegt\n\nOsborn maakte brainstormen populair in zijn boeken rond 1950. In 1958 testten Taylor, Berry en Block aan Yale zijn claim: nominale groepen produceerden bijna twee keer zoveel verschillende ideeën als echte groepen. Michael Diehl en Wolfgang Stroebe onderzochten in 1987 in vier experimenten drie verklaringen: meeliften, angst om beoordeeld te worden en productieblokkering. Het blokkeren bleek het grootste deel van het verlies te verklaren. Een meta-analyse van Mullen, Johnson en Salas uit 1991 bevestigde dat brainstormgroepen minder ideeën en minder goede ideeën opleveren dan nominale groepen, en dat het verlies groter is in grotere groepen.\n\n## Nuance of misverstand\n\nDit betekent niet dat samenwerken zinloos is. De studies meten vooral de bedenkfase: hoeveel en hoe goede ideeën er op tafel komen. Groepen kunnen nog altijd nuttig zijn om ideeën te bespreken, te verbeteren en draagvlak te creëren. Ook is niet helemaal duidelijk in welk boek Osborn zijn 'twee keer zoveel'-claim precies deed; de bronnen spreken elkaar daarover tegen.\n\n## Wat je ermee doet\n\nSplits een brainstorm in twee fases. Eerst stil en apart ideeën verzamelen, op papier of in een gedeeld document. Daarna samen sorteren, aanvullen en kiezen. Houd de groep bij voorkeur klein, en laat ideeën eventueel anoniem binnenkomen, zodat niemand moet wachten of zich hoeft in te houden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"90\" y=\"24\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">samen</text><text x=\"270\" y=\"24\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">eerst alleen</text><path d=\"M180 35 L180 200\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.4\"/><circle cx=\"90\" cy=\"95\" r=\"34\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"61\" r=\"7\" fill=\"#ff6b9d\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 90 95\" to=\"360 90 95\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">één praat, rest wacht</text><rect x=\"40\" y=\"185\" width=\"0\" height=\"12\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"0;55;55\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><circle cx=\"230\" cy=\"70\" r=\"9\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"7;11;7\" dur=\"2s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"310\" cy=\"70\" r=\"9\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"7;11;7\" dur=\"2s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"230\" cy=\"120\" r=\"9\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"7;11;7\" dur=\"2s\" begin=\"1.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"310\" cy=\"120\" r=\"9\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"7;11;7\" dur=\"2s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><text x=\"270\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">iedereen tegelijk</text><rect x=\"210\" y=\"185\" width=\"0\" height=\"12\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"0;110;110\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aantal ideeën</text></svg>",
+   "quiz": {
+    "q": "Wat verklaarde volgens Diehl en Stroebe het meeste verlies in brainstormgroepen?",
+    "o": [
+     "Mensen die lui meeliften op de groep",
+     "Te weinig tijd om na te denken",
+     "Wachten tot je aan het woord bent, zodat ideeën verloren gaan"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Diehl & Stroebe 1987, JPSP",
+     "u": "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/wintersemester2011-12/seminarthemenfelderdersozialpsychologie/08_diehl_stoebe_productivityloss-brainstorming_jpsp1987.pdf"
+    },
+    {
+     "t": "Mullen, Johnson & Salas 1991",
+     "u": "https://ibl.kb.nl/article/0000000121379//1/114"
+    },
+    {
+     "t": "Rijksuniversiteit Groningen: productieblokkering",
+     "u": "https://research.rug.nl/en/publications/production-blocking-and-idea-generation-does-blocking-interfere-w/"
+    }
+   ],
+   "date": "2026-11-30T05:43:29Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Potloodgrafiet werd ooit bewaakt als een schat",
+   "body": "In 1564 vond men in Borrowdale, in het Engelse Lake District, uitzonderlijk zuiver grafiet. Je kon het zo in staafjes zagen: het begin van het moderne potlood. Het spul was zo waardevol dat er smokkel en een zwarte markt ontstonden. In 1752 maakte een wet het stelen of helen ervan tot een zwaar misdrijf.",
+   "take": "Zeg voortaan 'grafiet' in plaats van 'lood': een potloodpunt bevat geen lood, en dat misverstand gaat terug op deze geschiedenis.",
+   "deep": "## Hoe het werkt\n\nGrafiet is een vorm van koolstof die uit dunne laagjes bestaat. Wrijf je ermee over papier, dan blijven er schilfertjes achter: een grijze lijn. De meeste grafietvoorraden zijn onzuiver of brokkelig, maar de afzetting in Borrowdale was zo zuiver en compact dat je er zonder verdere bewerking staafjes uit kon zagen. Die werden omwikkeld of in hout gevat, en zo ontstond het potlood. Omdat het glanzend zwarte materiaal op lood leek, noemden Engelsen het 'black lead' of plumbago, naar het Latijnse woord voor lood. Die naam is blijven hangen, ook in onze 'potloodpunt'.\n\n## Een voorbeeld\n\nNeem het HB-potlood uit je pennenzak. De kern bevat geen lood maar grafiet, tegenwoordig vermengd met klei zodat fabrikanten de hardheid kunnen regelen. Dat mengen werd pas nodig toen de zuivere Engelse voorraad opraakte: Britannica schrijft dat potloodmakers daarna grafiet van lagere zuiverheid moesten gebruiken. Elke potloodpunt is dus een verre echo van één heuvel in Cumbria.\n\n## Wat onderzoek zegt\n\nBritannica dateert de ontdekking van de zeer zuivere afzetting in Borrowdale in 1564; andere bronnen houden het op ergens tussen 1500 en 1565. Volgens een blog van de British Library leidde de vondst tot een smokkelindustrie en een zwarte economie in de streek. Een wet uit 1752 maakte het stelen of helen van 'black lead' tot een misdrijf. Een reisgids uit 1823 vermeldt nog dat er een bewaker op de mijn stond en dat het Parlement een wet had gestemd om de plek beter te beschermen. Historici van Lancaster University schreven een studie over 'The Black Lead of Borrowdale, 1500–1750'.\n\n## Nuance of misverstand\n\nOver de details doen sterke verhalen de ronde: mijnen die onder water werden gezet tot er weer grafiet nodig was, gewapende transporten naar Londen, deportatie voor dieven. Die staan vooral in secundaire bronnen, en de genoemde straffen verschillen onderling. Zeker is wel dat het materiaal streng gecontroleerd werd en zeer waardevol was. En nee, de 'lood'-naam betekent niet dat potloden ooit giftig lood bevatten: het ging altijd om grafiet.\n\n## Wat je ermee doet\n\nGebruik het als geheugensteun: namen van dingen bewaren vaak een vergissing uit het verleden. Wanneer je kinderen geruststelt dat een potloodpunt geen lood is, heb je meteen een verhaal over smokkelaars in Engeland. En wie een potlood slijpt, houdt eigenlijk een stukje mijnbouwgeschiedenis vast.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 170 L90 80 L140 130 L200 50 L280 140 L340 170 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"180\" y=\"120\" width=\"30\" height=\"14\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0.4;1;0.4\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"195\" y=\"155\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zuiver grafiet</text><text x=\"90\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">Borrowdale, 1564</text><g><path d=\"M0 0 L60 0 L70 5 L60 10 L0 10 Z\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M60 0 L70 5 L60 10 Z\" fill=\"#ffd166\"/><animateMotion dur=\"5s\" repeatCount=\"indefinite\" path=\"M195 115 C200 60 250 30 290 30\"/></g><text x=\"290\" y=\"70\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">potlood</text><text x=\"40\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">zagen in staafjes</text></svg>",
+   "quiz": {
+    "q": "Waarom was het grafiet uit Borrowdale zo bijzonder?",
+    "o": [
+     "Het was zo zuiver dat je het meteen in staafjes kon zagen",
+     "Het bevatte echt lood en schreef daardoor donkerder",
+     "Het was het enige grafiet dat niet brak"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "British Library: The history of the pencil",
+     "u": "https://www.bl.uk/stories/blogs/posts/the-history-of-the-pencil"
+    },
+    {
+     "t": "Britannica: pencil",
+     "u": "https://www.britannica.com/eb/article-9059044/pencil"
+    },
+    {
+     "t": "Lancaster University: The Black Lead of Borrowdale",
+     "u": "https://eprints.lancs.ac.uk/id/eprint/170025"
+    },
+    {
+     "t": "Otley's Guide 1823",
+     "u": "https://lakesguides.co.uk/html/LakesTxt/OT01P179.htm"
+    }
+   ],
+   "date": "2026-11-30T05:43:29Z"
+  }
+ ],
  "dives": [
   {
    "id": "2026-11-30",
