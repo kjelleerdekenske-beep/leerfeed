@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:43:51Z",
+ "updated": "2026-11-30T05:44:05Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -896,6 +896,34 @@
     }
    ],
    "date": "2026-11-30T05:43:51Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "De beste verkoper wordt vaak een zwakkere baas",
+   "body": "Het Peterprincipe uit 1969 zegt dat mensen promoveren tot ze iets doen waar ze niet goed in zijn. Economen Alan Benson, Danielle Li en Kelly Shue testten het met gegevens van 214 bedrijven: topverkopers kregen vaker promotie, maar hun teams presteerden daarna slechter. Een verdubbeling van de eigen verkoop ging samen met 7,5 procent minder verkoop per teamlid.",
+   "take": "Kies een teamleider op wat de job vraagt (coachen, plannen, samenwerken), niet op wie nu de beste cijfers haalt.",
+   "deep": "## Hoe het werkt\n\nBedrijven belonen goede prestaties met promotie. Maar de nieuwe job vraagt vaak andere vaardigheden: een verkoper moet zelf verkopen, een manager moet anderen beter laten verkopen. Wie promotie krijgt op basis van zijn huidige job, schuift door tot hij op een plek belandt waar hij niet meer uitblinkt, en daar blijft hij dan. Dat is het idee dat Laurence J. Peter in 1969 met een knipoog beschreef in zijn boek The Peter Principle.\n\n## Een voorbeeld\n\nStel: in een Vlaams bedrijf dat keukens verkoopt, haalt Sarah elk jaar de hoogste omzet. Ze wordt hoofd van het showroomteam. Haar eigen verkoopkunsten helpen weinig wanneer ze planningen moet maken, collega's moet coachen en conflicten moet oplossen. Het team verkoopt minder, en het bedrijf is bovendien zijn beste verkoper kwijt.\n\n## Wat onderzoek zegt\n\nBenson, Li en Shue publiceerden hun studie in 2019 in het Quarterly Journal of Economics, eerder verschenen als NBER-werkpaper. Ze volgden meer dan 1.500 verkopers die manager werden, met gegevens over 156 miljoen verkooptransacties. Wie meer verkocht, had een grotere kans op promotie. Maar onder managers die vóór hun promotie het dubbele verkochten, daalde de verkoop per ondergeschikte met ongeveer 7,5 procent. Medewerkers die goed samenwerkten met collega's, bleken net betere managers, maar werden minder gepromoveerd. Volgens de auteurs zou kiezen op managementpotentieel de verkoop van teams flink kunnen verhogen; Shue waarschuwt zelf dat die schatting niet alle factoren meeneemt.\n\n## Nuance of misverstand\n\nDit bewijst niet dat promoveren op prestaties altijd dom is. Een promotie is ook een beloning die mensen motiveert om hard te werken, en dat voordeel kan de kosten deels compenseren. De studie toont ook dat bedrijven voorzichtiger promoveren als de managementjob zwaarder weegt. En het gaat over verkopers: in andere beroepen kan het verband sterker of zwakker zijn.\n\n## Wat je ermee doet\n\nScheid beloning en promotie. Geef topexperts meer loon, aanzien of een vakloopbaan zonder dat ze leiding moeten geven. Kijk bij leiderschapsrollen naar wie collega's helpt, kennis deelt en rust brengt. En als jij promotie aangeboden krijgt: vraag je af of je de nieuwe job wil, niet alleen of je de oude goed doet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Promotie op de verkeerde maatstaf</text><rect x=\"30\" y=\"140\" width=\"80\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"164\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">verkoper</text><rect x=\"140\" y=\"100\" width=\"80\" height=\"80\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"124\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">manager</text><circle cx=\"70\" cy=\"128\" r=\"8\" fill=\"#ffd166\"><animateMotion path=\"M0 0 Q55 -70 110 -40\" dur=\"5s\" keyTimes=\"0;0.5;1\" keyPoints=\"0;1;1\" calcMode=\"linear\" repeatCount=\"indefinite\"/></circle><text x=\"70\" y=\"198\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\">topcijfers</text><line x1=\"250\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"265\" y=\"100\" width=\"22\" height=\"80\" fill=\"#06d6a0\"/><text x=\"276\" y=\"196\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">voor</text><rect x=\"305\" y=\"100\" width=\"22\" height=\"80\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"80;80;66;66\" keyTimes=\"0;0.5;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"100;100;114;114\" keyTimes=\"0;0.5;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"316\" y=\"196\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">na</text><text x=\"295\" y=\"70\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">verkoop</text><text x=\"295\" y=\"86\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">per teamlid</text><text x=\"180\" y=\"212\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\">214 bedrijven, 1.500+ promoties</text></svg>",
+   "quiz": {
+    "q": "Wat vonden Benson, Li en Shue bij gepromoveerde topverkopers?",
+    "o": [
+     "Hun teams verkochten juist veel meer",
+     "Hun teams verkochten gemiddeld minder per persoon",
+     "Ze kregen zelden promotie"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "NBER, Promotions and the Peter Principle",
+     "u": "https://www.nber.org/papers/w24343"
+    },
+    {
+     "t": "NBER Digest",
+     "u": "https://www.nber.org/digest/may18/peter-principle-isnt-just-real-its-costly"
+    }
+   ],
+   "date": "2026-11-30T05:44:05Z"
   }
  ],
  "dives": [
