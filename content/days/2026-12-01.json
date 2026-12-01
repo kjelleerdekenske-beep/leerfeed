@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:46:09Z",
+ "updated": "2026-12-01T05:47:34Z",
  "cards": [
   {
    "cat": "geld",
@@ -893,6 +893,310 @@
     {
      "t": "van Baaren e.a. 2003, JESP (samenvatting)",
      "u": "https://stafforini.com/works/van-baaren-2003-mimicry-money-behavioral/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "België loopt sinds 1940 op Duitse tijd",
+   "body": "Tot 1940 volgde België in de winter de Greenwichtijd. Na de Duitse inval in mei 1940 moest de klok een uur vooruit naar Midden-Europese tijd, en na de bevrijding bleef dat zo. Daardoor loopt onze klok voor op de zon: in de zomer staat ze pas rond kwart voor twee op haar hoogst.",
+   "take": "Wil je echt 'middag' volgens de zon? Reken in Vlaanderen op ongeveer twintig voor één in de winter en twintig voor twee in de zomer.",
+   "deep": "## Hoe het werkt\n\nDe aarde draait in 24 uur rond, dus elke 15 lengtegraden schuift de zon een uur op. Tijdzones zijn daarom netjes per 15 graden ingedeeld. De Greenwichtijd hoort bij nul graden, de Midden-Europese tijd (UTC+1) bij 15 graden oost, een lijn die ongeveer door Oost-Duitsland loopt. België ligt tussen ruwweg 2,5 en 6,5 graden oost, dus geografisch veel dichter bij Greenwich. Elke graad is vier minuten. Brussel ligt ruim 4 graden oost en heeft zijn zonnemiddag dus zo'n 17 minuten na Greenwich, maar ongeveer 43 minuten na de lijn van 15 graden. Komt de zomertijd erbij, dan loopt de klok nog een uur verder voor.\n\n## Een voorbeeld\n\nZet in juni een stok rechtop in de tuin en kijk wanneer zijn schaduw het kortst is. Dat moment valt niet om twaalf uur, maar rond kwart voor twee. Weerman Frank Deboosere wijst er al jaren op dat ons kloksysteem daardoor ver van de zon afstaat. Aan de kust is het effect nog iets sterker dan in Limburg: Oostende ligt een paar graden westelijker dan Hasselt, dus de zon bereikt er haar hoogste punt meer dan tien minuten later.\n\n## Wat onderzoek zegt\n\nVolgens VRT NWS bracht de Duitse bezetter in de Eerste Wereldoorlog voor het eerst de Duitse tijd en de zomertijd naar het bezette België: op 30 april 1916 gingen de klokken een uur vooruit. Tussen de twee wereldoorlogen keerde België terug naar het 'Engelse uur': Greenwichtijd in de winter, een uur later in de zomer. In mei 1940 legde de bezetter opnieuw de Midden-Europese tijd op. Na de oorlog keerde België niet terug naar Greenwich. Een zomertijd bovenop UTC+1 bleef nog tot 1946 en kwam in 1977 terug. Frankrijk en Nederland volgen sindsdien eveneens de Midden-Europese tijd.\n\n## Nuance of misverstand\n\n'Duitse tijd' is een bijnaam: wettelijk volgt België gewoon UTC+1, net als een groot deel van het Europese vasteland. Het is ook niet zo dat België in 1940 voor het eerst ooit op die tijd stond; dat gebeurde al tijdens de bezetting van 1914-1918. En het verzetten van de klok in maart en oktober staat daar los van. Europese plannen om dat af te schaffen liggen al jaren stil.\n\n## Wat je ermee doet\n\nVergelijk zelf eens de zonsopgang en -ondergang met de klok, of zoek in een app wanneer de zon in jouw gemeente op haar hoogst staat. Je ziet dan dat een 'gewone' werkdag van negen tot vijf eigenlijk vroeg in de zonnedag valt. Handig om te onthouden wie je energie of slaap op het daglicht afstemt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 170 H330\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M50 170 V60 M120 170 V60 M260 170 V60\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 5\" opacity=\"0.6\"/><path d=\"M300 150 Q185 40 40 150\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"3 6\" opacity=\"0.5\"/><circle r=\"11\" fill=\"#ffd166\"><animateMotion dur=\"7s\" repeatCount=\"indefinite\" path=\"M300 150 Q185 40 40 150\"/></circle><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Klok 12u: zon boven 15°O</text><text x=\"180\" y=\"40\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Brussel: zon ±40 min later op haar hoogst</text><text x=\"50\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Greenwich</text><text x=\"50\" y=\"206\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">0°</text><text x=\"120\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Brussel</text><text x=\"120\" y=\"206\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4°O</text><text x=\"260\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Midden-Europa</text><text x=\"260\" y=\"206\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">15°O</text></svg>",
+   "quiz": {
+    "q": "Welke tijd volgde België in de winter vlak voor mei 1940?",
+    "o": [
+     "Midden-Europese tijd",
+     "Greenwichtijd",
+     "Een eigen Brusselse tijd"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "VRT NWS: zomertijd, erfenis van WO I",
+     "u": "https://www.vrt.be/vrtnws/nl/2018/02/08/de-zomertijd--een-erfenis-van-de-eerste-wereldoorlog/"
+    },
+    {
+     "t": "Frank Deboosere: achtergrond wintertijd",
+     "u": "https://www.frankdeboosere.be/temp/wintertijd.php"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Lucy dankt haar naam aan een Beatles-nummer",
+   "body": "Op 24 november 1974 vond Donald Johanson in Hadar, Ethiopië, een skelet van 3,2 miljoen jaar oud, voor ongeveer 40 procent compleet. Die avond speelde in het kamp telkens opnieuw 'Lucy in the Sky with Diamonds' van The Beatles. Zo kreeg dit vrouwtje van de soort Australopithecus afarensis haar bijnaam.",
+   "take": "Zie je 'Lucy' in een museum buiten Ethiopië, kijk dan of het een afgietsel is: het origineel ligt in Addis Abeba.",
+   "deep": "## Hoe het werkt\n\nEen fossiel krijgt eerst een droge catalogusnummer. Maar een vondst als deze, met een groot deel van één individu, vraagt om een naam die blijft hangen. Het skelet toonde een mengeling die wetenschappers boeide: lange armen, korte benen, een aapachtige borstkas en kaak en kleine hersenen, maar een bekken, ruggengraat en knie die wijzen op rechtop lopen. Daaruit leidden onderzoekers af dat tweevoetig lopen er al was voordat de hersenen groot werden. Een makkelijke naam hielp om dat verhaal naar het grote publiek te brengen.\n\n## Een voorbeeld\n\nLucy was klein: het Natural History Museum in Londen schat haar op ongeveer 1,05 meter en 28 kilogram, Britannica op ongeveer 1,09 meter en 27 kilogram. De originele beenderen worden bewaard in het Nationaal Museum van Ethiopië in Addis Abeba. Tentoonstellingen elders tonen afgietsels.\n\n## Wat onderzoek zegt\n\nJohanson, paleoantropoloog verbonden aan het Cleveland Museum of Natural History, vond het skelet samen met student Tom Gray in de Afar-regio. Britannica dateert het op 3,2 miljoen jaar en noemt het ongeveer 40 procent intact. Volgens Britannica en Science News speelde tijdens het feest na de vondst een cassetterecorder het Beatles-nummer keer op keer af. De soort Australopithecus afarensis leefde ongeveer 3,9 tot 2,9 miljoen jaar geleden in Oost-Afrika.\n\n## Nuance of misverstand\n\nWie precies 'Lucy' voorstelde, verschilt per verhaal; sommige bronnen noemen een teamlid, Pamela Alderman. Ook het percentage loopt uiteen: meestal 40 procent, soms meer, afhankelijk van hoe je botten telt. En Lucy is geen 'ontbrekende schakel' of de eerste mens: ze is één, wel uitzonderlijk compleet, exemplaar van een soort waarvan intussen veel meer fossielen bekend zijn.\n\n## Wat je ermee doet\n\nGebruik Lucy als ankerpunt op de tijdlijn van de mens: rechtop lopen kwam miljoenen jaren vóór grote hersenen. En onthoud de les over namen: een sterk label maakt wetenschap bespreekbaar, of het nu om een fossiel, een komeet of een project op het werk gaat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 150 L70 80 L110 150 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M20 150 H340\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M110 110 Q190 40 260 100\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 6\"><animate attributeName=\"stroke-dashoffset\" from=\"0\" to=\"-44\" dur=\"2s\" repeatCount=\"indefinite\"/></path><g><text x=\"0\" y=\"0\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\">♪</text><animateMotion dur=\"4s\" repeatCount=\"indefinite\" path=\"M110 110 Q190 40 260 100\"/><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" repeatCount=\"indefinite\"/></g><circle cx=\"290\" cy=\"80\" r=\"9\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M290 89 V125 M290 100 L272 115 M290 100 L308 115 M290 125 L278 148 M290 125 L302 148\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><text x=\"70\" y=\"172\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kamp Hadar 1974</text><text x=\"185\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">'Lucy in the Sky with Diamonds'</text><text x=\"290\" y=\"172\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">fossiel 'Lucy'</text><text x=\"180\" y=\"205\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3,2 miljoen jaar oud, ±40% van het skelet</text></svg>",
+   "quiz": {
+    "q": "Wat vertelde Lucy's skelet vooral over onze evolutie?",
+    "o": [
+     "Grote hersenen kwamen vóór rechtop lopen",
+     "Ze kon al vuur maken",
+     "Rechtop lopen kwam vóór grote hersenen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Britannica: Lucy fossil",
+     "u": "https://www.britannica.com/topic/Lucy-fossil"
+    },
+    {
+     "t": "Natural History Museum: Australopithecus afarensis",
+     "u": "https://www.nhm.ac.uk/discover/australopithecus-afarensis-lucy-species.html"
+    },
+    {
+     "t": "Science News: Lucy, a fossil superstar",
+     "u": "https://www.sciencenews.org/article/fossil-lucy-superstar-evolution-science"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Belgische treinen houden links, auto's rechts",
+   "body": "Op een Belgische lijn met twee sporen rijdt een trein normaal op het linkerspoor, terwijl het wegverkeer rechts houdt. De gangbare verklaring is Britse invloed. Toen op 5 mei 1835 tussen Brussel en Mechelen de eerste reizigerstrein van het Europese vasteland reed, kwamen de locomotieven uit Engeland, van het bedrijf van George Stephenson.",
+   "take": "Sta je op een perron en twijfel je welk spoor je trein neemt? Op dubbelspoor is links in rijrichting de vuistregel.",
+   "deep": "## Hoe het werkt\n\nOp een dubbelspoor heeft elk spoor normaal een vaste rijrichting. Seinen, perrons en wissels zijn daarop afgestemd. Spoorwegen zijn een Britse uitvinding, en in Groot-Brittannië houden treinen links. Toen België vanaf 1834 als een van de eerste landen een staatsspoorweg aanlegde, haalde het kennis, materiaal en ingenieurs uit Engeland. Die Britse gewoontes kwamen zo mee in het ontwerp. Omdat treinen op een eigen bedding rijden en niet tussen het wegverkeer, was er nooit een dwingende reden om later naar rechts over te schakelen.\n\n## Een voorbeeld\n\nNeem de lijn Brussel-Mechelen-Antwerpen. Rijd je richting Antwerpen, dan zit je trein in de rijrichting op het linkerspoor; de tegenligger komt rechts voorbij. Op de autosnelweg ernaast is het precies omgekeerd. Rijd je verder naar Nederland, dan kom je in een land waar treinen wel rechts houden, dus ergens moet de trein van kant wisselen.\n\n## Wat onderzoek zegt\n\nDe eerste lijn tussen Brussel en Mechelen, ruim 20 kilometer lang, opende op 5 mei 1835 met drie locomotieven: de Flèche, de Stephenson en de Éléphant. George Stephenson reed zelf mee op de eerste trein, en zijn bedrijf leverde de locomotieven. Volgens een overzicht van het Belgische spoor wijst het links rijden nog altijd op die Britse betrokkenheid in de negentiende eeuw. De Nederlandse omroep Rijnmond geeft dezelfde verklaring: veel spoornetten werden aangelegd met Brits kapitaal en Britse ingenieurs.\n\n## Nuance of misverstand\n\nDe Britse invloed is de meest gegeven uitleg, maar er bestaat geen officieel document dat zegt 'we rijden links omdat de Engelsen dat deden'. Ook landen met Britse ingenieurs kozen soms later voor rechts. Bovendien is links een gewoonte, geen absolute regel: bij werken of storingen kan een trein ook over het andere spoor rijden, als de seinen dat toelaten.\n\n## Wat je ermee doet\n\nLet bij je volgende treinrit op aan welke kant de tegenliggers passeren, en welke kant de seinen staan. Het is een mooi voorbeeld van padafhankelijkheid: een keuze uit 1835 bepaalt nog altijd hoe het spoor in Vlaanderen en Wallonië werkt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Spoor: links houden</text><path d=\"M20 55 H340 M20 95 H340\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"0\" y=\"47\" width=\"54\" height=\"16\" rx=\"3\" fill=\"#ffd166\"><animate attributeName=\"x\" from=\"10\" to=\"296\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"0\" y=\"87\" width=\"54\" height=\"16\" rx=\"3\" fill=\"#06d6a0\"><animate attributeName=\"x\" from=\"296\" to=\"10\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">→ naar Mechelen bovenaan, ← naar Brussel onderaan</text><text x=\"180\" y=\"135\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Weg: rechts houden</text><path d=\"M20 150 H340 M20 200 H340\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M20 175 H340\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"10 8\"/><rect x=\"0\" y=\"182\" width=\"34\" height=\"12\" rx=\"3\" fill=\"#ff6b9d\"><animate attributeName=\"x\" from=\"20\" to=\"306\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"0\" y=\"156\" width=\"34\" height=\"12\" rx=\"3\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"x\" from=\"306\" to=\"20\" dur=\"5s\" repeatCount=\"indefinite\"/></rect></svg>",
+   "quiz": {
+    "q": "Waar reed in 1835 de eerste reizigerstrein van het Europese vasteland?",
+    "o": [
+     "Tussen Brussel en Mechelen",
+     "Tussen Antwerpen en Gent",
+     "Tussen Luik en Namen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Rijnmond: waarom rijden treinen in België links?",
+     "u": "https://www.rijnmond.nl/nieuws/147478/waarom-rijden-treinen-in-belgie-links"
+    },
+    {
+     "t": "Canon van Vlaanderen: de eerste treinrit",
+     "u": "https://www.canonvanvlaanderen.be/en/events/the-first-train-journey"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Londen brandde dagenlang, officieel stierven nauwelijks mensen",
+   "body": "Op 2 september 1666 brak brand uit bij bakker Thomas Farriner in Pudding Lane. Tegen 5 september lagen zo'n 13.000 huizen, 87 parochiekerken en de oude St Paul's-kathedraal in puin. Ongeveer 100.000 Londenaars werden dakloos. Toch staan er minder dan tien doden geregistreerd. Historici vertrouwen dat lage cijfer niet.",
+   "take": "Zie je een officieel dodental bij een oude ramp, vraag dan altijd: wie werd er geteld, en wie niet?",
+   "deep": "## Hoe het werkt\n\nHet vuur begon in een bakkerij vlak bij London Bridge en verspreidde zich door de dichte, oude binnenstad. In nog geen vijf dagen ging een groot deel van de City verloren, ook de meeste openbare gebouwen. Dat het officiële dodental zo laag ligt, zegt vooral iets over hoe er toen geteld werd. Overlijdens kwamen in parochieregisters terecht. Wie arm was, geen vaste woning had of in het vuur volledig verbrandde, liet vaak geen spoor na in die registers.\n\n## Een voorbeeld\n\nAan de plek waar de brand begon, staat nu The Monument, een hoge herdenkingszuil. Het Smithsonian Magazine beschreef de populaire grap dat er 'officieel' meer mensen zijn doodgevallen van dat monument dan er in de brand stierven. De kop voegt er meteen aan toe: 'maar alleen officieel'. Het is een mooi voorbeeld van een cijfer dat klopt op papier en toch een vertekend beeld geeft.\n\n## Wat onderzoek zegt\n\nBritannica noemt ongeveer 13.000 verwoeste huizen, 87 parochiekerken en de oude St Paul's. Het London Museum spreekt van 13.200 huizen, 436 acres (ruim 170 hectare) en zo'n 100.000 daklozen, en van minder dan tien geregistreerde doden. Historicus Neil Hanson stelt, geciteerd door Smithsonian, dat er waarschijnlijk 'enkele honderden en mogelijk enkele duizenden' slachtoffers vielen. Anderen houden het bij een laag maar onvolledig getal.\n\n## Nuance of misverstand\n\nEr is dus geen exact dodental, alleen een officieel minimum en verschillende schattingen. Ook rond het aantal huizen lopen de cijfers licht uiteen, tussen 'ongeveer 13.000' en 13.200. Wie zegt dat de Grote Brand 'bijna geen slachtoffers' maakte, verwart wat er geteld is met wat er gebeurd is. En sommige doden vielen niet door de vlammen: een vrouw die van brandstichting werd verdacht, werd door een woedende menigte vermoord.\n\n## Wat je ermee doet\n\nGebruik dit als denkoefening bij elk historisch cijfer, of bij statistieken vandaag. Vraag welke bron telde, met welk doel en wie buiten beeld bleef. Een laag getal kan betekenen dat er weinig gebeurde, maar ook dat er weinig werd geregistreerd.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 160 V130 L45 115 L60 130 V160 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M68 160 V130 L83 115 L98 130 V160 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M106 160 V130 L121 115 L136 130 V160 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M144 160 V130 L159 115 L174 130 V160 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M182 160 V130 L197 115 L212 130 V160 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M220 160 V130 L235 115 L250 130 V160 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M258 160 V130 L273 115 L288 130 V160 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M296 160 V130 L311 115 L326 130 V160 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"110\" width=\"0\" height=\"50\" fill=\"#ff6b9d\" opacity=\"0.45\"><animate attributeName=\"width\" values=\"0;300;300\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><path d=\"M20 160 H340\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">Pudding Lane</text><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2-5 september 1666</text><text x=\"180\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">±13.000 huizen, 87 kerken, St Paul's</text><text x=\"180\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Geregistreerd: minder dan 10 doden</text><text x=\"180\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Echte tol: onbekend, wellicht veel hoger</text></svg>",
+   "quiz": {
+    "q": "Waarom is het officiële dodental van de brand van 1666 zo onbetrouwbaar?",
+    "o": [
+     "Het vuur woedde enkel in lege pakhuizen",
+     "De stad lag toen bijna verlaten door de pest",
+     "Veel slachtoffers, vooral armen, werden nooit geregistreerd"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Britannica: Great Fire of London",
+     "u": "https://www.britannica.com/event/Great-Fire-of-London"
+    },
+    {
+     "t": "London Museum: The Great Fire of London",
+     "u": "https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/"
+    },
+    {
+     "t": "Smithsonian: Officially, more people died falling off the Monument",
+     "u": "https://www.smithsonianmag.com/smart-news/no-more-people-have-not-died-falling-monument-great-fire-london-fire-itself-180949960/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Je griepprik wordt al in februari samengesteld",
+   "body": "Elk jaar eind februari beslist een expertengroep van de WHO welke griepstammen in het vaccin voor het noordelijk halfrond komen. Fabrikanten hebben daarna maanden nodig om het te maken. Het virus verandert intussen verder. In 2014-2015 week H3N2 zo sterk af dat het vaccin in de VS maar 19 procent effectief was.",
+   "take": "Laat je ook prikken in een jaar dat het vaccin minder goed past: het beschermt nog altijd tegen een deel van de stammen.",
+   "deep": "## Hoe het werkt\n\nGriepvirussen veranderen voortdurend een beetje. Daarom volgt een wereldwijd netwerk van laboratoria het hele jaar welke varianten circuleren. Twee keer per jaar komt de WHO samen voor een overleg van vier dagen: in februari voor het noordelijk halfrond, in september voor het zuidelijk halfrond. Regelgevers en farmabedrijven gebruiken die aanbeveling om vaccins te ontwikkelen, te produceren en goed te keuren. Het vaccin moet tegen de herfst klaar zijn, dus de keuze valt maanden voor het griepseizoen. Muteert het virus tussendoor sterk, dan past het vaccin minder goed.\n\n## Een voorbeeld\n\nDe prik die je in het najaar van 2025 kreeg, werd gekozen op 28 februari 2025. De WHO adviseerde toen voor vaccins op basis van eieren een A/Victoria/4897/2022 (H1N1)pdm09-achtig virus, een A/Croatia/10136RV/2023 (H3N2)-achtig virus en een B/Austria/1359417/2021-achtig virus. De namen verwijzen naar de plaats en het jaar waarin die virusstam werd geïsoleerd. Voor het seizoen 2026-2027 volgde de volgende aanbeveling op 27 februari 2026.\n\n## Wat onderzoek zegt\n\nHet bekendste voorbeeld van een slechte match is het seizoen 2014-2015. Het vaccin bevatte A/Texas/50/2012 als H3N2-component, maar volgens de Amerikaanse CDC was op het einde van het seizoen meer dan 80 procent van de geteste H3N2-virussen antigeen anders. De totale effectiviteit kwam uit op 19 procent. Tegen de afgeweken H3N2-groep lag ze rond 1 procent, tegen virussen die wel op het vaccin leken rond 44 procent.\n\n## Nuance of misverstand\n\nEen minder goede match betekent niet dat het vaccin nutteloos is. Het bevat meerdere stammen, en de CDC bleef ook in 2014-2015 vaccineren aanbevelen omdat het nog een deel van de infecties en mogelijk ernstige complicaties kan voorkomen. Omgekeerd garandeert een goede match geen volledige bescherming. De keuze in februari is een onderbouwde voorspelling, geen gok, maar wel een voorspelling.\n\n## Wat je ermee doet\n\nLaat je in de herfst vaccineren als je tot een risicogroep hoort of als je dokter het aanraadt, ook als je hoort dat het vaccin 'niet goed past'. Combineer het met de gewone maatregelen: handen wassen, thuisblijven als je ziek bent en kwetsbare mensen ontzien.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 110 H330\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M330 110 L322 105 L322 115 Z\" fill=\"#fff\"/><circle cx=\"50\" cy=\"110\" r=\"5\" fill=\"#ffd166\"/><circle cx=\"180\" cy=\"110\" r=\"5\" fill=\"#fff\"/><circle cx=\"300\" cy=\"110\" r=\"5\" fill=\"#06d6a0\"/><text x=\"50\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">februari</text><text x=\"50\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">WHO kiest</text><text x=\"180\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lente-zomer</text><text x=\"180\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">productie</text><text x=\"300\" y=\"90\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">herfst</text><text x=\"300\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jouw prik</text><circle cx=\"0\" cy=\"0\" r=\"10\" fill=\"#06d6a0\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M50 175 H300\"/><animate attributeName=\"fill\" values=\"#06d6a0;#06d6a0;#ff6b9d\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"205\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Het virus verandert intussen verder</text><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van keuze tot prik: maanden</text></svg>",
+   "quiz": {
+    "q": "Wanneer kiest de WHO de griepstammen voor het vaccin in onze regio?",
+    "o": [
+     "In februari",
+     "In september",
+     "In december"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "WHO: aanbeveling griepvaccin 2025-2026",
+     "u": "https://www.who.int/news/item/28-02-2025-recommendations-announced-for-influenza-vaccine-composition-for-the-2025-2026-northern-hemisphere-influenza-season"
+    },
+    {
+     "t": "WHO: aanbeveling griepvaccin 2026-2027",
+     "u": "https://www.who.int/news/item/27-02-2026-recommendations-for-influenza-vaccine-composition-for-the-2026-2027-northern-hemisphere-season"
+    },
+    {
+     "t": "CDC: vaccine effectiveness 2014-2015",
+     "u": "https://archive.cdc.gov/www_cdc_gov/flu/spotlights/archived/updated-vaccine-effectiveness-2014-15.htm"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Ochtendadem: 's nachts zakt je speekselproductie sterk",
+   "body": "Overdag spoelt speeksel bacteriën en etensresten weg. Terwijl je slaapt, zakt de speekselproductie sterk. Bacteriën, vooral in het beslag op je tong, krijgen dan vrij spel. Ze breken zwavelhoudende aminozuren zoals cysteïne en methionine af tot vluchtige zwavelverbindingen, zoals waterstofsulfide en methaanthiol. Die ruik je 's ochtends.",
+   "take": "Poets 's ochtends ook je tong, drink een glas water en ontbijt: kauwen zet je speeksel weer aan het werk.",
+   "deep": "## Hoe het werkt\n\nSpeeksel is het spoelwater van je mond. Het voert bacteriën en voedselresten af en lost geurstoffen op. 's Nachts daalt de speekselstroom sterk. Daardoor krijgen vooral zuurstofmijdende bacteriën de kans om eiwitten af te breken. Uit de zwavelhoudende aminozuren cystine, cysteïne en methionine ontstaan vluchtige zwavelverbindingen. Omdat er weinig speeksel is om die op te lossen of weg te spoelen, stapelen ze zich op. De rug van je tong is daarbij de belangrijkste broedplaats: een groot, ruw oppervlak waar bacteriën zich goed nestelen.\n\n## Een voorbeeld\n\nNa een nacht met een verstopte neus, of als je snurkt en met open mond slaapt, is je ochtendadem vaak extra sterk. Je mond droogt dan nog meer uit. Ook wie 's avonds niet goed poetst, geeft de bacteriën meer voer. Na het tandenpoetsen en het ontbijt is de geur meestal snel weg, omdat het speeksel weer stroomt.\n\n## Wat onderzoek zegt\n\nEen Noors onderzoeksproject van de Universiteit van Oslo beschrijft hoe een lagere speekselstroom tijdens de slaap bacteriële rotting in de hand werkt. In een studie uit 2022 in het Journal of Breath Research werd de ochtendadem van 30 mensen gemeten voor en na het poetsen; kandidaat-geurstoffen waren onder meer methaanthiol, waterstofsulfide en dimethylsulfide. Een studie uit 2025 bij 92 studenten vond dat een lage speekselstroom in rust en een dik tongbeslag elk apart samenhangen met sterkere ochtendadem.\n\n## Nuance of misverstand\n\nOchtendadem is normaal en zegt niet dat je slordig bent. Anders is het als slechte adem de hele dag blijft: volgens de Universiteit van Oslo geldt dat voor ongeveer 10 tot 20 procent van de bevolking. Dan kunnen tandvleesproblemen, gaatjes of andere oorzaken meespelen. Mondspoelmiddel maskeert de geur vaak alleen tijdelijk; de bron aanpakken werkt beter.\n\n## Wat je ermee doet\n\nPoets twee keer per dag, en vergeet je tong niet: met een tongschraper of je tandenborstel haal je veel bacteriën weg. Drink voldoende water en adem 's nachts zo veel mogelijk door je neus. Blijft je adem overdag storen, maak dan een afspraak bij je tandarts.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60 140 Q180 200 300 140\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"168\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tong</text><path d=\"M40 70 Q180 120 320 70\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"4\" stroke-dasharray=\"8 8\"><animate attributeName=\"stroke-dashoffset\" from=\"0\" to=\"-64\" dur=\"2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;1;0.1;0.1;1\" dur=\"8s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"58\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">speekselstroom</text><circle cx=\"120\" cy=\"150\" r=\"3\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"3;3;7;7;3\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><circle cx=\"160\" cy=\"158\" r=\"3\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"3;3;7;7;3\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><circle cx=\"200\" cy=\"158\" r=\"3\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"3;3;7;7;3\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><circle cx=\"240\" cy=\"150\" r=\"3\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"3;3;7;7;3\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><g><text x=\"180\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Dag: speeksel spoelt bacteriën weg</text><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g><g opacity=\"0\"><text x=\"180\" y=\"25\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Nacht: bacteriën maken zwavelgassen</text><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" dur=\"8s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">cysteïne, methionine → stinkende zwavelverbindingen</text></svg>",
+   "quiz": {
+    "q": "Welke stoffen veroorzaken vooral de geur van ochtendadem?",
+    "o": [
+     "Vluchtige zwavelverbindingen van bacteriën",
+     "Suikers uit je avondeten",
+     "Maagzuur dat 's nachts opstijgt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Universiteit van Oslo: halitosis-project",
+     "u": "https://odont.uio.no/english/research/projects/halitosis-prevention-and-treatment"
+    },
+    {
+     "t": "J Clin Med 2025: speeksel, tongbeslag en ochtendadem",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12429643"
+    },
+    {
+     "t": "Cleveland Clinic: morning breath",
+     "u": "https://health.clevelandclinic.org/morning-breath"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Lage rugpijn? Blijf in beweging, niet in bed",
+   "body": "De Belgische richtlijn van het Kenniscentrum KCE uit 2017 raadt bij lage rugpijn aan om fysiek actief te blijven en je gewone activiteiten zo goed mogelijk voort te zetten. De Britse NICE-richtlijn zegt hetzelfde, en noteert dat de meeste rugpijn binnen enkele weken tot maanden fors verbetert. Langdurige bedrust remt dat herstel eerder af.",
+   "take": "Schiet het in je rug? Blijf rustig wandelen en je dagelijkse dingen doen, ook als het wat pijn doet.",
+   "deep": "## Hoe het werkt\n\nBij de meeste lage rugpijn is er geen ernstige oorzaak. Wie lang plat ligt, verliest spierkracht en conditie, en het lichaam wordt stijver. Daarnaast speelt angst mee: wie bang is om 'verkeerd' te bewegen, gaat elke beweging vermijden, waardoor de pijn langer blijft hangen. Het KCE noemt die angst voor een verkeerde beweging ongegrond. Rustig blijven bewegen houdt spieren en gewrichten soepel en geeft het vertrouwen terug dat je rug sterk genoeg is.\n\n## Een voorbeeld\n\nJe hebt een zaterdag in de tuin gewerkt en op zondagochtend kom je moeilijk uit bed. De reflex is: een paar dagen plat liggen. Beter is: pijnstilling indien nodig, kort rusten als het echt moet, en dan gewoon korte wandelingen, rustig de afwas doen of naar je werk gaan als dat lukt. Een scan is in zo'n situatie meestal niet nodig.\n\n## Wat onderzoek zegt\n\nHet Federaal Kenniscentrum voor de Gezondheidszorg (KCE) publiceerde in 2017 een klinische richtlijn over lage rugpijn en radiculaire pijn. Die adviseert patiënten gerust te stellen over de meestal goedaardige aard van de klachten en hen aan te moedigen actief te blijven. Beeldvorming is volgens het KCE alleen zinvol bij een vermoeden van een ernstige oorzaak. De Britse NICE-richtlijn NG59 stelt dat rugpijn meestal kort duurt, met snelle verbetering binnen enkele weken tot enkele maanden. Een Cochrane-review vond dat het advies om actief te blijven iets meer pijnverlichting en een betere dagelijkse werking gaf dan het advies om in bed te rusten.\n\n## Nuance of misverstand\n\nActief blijven betekent niet door de pijn heen sporten of zwaar tillen. Kort rusten wanneer het nodig is, mag. Bij ischias, met pijn die naar het been uitstraalt, vond Cochrane weinig verschil tussen bedrust en actief blijven. En bij alarmsignalen, zoals gevoelloosheid in het zitvlak, plasproblemen, krachtverlies in een been of koorts, ga je meteen naar een arts.\n\n## Wat je ermee doet\n\nPlan bij een rugpijnaanval elke dag kleine stukjes beweging: een wandeling, trappen nemen, rustig huishoudelijk werk. Volgens het KCE is een tweede consult na ongeveer twee weken een goed moment om te bekijken of extra hulp, zoals kinesitherapie, nodig is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M50 30 V170 H330\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><path d=\"M330 170 L322 165 L322 175 Z\" fill=\"#fff\"/><path d=\"M50 30 L45 38 L55 38 Z\" fill=\"#fff\"/><text x=\"40\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">pijn</text><text x=\"320\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">weken</text><path d=\"M55 50 C110 60 140 140 320 158\" stroke=\"#06d6a0\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"320\" stroke-dashoffset=\"320\"><animate attributeName=\"stroke-dashoffset\" values=\"320;0;0\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"200\" y=\"60\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Meestal snel beter, binnen weken</text><text x=\"200\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Actief blijven helpt herstel</text><text x=\"190\" y=\"212\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Lang in bed: spieren verzwakken, angst groeit</text></svg>",
+   "quiz": {
+    "q": "Wat raden de KCE- en NICE-richtlijnen aan bij gewone lage rugpijn?",
+    "o": [
+     "Een week strikte bedrust",
+     "Actief blijven en gewone activiteiten voortzetten",
+     "Meteen een MRI laten maken"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "KCE: richtlijn lage rugpijn (samenvatting)",
+     "u": "https://kce.fgov.be/sites/default/files/2021-11/KCE_287A_Lage_rugpijn_en_radiculaire_pijn_Samenvatting.pdf"
+    },
+    {
+     "t": "NICE NG59: low back pain and sciatica",
+     "u": "https://www.nice.org.uk/guidance/ng59"
+    },
+    {
+     "t": "Cochrane: bedrust versus actief blijven",
+     "u": "https://www.cochrane.org/evidence/CD007612-advice-rest-bed-versus-advice-stay-active-acute-low-back-pain-and-sciatica"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Op de Everest is lucht nog altijd 21% zuurstof",
+   "body": "Lucht bestaat op elke hoogte voor ongeveer 21 procent uit zuurstof. Wat daalt, is de luchtdruk. Op de top van de Everest werd 253 mmHg gemeten, een derde van de 760 mmHg aan zee. Daardoor zakt de druk van de zuurstof die je inademt van 147 naar ongeveer 43 mmHg.",
+   "take": "Ga je hoog op skivakantie? Slaap de eerste nacht niet meteen boven 2.750 meter en drink de eerste 48 uur geen alcohol.",
+   "deep": "## Hoe het werkt\n\nLucht is een mengsel. Elk gas levert een deel van de totale luchtdruk, de partiële druk. Die is gelijk aan het aandeel van het gas maal de totale druk. Hoe hoger je gaat, hoe minder lucht er boven je hangt en hoe lager de druk. Het aandeel zuurstof blijft 21 procent, maar elke ademteug bevat minder moleculen. Zuurstof gaat in je longen van de lucht naar het bloed omdat de druk in de longblaasjes hoger is dan in het bloed. Valt die druk weg, dan neemt je bloed minder zuurstof op. Je lichaam reageert door sneller en dieper te ademen en past zich daarna verder aan.\n\n## Een voorbeeld\n\nOp skivakantie merk je het al: op 2.500 of 3.000 meter hijg je sneller bij een trap en slaap je soms slechter de eerste nacht. De lucht 'bevat' niet minder procent zuurstof, er zit gewoon minder lucht in elke teug. Daarom raadt de Amerikaanse CDC aan om niet in één dag van laag naar een slaaphoogte boven 2.750 meter te gaan en de eerste 48 uur alcohol te vermijden.\n\n## Wat onderzoek zegt\n\nIn oktober 1981 werd op de top van de Everest voor het eerst ter plaatse een luchtdruk van 253 mmHg gemeten. Op typische klimdagen in mei en oktober ligt die rond 251 tot 253 mmHg. Een studie uit 1983 in het Journal of Applied Physiology berekende dat de ingeademde zuurstofdruk daar maar 43 mmHg is, tegenover 147 op zeeniveau. Volgens het CDC-handboek voor reizigers is vooral de eerste drie tot vijf dagen na het stijgen cruciaal voor gewenning, al gaat de aanpassing weken tot maanden door.\n\n## Nuance of misverstand\n\n'IJle lucht' betekent dus niet dat er minder procent zuurstof in de lucht zit, maar dat de lucht minder dicht is. De luchtdruk hangt ook af van het weer en van de breedtegraad, waardoor dezelfde hoogte niet overal even zwaar voelt. En fit zijn beschermt niet tegen hoogteziekte: ook goed getrainde mensen moeten rustig opbouwen.\n\n## Wat je ermee doet\n\nPlan een reis naar de bergen met tussenstops op middelhoogte. Klim overdag gerust hoger, maar slaap lager. Krijg je hoofdpijn, misselijkheid of extreme vermoeidheid, stijg dan niet verder en daal af als het erger wordt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"40\" width=\"140\" height=\"120\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"40\" width=\"140\" height=\"120\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><g><circle cx=\"35\" cy=\"55\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"51\" cy=\"55\" r=\"3\" fill=\"#fff\"/><circle cx=\"67\" cy=\"55\" r=\"3\" fill=\"#fff\"/><circle cx=\"83\" cy=\"55\" r=\"3\" fill=\"#fff\"/><circle cx=\"99\" cy=\"55\" r=\"3\" fill=\"#fff\"/><circle cx=\"115\" cy=\"55\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"131\" cy=\"55\" r=\"3\" fill=\"#fff\"/><circle cx=\"147\" cy=\"55\" r=\"3\" fill=\"#fff\"/><circle cx=\"35\" cy=\"71\" r=\"3\" fill=\"#fff\"/><circle cx=\"51\" cy=\"71\" r=\"3\" fill=\"#fff\"/><circle cx=\"67\" cy=\"71\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"83\" cy=\"71\" r=\"3\" fill=\"#fff\"/><circle cx=\"99\" cy=\"71\" r=\"3\" fill=\"#fff\"/><circle cx=\"115\" cy=\"71\" r=\"3\" fill=\"#fff\"/><circle cx=\"131\" cy=\"71\" r=\"3\" fill=\"#fff\"/><circle cx=\"147\" cy=\"71\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"35\" cy=\"87\" r=\"3\" fill=\"#fff\"/><circle cx=\"51\" cy=\"87\" r=\"3\" fill=\"#fff\"/><circle cx=\"67\" cy=\"87\" r=\"3\" fill=\"#fff\"/><circle cx=\"83\" cy=\"87\" r=\"3\" fill=\"#fff\"/><circle cx=\"99\" cy=\"87\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"115\" cy=\"87\" r=\"3\" fill=\"#fff\"/><circle cx=\"131\" cy=\"87\" r=\"3\" fill=\"#fff\"/><circle cx=\"147\" cy=\"87\" r=\"3\" fill=\"#fff\"/><circle cx=\"35\" cy=\"103\" r=\"3\" fill=\"#fff\"/><circle cx=\"51\" cy=\"103\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"67\" cy=\"103\" r=\"3\" fill=\"#fff\"/><circle cx=\"83\" cy=\"103\" r=\"3\" fill=\"#fff\"/><circle cx=\"99\" cy=\"103\" r=\"3\" fill=\"#fff\"/><circle cx=\"115\" cy=\"103\" r=\"3\" fill=\"#fff\"/><circle cx=\"131\" cy=\"103\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"147\" cy=\"103\" r=\"3\" fill=\"#fff\"/><circle cx=\"35\" cy=\"119\" r=\"3\" fill=\"#fff\"/><circle cx=\"51\" cy=\"119\" r=\"3\" fill=\"#fff\"/><circle cx=\"67\" cy=\"119\" r=\"3\" fill=\"#fff\"/><circle cx=\"83\" cy=\"119\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"99\" cy=\"119\" r=\"3\" fill=\"#fff\"/><circle cx=\"115\" cy=\"119\" r=\"3\" fill=\"#fff\"/><circle cx=\"131\" cy=\"119\" r=\"3\" fill=\"#fff\"/><circle cx=\"147\" cy=\"119\" r=\"3\" fill=\"#fff\"/><circle cx=\"35\" cy=\"135\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"51\" cy=\"135\" r=\"3\" fill=\"#fff\"/><circle cx=\"67\" cy=\"135\" r=\"3\" fill=\"#fff\"/><circle cx=\"83\" cy=\"135\" r=\"3\" fill=\"#fff\"/><circle cx=\"99\" cy=\"135\" r=\"3\" fill=\"#fff\"/><circle cx=\"115\" cy=\"135\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"131\" cy=\"135\" r=\"3\" fill=\"#fff\"/><circle cx=\"147\" cy=\"135\" r=\"3\" fill=\"#fff\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;3 2;0 0\" dur=\"3s\" repeatCount=\"indefinite\"/></g><g><circle cx=\"228\" cy=\"75\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"253\" cy=\"75\" r=\"3\" fill=\"#fff\"/><circle cx=\"278\" cy=\"75\" r=\"3\" fill=\"#fff\"/><circle cx=\"303\" cy=\"75\" r=\"3\" fill=\"#fff\"/><circle cx=\"328\" cy=\"75\" r=\"3\" fill=\"#fff\"/><circle cx=\"228\" cy=\"100\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"253\" cy=\"100\" r=\"3\" fill=\"#fff\"/><circle cx=\"278\" cy=\"100\" r=\"3\" fill=\"#fff\"/><circle cx=\"303\" cy=\"100\" r=\"3\" fill=\"#fff\"/><circle cx=\"328\" cy=\"100\" r=\"3\" fill=\"#fff\"/><circle cx=\"228\" cy=\"125\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"253\" cy=\"125\" r=\"3\" fill=\"#fff\"/><circle cx=\"278\" cy=\"125\" r=\"3\" fill=\"#fff\"/><circle cx=\"303\" cy=\"125\" r=\"3\" fill=\"#fff\"/><circle cx=\"328\" cy=\"125\" r=\"3\" fill=\"#fff\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-3 3;0 0\" dur=\"3s\" repeatCount=\"indefinite\"/></g><text x=\"90\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Zeeniveau</text><text x=\"270\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Top Everest</text><text x=\"90\" y=\"180\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">760 mmHg</text><text x=\"270\" y=\"180\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">253 mmHg</text><text x=\"180\" y=\"208\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Geel = zuurstof: overal 1 op 5, maar minder lucht</text></svg>",
+   "quiz": {
+    "q": "Welk percentage zuurstof zit er in de lucht op de top van de Everest?",
+    "o": [
+     "Ongeveer 7 procent",
+     "Ongeveer 14 procent",
+     "Ongeveer 21 procent"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "HHMI BioInteractive: oxygen in the atmosphere",
+     "u": "https://media.hhmi.org/biointeractive/click/biology-oxygen/atmosphere-pressure-oxygen.html"
+    },
+    {
+     "t": "J Appl Physiol 1983: Mount Everest",
+     "u": "https://air.unimi.it/bitstream/2434/176393/2/23-83JAP_Mount_Everest.pdf"
+    },
+    {
+     "t": "CDC Yellow Book: high-altitude travel",
+     "u": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Pindakaas heette al zo vóór de boterregels",
+   "body": "Het woord pindakaas komt uit Suriname. In 1783 vertaalde een Duitse zendeling het Surinaamse 'pinda-dokunnu', een blok gemalen pinda's waar je plakken van sneed, als 'Pinda-Käse'. Toen het broodbeleg na de Tweede Wereldoorlog in Nederland doorbrak, lag 'pindaboter' niet voor de hand: boter was een beschermde naam voor echte roomboter.",
+   "take": "Hoor je 'het mocht geen pindaboter heten', vul dan aan: het woord pindakaas bestond al ruim een eeuw eerder in Suriname.",
+   "deep": "## Hoe het werkt\n\nIn Suriname maakte men al in de achttiende eeuw 'pienda-dokoen': een stevige massa van fijngemalen pinda's, in blokvorm, waar je plakken van sneed zoals van kaas. Daar komt het 'kaas'-deel vandaan. Het woord pinda zelf komt ook via Suriname in het Nederlands. Toen het smeerbare Amerikaanse 'peanut butter' populair werd, lag de vertaling 'pindaboter' eigenlijk voor de hand, zoals in het Engels en het Frans. Maar in Nederland was 'boter' wettelijk voorbehouden aan echte roomboter, om margarine en andere 'kunstboter' uit de markt te houden. Het bestaande Surinaams-Nederlandse woord pindakaas bood een uitweg.\n\n## Een voorbeeld\n\nOok in Vlaanderen smeer je pindakaas op je boterham, al is het product nooit kaas geweest. Het Nederlands heeft wel meer zulke namen: leverkaas bevat evenmin kaas. Wie in een Vlaamse supermarkt naar het beleg kijkt, ziet de naam pindakaas gewoon naast choco staan, en niemand denkt daarbij nog aan een kaasplank. Het woord is zo ingeburgerd dat de vreemde herkomst onzichtbaar is geworden: kinderen leren het als één begrip, niet als 'kaas van pinda's'.\n\n## Wat onderzoek zegt\n\nVolgens het Instituut voor de Nederlandse Taal (IvdNT) is het woord pindakaas het eerst in Suriname te vinden. De Etymologiebank vermeldt dat zendeling C.L. Schumann in een handgeschreven woordenlijst van 1783 'pinda-dokunnu' vertaalde als 'Pinda-Käse', wat erop wijst dat pindakaas als woord toen al bestond in het Surinaams-Nederlands. In Surinaamse kranten duikt het op vanaf 1872. Het IvdNT bevestigt dat 'boter' een beschermde term was, waardoor 'pindaboter' geen optie was.\n\n## Nuance of misverstand\n\nHet populaire verhaal klinkt alsof men pindakaas verzon omdat de wet 'pindaboter' verbood. Dat is te simpel: het woord was er al lang, de boterregel maakte vooral het alternatief onmogelijk. Over het jaar van de Boterwet zijn bronnen het niet eens, je leest 1883 of 1889. Een onderzoeker merkt bovendien op dat 'pindaboter' misschien ook zonder wet niet was aangeslagen.\n\n## Wat je ermee doet\n\nGebruik pindakaas als voorbeeld van hoe woorden reizen: een Surinaams gerecht, een Duitse vertaling, een Nederlandse wet en een Amerikaans product kwamen samen in één woord. Vraag bij een 'leuk taalweetje' altijd: wat is de oudste vindplaats van het woord?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 110 H330\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M330 110 L322 105 L322 115 Z\" fill=\"#fff\"/><g opacity=\"0.25\"><circle cx=\"45\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"45\" y=\"85\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1783</text><text x=\"45\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Pinda-Käse</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.4\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><circle cx=\"135\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"135\" y=\"85\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1872</text><text x=\"135\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Surinaamse</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.4\" dur=\"8s\" begin=\"2s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><circle cx=\"225\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"225\" y=\"85\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1889</text><text x=\"225\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Boterwet</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.4\" dur=\"8s\" begin=\"4s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><circle cx=\"315\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"315\" y=\"85\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">na 1945</text><text x=\"315\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">doorbraak NL</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.4\" dur=\"8s\" begin=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"135\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kranten</text><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Pindakaas: ouder dan de boterregel</text><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Boter = enkel echte roomboter</text></svg>",
+   "quiz": {
+    "q": "Waar komt het woord 'pindakaas' oorspronkelijk vandaan?",
+    "o": [
+     "Uit een Amerikaanse reclamecampagne",
+     "Uit Suriname",
+     "Uit een Nederlandse wettekst"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "IvdNT: waarom heet pindakaas niet pindaboter?",
+     "u": "https://ivdnt.org/actueel/woorden-van-de-week/woordbaak/waarom-heet-pindakaas-niet-pindaboter/"
+    },
+    {
+     "t": "Etymologiebank: pindakaas",
+     "u": "https://etymologiebank.nl/trefwoord/pindakaas"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Het &-teken is gewoon 'et' in één haal",
+   "body": "Het &-teken begon als ligatuur: schrijvers trokken de letters e en t van het Latijnse 'et', dat 'en' betekent, aan elkaar. Het oudste bekende voorbeeld staat in graffiti in Pompeii. Het Engelse woord 'ampersand' komt van 'and per se and': Britse kinderen leerden & als 27ste 'letter', na de z.",
+   "take": "Bekijk een cursieve & in je tekstverwerker: in veel lettertypes zie je de e en de t nog staan.",
+   "deep": "## Hoe het werkt\n\nWie snel met de hand schrijft, verbindt letters. Bij het veelgebruikte Latijnse woord 'et' smolten de e en de t zo samen tot één teken: een ligatuur. Door de eeuwen heen werd die vorm gestileerder, tot de krul die we nu kennen. Later kreeg het teken ook een naam. Vanaf de late middeleeuwen noemde men letters die ook een woord konden zijn, zoals 'A' en 'I', met de toevoeging 'per se', 'op zichzelf'. Het teken & stond achteraan het alfabet en werd opgezegd als 'and per se and': '& op zichzelf is het woord and'. Snel uitgesproken werd dat 'ampersand'.\n\n## Een voorbeeld\n\nJe ziet het teken overal: in bedrijfsnamen als 'Janssens & Zonen', in afkortingen als B&B en R&D, en in &c., een oude afkorting voor et cetera. In het Nederlands zeggen we meestal gewoon 'en-teken', maar in de typografie is 'ampersand' gangbaar.\n\n## Wat onderzoek zegt\n\nVolgens Merriam-Webster was de eerste ampersand een ligatuur van de letters e en t, en verschijnt het teken voor het eerst in anonieme graffiti in Pompeii, zoals schrijver Keith Houston in zijn boek Shady Characters beschrijft. Britannica vermeldt een versie uit de achtste eeuw die al sterk op het huidige teken lijkt, en schrijft dat negentiende-eeuwse Britse scholieren & als 27ste letter na de z leerden. Merriam-Webster dateert het eerste Engelse gebruik van het woord 'ampersand' eind achttiende eeuw.\n\n## Nuance of misverstand\n\nHet teken komt dus niet van het Engelse 'and' of van een persoon, maar van het Latijn, eeuwen voor het Engels bestond. En & is geen echte letter: het werd alleen bij het opzeggen van het alfabet als extra 'letter' meegeteld. De bronnen verschillen trouwens over wanneer het woord ampersand precies gangbaar werd.\n\n## Wat je ermee doet\n\nGebruik & in titels, logo's en vaste namen, maar schrijf in gewone lopende tekst gewoon 'en'. En als je iemand wilt verrassen: schrijf 'et' snel aan elkaar en laat zien hoe dicht je bij een & uitkomt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"110\" y=\"120\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">e<animate attributeName=\"x\" values=\"110;170;170;110\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0;0;1\" dur=\"6s\" repeatCount=\"indefinite\"/></text><text x=\"250\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">t<animate attributeName=\"x\" values=\"250;190;190;250\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0;0;1\" dur=\"6s\" repeatCount=\"indefinite\"/></text><circle cx=\"180\" cy=\"115\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"10;30;30;10\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" opacity=\"0\">&amp;<animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"6s\" repeatCount=\"indefinite\"/></text><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Latijn: et = en</text><text x=\"180\" y=\"185\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">e + t aan elkaar geschreven → &amp;</text><text x=\"180\" y=\"205\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">'and per se and' → ampersand</text></svg>",
+   "quiz": {
+    "q": "Uit welk woord is het &-teken ontstaan?",
+    "o": [
+     "Het Engelse 'and'",
+     "Het Duitse 'und'",
+     "Het Latijnse 'et'"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Merriam-Webster: the history of 'ampersand'",
+     "u": "https://www.merriam-webster.com/grammar/the-history-of-ampersand"
+    },
+    {
+     "t": "Britannica: ampersand",
+     "u": "https://www.britannica.com/topic/ampersand"
     }
    ],
    "date": "2026-12-01T05:40:00Z"
