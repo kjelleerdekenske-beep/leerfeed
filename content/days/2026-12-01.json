@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:45:37Z",
+ "updated": "2026-12-01T05:45:56Z",
  "cards": [
   {
    "cat": "geld",
@@ -301,6 +301,302 @@
     {
      "t": "NZHistory: First in the world",
      "u": "https://www.nzhistory.govt.nz/node/684"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Romeinse boeken hadden geen spaties tussen woorden",
+   "body": "Wie een Romeins boek opensloeg, zag vaak één lange letterslang: scriptio continua. Oudere Latijnse teksten en inscripties scheidden woorden nog met puntjes, maar in boeken raakten die in onbruik. Spaties kwamen er pas weer via Ierse kopiisten in de zevende en achtste eeuw. Op het Europese vasteland duurde het tot eind tiende eeuw.",
+   "take": "Typ een zin zonder spaties en lees hem hardop: je voelt meteen hoeveel denkwerk een spatie je ogen bespaart.",
+   "deep": "## Hoe het werkt\n\nBij scriptio continua staan letters zonder onderbreking na elkaar. De lezer moet zelf uitmaken waar een woord stopt en het volgende begint. Dat lukt vooral door de tekst te klanken: je spreekt de lettergrepen uit, hoort de woorden en begrijpt zo de zin. Woordgrenzen worden dus niet gezien, maar gehoord. Een spatie doet dat werk voor je: je oog ziet in één blik een woordbeeld en kan sneller vooruit springen.\n\n## Een voorbeeld\n\nProbeer zelf: 'DEKATZATOPDEMAT'. Je leest het wellicht hardop of halfluid om het te ontcijferen. Een Romeinse lezer van Vergilius stond voor hetzelfde, alleen in het Latijn en over honderden regels. Lezen was in de oudheid volgens Saenger dan ook vooral een hoorbare bezigheid: hardop, in groep of halfluid.\n\n## Wat onderzoek zegt\n\nPaul Saenger, conservator van zeldzame boeken in de Newberry Library in Chicago, beschreef in 'Space Between Words' (Stanford University Press, 1997) hoe woordscheiding ontstond in handschriften van Ierse kopiisten in de zevende en achtste eeuw. Volgens hem was het een hulpmiddel voor lezers die het Latijn minder vlot beheersten. Pas eind tiende eeuw raakte het gebruik op het vasteland verspreid, en tegen de twaalfde eeuw was het bijna overal de norm. De eerste pogingen waren onregelmatig, met wisselende tussenruimtes. Onderzoek naar papyri uit Egypte toont dat het puntje tussen Latijnse woorden er in de eerste eeuw voor Christus nog vast bij hoorde, maar na ongeveer 60 na Christus steeds minder voorkwam.\n\n## Nuance of misverstand\n\nRomeinen schreven niet altijd zonder scheiding: op stenen inscripties en in oudere teksten zetten ze vaak een puntje tussen de woorden. Saengers idee dat spaties stil lezen mogelijk maakten, is ook omstreden. Classici zoals Gavrilov en Burnyeat wezen in 1997 op heel wat voorbeelden van stil lezen in de oudheid, en de onderzoeker Jan Heilmann vindt de scherpe tegenstelling tussen hardop en stil lezen te simpel.\n\n## Wat je ermee doet\n\nMerk op hoe vanzelfsprekend witruimte is. Wie teksten maakt, kan daar slim gebruik van maken: korte alinea's, witregels en duidelijke tussenkopjes doen voor een moderne lezer wat de spatie deed voor de middeleeuwse monnik. Ze maken van een tekst iets wat je in één blik kunt overzien in plaats van moeizaam te ontcijferen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Romeins boek: alles aan elkaar</text><text x=\"180\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">INPRINCIPIOERATVERBVM</text><rect x=\"60\" y=\"56\" width=\"40\" height=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"x\" values=\"60;260;60\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><line x1=\"180\" y1=\"90\" x2=\"180\" y2=\"122\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M174 120 L180 130 L186 120 Z\" fill=\"#fff\"/><text x=\"180\" y=\"158\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">IN  PRINCIPIO  ERAT  VERBVM</text><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">met spaties: Ierse kopiisten, 7e-8e eeuw</text><text x=\"300\" y=\"104\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hardop</text></svg>",
+   "quiz": {
+    "q": "Wie voerden volgens Paul Saenger de spatie tussen woorden in?",
+    "o": [
+     "Romeinse drukkers in de eerste eeuw",
+     "Ierse kopiisten in de zevende en achtste eeuw",
+     "Franse geleerden in de vijftiende eeuw"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Saenger, Space Between Words (boekbeschrijving)",
+     "u": "https://mitpressbookstore.mit.edu/book/9780804740166"
+    },
+    {
+     "t": "Heilmann, kritiek op Saenger (LMU München)",
+     "u": "https://epub.ub.uni-muenchen.de/75679/1/10.1515_9783110639247-011.pdf"
+    },
+    {
+     "t": "Napoli & Iovine, interpunctie in papyri (Univ. Bologna)",
+     "u": "https://site.unibo.it/laregre/en/napoli_iovine_presentazione.pdf/@@download/file/Napoli_Iovine_presentazione.pdf"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Het puntje op de i is een middeleeuwse leeshulp",
+   "body": "Een kleine i is één verticaal streepje, een 'minim'. Een n en u tellen er twee, een m drie. In dicht middeleeuws handschrift werd een woord als 'minimum' zo een hekwerk van gelijke streepjes. Vanaf de elfde eeuw zetten Latijnse kopiisten daarom een tekentje boven de i. Dat kromp later tot ons puntje.",
+   "take": "Zie je ergens slordig handschrift, kijk dan naar de i-puntjes: ze zijn vaak het houvast om de rest te ontcijferen.",
+   "deep": "## Hoe het werkt\n\nMiddeleeuwse schrijvers bouwden veel letters op uit korte neergaande streepjes, minims genoemd. De i is er één, de n en de u zijn er twee, de m drie. In het gotische schrift stonden die streepjes dicht en even hoog naast elkaar. Daardoor werd onduidelijk waar de ene letter eindigde en de andere begon. Een klein teken boven de i gaf de lezer een ankerpunt: hier staat een losse i, dus de streepjes ernaast horen bij een andere letter.\n\n## Een voorbeeld\n\nSchrijf het Latijnse woord 'minimum' in streepjes: dat zijn er vijftien op rij, zonder één herkenbaar woordbeeld. Met twee puntjes erboven zie je meteen waar de i's staan, en daarmee ook waar de m, n en u zitten. In het Nederlands zeggen we 'de puntjes op de i zetten' voor de laatste kleine verbeteringen die een werk afmaken.\n\n## Wat onderzoek zegt\n\nVolgens Dictionary.com verscheen het teken, in het Engels 'tittle' genoemd naar het Latijnse titulus, vanaf de elfde eeuw in Latijnse handschriften om i en j te onderscheiden van hun buren. Het was aanvankelijk groter en kromp geleidelijk; Dictionary.com koppelt dat krimpen aan de komst van Romeinse lettertypes eind vijftiende eeuw. Ook de Schotse archiefdienst legt in haar handleiding voor oud handschrift uit dat i, m, n en u uit minims bestaan en dat kopiisten soms ook een krulletje boven de u zetten om die van de n te onderscheiden.\n\n## Nuance of misverstand\n\nDe precieze datering is bij benadering. Bronnen spreken van ongeveer de elfde eeuw, en sommige accounts zeggen dat het teken eerst opdook bij een dubbele ii, waar de verwarring het grootst was, en zich pas later naar elke i verspreidde. Het puntje is dus geen versiering en ook geen klinkerteken, maar een praktische oplossing van schrijvers voor een leesprobleem dat hun eigen schrift veroorzaakte.\n\n## Wat je ermee doet\n\nOnthoud het principe: kleine visuele ankers maken een eentonige reeks leesbaar. Dat geldt voor de streepjes in een getal als 1.000.000, voor witruimte in een tabel en voor een duidelijk icoontje in een lijst. Wie iets ontwerpt dat mensen snel moeten lezen, zoekt naar zo'n puntje op de i.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"35\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zonder puntje: 9 gelijke streepjes</text><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"74\" y1=\"60\" x2=\"74\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"88\" y1=\"60\" x2=\"88\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"102\" y1=\"60\" x2=\"102\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"116\" y1=\"60\" x2=\"116\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"130\" y1=\"60\" x2=\"130\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"144\" y1=\"60\" x2=\"144\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"158\" y1=\"60\" x2=\"158\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"172\" y1=\"60\" x2=\"172\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"250\" y=\"80\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"start\">???</text><line x1=\"60\" y1=\"140\" x2=\"60\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"74\" y1=\"140\" x2=\"74\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"88\" y1=\"140\" x2=\"88\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"102\" y1=\"140\" x2=\"102\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"116\" y1=\"140\" x2=\"116\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"130\" y1=\"140\" x2=\"130\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"144\" y1=\"140\" x2=\"144\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"158\" y1=\"140\" x2=\"158\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"172\" y1=\"140\" x2=\"172\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"88\" cy=\"128\" r=\"3\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><circle cx=\"144\" cy=\"128\" r=\"3\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"250\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"start\">n i m i n</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vanaf de 11e eeuw: teken boven de i</text></svg>",
+   "quiz": {
+    "q": "Waarom kreeg de kleine i een puntje?",
+    "o": [
+     "Om haar te onderscheiden van naburige streepjes van m, n en u",
+     "Om aan te geven dat de klinker lang is",
+     "Omdat drukkers inkt wilden besparen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Dictionary.com, 'tittle'",
+     "u": "https://www.dictionary.com/e/tittle/"
+    },
+    {
+     "t": "ScotlandsPeople (Schotse archieven), letters i j m n u",
+     "u": "https://www.scotlandspeople.gov.uk/scottish-handwriting/coaching/letter-finder/letters-i-j-m-n-and-u"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "'Slim' betekende vroeger gewoon scheef",
+   "body": "In het Middelnederlands betekende slim 'scheef, krom'. Wat niet recht is, is niet goed: zo schoof de betekenis op naar 'slecht, verkeerd' en daarna naar 'sluw, listig'. Pas in het Vroegnieuwnederlands, ruwweg tussen 1500 en 1700, werd slim ook 'verstandig'. Een mooi voorbeeld van betekenisverschuiving.",
+   "take": "Hoor je iemand 'slim' als compliment gebruiken, denk dan aan 'sluw': het woord droeg eeuwenlang een vleugje onbetrouwbaarheid mee.",
+   "deep": "## Hoe het werkt\n\nWoorden verschuiven vaak in kleine stapjes, waarbij elke nieuwe betekenis logisch voortbouwt op de vorige. Bij slim gaat het van het fysieke naar het morele en dan naar het verstandelijke. Eerst iets dat letterlijk scheef staat. Daarna iets dat figuurlijk scheef zit: verkeerd of slecht. Vervolgens iemand die slinks te werk gaat: sluw. En ten slotte iemand die vlug van begrip is, zonder dat het nog negatief klinkt.\n\n## Een voorbeeld\n\nHet Nederlands kent dat beeld van recht en krom nog overal. 'Recht' betekent zowel 'niet scheef' als 'rechtvaardig', en wie 'krom' redeneert, redeneert fout. Een 'slinkse' streek is een omweg, geen rechte lijn. Slim zat dus ooit in hetzelfde rijtje als krom en slinks. Vandaag zegt een Vlaamse leerkracht zonder bijbedoeling dat een leerling 'slim' is, terwijl dat vijfhonderd jaar geleden een verwijt kon zijn.\n\n## Wat onderzoek zegt\n\nHet Etymologisch woordenboek van het Nederlands geeft als oorspronkelijke betekenis 'schuin, scheef', met daarna 'slecht, verkeerd' en in het Vroegnieuwnederlands 'sluw, gewiekst' en uiteindelijk 'slim'. De taalkundige Hans Heestermans legt in een stuk over 'Vergeten woorden' (te lezen via DBNL) uit dat woorden voor scheef en krom vaak samengaan met onoprecht gedrag. Hij oppert dat 'vlug van begrip' uit 'gemeen' voortkwam: wie gemeen is, moet vindingrijk zijn om er voordeel uit te halen. Hij noemt dat zelf uitdrukkelijk een gok. Ook het etymologisch woordenboek Etymonline vertrekt van het Middelnederlandse 'scheef, krom; slecht, verkeerd'.\n\n## Nuance of misverstand\n\nHet eindpunt van de verschuiving staat vast, de precieze tussenstappen zijn een kwestie van interpretatie. Let ook op met het Engels: daar betekent slim 'slank', een betekenis die pas in de zeventiende eeuw opdook en los staat van ons 'verstandig'. Valse vrienden dus: een 'slim student' in het Engels is een magere student, geen slimme.\n\n## Wat je ermee doet\n\nGebruik dit voorbeeld om betekenisverschuiving te onthouden: woorden glijden langs beelden, van concreet naar abstract. Twijfel je bij een woord dat ooit iets anders betekende, zoek het dan op in een etymologisch woordenboek. Vaak ontdek je zo een verborgen beeld dat het woord beter doet begrijpen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">betekenis van 'slim' door de eeuwen</text><rect x=\"12\" y=\"90\" width=\"76\" height=\"36\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"50\" y=\"113\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">scheef</text><line x1=\"89\" y1=\"108\" x2=\"96\" y2=\"108\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M95 104 L100 108 L95 112 Z\" fill=\"#fff\"/><rect x=\"99\" y=\"90\" width=\"76\" height=\"36\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"4s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><text x=\"137\" y=\"113\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">slecht</text><line x1=\"176\" y1=\"108\" x2=\"183\" y2=\"108\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M182 104 L187 108 L182 112 Z\" fill=\"#fff\"/><rect x=\"186\" y=\"90\" width=\"76\" height=\"36\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"4s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"224\" y=\"113\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">sluw</text><line x1=\"263\" y1=\"108\" x2=\"270\" y2=\"108\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M269 104 L274 108 L269 112 Z\" fill=\"#fff\"/><rect x=\"273\" y=\"90\" width=\"76\" height=\"36\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"4s\" begin=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"311\" y=\"113\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">verstandig</text><text x=\"55\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Middelnl.</text><text x=\"312\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1500-1700</text><text x=\"180\" y=\"195\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">niet recht = niet goed</text></svg>",
+   "quiz": {
+    "q": "Wat was de oorspronkelijke betekenis van het Nederlandse woord 'slim'?",
+    "o": [
+     "Slank",
+     "Verstandig",
+     "Scheef, krom"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Heestermans, Vergeten woorden (DBNL)",
+     "u": "https://dbnl.org/tekst/_taa014199901_01/_taa014199901_01_0020.php"
+    },
+    {
+     "t": "Etymonline, 'slim'",
+     "u": "https://www.etymonline.com/de/word/slim"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een cookie is een briefje dat je browser terugstuurt",
+   "body": "HTTP is staatloos: elke aanvraag staat op zichzelf, dus een webwinkel vergeet je winkelmandje meteen. Lou Montulli van Netscape bedacht in juni 1994 een oplossing: de server geeft je browser een klein briefje mee, en die stuurt het bij elk volgend verzoek terug. De eerste toepassing was Netscapes eigen website.",
+   "take": "Open de instellingen van je browser en bekijk welke sites cookies bewaren; wis die van sites die je nooit meer bezoekt.",
+   "deep": "## Hoe het werkt\n\nJe browser vraagt een pagina op. De server antwoordt met de pagina en een extra regel: Set-Cookie, bijvoorbeeld 'mand=42'. De browser bewaart dat naam-waardepaar. Bij elke volgende aanvraag naar dezelfde site stuurt hij het automatisch terug in een Cookie-regel. De server leest '42' en weet: dit is dezelfde bezoeker met hetzelfde winkelmandje. Attributen bepalen wanneer het briefje meegaat, zoals Domain voor welke sites, Max-Age voor hoe lang en Secure voor alleen versleutelde verbindingen.\n\n## Een voorbeeld\n\nJe legt in een webwinkel een paar schoenen in je mandje en klikt door naar een andere pagina. Zonder cookie zou de server je niet herkennen en stond je mandje weer leeg. Met cookie ziet hij je mandnummer en toont hij je schoenen. Zo werkt ook ingelogd blijven op de site van je bank of krant. Een cookie van de site in je adresbalk heet first-party. Laadt diezelfde pagina een advertentie of knop van een ander domein, dan kan dat domein een eigen third-party cookie zetten en je zo over verschillende sites volgen.\n\n## Wat onderzoek zegt\n\nVolgens Google's ontwikkelaarsdocumentatie gaf Montulli het mechanisme de naam cookie naar 'magic cookie', programmeursjargon voor een klein stukje extra informatie in datacommunicatie. Het idee moest één concreet probleem oplossen: betrouwbaar een virtueel winkelmandje bijhouden. Volgens Guinness World Records gebruikte Netscapes eigen website cookies als eerste, om te controleren of een bezoeker er al eerder was geweest. Een formele internetstandaard volgde later met RFC 2109, 'HTTP State Management Mechanism'.\n\n## Nuance of misverstand\n\nEen cookie is geen programma en geen virus: het is gewoon tekst die je browser bijhoudt. Cookies zijn ook niet per definitie slecht, want zonder kun je nergens ingelogd blijven. Het privacyprobleem zit vooral bij third-party cookies. Safari en Firefox blokkeren die standaard, Google Chrome deed dat niet. Daarom vragen veel sites je eerst toestemming voor cookies die niet strikt nodig zijn.\n\n## Wat je ermee doet\n\nKies bij een cookiebanner bewust: noodzakelijke cookies laten werken, tracking weigeren. Gebruik eventueel een browser die third-party cookies standaard blokkeert. En wis af en toe je cookies als je op een gedeelde computer hebt ingelogd, zodat de volgende gebruiker niet in jouw account belandt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"70\" width=\"90\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">browser</text><rect x=\"250\" y=\"70\" width=\"90\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">server</text><line x1=\"112\" y1=\"85\" x2=\"248\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M242 80 L250 85 L242 90 Z\" fill=\"#fff\"/><line x1=\"112\" y1=\"125\" x2=\"248\" y2=\"125\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M118 120 L110 125 L118 130 Z\" fill=\"#fff\"/><circle r=\"6\" fill=\"#ffd166\"><animateMotion dur=\"4s\" repeatCount=\"indefinite\" path=\"M115 85 L245 85\"/></circle><circle r=\"6\" fill=\"#06d6a0\"><animateMotion dur=\"4s\" begin=\"2s\" repeatCount=\"indefinite\" path=\"M245 125 L115 125\"/></circle><text x=\"180\" y=\"75\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Cookie: mand=42</text><text x=\"180\" y=\"148\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Set-Cookie: mand=42</text><text x=\"180\" y=\"35\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">HTTP vergeet alles: het briefje onthoudt</text><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">elke aanvraag: briefje terug mee</text></svg>",
+   "quiz": {
+    "q": "Welk probleem loste de cookie oorspronkelijk op?",
+    "o": [
+     "HTTP onthoudt niets tussen twee aanvragen",
+     "Websites laadden te traag",
+     "Wachtwoorden werden onversleuteld verstuurd"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Google Privacy Sandbox, What are cookies?",
+     "u": "https://privacysandbox.google.com/cookies/basics/what-are-cookies"
+    },
+    {
+     "t": "web.dev, Understanding cookies",
+     "u": "https://web.dev/articles/understanding-cookies"
+    },
+    {
+     "t": "Guinness World Records, first use of cookies",
+     "u": "https://www.guinnessworldrecords.com/world-records/106750-first-use-of-cookies-on-the-internet"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Op 19 januari 2038 loopt de Unix-klok vol",
+   "body": "Unix-systemen tellen de tijd als seconden sinds 1 januari 1970. Wie die teller bewaart als 32-bit getal met teken, kan maximaal tot 2.147.483.647. Die seconde valt op 19 januari 2038, om 03:14:07 UTC. Eén tik later slaat de teller om naar een negatief getal, en software denkt dat het ver vóór 1970 is.",
+   "take": "Heb je oude routers, NAS-toestellen of industriële apparatuur? Vraag de fabrikant of de firmware 64-bit tijd gebruikt.",
+   "deep": "## Hoe het werkt\n\nEen computer bewaart een moment vaak als één getal: het aantal seconden sinds 1 januari 1970, 00:00 UTC. In de programmeertaal C heet dat type time_t. Lange tijd was dat een 32-bit getal met teken. Eén bit geeft aan of het getal positief of negatief is, de andere 31 bits tellen. Het grootste getal is dan 2 tot de 31e min 1, of 2.147.483.647. Tel je daar één seconde bij, dan slaat het getal om naar het kleinste negatieve getal. Software leest dat als een datum ver vóór 1970.\n\n## Een voorbeeld\n\nDenk aan een kilometerteller met een beperkt aantal cijfers die na 99.999 terug op nul springt, alleen springt deze klok naar het verleden. Een systeem dat certificaten controleert, abonnementen laat verlopen of een hypotheek over dertig jaar berekent, rekent nu al met data na 2038. Wie vandaag een lening tot 2050 invoert in software met 32-bit tijd, kan dus al foute uitkomsten krijgen.\n\n## Wat onderzoek zegt\n\nDe GNU-documentatie van Gnulib legt uit dat tijdstempels vanaf 19 januari 2038, 03:14:08 UTC niet meer in een 32-bit time_t passen. De oplossing is time_t te verbreden naar 64 bits. Linux gebruikt dat al jaren op 64-bit processors, en sinds kernelversie 5.6 uit 2020 ook op 32-bit hardware. De C-bibliotheek glibc laat programma's vanaf versie 2.34 kiezen voor 64-bit tijd. De Gentoo-documentatie waarschuwt wel dat 32-bit en 64-bit tijd mengen binnen één systeem tot fouten leidt, waardoor de overstap overal tegelijk moet gebeuren.\n\n## Nuance of misverstand\n\nHet is geen tweede millenniumbug die alles plat legt. Moderne pc's en smartphones draaien op 64-bit systemen en zitten meestal goed. Het risico zit in toestellen die zelden of nooit een update krijgen: ingebedde systemen in auto's, fabrieken, netwerkapparatuur en oude bestandsformaten of databanken die tijd in 32 bits opslaan. Ook een 64-bit processor helpt niet als het bestandsformaat 32 bits voorziet.\n\n## Wat je ermee doet\n\nBehandel 2038 als onderhoud, niet als paniek. Wie software schrijft, test met data na 2038. Wie apparatuur koopt die twintig jaar mee moet, vraagt naar de tijdsopslag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"35\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">32-bit teller: seconden sinds 1970</text><rect x=\"30\" y=\"60\" width=\"300\" height=\"28\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"60\" width=\"0\" height=\"28\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;300;300;0\" keyTimes=\"0;0.7;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"30\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">1970</text><text x=\"330\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">2.147.483.647</text><text x=\"180\" y=\"135\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">19 jan 2038, 03:14:07 UTC</text><rect x=\"30\" y=\"160\" width=\"300\" height=\"20\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><rect x=\"30\" y=\"160\" width=\"4\" height=\"20\" fill=\"#06d6a0\"/><text x=\"180\" y=\"205\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">oplossing: 64-bit tijd</text></svg>",
+   "quiz": {
+    "q": "Waarom loopt een 32-bit Unix-klok vol in 2038?",
+    "o": [
+     "Omdat de Unix-ontwikkelaars 2038 als einddatum kozen",
+     "Omdat schrikkelseconden zich opstapelen",
+     "Omdat het grootste getal, 2.147.483.647 seconden na 1970, dan bereikt is"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "GNU Gnulib, Avoiding the year 2038 problem",
+     "u": "https://www.gnu.org/software/gnulib/manual/html_node/Avoiding-the-year-2038-problem.html"
+    },
+    {
+     "t": "Gentoo Wiki, time64 migration",
+     "u": "https://wiki.gentoo.org/wiki/Project:Toolchain/time64_migration"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Waarom Belgen en Fransen op AZERTY typen",
+   "body": "AZERTY ontstond in Frankrijk in de jaren 1890 als variant op het Amerikaanse QWERTY van schrijfmachines. Wie precies de A en de Z verwisselde, weet niemand. Ook België typt op AZERTY, maar de Belgische en Franse versie verschillen in leestekens, symbolen en accenttoetsen. Frankrijk kreeg in 2019 bovendien een nieuwe, vrijwillige toetsenbordnorm.",
+   "take": "Typ je in Frankrijk op een laptop, zoek dan de @ even op: die zit op een andere toets dan thuis.",
+   "deep": "## Hoe het werkt\n\nDe naam zegt het al: waar QWERTY begint met Q en W, begint AZERTY met A en Z. De lettervolgorde is verder grotendeels dezelfde; de aanpassing gebeurde omdat het Amerikaanse QWERTY van schrijfmachines ongeschikt werd gevonden om Frans te typen. Wat AZERTY vooral anders maakt, zijn de toetsen voor leestekens, symbolen en letters met accenten, die het Frans zo vaak nodig heeft.\n\n## Een voorbeeld\n\nEen Vlaming die in Parijs op een hotelcomputer typt, vindt de letters blind terug, maar de tekens niet altijd. Op een Belgisch toetsenbord maak je onder Windows met AltGr en de ù-toets een accent aigu op een klinker; op het Franse Windows-toetsenbord bestaat die combinatie niet. Ook de plaats van de @ en de € verschilt per indeling en zelfs per fabrikant, zoals bij Apple.\n\n## Wat onderzoek zegt\n\nVolgens de beschikbare naslagwerken verscheen AZERTY in het laatste decennium van de negentiende eeuw in Frankrijk, afgeleid van Amerikaanse QWERTY-schrijfmachines. De precieze oorsprong is onbekend. Het Franse normalisatie-instituut AFNOR publiceerde op 2 april 2019 de vrijwillige norm NF Z71-300, op vraag van het Franse ministerie van Cultuur. Die beschrijft een verbeterde AZERTY en een alternatief, BÉPO. Beide moeten het makkelijker maken om Frans te typen, inclusief tekens als æ en œ, en ook regionale talen en andere Europese talen met het Latijnse alfabet. Fabrikanten zijn niet verplicht om de norm te volgen.\n\n## Nuance of misverstand\n\nOver wie AZERTY bedacht, bestaan verhalen, maar geen harde bewijzen: de exacte oorsprong blijft onbekend. Ook de nieuwe Franse norm maakt bestaande toetsenborden niet overbodig. 'Het' AZERTY bestaat ook niet: België, Frankrijk en zelfs Apple tegenover Windows hebben elk hun eigen variant.\n\n## Wat je ermee doet\n\nKies je een laptop, kijk dan niet alleen naar AZERTY maar naar de landcode: BE of FR. Werk je vaak met code of cijfers, overweeg dan om in je besturingssysteem een tweede indeling toe te voegen en wissel met een sneltoets. En schrijf je veel Frans met œ en andere speciale tekens, dan is de nieuwe Franse norm het bekijken waard.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"8\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">VS</text><rect x=\"60\" y=\"50\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"77\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Q</text><rect x=\"102\" y=\"50\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"119\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">W</text><rect x=\"144\" y=\"50\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"161\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">E</text><rect x=\"186\" y=\"50\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"203\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">R</text><rect x=\"228\" y=\"50\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"245\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">T</text><rect x=\"270\" y=\"50\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"287\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Y</text><text x=\"8\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">FR/BE</text><rect x=\"60\" y=\"130\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"77\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">A</text><rect x=\"102\" y=\"130\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"119\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Z</text><rect x=\"144\" y=\"130\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"161\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">E</text><rect x=\"186\" y=\"130\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"203\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">R</text><rect x=\"228\" y=\"130\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"245\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">T</text><rect x=\"270\" y=\"130\" width=\"34\" height=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"287\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Y</text><path d=\"M77 88 L119 126\" stroke=\"#ff6b9d\" stroke-width=\"2\" fill=\"none\"/><path d=\"M119 88 L77 126\" stroke=\"#ff6b9d\" stroke-width=\"2\" fill=\"none\"/><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">jaren 1890: Franse schrijfmachines</text><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">BE en FR: andere leestekens en @</text></svg>",
+   "quiz": {
+    "q": "Waar komt het AZERTY-toetsenbord vandaan?",
+    "o": [
+     "Het werd in de jaren 1980 voor de eerste pc's ontworpen",
+     "Het ontstond eind negentiende eeuw als Franse variant van QWERTY-schrijfmachines",
+     "Het werd door de Belgische overheid ingevoerd in 1920"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "AFNOR, French keyboard voluntary standard",
+     "u": "https://www.afnor.org/en/news/electrotechnologies/french-keyboard-voluntary-standard/"
+    },
+    {
+     "t": "The World (PRI), AZERTY yourself",
+     "u": "https://theworld.org/stories/2016/01/27/end-french-keyboard-madness"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Het opslaan-icoontje is een diskette die niemand meer gebruikt",
+   "body": "Sony bracht de 3,5-inch diskette in 1981 op de markt, met de OA-D30V-drive: een schijfje in een harde plastic huls met metalen schuifje. De bekendste versie bevatte 1,44 MB, goed voor zowat anderhalve minuut mp3-muziek. Sony stopte de productie in maart 2011, maar in Word en vele andere programma's betekent dat vierkantje nog altijd 'opslaan'.",
+   "take": "Toon een kind van tien het opslaan-icoontje en vraag wat het voorstelt: het antwoord zegt veel over hoe snel technologie veroudert.",
+   "deep": "## Hoe het werkt\n\nEen diskette bevat een dun, buigzaam magnetisch schijfje. De 3,5-inch versie stopte dat schijfje in een stevige huls. Een metalen schuifje schuift open zodra je de diskette in het station steekt, zodat de leeskop het oppervlak kan bereiken. Daarbuiten beschermt het schuifje tegen stof en vingers. Precies die vorm, een vierkant met een schuifje bovenaan en een etiket onderaan, werd het icoontje voor 'opslaan'.\n\n## Een voorbeeld\n\nEen leerling van de jaren 90 zette zijn werkstuk op een diskette om het op school af te drukken. Wie vandaag in Word, Excel of veel andere programma's op opslaan klikt, klikt op hetzelfde vierkantje, terwijl het bestand op een SSD of in de cloud belandt. Veel jongeren kennen het symbool alleen als icoontje, zonder te weten dat het ooit een echt voorwerp was.\n\n## Wat onderzoek zegt\n\nSony introduceerde het 3,5-inch formaat in 1981; sommige bronnen noemen 1982 als jaar van de echte doorbraak. IBM beschrijft in zijn bedrijfsgeschiedenis hoe het later een 3,5-inch diskette met 1,44 megabyte voerde. In april 2010 maakte Sony bekend dat het de verkoop in Japan zou stoppen en de productie tegen maart 2011 zou beëindigen. Volgens eWeek was de Japanse markt in 2009 nog goed voor ongeveer 12 miljoen diskettes, waarvan Sony zo'n 70 procent leverde.\n\n## Nuance of misverstand\n\nHet blijven gebruiken van een oud voorwerp als icoon heet skeuomorfisme: een ontwerp leent de vorm van een vroeger, fysiek ding. Dat is niet per se slecht. Ontwerpers stelden alternatieven voor, zoals een pijl naar beneden, een wolkje of een vinkje, maar geen enkel werd algemeen aanvaard. Een symbool hoeft niet te lijken op wat het vandaag doet, zolang iedereen het herkent.\n\n## Wat je ermee doet\n\nGebruik het opslaan-icoontje als geheugensteun voor een ontwerpregel: herkenbaarheid wint vaak van logica. Ontwerp je zelf een app of formulier, kies dan liever een vertrouwd symbool met een korte tekst erbij dan een origineel, maar raadselachtig nieuw icoon.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M120 30 L230 30 L250 50 L250 190 L120 190 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"145\" y=\"30\" width=\"70\" height=\"45\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"150\" y=\"34\" width=\"34\" height=\"37\" fill=\"#06d6a0\" opacity=\"0.8\"><animate attributeName=\"x\" values=\"150;176;150\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"140\" y=\"110\" width=\"90\" height=\"70\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"185\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1,44 MB</text><text x=\"60\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Sony 1981</text><text x=\"60\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3,5 inch</text><text x=\"305\" y=\"120\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">= opslaan</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">metalen schuifje beschermt de schijf</text></svg>",
+   "quiz": {
+    "q": "Hoe heet het verschijnsel waarbij een icoon de vorm van een oud fysiek voorwerp behoudt?",
+    "o": [
+     "Minimalisme",
+     "Skeuomorfisme",
+     "Pixelisme"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "IBM History, Floppy disk storage",
+     "u": "https://www.ibm.com/ae-ar/history/floppy-disk"
+    },
+    {
+     "t": "eWeek, Sony to End Production of Floppy Disks",
+     "u": "https://www.eweek.com/small-business/sony-to-end-production-of-floppy-disks/"
+    },
+    {
+     "t": "How-To Geek, 50 years of the floppy disk",
+     "u": "https://www.howtogeek.com/740436/from-idea-to-icon-50-years-of-the-floppy-disk/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Fout antwoord? Terug naar vak 1",
+   "body": "Sebastian Leitner beschreef begin jaren 1970 (meestal gedateerd op 1972) in 'So lernt man lernen' een kaartendoos met vijf vakken. Ken je een kaartje, dan schuift het een vak op en zie je het minder vaak terug. Ken je het niet, dan gaat het meteen terug naar vak 1. Zo krijgt wat moeilijk is vanzelf de meeste aandacht.",
+   "take": "Maak vanavond tien kaartjes voor iets wat je wilt onthouden, en herhaal vak 1 dagelijks, vak 2 om de paar dagen.",
+   "deep": "## Hoe het werkt\n\nElk kaartje heeft een vraag op de voorkant en het antwoord op de achterkant. Nieuwe kaartjes beginnen in vak 1, dat je het vaakst herhaalt. Weet je het antwoord, dan gaat het kaartje een vak verder. Hogere vakken herhaal je met steeds langere tussenpozen. Weet je het niet, dan begint het kaartje opnieuw in vak 1, ook al zat het al in vak 4. Zo bepalen je fouten zelf je studieschema.\n\n## Een voorbeeld\n\nStel dat je Spaanse woordjes leert voor een citytrip naar Sevilla. 'Gracias' kende je al: na een paar juiste antwoorden belandt het in vak 5 en zie je het nog zelden. 'Aparcamiento' (parking) blijft maar mislukken en keert telkens terug naar vak 1. Je besteedt je tijd dus aan het woord dat je nog niet kent, niet aan wat je toch al weet. Veel flashcard-apps bouwen voort op hetzelfde idee.\n\n## Wat onderzoek zegt\n\nLeitner maakte zijn systeem bekend in een populair boek; bronnen dateren het principe op 1972 of 1973. De kracht ervan rust op twee goed onderzochte effecten: gespreid herhalen en jezelf overhoren. Cepeda en collega's bundelden in 2006 in Psychological Bulletin 839 metingen uit 317 experimenten in 184 artikels over gespreid leren. Gespreide herhaling deed het beter dan alles in één keer stampen, en de beste tussenpoos werd langer naarmate je iets langer moest onthouden.\n\n## Nuance of misverstand\n\nLeitners specifieke regel, bij elke fout helemaal terug naar vak 1, is een praktische vuistregel, geen wetenschappelijk vastgestelde optimale aanpak. Sommige varianten zetten een fout kaartje maar één vak terug, wat minder ontmoedigend is als je veel kaartjes hebt. En de doos werkt alleen als je het antwoord echt uit je geheugen ophaalt voor je het kaartje omdraait. Snel kijken en 'ja, dat wist ik' denken telt niet.\n\n## Wat je ermee doet\n\nBegin klein: vijf vakken, een vaste herhaalmoment en eerlijke antwoorden. Schrijf korte vragen met één antwoord. Laat je doos of app het schema bepalen, niet je gevoel. Zo verschuift je studietijd automatisch naar de kaartjes die je echt nodig hebt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"90\" width=\"56\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"48\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vak 1</text><rect x=\"86\" y=\"90\" width=\"56\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"114\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vak 2</text><rect x=\"152\" y=\"90\" width=\"56\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vak 3</text><rect x=\"218\" y=\"90\" width=\"56\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"246\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vak 4</text><rect x=\"284\" y=\"90\" width=\"56\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"312\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vak 5</text><rect x=\"34\" y=\"100\" width=\"28\" height=\"30\" fill=\"#ffd166\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;66 0;132 0;132 0;0 0\" keyTimes=\"0;0.25;0.5;0.75;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><path d=\"M180 80 Q110 40 48 80\" stroke=\"#ff6b9d\" stroke-width=\"2\" fill=\"none\"/><path d=\"M44 72 L48 82 L54 74 Z\" fill=\"#ff6b9d\"/><text x=\"115\" y=\"45\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">fout: terug naar vak 1</text><text x=\"180\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">juist: één vak verder, minder vaak herhalen</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er in Leitners kaartendoos met een kaartje dat je fout beantwoordt?",
+    "o": [
+     "Het gaat terug naar vak 1",
+     "Het schuift toch één vak verder",
+     "Het wordt uit de doos gehaald"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "wb-web (DIE), Lernkartei: Lernen ohne zu vergessen",
+     "u": "https://wb-web.de/file/download/6bd3bbd4-e32a-7ed1-5b60-cd9710ab15d0/gq_bi_ha_lernkarteilernenohnezuvergessen_final_20151207.pdf"
+    },
+    {
+     "t": "Cepeda e.a. 2006, Psychological Bulletin",
+     "u": "https://www.evullab.org/pdf/CepedaPashlerVulWixtedRohrer-PB-2006.pdf"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "De Feynman-techniek komt niet van Feynman",
+   "body": "Het stappenplan 'leg het uit alsof aan een kind, zoek je gaten, vereenvoudig' draagt de naam van natuurkundige Richard Feynman. Maar de naam werd populair door leerblogger Scott Young, die zegt dat zijn methode maar losjes op Feynman gebaseerd is. Feynman zelf hield in Princeton een 'notebook of things I don't know about' bij. Dat uitleggen helpt, verklaart het zelfuitlegeffect.",
+   "take": "Leg na het lezen van een hoofdstuk de kern in vijf zinnen uit aan een denkbeeldige buur, zonder vakjargon. Waar je hapert, herlees je.",
+   "deep": "## Hoe het werkt\n\nDe techniek gaat zo. Kies een onderwerp. Leg het op papier of hardop uit in gewone taal, alsof je het aan een leek vertelt. Waar je hapert of terugvalt op vaktermen, zit een gat in je begrip. Ga terug naar de bron om dat gat te dichten. Vereenvoudig daarna je uitleg en gebruik voorbeelden. Het werkt omdat je de stof zelf moet opbouwen in plaats van ze alleen te herkennen.\n\n## Een voorbeeld\n\nStel dat je wilt begrijpen hoe een warmtepomp werkt. Je leest een artikel en denkt dat je het snapt. Probeer het dan uit te leggen aan je schoonmoeder: 'Hij haalt warmte uit koude buitenlucht, eh...' Precies daar merk je dat je niet weet hoe dat kan. Je zoekt het op, leert iets over koelmiddel en compressie, en daarna klopt je uitleg wel.\n\n## Wat onderzoek zegt\n\nScott Young schrijft op zijn eigen blog dat zijn methode maar losjes gebaseerd is op Feynmans gewoontes, en dat het idee van zelfuitleg een studiememe werd dat ver buiten zijn eigen publiek ging. Een vierstappenplan staat nergens in Feynmans eigen werk. Wat Feynman wel deed, staat in James Gleicks biografie 'Genius' uit 1992: na zijn tweede jaar aan Princeton begon hij een schrift met op de titelpagina 'notebook of things I don't know about', waarin hij zijn kennis herordende. De werking van zelf uitleggen is goed onderzocht. Michelene Chi en collega's toonden in 1994 in Cognitive Science dat leerlingen die na elke zin werden aangespoord zichzelf iets uit te leggen, meer leerden dan leerlingen die de tekst twee keer lazen. Chi en collega's verbinden dat zelf met het generatie-effect dat Slamecka en Graf in 1978 beschreven: wat je zelf genereert, onthoud je beter dan wat je enkel leest.\n\n## Nuance of misverstand\n\nDe techniek is dus geen geheim recept van een Nobelprijswinnaar, maar een handige verpakking van bekende leerprincipes. Ze vervangt ook niet het oefenen: uitleggen toont je gaten, maar je moet ze nog altijd vullen en later herhalen.\n\n## Wat je ermee doet\n\nGebruik uitleggen als test, niet als eindpunt. Hou net als Feynman een lijstje bij van wat je nog niet snapt, en werk het af. Zo wordt elk hapering een concreet leerdoel.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"180\" cy=\"110\" r=\"70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/><g><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#ffd166\"/><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 180 110\" to=\"360 180 110\" dur=\"8s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1 leg uit in gewone taal</text><text x=\"258\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">2 vind gaten</text><text x=\"180\" y=\"202\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3 terug naar de bron</text><text x=\"102\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">4 vereenvoudig</text><text x=\"180\" y=\"106\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zelf</text><text x=\"180\" y=\"122\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">uitleggen</text></svg>",
+   "quiz": {
+    "q": "Wat hield Richard Feynman zelf bij volgens zijn biograaf James Gleick?",
+    "o": [
+     "Een vierstappenplan voor studenten",
+     "Een dagboek met uitleg voor kinderen",
+     "Een schrift met dingen die hij nog niet wist"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Scott H. Young, blog over de Feynman-techniek",
+     "u": "https://www.scotthyoung.com/blog/wp-json/wp/v2/posts/15951"
+    },
+    {
+     "t": "Chi e.a. 1994, Cognitive Science (pdf)",
+     "u": "https://pcl.sitehost.iu.edu/rgoldsto/courses/cogscilearning/chiselfexplanation.pdf"
+    },
+    {
+     "t": "Cal Newport, The Feynman Notebook Method",
+     "u": "https://calnewport.com/the-feynman-notebook-method/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Meer keuzes, langere beslistijd: de wet van Hick",
+   "body": "In 1952 toonde psycholoog William Hick dat je reactietijd stijgt met het aantal mogelijke keuzes, maar niet evenredig: logaritmisch. Elke verdubbeling van het aantal opties kost ongeveer even veel extra tijd. Ray Hyman bevestigde dat in 1953 en koppelde het aan informatie in bits. Ontwerpers noemen het de wet van Hick-Hyman.",
+   "take": "Zet bovenaan je to-dolijst maximaal drie taken voor vandaag; de rest gaat in een aparte lijst die je pas daarna bekijkt.",
+   "deep": "## Hoe het werkt\n\nBij elke keuze moet je hersenen het signaal herkennen en de juiste reactie selecteren. Hoe meer gelijkwaardige opties, hoe meer informatie je moet verwerken. Hick en Hyman beschreven dat als een logaritme: een gangbare formule is reactietijd = a + b x log(n + 1), met n het aantal opties. Van twee naar vier opties kost dus ongeveer even veel extra tijd als van vier naar acht. De curve stijgt eerst snel en vlakt daarna af.\n\n## Een voorbeeld\n\nDenk aan de afstandsbediening van je tv: wie vijftig knoppen moet afzoeken, aarzelt langer dan bij vijf. Ook de menukaart van een frituur met tachtig snacks maakt kiezen trager dan een kaart met tien. Websites passen dat toe door menu's in groepen te verdelen, zodat je eerst 'Producten' kiest en pas daarna het juiste product. Hetzelfde geldt voor een to-dolijst van dertig taken: je verliest tijd aan het kiezen zelf.\n\n## Wat onderzoek zegt\n\nWilliam Hick publiceerde 'On the rate of gain of information' in 1952 in de Quarterly Journal of Experimental Psychology. Ray Hyman volgde in 1953 met 'Stimulus information as a determinant of reaction time' in de Journal of Experimental Psychology. Hyman toonde dat de reactietijd lineair stijgt met de hoeveelheid informatie in bits, ook als niet alle opties even waarschijnlijk zijn. De Interaction Design Foundation en de Nielsen Norman Group gebruiken de wet als argument tegen overbodige complexiteit in interfaces.\n\n## Nuance of misverstand\n\nDe wet gaat over eenvoudige keuzes tussen herkenbare opties, zoals een lampje en een knop. Bij complexe beslissingen, waar je moet lezen, vergelijken en nadenken, geldt ze niet zomaar. En minder keuzes is niet altijd beter, want mensen willen ook genoeg opties om te vinden wat ze nodig hebben.\n\n## Wat je ermee doet\n\nGebruik de wet als vuistregel voor je eigen omgeving: groepeer, verberg wat je zelden nodig hebt en zet het belangrijkste vooraan. Op je startscherm, in je mailmappen en op je to-dolijst bespaart elke overbodige optie je telkens een fractie van een seconde en wat mentale energie.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"50\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"30\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M325 175 L333 180 L325 185 Z\" fill=\"#fff\"/><path d=\"M45 36 L50 28 L55 36 Z\" fill=\"#fff\"/><path d=\"M50 170 C90 110 140 85 200 72 S300 58 320 55\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"400\" stroke-dashoffset=\"400\"><animate attributeName=\"stroke-dashoffset\" values=\"400;0;0\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></path><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion dur=\"5s\" repeatCount=\"indefinite\" path=\"M50 170 C90 110 140 85 200 72 S300 58 320 55\"/></circle><text x=\"190\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">aantal keuzes</text><text x=\"60\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">beslistijd</text><text x=\"250\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vlakt af:</text><text x=\"250\" y=\"136\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">logaritmisch</text></svg>",
+   "quiz": {
+    "q": "Hoe stijgt de beslistijd volgens de wet van Hick als het aantal keuzes toeneemt?",
+    "o": [
+     "Evenredig: dubbel zoveel keuzes is dubbel zo lang",
+     "Logaritmisch: elke verdubbeling kost ongeveer even veel extra tijd",
+     "Helemaal niet: beslistijd is constant"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nielsen Norman Group, Hick's Law",
+     "u": "https://www.nngroup.com/videos/hicks-law-long-menus/"
+    },
+    {
+     "t": "Interaction Design Foundation, Hick-Hyman Law",
+     "u": "https://ixdf.org/literature/article/the-hick-hyman-law-an-argument-against-complexity-in-user-interface-design"
     }
    ],
    "date": "2026-12-01T05:40:00Z"
