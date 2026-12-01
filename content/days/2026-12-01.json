@@ -1,6 +1,311 @@
 {
- "updated": "2026-12-01T05:42:50Z",
- "cards": [],
+ "updated": "2026-12-01T05:45:37Z",
+ "cards": [
+  {
+   "cat": "geld",
+   "title": "Dividend is geen gratis geld: de koers zakt mee",
+   "body": "Op de ex-dividenddatum krijgt wie dan nog koopt het komende dividend niet meer. Daarom zakt de koers die dag ongeveer met het bedrag van het dividend. Je vermogen verschuift dus van aandeel naar rekening. In België gaat er bovendien meestal 30% roerende voorheffing af, zodat je netto zelfs iets armer kunt zijn.",
+   "take": "Kies een aandeel niet om het dividend alleen. Vergelijk het totale rendement, koersevolutie plus dividend na belasting, over meerdere jaren.",
+   "deep": "## Hoe het werkt\n\nEen bedrijf dat dividend uitkeert, haalt geld uit zijn eigen kas en stort het naar de aandeelhouders. Dat geld zat eerst in de waarde van het bedrijf, en dus in de koers. Om te bepalen wie recht heeft op de uitkering, legt de beurs een ex-dividenddatum vast. Wie het aandeel op of na die dag koopt, krijgt het komende dividend niet meer. Een koper wil die dag dus minder betalen, en de koers opent ongeveer met het dividendbedrag lager. Het geld verhuist van het aandeel naar je rekening, maar je totale bezit blijft in principe gelijk.\n\n## Een voorbeeld\n\nStel: je hebt een Belgisch aandeel van 50 euro dat 2 euro bruto dividend uitkeert. Op de ex-dividenddatum opent het aandeel rond 48 euro. Op je rekening komt na een paar dagen het dividend, maar daar houdt de bank eerst 30% roerende voorheffing af: netto 1,40 euro. Op papier had je 50 euro, nu 48 plus 1,40 euro. Voor de belasting ben je dus 60 cent kwijt. Wikifin meldt dat je voor inkomstenjaar 2026 de voorheffing op de eerste 833 euro aan dividenden kunt terugvragen via je belastingaangifte.\n\n## Wat onderzoek zegt\n\nDe Amerikaanse beurswaakhond SEC legt op investor.gov uit dat wie op of na de ex-dividenddatum koopt, geen recht heeft op het dividend, en dat de koers bij een groot dividend die dag met dat bedrag kan dalen. Een studie die de Federal Reserve Bank of Minneapolis publiceerde, vond dat de koersdaling statistisch niet verschilt van het dividend. Een analyse op Nasdaq kwam uit op een mediane daling van ongeveer 90 procent van het dividend. Het blijft dus een benadering: belastingen en handelskosten zorgen voor wat ruis.\n\n## Nuance of misverstand\n\nOp de dag zelf kan de koers ook om andere redenen stijgen of dalen, waardoor de aanpassing niet altijd zichtbaar is. Dat betekent niet dat dividend slecht is. Het is een manier om winst door te geven, en voor wie een vast inkomen wil, kan het handig zijn. Alleen is het geen extra rendement bovenop de koers: het is een deel van dat rendement, alleen in cash uitbetaald. Bedrijven die geen dividend geven, kunnen hun winst herinvesteren of eigen aandelen inkopen.\n\n## Wat je ermee doet\n\nKijk bij het vergelijken van beleggingen naar het totale rendement en niet naar het dividendrendement alleen. Hou rekening met de roerende voorheffing en vergeet de vrijstelling niet aan te vragen in je aangifte. En koop nooit vlak voor de ex-dividenddatum in de hoop op snel gratis geld: dat werkt niet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"20\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"50\" y=\"40\" width=\"70\" height=\"140\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"50\" y=\"40\" width=\"70\" height=\"14\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"1;1;0.2;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"190\" y=\"54\" width=\"70\" height=\"126\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"50\" y=\"40\" width=\"70\" height=\"14\" fill=\"#06d6a0\"><animateMotion dur=\"5s\" repeatCount=\"indefinite\" path=\"M0 0 C60 -20 160 40 230 90\"/></rect><path d=\"M140 110 L172 110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M172 104 L182 110 L172 116 Z\" fill=\"#fff\"/><text x=\"85\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">voor: 50 euro</text><text x=\"225\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">na: 48 euro</text><text x=\"85\" y=\"32\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dividend 2 euro</text><text x=\"312\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">op rekening</text><text x=\"312\" y=\"174\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(min 30% RV)</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er doorgaans met de koers op de ex-dividenddatum?",
+    "o": [
+     "Hij stijgt, omdat beleggers het dividend vieren",
+     "Hij zakt ongeveer met het bedrag van het dividend",
+     "Hij blijft gelijk tot het dividend betaald is"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Investor.gov (SEC): ex-dividenddatum",
+     "u": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and"
+    },
+    {
+     "t": "Wikifin: belasting op dividenden",
+     "u": "https://www.wikifin.be/nl/belasting-werk-en-inkomen/belastingaangifte/je-roerend-inkomen/hoe-worden-de-geinde-dividenden"
+    },
+    {
+     "t": "Minneapolis Fed: ex-dividend price behavior",
+     "u": "https://minneapolisfed.org/research/working-papers/exdividend-price-behavior-of-common-stocks"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Waarom een verzekeraar jouw pech wel kan voorspellen",
+   "body": "Of jouw auto gestolen wordt, weet niemand. Maar hoeveel van 100.000 auto's er gestolen worden, is verrassend goed te voorspellen. Dat is de wet van de grote aantallen. Het Britse belastingbestuur rekent voor: bij een verwachting van 10.000 diefstallen is de kans maar 1% dat het er meer dan 10.200 of minder dan 9.800 worden.",
+   "take": "Verzeker vooral wat je zelf niet kunt dragen, zoals brand of aansprakelijkheid. Kleine, betaalbare schades draag je beter zelf.",
+   "deep": "## Hoe het werkt\n\nEen verzekeraar brengt veel mensen met een gelijkaardig risico samen in een pool. Voor één persoon is de schade onvoorspelbaar: misschien nul, misschien tienduizenden euro's. Maar wanneer je duizenden zulke risico's optelt, komt het gemiddelde steeds dichter bij de verwachte waarde. De relatieve schommeling rond dat gemiddelde wordt kleiner naarmate de groep groeit. Actuarissen schatten zo de verwachte schade per klant. Daarbovenop komen kosten, een buffer voor tegenvallers en een winstmarge. Die som is ruwweg je premie, die je vooraf betaalt, nog voor er iets gebeurd is.\n\n## Een voorbeeld\n\nNeem een brandverzekering voor een woning in Vlaanderen. De kans dat jouw huis dit jaar afbrandt, is klein, maar de schade zou je financieel kunnen breken. Voor de verzekeraar is het omgekeerd: van al zijn klanten krijgt elk jaar een min of meer voorspelbaar aantal een brand. Door die kosten over iedereen te spreiden, betaal jij een klein, vast bedrag in plaats van een kleine kans op een enorm verlies.\n\n## Wat onderzoek zegt\n\nDe wet van de grote aantallen is een klassieke stelling uit de kansrekening, en verzekeraars bouwen er hun rekenwerk op. Het handboek van de Britse belastingdienst HMRC gebruikt een voorbeeld met 100.000 verzekerde auto's waarvan er naar verwachting 10.000 gestolen worden. De kans dat het er meer dan 10.200 of minder dan 9.800 zijn, is dan slechts ongeveer 1%. Een afwijking van 2% rond het gemiddelde is dus al zeldzaam. Bij honderd auto's zou het aantal diefstallen veel wilder schommelen.\n\n## Nuance of misverstand\n\nDe wet werkt alleen als de risico's min of meer onafhankelijk van elkaar zijn. Bij een overstroming of storm worden duizenden klanten tegelijk getroffen, en dan valt het voordeel van het poolen grotendeels weg. Voor zulke catastrofes kunnen verzekeraars niet op de wet rekenen. Ze spreiden die risico's door herverzekeraars in te schakelen die over veel landen en regio's verzekeren. Een tweede valkuil: als vooral mensen met een hoog risico een polis nemen, klopt de berekende premie niet meer.\n\n## Wat je ermee doet\n\nGebruik verzekeringen waarvoor ze het best werken: grote, zeldzame schades die je zelf niet kunt betalen. Voor kleine, voorspelbare kosten betaal je via de premie ook kosten en marge mee. Een hogere vrijstelling kiezen en kleine pech zelf dragen is daarom vaak goedkoper.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"30\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"110\" x2=\"340\" y2=\"110\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/><path d=\"M40 110 L60 40 L80 170 L100 60 L120 150 L140 85 L160 130 L180 98 L200 122 L220 104 L240 116 L260 107 L280 112 L300 109 L320 111 L340 110\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"520\" stroke-dashoffset=\"520\"><animate attributeName=\"stroke-dashoffset\" values=\"520;0;0\" keyTimes=\"0;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"44\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">schade per klant (gemiddeld)</text><text x=\"330\" y=\"102\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">verwachting</text><text x=\"190\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aantal verzekerden: van weinig naar veel</text></svg>",
+   "quiz": {
+    "q": "Waarom kan een verzekeraar zijn totale schade vrij goed voorspellen?",
+    "o": [
+     "Omdat hij weet welke klanten pech zullen hebben",
+     "Omdat schades altijd even groot zijn",
+     "Omdat het gemiddelde stabieler wordt naarmate de groep groter is"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "HMRC General Insurance Manual GIM1130",
+     "u": "https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim1130"
+    },
+    {
+     "t": "Risk Management for Enterprises and Individuals, 6.2",
+     "u": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s10-02-nature-of-insurance.html"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Een gebroken ruit maakt niemand rijker",
+   "body": "In 1850 schreef de Franse econoom Frédéric Bastiat 'Ce qu'on voit et ce qu'on ne voit pas'. Een kapotte ruit levert de glazenmaker 6 frank werk op: dat zie je. Wat je niet ziet: de schoenen die de eigenaar met die 6 frank had gekocht. Vernieling creëert geen welvaart, ze verplaatst alleen uitgaven.",
+   "take": "Hoor je dat een ramp of sloop 'goed is voor de economie'? Vraag dan meteen: waaraan was dat geld anders uitgegeven?",
+   "deep": "## Hoe het werkt\n\nBastiat vertelt over een winkelier wiens zoon een ruit breekt. Omstaanders troosten hem: zo heeft de glazenmaker tenminste werk. Dat klopt, en dat is wat men ziet. Maar de winkelier had die 6 frank anders aan iets anders uitgegeven, bijvoorbeeld nieuwe schoenen. De schoenmaker loopt die opdracht mis, en dat is wat men niet ziet. Na de herstelling heeft de winkelier één ruit, net als voordien, maar geen schoenen. De samenleving is dus een ruit armer, niet rijker.\n\n## Een voorbeeld\n\nNa een zware storm in Vlaanderen hebben dakwerkers en schrijnwerkers het druk. Het lijkt alsof de streek economisch opleeft. Maar gezinnen die hun dak herstellen, stellen een nieuwe keuken, een reis of een investering uit. Gemeenten die puin ruimen, hebben minder geld voor nieuwe fietspaden. De drukte bij de herstellers is zichtbaar, de uitgaven die nooit gebeuren niet.\n\n## Wat onderzoek zegt\n\nBastiat publiceerde zijn essay in 1850. Het werd zo bekend dat de denkfout nu de 'drogreden van de gebroken ruit' heet. Ook vandaag duikt de discussie op na rampen. Het Amerikaanse Cato Institute wees er na orkaan Harvey in 2017 op dat vermogen een voorraad is, terwijl het bruto binnenlands product een stroom van activiteit in een periode meet. Heropbouw telt mee in het bbp, maar de vernietigde huizen en wegen worden er niet van afgetrokken. Een ramp kan het bbp dus even opduwen terwijl het land armer is geworden.\n\n## Nuance of misverstand\n\nBastiat zegt niet dat herstellen zinloos is: een kapotte ruit moet je vervangen. Zijn punt is dat de vernieling zelf geen winst is. Economen discussiëren wel over details: na een ramp werken mensen soms tijdelijk harder, en landen met geschoolde arbeidskrachten herstellen sneller. Dat zijn reacties op verlies, geen bewijs dat verlies voordelig is.\n\n## Wat je ermee doet\n\nGebruik de vraag van Bastiat als denkgewoonte: wat zie ik, en wat zie ik niet? Bij subsidies, sloopprojecten of herstelwerken loont het om ook de gemiste alternatieven te benoemen. Lees een stijgend bbp na een ramp nooit als teken dat het land rijker werd.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"40\" width=\"90\" height=\"80\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M40 60 L65 85 L55 100 M65 85 L90 70\" stroke=\"#ff6b9d\" stroke-width=\"2\" fill=\"none\"/><text x=\"65\" y=\"138\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kapotte ruit</text><text x=\"65\" y=\"154\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">6 frank</text><rect x=\"250\" y=\"20\" width=\"90\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">glazenmaker</text><rect x=\"250\" y=\"130\" width=\"90\" height=\"70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"295\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">schoenmaker</text><text x=\"295\" y=\"214\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">niet gezien</text><text x=\"295\" y=\"104\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wel gezien</text><path d=\"M120 80 L240 55\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><path d=\"M238 49 L248 54 L240 61 Z\" fill=\"#fff\"/><path d=\"M120 90 L240 160\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\" fill=\"none\"/><circle r=\"6\" fill=\"#ffd166\"><animateMotion dur=\"3s\" repeatCount=\"indefinite\" path=\"M120 80 L240 55\"/></circle></svg>",
+   "quiz": {
+    "q": "Wat bedoelde Bastiat met 'wat men niet ziet'?",
+    "o": [
+     "De uitgave die de eigenaar anders had gedaan, zoals schoenen",
+     "De winst van de glazenmaker",
+     "De belasting op glas"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Bastiat, That Which Is Seen (Wikisource)",
+     "u": "https://en.wikisource.org/wiki/That_Which_Is_Seen,_and_That_Which_Is_Not_Seen"
+    },
+    {
+     "t": "Cato Institute: Bad economics of Hurricane Harvey",
+     "u": "https://www.cato.org/blog/bad-economics-hurricane-harvey-part-2"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Wie een veiling wint, betaalde vaak te veel",
+   "body": "Bij een veiling wint wie de waarde het hoogst inschat, en dus vaak wie zich het meest vergist. Drie ingenieurs van oliebedrijf ARCO beschreven die 'vloek van de winnaar' in 1971 bij offshore-olieconcessies. In een klasproef met een pot munten van 8 dollar bood de winnaar gemiddeld 10,01 dollar.",
+   "take": "Bied je op iets waarvan de waarde onzeker is, zoals een huis? Leg vooraf je maximum vast en trek er een veiligheidsmarge af.",
+   "deep": "## Hoe het werkt\n\nBij veel veilingen heeft het goed voor iedereen ongeveer dezelfde waarde, maar niemand kent die precies. Elke bieder maakt een schatting: sommigen te laag, anderen te hoog. Gemiddeld zitten de schattingen misschien juist. Maar de veiling selecteert de bieder met de hoogste schatting, en dat is vaak iemand die de waarde overschat heeft. Hoe meer bieders en hoe onzekerder de waarde, hoe groter dat risico. Winnen is dan op zich al slecht nieuws over je eigen schatting.\n\n## Een voorbeeld\n\nDenk aan een huis dat via een online veiling of met een biedingsronde verkocht wordt. Tien kandidaten schatten wat het waard is, inclusief renovatiekosten die niemand precies kent. Wie die kosten het meest onderschat, kan het hoogst bieden en wint. Een paar maanden later blijkt de renovatie duurder dan gedacht. Dat is geen pech, maar een voorspelbaar gevolg van hoe de winnaar gekozen werd.\n\n## Wat onderzoek zegt\n\nCapen, Clapp en Campbell, drie ingenieurs bij Atlantic Richfield, publiceerden in 1971 in het Journal of Petroleum Technology een artikel over biedingen op olieconcessies op zee. Ze zagen dat de rendementen van gewonnen concessies steeds tegenvielen en introduceerden de term 'winner's curse'. Econoom Richard Thaler maakte het fenomeen in 1988 bekend in het Journal of Economic Perspectives. Hij beschreef een proef van Max Bazerman en William Samuelson met MBA-studenten: potten munten van 8 dollar werden gemiddeld op 5,13 dollar geschat, maar het winnende bod lag gemiddeld op 10,01 dollar. De winnaar verloor zo gemiddeld 2,01 dollar.\n\n## Nuance of misverstand\n\nDe vloek treft vooral goederen met een gemeenschappelijke, onzekere waarde, zoals olievelden, bedrijfsovernames of uitzendrechten. Koop je een schilderij omdat jij het mooi vindt, dan telt vooral jouw persoonlijke waardering, en is winnen minder verdacht. Ervaren bieders kunnen de vloek ook vermijden door bewust lager te bieden dan hun ruwe schatting.\n\n## Wat je ermee doet\n\nVraag je bij elk bod af: als ik win, wat zegt dat over mijn schatting? Bied lager naarmate de waarde onzekerder is en er meer concurrenten zijn. Leg je maximum vast voor je begint, zodat het opbod je niet meesleept.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"20\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"170\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/><text x=\"180\" y=\"32\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">echte waarde</text><circle cx=\"70\" cy=\"160\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"160\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"160\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"160\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"160\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"160\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"160\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"205\" cy=\"160\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"225\" cy=\"160\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"280\" cy=\"160\" r=\"7\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"6;11;6\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"280\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hoogste bod</text><text x=\"140\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">schattingen van bieders</text><text x=\"300\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">= winnaar</text><path d=\"M190 110 L270 110\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M268 104 L278 110 L268 116 Z\" fill=\"#ff6b9d\"/><text x=\"230\" y=\"100\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">overschat</text></svg>",
+   "quiz": {
+    "q": "Waarom heeft de winnaar van een veiling vaak te veel betaald?",
+    "o": [
+     "Omdat veilinghuizen de prijzen kunstmatig opdrijven",
+     "Omdat verliezers altijd beter geïnformeerd zijn",
+     "Omdat de veiling net de bieder met de hoogste, vaak te hoge schatting kiest"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Thaler 1988, Anomalies: The Winner's Curse (JEP)",
+     "u": "https://stafforini.com/pdfs/thaler-1988-anomalies-winner-curse.pdf"
+    },
+    {
+     "t": "Kagel: Winner's curse (Ohio State)",
+     "u": "https://www.asc.ohio-state.edu/kagel.4/Encyclopedia_SS.pdf"
+    },
+    {
+     "t": "AAPG Explorer: Bid winners can face curse",
+     "u": "https://explorer.aapg.org/story/articleid/46487/-bid-winners-can-face-curse"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Een vat olie kostte in 2020 min 37 dollar",
+   "body": "Op 20 april 2020 sloot het Amerikaanse WTI-oliecontract voor levering in mei op min 37,63 dollar per vat. Wie zo'n contract tot het einde hield, moest de olie echt afnemen in Cushing, Oklahoma. Door de coronapandemie daalde de vraag en liep de opslag vol. Sommigen betaalden liever om van hun contract af te raken.",
+   "take": "Beleg je via een fonds of tracker in grondstoffen? Check of die met futures werkt, want doorrollen en opslag beïnvloeden je rendement.",
+   "deep": "## Hoe het werkt\n\nEen future is een afspraak om op een latere datum een vaste hoeveelheid van iets te kopen of te verkopen. Bij het WTI-contract op de New Yorkse NYMEX gaat het om echte olie, te leveren in Cushing, Oklahoma. Wie het contract op de vervaldag nog bezit en niets anders geregeld heeft, moet die olie fysiek in ontvangst nemen. Veel handelaars willen helemaal geen olie: ze speculeren of beschermen zich. Vlak voor de vervaldag verkopen ze dus. Als er dan geen koper is die nog ergens opslag heeft, kan de prijs onder nul zakken: de verkoper betaalt de koper om de olie mee te nemen.\n\n## Een voorbeeld\n\nStel dat je een parkeerplaats vol auto's moet afhalen, maar je hebt geen garage en alle garages in de buurt zitten vol. Dan betaal je liever iemand die er nog plaats voor heeft. Dat gebeurde in april 2020. Door de coronapandemie verwachtte het EIA dat het Amerikaanse olieverbruik dat jaar met 6,5% zou dalen, de grootste daling sinds 1980. Raffinaderijen draaiden fors minder, en de overtollige ruwe olie ging de opslag in.\n\n## Wat onderzoek zegt\n\nVolgens het Amerikaanse Energy Information Administration was het de eerste keer sinds de start van de handel in 1983 dat de WTI-future negatief noteerde. Het contract voor mei sloot op 20 april op min 37,63 dollar per vat en zakte tijdens de dag tot min 40,32 dollar. Het verviel een dag later, op 21 april. Op 17 april zat de opslag in Cushing al voor 76% vol, en vrije, niet al verhuurde ruimte was nog schaarser. Het Brent-contract voor juni sloot op 21 april nog op 19,33 dollar.\n\n## Nuance of misverstand\n\nHet was vooral een financieel fenomeen. Contracten voor latere maanden bleven positief, en het EIA verwachtte dat maar weinig verkopers op de fysieke markt echt zouden moeten betalen om hun olie kwijt te raken. De min 37 dollar was dus de prijs van een aflopend contract op een slecht moment, niet de waarde van olie zelf. Begin juli stond WTI alweer rond 40 dollar per vat.\n\n## Wat je ermee doet\n\nOnthoud dat een prijs op de beurs niet altijd de prijs van het product zelf is, maar soms de prijs van een contract met voorwaarden. Kijk bij beleggingen in grondstoffen naar hoe het product werkt: koopt het fonds de grondstof zelf of rolt het futures door?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"200\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"120\" x2=\"340\" y2=\"120\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"34\" y=\"124\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">0</text><text x=\"34\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">+20</text><text x=\"34\" y=\"194\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">-37</text><path d=\"M40 60 L100 70 L160 80 L220 90 L260 100 L290 190 L320 85\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"420\" stroke-dashoffset=\"420\"><animate attributeName=\"stroke-dashoffset\" values=\"420;0;0\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><rect x=\"250\" y=\"20\" width=\"90\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"252\" y=\"30\" width=\"86\" height=\"38\" fill=\"#ff6b9d\" opacity=\"0.6\"><animate attributeName=\"height\" values=\"10;38;38\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"295\" y=\"16\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">opslag Cushing</text><text x=\"290\" y=\"210\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">20 april 2020</text><text x=\"100\" y=\"56\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">prijs per vat</text></svg>",
+   "quiz": {
+    "q": "Waarom werd de WTI-olieprijs op 20 april 2020 negatief?",
+    "o": [
+     "Contracthouders moesten olie afnemen in Cushing, waar de opslag bijna vol zat",
+     "Saoedi-Arabië gaf olie gratis weg",
+     "Een computerfout op de beurs"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "EIA: Low liquidity and limited storage",
+     "u": "https://www.eia.gov/todayinenergy/detail.php?id=43495"
+    },
+    {
+     "t": "EIA: Crude oil prices below $0 in spring 2020",
+     "u": "https://www.eia.gov/todayinenergy/detail.php?id=46336"
+    },
+    {
+     "t": "Congressional Research Service IN11354",
+     "u": "https://www.congress.gov/crs-product/IN11354"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "De ontwerper van het Pringles-blik rust er deels in",
+   "body": "Fredric Baur, chemicus bij Procter & Gamble, bedacht in 1966 hoe je chips netjes gestapeld in een buis verpakt. Hij vroeg een patent aan, dat in 1970 werd toegekend. Toen hij in mei 2008 op 89-jarige leeftijd overleed, begroeven zijn kinderen een deel van zijn as in een Pringles-blik, zoals hij gevraagd had.",
+   "take": "Kijk de volgende keer in de supermarkt naar verpakkingen: hoeveel lucht en breuk spaart hun vorm uit, en hoe herken je ze op afstand?",
+   "deep": "## Hoe het werkt\n\nGewone chips zitten los in een zak die vol lucht wordt geblazen om ze tegen breken te beschermen. Pringles pakte het anders aan. De chips krijgen allemaal exact dezelfde zadelvorm, wiskundig een hyperbolische paraboloïde. Omdat elke chip identiek gebogen is, passen ze perfect op elkaar. Zo kun je ze netjes gestapeld in een smalle, stevige koker steken in plaats van ze los in een zak te gooien. De vorm van het product en de vorm van de verpakking zijn dus samen ontworpen.\n\n## Een voorbeeld\n\nZet in de supermarkt een zak chips naast een Pringles-koker. De zak is groot en licht, met de chips kriskras door elkaar; de koker is compact, met elke chip op zijn plaats. Die cilindervorm werkt ook als herkenningsteken: je ziet hem van ver staan in het rek.\n\n## Wat onderzoek zegt\n\nTime, NPR en het persbureau AP meldden in 2008 het verhaal. Baur was een organisch chemicus die bij Procter & Gamble in Cincinnati werkte aan onderzoek, ontwikkeling en kwaliteitscontrole. In 1966 vroeg hij een patent aan voor de koker en voor de methode om de gebogen chips erin te stapelen; het werd in 1970 toegekend. Baur overleed op 4 mei 2008. Zijn kinderen plaatsten een deel van zijn as in een Pringles-blik in zijn graf in Springfield Township bij Cincinnati, de rest ging in een urn. Hij was erg trots op zijn ontwerp.\n\n## Nuance of misverstand\n\nBaur bedacht niet de smaak van Pringles: volgens latere bronnen lukte het hem niet om de chips lekker te maken, en werkte een collega dat verder uit. Er circuleerde ook een gerucht dat zijn as in blikken in de winkel was beland. Factchecker Snopes noemde dat onwaar: het blik werd volgens zijn zoon een paar uur voor de begrafenis gewoon in een winkel gekocht.\n\n## Wat je ermee doet\n\nDenk bij een product ook aan de verpakking als deel van het ontwerp. Een vorm die tegelijk beschermt, ruimte spaart en herkenbaar is, kan een merk decennia meedragen. Wie zelf iets verkoopt, kan zich afvragen: past mijn verpakking bij mijn product, of zit er vooral lucht in?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M48 60 Q80 50 112 60\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 72 Q80 62 112 72\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 84 Q80 74 112 84\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 96 Q80 86 112 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 108 Q80 98 112 108\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 120 Q80 110 112 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 132 Q80 122 112 132\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 144 Q80 134 112 144\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 156 Q80 146 112 156\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 168 Q80 158 112 168\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 180 Q80 170 112 180\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"170\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M48 192 Q80 182 112 192\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><g><path d=\"M-30 6 Q0 -6 30 6\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\"/><animateMotion dur=\"4s\" repeatCount=\"indefinite\" path=\"M260 30 L260 120 L80 40\"/></g><text x=\"80\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stapel in buis</text><text x=\"260\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zadelvorm</text><text x=\"260\" y=\"166\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">past exact op elkaar</text><text x=\"260\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen lucht, minder breuk</text></svg>",
+   "quiz": {
+    "q": "Waarom passen Pringles-chips zo goed in een koker?",
+    "o": [
+     "Ze worden pas in de koker gebakken",
+     "Ze worden vacuüm getrokken",
+     "Ze hebben allemaal exact dezelfde zadelvorm en stapelen dus perfect"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Time: The Man Buried in a Pringles Can",
+     "u": "https://time.com/archive/6904379/the-man-buried-in-a-pringles-can/"
+    },
+    {
+     "t": "NBC News/AP: Pringles can designer buried in his work",
+     "u": "https://www.nbcnews.com/id/wbna24948534"
+    },
+    {
+     "t": "Snopes: Pringles urn",
+     "u": "https://www.snopes.com/fact-check/pringles-urn/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "'Think Small' maakte een klein autootje groot",
+   "body": "In 1959 lanceerde reclamebureau Doyle Dane Bernbach in de VS 'Think Small' voor de Volkswagen Kever: een piepkleine auto op een bijna lege pagina, met eerlijke, droge tekst. Copywriter was Julian Koenig, art director Helmut Krone. In 1999 riep vakblad Advertising Age het uit tot de beste reclamecampagne van de twintigste eeuw.",
+   "take": "Heeft je product een zwakte? Benoem ze eerlijk en draai ze om tot een voordeel, in plaats van ze weg te moffelen.",
+   "deep": "## Hoe het werkt\n\nEind jaren vijftig verkochten de autobouwers uit Detroit grote, comfortabele wagens met futuristisch design en veel snufjes, in luidruchtige reclame. Een kleine, ronde Duitse auto paste daar niet in. DDB probeerde dat niet te verbergen, maar maakte er de kern van de boodschap van. De advertentie toonde de Kever klein in een hoek van een grote witte pagina, met eronder een korte titel en een sobere tekst over de voordelen van een kleine auto. Die eerlijkheid en zelfspot vielen op tussen de opgeklopte beloften van de concurrentie.\n\n## Een voorbeeld\n\nJe kunt het principe herkennen in reclame van vandaag: een budgetketen die trots zegt dat ze geen fratsen heeft, of een merk dat lacht met zijn eigen eenvoud. In plaats van te beweren dat je product alles kan, kies je één eigenschap die mensen als nadeel zien en toon je waarom het eigenlijk een voordeel is.\n\n## Wat onderzoek zegt\n\nAdvertising Age publiceerde in 1999 een lijst van de honderd beste reclamecampagnes van de twintigste eeuw, gebaseerd op Noord-Amerikaanse reclame. Op nummer één stond Volkswagen, 'Think Small', van Doyle Dane Bernbach, 1959. Opvallend: op nummer honderd stond ook een werk van DDB, de politieke 'Daisy'-spot voor Lyndon Johnson uit 1964. De tekst van 'Think Small' wordt toegeschreven aan Julian Koenig, de art direction aan Helmut Krone. De campagne liep jaren door met andere advertenties in dezelfde stijl.\n\n## Nuance of misverstand\n\nDe lijst van Advertising Age is een oordeel van een vakblad, geen meting van verkoopcijfers. Hoeveel extra Kevers de campagne precies verkocht, is moeilijk te isoleren. Wat wel vaststaat, is de invloed op de reclamewereld: de combinatie van veel witruimte, een sterk beeld en eerlijke, menselijke tekst werd een voorbeeld voor generaties creatievelingen.\n\n## Wat je ermee doet\n\nWil je zelf iets aanprijzen, een product, een vereniging of jezelf in een sollicitatie? Probeer eens de omgekeerde aanpak: één beeld, veel rust, en een eerlijke zin over wat je niet bent. Een bescheiden toon kan geloofwaardiger zijn dan grote beloften.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"15\" width=\"200\" height=\"190\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><g><ellipse cx=\"0\" cy=\"0\" rx=\"12\" ry=\"7\" fill=\"#ffd166\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"60 50;60 50;150 120;60 50\" dur=\"6s\" repeatCount=\"indefinite\"/></g><line x1=\"40\" y1=\"170\" x2=\"200\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"182\" x2=\"160\" y2=\"182\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"120\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Think small.</text><text x=\"290\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">veel lege ruimte</text><text x=\"290\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">klein autootje</text><text x=\"290\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eerlijke tekst</text><text x=\"290\" y=\"170\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nr. 1 van de eeuw</text><text x=\"290\" y=\"186\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(Ad Age, 1999)</text></svg>",
+   "quiz": {
+    "q": "Welke plaats gaf Advertising Age in 1999 aan 'Think Small'?",
+    "o": [
+     "Nummer één van de twintigste eeuw",
+     "Nummer honderd",
+     "Beste autoreclame van de jaren zeventig"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Ad Age Advertising Century: Top 100 Campaigns (kopie)",
+     "u": "https://www.appstate.edu/~bodorw/Ad%20News%20&%20Articles/Ad_News%20_Articles/Ad%20Age%20Advertising%20Century_%20Top%20100%20Advertising%20Campaigns.pdf"
+    },
+    {
+     "t": "MinnPost: Best 20th-century ad campaigns",
+     "u": "https://www.minnpost.com/business/2010/05/best-20th-century-ad-campaigns-created-slogans-we-still-remember/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Absolut maakte van zijn fles de hele reclame",
+   "body": "Rond 1980-1981 bedacht het New Yorkse bureau TBWA voor de Amerikaanse invoerder van Absolut een eenvoudige formule: de fles centraal, met een titel van twee woorden. De eerste advertentie, 'Absolut Perfection', toonde de fles met een aureool. De campagne liep tot ongeveer 2007 en telde volgens vakbronnen meer dan 1.500 varianten.",
+   "take": "Bouw je communicatie rond één herkenbaar element dat je steeds opnieuw kunt variëren, in plaats van telkens van nul te beginnen.",
+   "deep": "## Hoe het werkt\n\nWodka is een kleurloze drank die weinig van elkaar verschilt. Absolut koos daarom niet voor het verhaal van de smaak, maar voor de fles. Die vorm was gebaseerd op een oude Zweedse apothekersfles. Elke advertentie toonde die fles, of iets dat de vorm ervan opriep, met een titel van twee woorden die altijd begon met 'Absolut', en zonder verdere tekst. Zo werd elke nieuwe advertentie een klein raadsel dat de lezer zelf oploste, en bleef het merk altijd herkenbaar.\n\n## Een voorbeeld\n\nNa 'Absolut Perfection' volgden honderden variaties op hetzelfde stramien, telkens met een beeld in de vorm van de fles. Wie zo'n advertentie ziet, herkent het merk meteen zonder logo te zoeken. Hetzelfde principe zie je in Vlaanderen bij merken die steeds dezelfde kleur, mascotte of jingle gebruiken: het vaste element doet het werk, de variatie houdt het fris.\n\n## Wat onderzoek zegt\n\nVolgens het archief van The Absolut Company was 'Absolut Perfection' de eerste Absolut-advertentie, gemaakt door het New Yorkse bureau TBWA in 1980. Andere bronnen, waaronder het naslagwerk van WARC, dateren de start op 1981. TBWA werkte voor Carillon Importers, de Amerikaanse invoerder onder leiding van Al Singer, die vooral bekend was van Grand Marnier. De vakpers spreekt van meer dan 1.500 advertenties tot de campagne rond 2007 stopte; sommige bronnen noemen zelfs ongeveer 2.000.\n\n## Nuance of misverstand\n\nDe precieze cijfers verschillen per bron, dus behandel 1.500 als een orde van grootte. Ook is het lastig te bewijzen welk deel van het succes van Absolut aan de reclame te danken is en welk deel aan distributie, prijs of de tijdsgeest. Bovendien was de campagne gericht op tijdschriften, een medium dat sindsdien veel van zijn bereik verloor.\n\n## Wat je ermee doet\n\nZoek in je eigen merk of project naar één element dat sterk genoeg is om steeds terug te keren: een vorm, kleur of woordspel. Leg vast wat altijd hetzelfde blijft en wat mag variëren. Zo kun je eindeloos nieuwe boodschappen maken die toch meteen herkenbaar zijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M150 70 L150 50 L170 50 L170 70 Q200 80 200 110 L200 190 L120 190 L120 110 Q120 80 150 70 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><ellipse cx=\"160\" cy=\"34\" rx=\"26\" ry=\"7\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"ry\" values=\"5;9;5\" dur=\"3s\" repeatCount=\"indefinite\"/></ellipse><text x=\"160\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ABSOLUT PERFECTION</text><g opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"6s\" repeatCount=\"indefinite\"/><text x=\"290\" y=\"80\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">fles = held</text><text x=\"290\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2 woorden</text><text x=\"290\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1500+ varianten</text></g><text x=\"55\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">TBWA</text><text x=\"55\" y=\"116\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vanaf 1980/81</text></svg>",
+   "quiz": {
+    "q": "Wat stond centraal in vrijwel elke advertentie van de Absolut-campagne?",
+    "o": [
+     "Een bekende acteur",
+     "De vorm van de fles",
+     "Een prijsvergelijking met andere wodka's"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Absolut: The story of the Absolut bottle and brand",
+     "u": "https://www.absolut.com/en/blog/vodka-and-spirits/the-story-of-the-absolut-bottle-and-brand/"
+    },
+    {
+     "t": "Advertising & Society Review: Dressing the Invisible Bottle",
+     "u": "https://muse.jhu.edu/journals/advertising_and_society_review/v013/13.3.scott01.html"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Menu zonder dollarteken: één studie, en ze wankelt",
+   "body": "Onderzoekers van Cornell testten in 2007 drie menu's in een restaurant van het Culinary Institute of America: prijzen met dollarteken, zonder teken, en in woorden. Hun rapport uit 2009 zag dat gasten zonder teken meer uitgaven, volgens Cornell gemiddeld 5,55 dollar. Maar in het wetenschappelijke artikel was het effect niet significant.",
+   "take": "Zie je een menu zonder euroteken? Reken de prijzen bewust mee en kies wat je wilt, niet wat de opmaak suggereert.",
+   "deep": "## Hoe het werkt\n\nHet idee achter de proef: een valutateken herinnert je eraan dat je geld uitgeeft. De onderzoekers stelden dat een sterk symbool als het dollarteken de prijs opvallender maakt en de 'pijn van het betalen' kan oproepen. Zonder teken lijkt een prijs eerder een getal, en zou je minder op je budget letten. Restaurants die prijzen als kale getallen tonen, hopen precies op dat effect.\n\n## Een voorbeeld\n\nIn Vlaanderen zie je het vaak in trendy zaken: '14' of '14,5' naast een gerecht, zonder euroteken en soms zonder komma en nullen. Het oogt rustig en verzorgd. Of het je ook echt meer doet bestellen, is veel minder zeker dan populaire artikels beweren.\n\n## Wat onderzoek zegt\n\nSybil Yang, Sheryl Kimes en Mauro Sessarego voerden de proef uit tijdens de lunch in het restaurant St. Andrew's van het Culinary Institute of America, van augustus tot november 2007. Ze vergeleken drie vormen: '$14.00', '14' en prijzen voluit in woorden. Het rapport '$ or Dollars' van het Cornell Center for Hospitality Research (2009) meldde dat gasten met het menu zonder dollarteken significant meer uitgaven. Het Cornell-persbericht sprak van gemiddeld 5,55 dollar meer. In het artikel dat hetzelfde jaar in het International Journal of Hospitality Management verscheen, schrijven de auteurs echter dat de prijsweergave geen significante voorspeller van de uitgaven was.\n\n## Nuance of misverstand\n\nHier zit de grote nuance. Het ging om één restaurant, één maaltijdmoment en Amerikaanse gasten. De onderzoekers waarschuwden zelf dat de resultaten mogelijk alleen voor die lunch in dat restaurant gelden. En de strengere, peer-reviewde versie vond geen duidelijk effect. De bewering dat je zonder valutateken altijd duurder bestelt, is dus een sterke vereenvoudiging. Het idee is plausibel, maar het bewijs is dun.\n\n## Wat je ermee doet\n\nWees kritisch bij verkooptrucs die op één studie steunen. Als restauranthouder kun je gerust testen of een andere opmaak werkt, maar verwacht geen wonderen. Als klant helpt het om vooraf een budget te kiezen: dan maakt de opmaak van het menu weinig uit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"30\" width=\"140\" height=\"150\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"30\" width=\"140\" height=\"150\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"90\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met teken</text><text x=\"270\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zonder teken</text><text x=\"90\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Pasta  $ 14.00</text><text x=\"90\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Vis  $ 21.00</text><text x=\"270\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Pasta  14</text><text x=\"270\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Vis  21</text><circle cx=\"90\" cy=\"150\" r=\"10\" fill=\"#ff6b9d\" opacity=\"0.7\"><animate attributeName=\"r\" values=\"8;14;8\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">meer betaalpijn?</text><text x=\"270\" y=\"155\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">effect onzeker</text><text x=\"270\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1 restaurant, 2007</text></svg>",
+   "quiz": {
+    "q": "Wat vond het peer-reviewde artikel van Yang, Kimes en Sessarego over de prijsweergave?",
+    "o": [
+     "Een dollarteken verdubbelde de uitgaven",
+     "Dat ze geen significante voorspeller van de uitgaven was",
+     "Prijzen in woorden deden gasten het meest uitgeven"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Cornell eCommons: $ or Dollars (2009)",
+     "u": "https://ecommons.cornell.edu/entities/publication/1ca7d603-ee0c-4721-9003-91ca4f87cfa2"
+    },
+    {
+     "t": "Cornell Chronicle: Diners spend more without dollar signs",
+     "u": "https://news.cornell.edu/node/273666"
+    },
+    {
+     "t": "Yang, Kimes & Sessarego (Cornell, pdf)",
+     "u": "https://ecommons.cornell.edu/bitstream/1813/72131/1/Kimes14_Menu_price.pdf"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Belgische vrouwen stemden pas in 1949 voor het parlement",
+   "body": "Belgische vrouwen mochten vanaf 1921 stemmen voor de gemeenteraad. Voor de Kamer en de Senaat duurde het tot de wet van 27 maart 1948. Pas bij de parlementsverkiezingen van 1949 brachten ze voor het eerst hun stem uit. Nieuw-Zeeland deed dat al in 1893, Finland in 1906 en Nederland in 1919.",
+   "take": "Vertel het bij de volgende verkiezingen aan wie twijfelt om te gaan: je grootmoeder kon bij haar eerste stem nog niet voor de Kamer kiezen.",
+   "deep": "## Hoe het werkt\n\nIn België verliep het vrouwenstemrecht in stappen. Voor vrouwen werd eerst het gemeentelijke stemrecht ingevoerd, via een wet van 15 april 1920. Het parlementaire stemrecht bleef lang een politiek twistpunt. Pas op 27 maart 1948 keurde het parlement de wet goed die vrouwen stemrecht gaf voor de nationale verkiezingen, en in 1949 konden ze het voor het eerst gebruiken.\n\n## Een voorbeeld\n\nOp 24 april 1921 trokken voor het eerst meer dan twee miljoen Belgische vrouwen naar de stembus, voor de gemeenteraad. Na die verkiezingen werden zes vrouwen burgemeester en dertien schepen. Wie toen 21 was, moest dus nog bijna dertig jaar wachten om ook voor de Kamer te kunnen stemmen. Bij de parlementsverkiezingen van 1919 mochten wel al enkele vrouwen stemmen, zoals oorlogsweduwen en vrouwen die door de Duitse bezetter gevangengezet waren.\n\n## Wat onderzoek zegt\n\nDe VRT zette het verloop in 2021 op een rij, honderd jaar na de eerste stemming. Volgens die reportage rekende de katholieke partij op de stemmen van vrouwen, omdat zij in het katholieke België veel vaker naar de kerk gingen dan mannen. Eind 1921 kwam bovendien de eerste vrouw in het parlement, als gecoöpteerd senator. Ter vergelijking: Nieuw-Zeeland gaf vrouwen in 1893 als eerste zelfbesturende land stemrecht voor het parlement, Finland in 1906 als eerste in Europa, Nederland in 1919 en Frankrijk in 1944. Zwitserland volgde op federaal niveau pas op 7 februari 1971.\n\n## Nuance of misverstand\n\nDe jaartallen 1948 en 1949 worden vaak door elkaar gehaald. De wet dateert van 1948, de eerste parlementsverkiezing waaraan vrouwen deelnamen van 1949. België was ook niet de laatste: Frankrijk volgde in 1944, Zwitserland pas in 1971. Bovendien kon in Nieuw-Zeeland een vrouw pas vanaf 1919 zelf verkozen worden.\n\n## Wat je ermee doet\n\nGebruik deze tijdlijn om recente geschiedenis tastbaar te maken: veel mensen die nu leven, hebben grootouders die het meemaakten. En onthoud dat democratische rechten zelden in één keer komen. Ze worden vaak stap voor stap en na lange politieke strijd verworven.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"20\" y1=\"110\" x2=\"345\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"110\" r=\"6\" fill=\"#fff\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"40\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1893</text><text x=\"40\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">N.-Zeeland</text><circle cx=\"90\" cy=\"110\" r=\"6\" fill=\"#fff\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"7s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1906</text><text x=\"90\" y=\"156\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Finland</text><circle cx=\"140\" cy=\"110\" r=\"6\" fill=\"#fff\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"7s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"140\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1919</text><text x=\"140\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Nederland</text><circle cx=\"190\" cy=\"110\" r=\"6\" fill=\"#ffd166\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"7s\" begin=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"190\" y=\"140\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1921</text><text x=\"190\" y=\"156\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">BE gemeente</text><circle cx=\"240\" cy=\"110\" r=\"6\" fill=\"#fff\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"7s\" begin=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"240\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1944</text><text x=\"240\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Frankrijk</text><circle cx=\"290\" cy=\"110\" r=\"6\" fill=\"#ffd166\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"7s\" begin=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"290\" y=\"140\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1948</text><text x=\"290\" y=\"156\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">BE parlement</text><circle cx=\"335\" cy=\"110\" r=\"6\" fill=\"#fff\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"7s\" begin=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"335\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1971</text><text x=\"352\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">Zwitserland</text><text x=\"180\" y=\"206\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wanneer vrouwen mochten stemmen</text></svg>",
+   "quiz": {
+    "q": "Wanneer stemden Belgische vrouwen voor het eerst bij parlementsverkiezingen?",
+    "o": [
+     "In 1921",
+     "In 1949",
+     "In 1971"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "VRT NWS: 100 jaar geleden stemden vrouwen voor het eerst",
+     "u": "https://www.vrt.be/vrtnws/nl/2021/04/07/100-jaar-geleden-belgische-vrouwen-gaan-voor-het-eerst-stemmen/"
+    },
+    {
+     "t": "Belgische Senaat: geschiedenis kiesrecht",
+     "u": "https://www.senaat.be/home/sections/geschiedenis_en_erfgoed/AES-SU/art-5_nl.pdf"
+    },
+    {
+     "t": "NZHistory: First in the world",
+     "u": "https://www.nzhistory.govt.nz/node/684"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  }
+ ],
  "dives": [
   {
    "id": "2026-12-01",
