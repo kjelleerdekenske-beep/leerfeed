@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:47:34Z",
+ "updated": "2026-12-01T05:52:30Z",
  "cards": [
   {
    "cat": "geld",
@@ -1197,6 +1197,178 @@
     {
      "t": "Britannica: ampersand",
      "u": "https://www.britannica.com/topic/ampersand"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Weggegooide zonnestroom kan straks fabrieken laten draaien",
+   "body": "MIT en Georgia Tech rekenden een Amerikaans stroomnet door waarin 80 procent van de elektriciteit hernieuwbaar is. Wind en zon zouden dan zo'n 10 procent meer produceren dan het net kan gebruiken of opslaan, vaak zeven tot twaalf uur aan een stuk. Dat overschot blijft bestaan, zelfs met heel goedkope batterijen. Studie in Joule, 24 november.",
+   "take": "Kijk bij een eigen batterij of laadpaal niet alleen naar opslag: verschuif zware verbruikers zoals wasmachine of auto naar de zonnigste uren.",
+   "deep": "## Hoe het werkt\n\nEen stroomnet moet op elk moment vraag en aanbod in evenwicht houden. Met veel wind- en zonne-energie gaat dat niet altijd: op een winderige, zonnige dag kan er meer stroom zijn dan huizen en bedrijven verbruiken en dan batterijen kunnen opslaan. Netbeheerders zetten dan panelen of turbines stil, en die stroom gaat verloren. De onderzoekers stelden een andere vraag: wat als je processen ontwerpt die net op die momenten draaien? Daarvoor moet je weten hoe vaak zo'n overschot optreedt, hoe lang het duurt en hoe voorspelbaar het is.\n\n## Een voorbeeld\n\nDenk aan een staalbedrijf met een elektrische boogoven, of een fabriek met molens die grondstoffen vermalen. Zulke machines hoeven niet altijd continu te draaien. Als het overschot vaak zeven tot twaalf uur aanhoudt, kan een bedrijf een productierun precies in dat venster plannen, met stroom die anders weggegooid zou worden. Hetzelfde principe ken je van thuis: wie zonnepanelen heeft, laat de vaatwasser liefst middagen draaien in plaats van 's avonds.\n\n## Wat onderzoek zegt\n\nHet team rond Jessika Trancik (MIT) en eerste auteur Micah Ziegler (nu Georgia Tech) publiceerde op 24 november 2026 in het vakblad Joule. Ze lieten een energiesysteemmodel lopen op 40 jaar aan weergegevens, met extremen en schommelingen van wind en zon in de Verenigde Staten. In een net met 80 procent hernieuwbare stroom kwamen ze uit op zo'n 10 procent overproductie bovenop wat het net kan gebruiken of opslaan. 'We vonden dat er aanzienlijke overtollige energie beschikbaar kan zijn, zelfs in systemen met heel goedkope opslag', zegt Ziegler. Ook kosten die tien keer lager liggen dan de huidige batterijprijzen deden het overschot niet verdwijnen. Volgens Trancik is het overschot bovendien niet sterk plaatsgebonden: het komt in grote delen van de VS voor.\n\n## Nuance of misverstand\n\nHet gaat om een model van een toekomstig Amerikaans net, niet om metingen in een bestaand systeem. Het Belgische net, met andere wind- en zonpatronen en sterke koppelingen met buurlanden, kan anders uitvallen. En een overschot van enkele uren is pas bruikbaar als een fabriek flexibel kan op- en afschakelen; niet elk proces verdraagt dat. Gratis stroom betekent ook niet automatisch goedkope productie: machines die maar een deel van de tijd draaien, moeten hun investering in minder uren terugverdienen.\n\n## Wat je ermee doet\n\nZie wisselende stroomprijzen niet enkel als probleem, maar als signaal. Kijk thuis of op het werk welke verbruikers kunnen wachten: laden, verwarmen van een boiler, wassen. Wie zijn verbruik naar de uren met overschot verschuift, gebruikt groenere stroom en, met een dynamisch tarief, vaak ook goedkopere. Op grotere schaal is dit precies wat de onderzoekers voorstellen: ontwerp rond het overschot in plaats van het te verspillen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 150 Q60 60 100 150 T180 150 T260 150 T340 150\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<line x1=\"20\" y1=\"110\" x2=\"340\" y2=\"110\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n<text x=\"24\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">wat het net kan gebruiken</text>\n<path d=\"M78 110 Q100 70 122 110 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<path d=\"M238 110 Q260 70 282 110 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<text x=\"100\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">overschot</text>\n<text x=\"260\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">overschot</text>\n<rect x=\"150\" y=\"175\" width=\"60\" height=\"30\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"180\" y=\"194\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oven</text>\n<circle r=\"5\" fill=\"#06d6a0\"><animateMotion dur=\"3s\" repeatCount=\"indefinite\" path=\"M100 95 Q140 140 170 175\"/></circle>\n<circle r=\"5\" fill=\"#06d6a0\"><animateMotion dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\" path=\"M260 95 Q220 140 190 175\"/></circle>\n<text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wind + zon over een dag</text>\n</svg>",
+   "quiz": {
+    "q": "Hoeveel overproductie vonden de onderzoekers in een net met 80 procent hernieuwbare stroom?",
+    "o": [
+     "Ongeveer 10 procent",
+     "Ongeveer 50 procent",
+     "Bijna niets bij goedkope batterijen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "MIT News",
+     "u": "https://news.mit.edu/2026/excess-renewable-energy-could-power-new-industrial-processes-1124"
+    },
+    {
+     "t": "MIT Schwarzman College of Computing",
+     "u": "https://computing.mit.edu/news/what-if-excess-renewable-energy-could-power-new-industrial-processes/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Drooggelegd veen blijft eeuwenlang de aarde opwarmen",
+   "body": "Wie veen droogzet, laat zuurstof bij oud plantenmateriaal en microben breken het af tot CO2. Een MIT-studie in Nature (25 november) berekent dat drooggelegd veen, ongeveer 0,5 procent van het landoppervlak, goed is voor zo'n 2,7 procent van de menselijke opwarming. Blijft het droog, dan verdubbelt dat effect bijna tegen 2100.",
+   "take": "Steun je een natuur- of klimaatproject, vraag dan of het veen vernat: een hoger waterpeil stopt een uitstoot die anders eeuwen doorgaat.",
+   "deep": "## Hoe het werkt\n\nVeen is een bodem van half vergane planten die zich in natte omstandigheden duizenden jaren opstapelen. Omdat er weinig zuurstof bij het water kan, breken microben dat materiaal nauwelijks af: de koolstof blijft opgeslagen. Wie veen draineert voor landbouw, bosbouw of turfwinning, laat lucht in de bodem. Dan kunnen microben het oude plantenmateriaal wél afbreken, en komt de koolstof vrij als CO2. Dat stopt niet na een paar jaar: zolang er veen droog ligt, gaat de afbraak door.\n\n## Een voorbeeld\n\nStel je een veenweide voor die een eeuw geleden met sloten werd drooggelegd om er koeien op te laten grazen. Het land ziet er gewoon groen uit, maar onder de graszode verdwijnt elk jaar een beetje veen. De bodem zakt, en de koolstof die er duizenden jaren in zat, belandt in de lucht. Dat is een uitstoot die je niet ziet: geen schoorsteen, geen uitlaat, alleen een dalend maaiveld.\n\n## Wat onderzoek zegt\n\nHet team van César Terrer (MIT) met eerste auteur Jevan Yu publiceerde op 25 november 2026 in Nature. Ze combineerden wereldwijde gegevens over drainage met modellen voor de uitstoot van koolstofdioxide en methaan. Conclusie: drainage van ongeveer 0,5 procent van het landoppervlak van de aarde, zo'n 15 procent van alle veengebieden, is goed voor ongeveer 2,7 procent van de opwarmende invloed van de mens sinds de Industriële Revolutie. Wie het nu drooggelegde veen droog laat, zou de opgetelde opwarming ervan tegen 2100 bijna verdubbelen, ook zonder nieuwe drainage. 'Een drooggelegd veengebied kan eeuwenlang koolstofdioxide blijven uitstoten', zegt Terrer.\n\n## Nuance of misverstand\n\nVernatten draait de klok niet terug. Volgens Terrer haalt een hoger waterpeil de opwarming die al veroorzaakt is niet weg, maar vermijdt het wel een deel van de opwarming die drooggelegd veen deze eeuw nog zou toevoegen. Ook zijn de cijfers schattingen uit modellen, geen meting van elke vierkante meter drooggelegd veen op aarde. En natte veengebieden stoten zelf wat methaan uit; daarom rekenden de onderzoekers dat gas uitdrukkelijk mee.\n\n## Wat je ermee doet\n\nOnthoud de verhouding: een half procent van het land, bijna drie procent van de menselijke opwarming. Dat maakt veen een klimaathefboom met een opvallend kleine oppervlakte. Lees je over plannen om veengebieden opnieuw nat te maken, dan weet je nu waarom: het gaat niet om natuurromantiek, maar om een lek dichten dat anders eeuwen blijft doorlopen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"60\" width=\"120\" height=\"120\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"200\" y=\"60\" width=\"120\" height=\"120\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"40\" y=\"70\" width=\"120\" height=\"110\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<rect x=\"200\" y=\"140\" width=\"120\" height=\"40\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"y\" values=\"140;160;140\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"height\" values=\"40;20;40\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"100\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">nat veen</text>\n<text x=\"260\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">drooggelegd</text>\n<text x=\"100\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koolstof blijft</text>\n<text x=\"260\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lucht dringt in</text>\n<text x=\"100\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">waterpeil hoog</text>\n<text x=\"260\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">waterpeil laag</text>\n<circle cx=\"240\" cy=\"60\" r=\"5\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"90;10\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"3s\" repeatCount=\"indefinite\"/></circle>\n<circle cx=\"280\" cy=\"60\" r=\"5\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"90;10\" dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle>\n<text x=\"300\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">CO2</text>\n</svg>",
+   "quiz": {
+    "q": "Waarom stoot drooggelegd veen CO2 uit?",
+    "o": [
+     "Omdat het water zelf CO2 bevat",
+     "Omdat zuurstof microben het plantenmateriaal laat afbreken",
+     "Omdat er meer koeien op grazen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "MIT News",
+     "u": "https://news.mit.edu/2026/draining-peatlands-leaves-long-warming-legacy-1125"
+    },
+    {
+     "t": "MIT Civil and Environmental Engineering",
+     "u": "https://cee.mit.edu/draining-peatlands-leaves-a-long-legacy-of-warming/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Samen met AI kan je slechter scoren dan alleen",
+   "body": "MIT-onderzoekers modelleerden wanneer een AI-assistent menselijke beslissingen beter of slechter maakt. De boosdoener heet 'correlation neglect': je beseft niet hoeveel de AI hetzelfde weet als jij. Bij veel overlap scoort het duo slechter dan mens of AI apart. Vertrouwen beter afstemmen gaf 2,6 procentpunten winst. Voorgesteld op 30 november.",
+   "take": "Vraag je bij elk AI-advies af: weet dit systeem iets wat ik niet weet, of zegt het gewoon hetzelfde als mijn eigen bronnen?",
+   "deep": "## Hoe het werkt\n\nWanneer twee adviseurs onafhankelijk tot hetzelfde besluit komen, is dat sterk bewijs. Maar als ze allebei uit dezelfde bron putten, tel je hetzelfde bewijs eigenlijk twee keer. Dat is correlation neglect: je ziet niet hoeveel de informatie van de AI overlapt met wat je zelf al weet. Daardoor word je te zeker van je stuk. Een tweede valkuil is misplaatst vertrouwen: je volgt de AI te vaak of net te weinig. Het MIT-model rekent uit hoe die twee vertekeningen samen bepalen of een mens-AI-team beter of slechter presteert dan elk apart.\n\n## Een voorbeeld\n\nStel: je beoordeelt sollicitaties en leest een cv waarin vooral de diploma's je opvallen. Een AI-tool die naar diezelfde diploma's kijkt, geeft die kandidaat een hoge score. Het voelt als een bevestiging, maar er is niets nieuws bijgekomen. Kijkt de tool daarentegen naar iets wat jij niet zag, zoals de concrete projecten in een portfolio, dan voegt een overeenkomst wel echt informatie toe.\n\n## Wat onderzoek zegt\n\nHet werk komt van MIT en werd op 30 november 2026 in MIT News voorgesteld. De paper, 'AI-Assisted Classification under Correlation Neglect and Trust', staat op het programma van de Conference on Neural Information Processing Systems. Volgens het model presteert het team slechter dan de mens of de AI apart wanneer de overlap groot is en de mens daar geen rekening mee houdt. Een beetje te weinig vertrouwen kan correlation neglect deels compenseren. Vertrouwen beter afstemmen verhoogde de teamprestatie met 2,6 procentpunten, met grotere winst naarmate het model capabeler was.\n\n## Nuance of misverstand\n\nDit betekent niet dat je AI beter negeert. In het onderzoek negeerden deelnemers het model juist vaak in gevallen waarin het volgen ervan hun score had verbeterd. Het probleem is dus geen te veel of te weinig AI, maar slecht afgestemd vertrouwen. De cijfers komen uit een gecontroleerde classificatietaak, niet uit een echte werkvloer; hoe groot het effect bij jouw werk is, hangt af van hoeveel jij en de tool dezelfde informatie gebruiken.\n\n## Wat je ermee doet\n\nMaak er een vaste vraag van: op welke informatie baseert de AI zich, en is dat dezelfde als de mijne? Is het dezelfde, behandel het antwoord dan als een herhaling, niet als een tweede mening. Is het andere informatie, neem het advies dan ernstiger, ook als het tegen je intuïtie ingaat. Volgens de onderzoekers kunnen ontwerpers gebruikers ook waarschuwen om de AI minder te vertrouwen waar de overlap groot is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"140\" cy=\"100\" r=\"55\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<circle cx=\"220\" cy=\"100\" r=\"55\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"cx\" values=\"250;195;250\" dur=\"6s\" repeatCount=\"indefinite\"/></circle>\n<text x=\"110\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">mens</text>\n<text x=\"260\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">AI</text>\n<text x=\"180\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">overlap = dubbel geteld bewijs</text>\n<text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" fill-opacity=\"0.8\" text-anchor=\"middle\">hoe meer overlap, hoe minder winst</text>\n<text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wat weet elk van beiden?</text>\n</svg>",
+   "quiz": {
+    "q": "Wat is 'correlation neglect' volgens het MIT-onderzoek?",
+    "o": [
+     "Een rekenfout in het AI-model",
+     "De AI helemaal niet gebruiken",
+     "Niet beseffen hoeveel de AI hetzelfde weet als jij"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "MIT News",
+     "u": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+    },
+    {
+     "t": "MIT EECS",
+     "u": "https://www.eecs.mit.edu/a-new-model-helps-ai-and-humans-team-up-effectively/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Kerstreclame grijpt terug naar klei en handpoppen",
+   "body": "Marketing Dive beschreef op 25 november hoe merken deze eindejaarsperiode handwerk inzetten nu het publiek AI-beelden beu is. Levi's filmde 'Let's Get Fuzzy' in klei, met vier uur filmwerk per seconde animatie. Geico maakte twaalf poppen met de hand en gaf de Caveman haar van touw. Coca-Cola stapte af van de AI-spots van de vorige jaren.",
+   "take": "Laat in je volgende campagne zien hoe iets gemaakt is: het ambacht zelf is nu een boodschap over echtheid.",
+   "deep": "## Hoe het werkt\n\nReclame werkt deels via een signaal: wie zichtbaar moeite doet, lijkt betrouwbaarder. Bij generatieve AI verdwijnt dat signaal, want beelden maken kost bijna niets. Merken draaien het daarom om. Stop-motion is daarvoor ideaal: je bouwt poppen en decors met de hand en fotografeert ze beeld per beeld, zodat elke seconde film uren werk kost. Dat werk zie je in het resultaat: lichte oneffenheden, vingerafdrukken in de klei, een beweging die niet perfect vloeiend is. Precies die onvolkomenheid vertelt de kijker dat er mensen aan gewerkt hebben.\n\n## Een voorbeeld\n\nLevi's bracht een spot van 60 seconden rond Gus, een grote harige claymationfiguur die op een besneeuwde nacht een afgelegen hut tegenkomt. Het merk knipoogt daarmee naar 'Clayman', een campagne uit 1995 van BBH die als eerste volledige reclamefilm volledig in claymation werd gemaakt. De film werd geregisseerd door het Blinkink-duo Stevie Gee en Essy May en ging begin november wereldwijd van start.\n\n## Wat onderzoek zegt\n\nMarketing Dive bracht op 25 november 2026 een overzicht van merken die teruggrijpen naar handwerk nu het publiek AI-reclame beu wordt. Levi's zegt dat elke seconde animatie vier uur filmwerk vroeg, en dat er in het filmproces geen AI gebruikt werd. Geico liet voor 'How 15% Saved Christmas' twaalf verschillende poppen met de hand maken, met touw voor het haar van de Geico Caveman en een sok met feestmotieven als kersttrui voor een ander figuur; de film van twee minuten ging in première tijdens de NBC-uitzending van de Macy's Thanksgiving Day Parade. Coca-Cola stapte voor zijn feestcampagne af van generatieve AI en zette weer echte mensen in beeld.\n\n## Nuance of misverstand\n\nHandwerk is geen garantie voor een geslaagde campagne. Levi's volgde met deze spot op een back-to-schoolcampagne waarvan CEO Michelle Gass zei dat ze de verwachte vraag en bezoekers niet opleverde. En de grens is niet zuiver: Geico vermeldt zelf dat het team de wereld en de personages met de hand schetste en daarna AI gebruikte voor de previsualisatie. 'Door mensen gemaakt' is dus vaak een keuze per stap in het proces, geen alles-of-niets.\n\n## Wat je ermee doet\n\nWil je dat je werk als echt overkomt, maak het maakproces dan zichtbaar: een making-of, een foto van de set, een cijfer over hoeveel uur erin ging. Dat is precies wat deze merken doen. En wees eerlijk over waar je wel AI gebruikt, want wie dat verzwijgt, verliest net het vertrouwen dat hij met ambacht wou kopen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">stop-motion: beeld per beeld</text>\n<rect x=\"40\" y=\"60\" width=\"60\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#ffd166;#fff;#fff;#fff\" dur=\"4s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"120\" y=\"60\" width=\"60\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#ffd166;#fff;#fff\" dur=\"4s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"200\" y=\"60\" width=\"60\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#fff;#ffd166;#fff\" dur=\"4s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"280\" y=\"60\" width=\"60\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#fff;#fff;#ffd166\" dur=\"4s\" repeatCount=\"indefinite\"/></rect>\n<circle cx=\"60\" cy=\"100\" r=\"8\" fill=\"#06d6a0\"/><circle cx=\"145\" cy=\"98\" r=\"8\" fill=\"#06d6a0\"/><circle cx=\"230\" cy=\"96\" r=\"8\" fill=\"#06d6a0\"/><circle cx=\"315\" cy=\"94\" r=\"8\" fill=\"#06d6a0\"/>\n<text x=\"180\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Levi's: 4 uur filmen per seconde</text>\n<text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">signaal: hier zit mensenwerk in</text>\n</svg>",
+   "quiz": {
+    "q": "Hoeveel filmwerk vroeg elke seconde animatie in de Levi's-spot?",
+    "o": [
+     "Vier uur",
+     "Vier minuten",
+     "Vier dagen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Marketing Dive",
+     "u": "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/"
+    },
+    {
+     "t": "Geico",
+     "u": "https://www.geico.com/about/pressreleases/2026/20261123/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Twee buurlanden, twee snelle ramingen, één gemene deler",
+   "body": "Op 1 december meldde het CBS een snelle raming van 3,4 procent inflatie voor november, tegenover 3,7 procent in oktober. De energie-inflatie zakte daar van 14,4 naar 11,4 procent. Destatis schat Duitsland op 2,6 procent, na 2,8, met energie op plus 9,6 procent. In beide landen doet vooral energie het cijfer bewegen.",
+   "take": "Lees bij elk inflatiecijfer ook de energiecomponent: die verklaart waarom buurlanden in dezelfde maand heel andere cijfers tonen.",
+   "deep": "## Hoe het werkt\n\nEen flash- of snelle raming is een eerste inflatiecijfer, gepubliceerd nog voor alle prijsgegevens binnen zijn. Statistiekbureaus gebruiken daarvoor de prijzen die al verzameld zijn en schatten de rest bij. Zo krijgen centrale banken en regeringen sneller een beeld, met de afspraak dat het definitieve cijfer later volgt. Inflatie zelf is de procentuele prijsstijging tegenover dezelfde maand een jaar eerder. Daarom telt niet alleen wat prijzen nu doen, maar ook wat ze een jaar geleden deden: valt een duur jaar uit de vergelijking, dan zakt het cijfer zonder dat iets goedkoper wordt.\n\n## Een voorbeeld\n\nDat zie je in de energiecomponent. Het CBS meldt dat de jaarinflatie van energie, inclusief motorbrandstoffen, in november daalde naar 11,4 procent, tegenover 14,4 procent in oktober. Industriële goederen zonder energie en motorbrandstoffen stegen 1,6 procent op jaarbasis, na 1,9 procent. Tegelijk vielen de prijzen in november 1,1 procent tegenover oktober, onder meer omdat kleding in de solden goedkoper is. Een maanddaling betekent dus niet dat het leven structureel goedkoper wordt.\n\n## Wat onderzoek zegt\n\nHet CBS publiceerde op 1 december 2026 een snelle raming van 3,4 procent voor november, tegenover 3,7 procent in oktober; volgens de Europees geharmoniseerde index (HICP) kwam Nederland voorlopig op 3,0 procent uit, na 3,3 procent. Destatis verwacht voor Duitsland 2,6 procent in november, met energie op plus 9,6 procent tegenover 12,7 procent in oktober, voeding op 0,8 procent en een kerninflatie van 2,2 procent. In België daalde de inflatie volgens Statbel van 5,26 naar 5,09 procent, terwijl de energie-inflatie juist steeg van 33,22 naar 33,69 procent en 2,96 procentpunten van het totaal verklaarde; de Belgische kerninflatie zakte van 2,80 naar 2,47 procent.\n\n## Nuance of misverstand\n\nDezelfde maand, drie heel verschillende cijfers: dat komt niet doordat Belgen slechter onderhandelen, maar doordat energiecontracten, accijnzen en btw-regels per land verschillen en in de korf anders doorwerken. Let ook op welke index je leest. CPI en HICP geven voor Nederland verschillende uitkomsten, en een raming kan nog bijgesteld worden. Het definitieve Nederlandse novembercijfer volgt op 8 december, het Duitse op 10 december.\n\n## Wat je ermee doet\n\nKijk bij nieuws over inflatie altijd naar twee dingen: de kerninflatie, zonder energie en onbewerkte voeding, en de bijdrage van energie. In België is dat verschil nu extreem: een kerninflatie van 2,47 procent naast een totaal van 5,09 procent. Dat vertelt je dat het gros van je prijsstijging uit energie komt, en dus dat een energiecontract vergelijken meer oplevert dan sneller naar de discounter rijden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">inflatie oktober naar november</text>\n<line x1=\"30\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"60\" y=\"78\" width=\"40\" height=\"112\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"110\" y=\"88\" width=\"40\" height=\"102\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"112;102;102\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"78;88;88\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"80\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3,7</text><text x=\"130\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3,4</text>\n<text x=\"105\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Nederland</text>\n<rect x=\"210\" y=\"106\" width=\"40\" height=\"84\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"260\" y=\"112\" width=\"40\" height=\"78\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"84;78;78\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"106;112;112\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"230\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2,8</text><text x=\"280\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2,6</text>\n<text x=\"255\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Duitsland</text>\n</svg>",
+   "quiz": {
+    "q": "Wat verklaarde in november bijna drie procentpunten van de Belgische inflatie?",
+    "o": [
+     "Kleding in de solden",
+     "Energie",
+     "Voeding"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "CBS",
+     "u": "https://www.cbs.nl/nl-nl/nieuws/2026/49/inflatie-in-november-3-4-procent-bij-snelle-raming"
+    },
+    {
+     "t": "Destatis",
+     "u": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
+    },
+    {
+     "t": "Brussels Times",
+     "u": "https://www.brusselstimes.com/belgium/2426047/belgian-inflation-falls-in-november-but-remains-above-5"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Nieuwe virusorde gevonden in darmen van mens en vee",
+   "body": "Onderzoekers herbekeken 85.123 genetische datasets en vonden een onbekende groep grote DNA-virussen: de egovirussen. Ze haalden twaalf volledige genomen uit darmen van mens, buffel, geit, kip, hert en varken. In menselijke stalen zat de groep in 2,3 procent, bij buffels in 26 procent. Het zijn de naaste verwanten van de pokkenvirussen. Nature, 26 november.",
+   "take": "Onthoud dat nieuwe soorten vandaag vaak niet in het veld worden gevonden, maar door bestaande datasets opnieuw te doorzoeken.",
+   "deep": "## Hoe het werkt\n\nWie virussen zoekt, hoeft niet altijd nieuwe stalen te nemen. Van darmmicrobiomen bestaan er wereldwijd enorme hoeveelheden ruwe DNA-gegevens, geüpload voor heel andere onderzoeksvragen. Met een rekenmethode die gericht zoekt naar de kenmerken van grote DNA-virussen, kan je die berg opnieuw doorploegen. Fragmenten worden aan elkaar gelegd tot volledige genomen, en vervolgens vergelijk je de genen met bekende virusfamilies om te zien waar de nieuwkomer in de stamboom thuishoort. Zo vond het team een groep die niemand eerder als aparte orde had erkend.\n\n## Een voorbeeld\n\nJe kan het vergelijken met een archief van duizenden foto's van een stad, genomen om het verkeer te tellen. Jaren later kijkt iemand met een andere vraag naar diezelfde foto's en ontdekt op de achtergrond een vogelsoort die men daar niet verwachtte. De gegevens lagen er al; de vraag was nieuw.\n\n## Wat onderzoek zegt\n\nDe studie 'Closest relatives of poxviruses prevail in human and animal guts worldwide' verscheen op 26 november 2026 in Nature. De auteurs stellen een derde orde voor, de Egovirales, binnen de klasse Pokkesviricetes, naast de pokkenvirussen en de asfuvirussen. Ze heranalyseerden 85.123 genetische datasets en haalden twaalf volledige genomen uit het spijsverteringsstelsel van mens, buffel, geit, kip, hert en varken. De groep werd gevonden in 2,3 procent van de onderzochte menselijke darmstalen, 11 procent bij varkens, 14 procent bij geiten, 11 procent bij kippen, 8 procent bij koeien en 26 procent bij buffels. Langlopend onderzoek wijst erop dat deze groep lange tijd aanwezig kan blijven in de darm van dezelfde persoon.\n\n## Nuance of misverstand\n\nEen virus in je darm vinden betekent niet dat het jou infecteert. De auteurs vermoeden dat egovirussen eencellige organismen in de darm besmetten, en zeggen uitdrukkelijk dat sluitend bewijs over de werkelijke gastheer nog ontbreekt. Ook de link met pokken is een hypothese: dat pokkenvirussen, inclusief dat van de menselijke pokken, van een darmvirus zouden afstammen, is een idee dat uit deze stamboom volgt, geen vaststelling. Persberichten die spreken over honderden miljoenen dragers rekenen een percentage om naar de wereldbevolking; dat cijfer staat niet in de studie zelf.\n\n## Wat je ermee doet\n\nGebruik dit als tegengif tegen het idee dat de biologie al in kaart is gebracht. Een groep grote virussen die in een kwart van de onderzochte buffels zit, viel pas op toen iemand oude data met een nieuwe methode doorzocht. Dat is ook een les voor je eigen werk: voor je nieuwe gegevens verzamelt, is de vraag of de gegevens die je al hebt ooit met de huidige vraag zijn doorgelicht.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">85.123 datasets opnieuw doorzocht</text>\n<rect x=\"30\" y=\"40\" width=\"300\" height=\"46\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<line x1=\"30\" y1=\"63\" x2=\"330\" y2=\"63\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"10 8\"><animate attributeName=\"stroke-dashoffset\" values=\"0;-36\" dur=\"3s\" repeatCount=\"indefinite\"/></line>\n<line x1=\"180\" y1=\"86\" x2=\"180\" y2=\"118\" stroke=\"#fff\" stroke-width=\"2\"/>\n<path d=\"M174 118 L186 118 L180 128 Z\" fill=\"#fff\"/>\n<rect x=\"100\" y=\"132\" width=\"160\" height=\"40\" rx=\"4\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<text x=\"180\" y=\"157\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">12 volledige genomen</text>\n<text x=\"180\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">darm van mens, varken, geit, buffel</text>\n<circle cx=\"60\" cy=\"63\" r=\"6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"4;8;4\" dur=\"4s\" repeatCount=\"indefinite\"/></circle>\n<circle cx=\"300\" cy=\"63\" r=\"6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"8;4;8\" dur=\"4s\" repeatCount=\"indefinite\"/></circle>\n</svg>",
+   "quiz": {
+    "q": "Hoe vond het team deze nieuwe virusgroep?",
+    "o": [
+     "Door nieuwe stalen te nemen bij buffels",
+     "Door 85.123 bestaande datasets opnieuw te doorzoeken",
+     "Door virussen in het lab te kweken"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nature",
+     "u": "https://www.nature.com/articles/s41586-026-11283-z"
+    },
+    {
+     "t": "Phys.org",
+     "u": "https://phys.org/news/2026-11-newly-gut-viruses-clues-smallpox.html"
     }
    ],
    "date": "2026-12-01T05:40:00Z"
