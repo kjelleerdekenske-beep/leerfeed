@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:45:56Z",
+ "updated": "2026-12-01T05:46:09Z",
  "cards": [
   {
    "cat": "geld",
@@ -597,6 +597,302 @@
     {
      "t": "Interaction Design Foundation, Hick-Hyman Law",
      "u": "https://ixdf.org/literature/article/the-hick-hyman-law-an-argument-against-complexity-in-user-interface-design"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Je fiets blijft niet rechtop door het gyroscoopeffect",
+   "body": "In 2011 bouwden onderzoekers van TU Delft en Cornell een fiets zonder gyroscoopeffect: elk wieltje kreeg een tegendraaiende schijf. Ook de naloop maakten ze licht negatief. Toch bleef de fiets zonder berijder overeind. Hun conclusie in Science: niet de draaiende wielen, maar vooral de verdeling van de massa, ook in het stuur, houdt een fiets stabiel.",
+   "take": "Duw je fiets eens zachtjes los en kijk naar het stuur: bij kantelen draait het vanzelf mee in de val. Daar zit het geheim.",
+   "deep": "## Hoe het werkt\n\nEen rijdende fiets die naar links begint te vallen, stuurt vanzelf naar links. Daardoor rollen de wielen terug onder het zwaartepunt en richt de fiets zich weer op. Dat zelfsturen kan verschillende oorzaken hebben. De bekendste uitleg is het gyroscoopeffect van de draaiende wielen. Een tweede is de naloop of 'trail': het contactpunt van het voorwiel ligt achter de lijn van de stuuras, zodat het wiel zich richt zoals het wieltje onder een winkelkar. Een derde is de manier waarop de massa over frame en stuur verdeeld is. Bij een gewone fiets werken die effecten samen, en dus kon je niet zien welke het zwaarst weegt.\n\n## Een voorbeeld\n\nDe onderzoekers bouwden daarom een vreemde testfiets, de 'two-mass-skate'. Die heeft kleine wieltjes, elk gekoppeld aan een schijf die de andere kant op draait. Zo heffen de draaimomenten elkaar op en valt het gyroscoopeffect weg. Het voorwiel raakt de grond bovendien een tikje vóór de stuuras, dus de naloop is licht negatief. Volgens de klassieke uitleg moest dit ding meteen omvallen. Toch reed hij, eenmaal op snelheid losgelaten, rechtop verder en herstelde hij zich na een duwtje opzij.\n\n## Wat onderzoek zegt\n\nHet artikel verscheen in april 2011 in Science, van Kooijman, Schwab en Meijaard (TU Delft) samen met Papadopoulos en Ruina (Cornell). Hun rekenmodel van een fiets telt een vijfentwintigtal parameters voor vorm en massaverdeling. Het voorspelt of, en vanaf welke snelheid, een bepaald ontwerp zichzelf in evenwicht houdt. Arend Schwab wees vooral op de ligging van het zwaartepunt van het stuurgedeelte: met de juiste massa vooraan stuurt de fiets snel genoeg in de val om overeind te blijven.\n\n## Nuance of misverstand\n\nHet onderzoek zegt niet dat gyroscoopeffect en naloop nutteloos zijn. Bij gewone fietsen helpen ze wel degelijk, en een fiets die stabiel is, kun je onstabiel maken door aan eender welke van die drie knoppen verkeerd te draaien. De boodschap is dat geen enkel effect op zich noodzakelijk is. Let ook op: het gaat om een fiets zonder berijder. Met iemand erop stuurt vooral de fietser zelf, vaak zonder het te beseffen.\n\n## Wat je ermee doet\n\nGeloof de eenvoudige uitleg 'de wielen werken als een tol' niet meer zomaar. En als je een kind leert fietsen: wat snelheid helpt echt, want zelfstabiliteit werkt pas boven een bepaalde snelheid. Tegen het vallen in sturen is precies wat een fiets ook zelf probeert te doen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"20\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><g><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 180 190;-8 180 190;0 180 190;8 180 190;0 180 190\" dur=\"6s\" repeatCount=\"indefinite\"/><circle cx=\"120\" cy=\"165\" r=\"25\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"165\" r=\"25\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"165\" r=\"12\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><circle cx=\"240\" cy=\"165\" r=\"12\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><path d=\"M120 165 L165 120 L225 120 L240 165\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"228\" cy=\"100\" r=\"9\" fill=\"#ffd166\"/></g><g><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 240 165;-14 240 165;0 240 165;14 240 165;0 240 165\" dur=\"6s\" begin=\"0.4s\" repeatCount=\"indefinite\"/><line x1=\"240\" y1=\"128\" x2=\"240\" y2=\"105\" stroke=\"#06d6a0\" stroke-width=\"3\"/></g><text x=\"228\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">massa vooraan</text><text x=\"95\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">kantelt: stuur draait mee</text><text x=\"120\" y=\"212\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">tegendraaiend wiel = geen gyro</text></svg>",
+   "quiz": {
+    "q": "Wat bewees de Delftse testfiets uit 2011?",
+    "o": [
+     "Dat een fiets zonder gyroscoopeffect onmiddellijk omvalt",
+     "Dat een fiets zonder gyroscoop- en naloopeffect toch stabiel kan zijn",
+     "Dat alleen de berijder een fiets in evenwicht houdt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Kooijman e.a. 2011, Science (pdf)",
+     "u": "https://gwern.net/doc/technology/2011-koojiman.pdf"
+    },
+    {
+     "t": "Cornell Chronicle",
+     "u": "https://news.cornell.edu/node/270218"
+    },
+    {
+     "t": "CORDIS (Europese Commissie)",
+     "u": "https://cordis.europa.eu/article/id/33320-new-research-uncovers-why-a-bicycle-stays-stable-when-moving"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een stapelwolk weegt zo'n 500 ton en zweeft toch",
+   "body": "Volgens de Amerikaanse geologische dienst USGS weegt een gemiddelde stapelwolk van een kubieke kilometer ongeveer 1,1 miljoen pond, ruim 500 ton water. Dat komt overeen met een halve gram water per kubieke meter wolk. Hij valt niet omdat dat water verdeeld is over piepkleine druppeltjes die nauwelijks vallen, gedragen door opstijgende lucht.",
+   "take": "Zie je een donkere wolk dikker worden? De druppels groeien. Zodra ze sneller vallen dan de lucht ze optilt, begint het te regenen.",
+   "deep": "## Hoe het werkt\n\nEen wolk is geen dampbel, maar een enorme verzameling zwevende waterdruppeltjes of ijskristalletjes. Elk druppeltje ondervindt zwaartekracht, maar ook luchtweerstand. Hoe kleiner een druppel, hoe groter zijn oppervlak in verhouding tot zijn gewicht, en hoe trager hij valt. Wolkendruppels zijn zo klein dat hun valsnelheid verwaarloosbaar is. Tegelijk stijgt er in een stapelwolk warme lucht op. Zolang die opwaartse stroming minstens even snel gaat als de druppels vallen, blijven ze ter plaatse hangen. Het gewicht is er dus wel, maar het is opgesplitst in miljarden deeltjes die elk door de lucht gedragen worden.\n\n## Een voorbeeld\n\nDenk aan een mooie zomerse namiddag aan de kust, met witte bloemkoolwolken boven de duinen. Een kubieke meter van zo'n wolk bevat ongeveer een halve gram water, minder dan een theelepel. Maar een wolk van een kilometer breed, lang en hoog telt een miljard kubieke meter. Een miljard keer een halve gram geeft een half miljoen kilogram, of ruim 500 ton. Dat is in de orde van honderd olifanten, die boven je hoofd zweven.\n\n## Wat onderzoek zegt\n\nDe USGS rekent in zijn Water Science School met precies die schatting: een gemiddelde stapelwolk van een kilometer op een kilometer weegt ongeveer 1,1 miljoen pond, ruim 500.000 kilogram. Meteorologen leggen uit dat de druppels even snel of trager vallen dan de opwaartse lucht in de wolk, waardoor ze in feite blijven zweven. Regen ontstaat pas wanneer druppels botsen en samensmelten tot ze zo zwaar zijn dat hun valsnelheid de opwaartse stroming overtreft. Hoe sterker de opwaartse lucht, hoe groter de druppels kunnen worden voor ze vallen.\n\n## Nuance of misverstand\n\nDe 500 ton is een ruwe schatting voor een gemiddelde stapelwolk. Andere bronnen rekenen met een hogere dichtheid en komen dan op het dubbele uit. Onweerswolken zijn veel groter en bevatten veel meer water, dus die wegen nog veel meer. Het misverstand is dat wolken 'lichter dan lucht' zouden zijn. De druppels zelf zijn zwaarder dan lucht, ze vallen alleen ontzettend traag.\n\n## Wat je ermee doet\n\nKijk anders naar de lucht: een stapelwolk is een watertank die door opstijgende lucht omhoog gehouden wordt. Groeit een wolk sterk de hoogte in en wordt hij donker van onderen, dan worden de druppels groter en zwaarder en is een bui niet ver meer.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M110 120 Q100 85 135 80 Q145 50 180 58 Q210 40 235 65 Q270 65 268 95 Q285 120 255 125 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><g><circle cx=\"130\" cy=\"80\" r=\"2\" fill=\"#fff\"/><circle cx=\"160\" cy=\"95\" r=\"2\" fill=\"#fff\"/><circle cx=\"190\" cy=\"75\" r=\"2\" fill=\"#fff\"/><circle cx=\"220\" cy=\"90\" r=\"2\" fill=\"#fff\"/><circle cx=\"250\" cy=\"82\" r=\"2\" fill=\"#fff\"/><circle cx=\"175\" cy=\"110\" r=\"2\" fill=\"#fff\"/><circle cx=\"205\" cy=\"112\" r=\"2\" fill=\"#fff\"/><circle cx=\"145\" cy=\"105\" r=\"2\" fill=\"#fff\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 6;0 0\" dur=\"4s\" repeatCount=\"indefinite\"/></g><g><line x1=\"190\" y1=\"205\" x2=\"190\" y2=\"150\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M183 152 L190 140 L197 152 Z\" fill=\"#06d6a0\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 10;0 -6;0 10\" dur=\"4s\" repeatCount=\"indefinite\"/></g><line x1=\"60\" y1=\"130\" x2=\"60\" y2=\"170\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M53 168 L60 180 L67 168 Z\" fill=\"#ff6b9d\"/><text x=\"180\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1 km³ cumulus: ca. 500 ton water</text><text x=\"60\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zwaarte</text><text x=\"250\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">opstijgende lucht</text><text x=\"320\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mini-</text><text x=\"320\" y=\"124\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">druppels</text></svg>",
+   "quiz": {
+    "q": "Waarom valt een wolk van honderden tonnen water niet naar beneden?",
+    "o": [
+     "Waterdamp is lichter dan lucht en duwt de wolk omhoog",
+     "Wolken bevatten eigenlijk bijna geen water",
+     "Piepkleine druppels vallen traag en opstijgende lucht houdt ze omhoog"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "USGS: How much does a cloud weigh?",
+     "u": "https://www.usgs.gov/media/images/how-much-does-cloud-weigh"
+    },
+    {
+     "t": "Live Science: Why do clouds float?",
+     "u": "https://livescience.com/planet-earth/why-do-clouds-float"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Deze sidderaal geeft schokken tot 860 volt",
+   "body": "In 2019 toonden onderzoekers rond de Smithsonian-bioloog de Santana in Nature Communications dat er niet één maar drie soorten sidderaal bestaan. Een nieuwe soort, Electrophorus voltai, gaf een ontlading van 860 volt: de hoogste ooit gemeten bij een dier. Het geheim: duizenden cellen die elk een fractie van een volt leveren, staan achter elkaar geschakeld.",
+   "take": "Onthoud het principe van een batterij-pakket: kleine spanningen in serie tellen op. De sidderaal en Volta's batterij werken zo.",
+   "deep": "## Hoe het werkt\n\nDe sidderaal leeft in Zuid-Amerikaanse rivieren. Zijn elektrische organen zijn opgebouwd uit platte cellen, elektrocyten, die op een zenuwsignaal allemaal tegelijk hun membraan laten ontladen. Eén cel levert maar ongeveer 0,15 volt. Maar de cellen liggen in lange kolommen achter elkaar, zoals batterijen in een zaklamp. Bij zo'n serieschakeling tellen de spanningen op. Naast elkaar liggende kolommen zorgen dan weer voor extra stroom.\n\n## Een voorbeeld\n\nEen leerboek-rekensom maakt het tastbaar: een kolom van 3000 elektrocyten die elk 0,15 volt geven, levert samen 450 volt. Leg er nog meer achter elkaar en je komt boven de spanning van een stopcontact uit. Waarom zoveel spanning? Zoet rivierwater geleidt slecht. Om in dat water toch een flinke stroom door een prooi te jagen, heb je veel spanning nodig. Zeeroggen, die in zout en dus goed geleidend water leven, werken net andersom: lagere spanning, meer stroom.\n\n## Wat onderzoek zegt\n\nHet team van de Santana (Smithsonian) onderzocht 107 sidderalen uit Brazilië, Frans-Guyana, Guyana en Suriname. Op basis van genetische verschillen bleken het drie soorten te zijn: de bekende Electrophorus electricus en twee nieuwe, E. voltai en E. varii. E. voltai, genoemd naar batterij-uitvinder Alessandro Volta, leeft in de hooglanden van het Braziliaanse schild. Bij veldmetingen gaf een exemplaar een ontlading van 860 volt, ver boven de 650 volt die tot dan toe voor sidderalen werd opgegeven. De studie verscheen in september 2019 in Nature Communications.\n\n## Nuance of misverstand\n\nDe 860 volt is een piekwaarde, gemeten bij één dier, en er werden maar een handvol vissen op de meetapparatuur aangesloten. Het record kan dus hoger of lager liggen voor de soort als geheel. Spanning is ook niet hetzelfde als gevaar: de stroom en de duur van de schok tellen evenzeer. Spectaculaire cijfers zeggen dus niet alles over de risico's.\n\n## Wat je ermee doet\n\nZie je ergens een batterijpakket, in een e-bike of een afstandsbediening, denk dan aan de sidderaal: kleine cellen, slim geschakeld, geven samen een grote spanning. Volta haalde zijn inspiratie voor de eerste batterij trouwens bij precies zo'n elektrische vis.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"50\" y=\"80\" width=\"34\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14)\" dur=\"3s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></rect><text x=\"67\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">+</text><rect x=\"95\" y=\"80\" width=\"34\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14)\" dur=\"3s\" begin=\"0.4s\" repeatCount=\"indefinite\"/></rect><text x=\"112\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">+</text><rect x=\"140\" y=\"80\" width=\"34\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14)\" dur=\"3s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></rect><text x=\"157\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">+</text><rect x=\"185\" y=\"80\" width=\"34\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14)\" dur=\"3s\" begin=\"1.2s\" repeatCount=\"indefinite\"/></rect><text x=\"202\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">+</text><rect x=\"230\" y=\"80\" width=\"34\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14)\" dur=\"3s\" begin=\"1.6s\" repeatCount=\"indefinite\"/></rect><text x=\"247\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">+</text><rect x=\"275\" y=\"80\" width=\"34\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14)\" dur=\"3s\" begin=\"2.0s\" repeatCount=\"indefinite\"/></rect><text x=\"292\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">+</text><line x1=\"50\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M298 153 L310 160 L298 167 Z\" fill=\"#06d6a0\"/><text x=\"180\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">elektrocyten in serie</text><text x=\"180\" y=\"185\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">spanningen tellen op</text><text x=\"67\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">±0,15 V</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">duizenden cellen: honderden volt</text></svg>",
+   "quiz": {
+    "q": "Hoe haalt een sidderaal honderden volt uit cellen die elk maar ongeveer 0,15 volt leveren?",
+    "o": [
+     "De cellen staan in serie, zodat hun spanningen optellen",
+     "Hij laadt zich op door stroom uit het rivierwater op te nemen",
+     "Eén enkele reuzencel maakt de hele schok"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Smithsonian Magazine, 2019",
+     "u": "https://www.smithsonianmag.com/smithsonian-institution/smithsonian-researchers-triple-number-electric-eel-fish-species-including-one-record-setting-shock-ability-180973079/"
+    },
+    {
+     "t": "University of Western Australia: electric eels",
+     "u": "https://www.uwa.edu.au/study/-/media/faculties/science/docs/electric-eels.pdf"
+    },
+    {
+     "t": "Oxford, Hill e.a. Animal Physiology, box 20.1",
+     "u": "https://learninglink.oup.com/access/content/hill-4e-student-resources/hill-4e-box-extension-20-1"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Zeewater bevriest pas bij bijna twee graden onder nul",
+   "body": "Zeewater met een gewoon zoutgehalte van zo'n 35 gram per liter bevriest pas rond -1,8 à -2 °C. Opgelost zout zit de ijsvorming in de weg. Als het toch bevriest, past dat zout niet in de ijskristallen: het wordt grotendeels uitgestoten. Zee-ijs is daardoor veel minder zout dan de zee eronder, zeker als het ouder wordt.",
+   "take": "Strooien met zout op een oprit werkt om dezelfde reden: zout verlaagt het vriespunt, tot het te koud wordt.",
+   "deep": "## Hoe het werkt\n\nOm te bevriezen moeten watermoleculen zich ordenen in een regelmatig kristalrooster. Opgeloste zoutdeeltjes zitten daarbij in de weg. Het water heeft dus een lagere temperatuur nodig voor het ijs kan winnen: dat heet vriespuntsdaling. Hoe zouter, hoe lager het vriespunt. Voor gewoon zeewater met ongeveer 35 promille zout ligt dat rond -1,8 tot -2 °C, afhankelijk van de bron en de exacte samenstelling. Als de ijskristallen dan toch groeien, bouwen ze vooral zuiver water in. Het zout blijft achter in het water eronder of in kleine pekelzakjes tussen de kristallen.\n\n## Een voorbeeld\n\nIn een strenge winter kan de Schelde bij Antwerpen nog wat ijsschotsen tonen, terwijl de Noordzee bij Oostende open blijft. Zout is een deel van de verklaring, maar er speelt nog iets: zeewater wordt zwaarder naarmate het afkoelt, ook vlak boven het vriespunt. Afgekoeld oppervlaktewater zakt dus weg en wordt vervangen door warmer water van onderen. Een hele waterkolom moet afkoelen voor er ijs kan ontstaan. Zoet water gedraagt zich anders en vriest daardoor sneller aan de oppervlakte dicht.\n\n## Wat onderzoek zegt\n\nHet Amerikaanse sneeuw- en ijsdatacentrum NSIDC legt uit dat jong zee-ijs nog vrij zout is, omdat er druppels geconcentreerde pekel in de ijsstructuur vastzitten. Die pekel sijpelt geleidelijk naar beneden weg. Volgens ijsonderzoekers zakt het zoutgehalte van het ijs van aanvankelijk meer dan 10 promille naar minder dan 5 promille, tegenover zo'n 35 promille in de zee. De uitgestoten pekel is zwaar en zinkt, waardoor het water onder het ijs zouter, kouder en dichter wordt.\n\n## Nuance of misverstand\n\n'Zee-ijs is zoet' is een vereenvoudiging. Het ijs is duidelijk minder zout dan zeewater, maar zeker jong ijs bevat nog pekel. Ook het precieze vriespunt verschilt met het zoutgehalte: in brakker water ligt het dichter bij nul.\n\n## Wat je ermee doet\n\nBegrijp waarom zout strooien helpt: het verlaagt het vriespunt van het water op de weg. Maar bij strenge vorst, ver onder dat verlaagde vriespunt, werkt het minder goed. En kijk je naar beelden van poolijs: het water eronder is net extra zout geworden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"70\" x2=\"330\" y2=\"70\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><line x1=\"40\" y1=\"160\" x2=\"330\" y2=\"160\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><rect x=\"140\" y=\"80\" width=\"12\" height=\"80\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"142\" y=\"100\" width=\"8\" height=\"58\" fill=\"#ff6b9d\"><animate attributeName=\"y\" values=\"90;150;90\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"height\" values=\"68;8;68\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><circle cx=\"146\" cy=\"168\" r=\"10\" fill=\"#ff6b9d\"/><g><circle cx=\"250\" cy=\"110\" r=\"4\" fill=\"#ffd166\"/><animateMotion dur=\"5s\" repeatCount=\"indefinite\" path=\"M0 -20 L0 40\"/></g><path d=\"M220 80 L280 80\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"46\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">0 °C zoet water bevriest</text><text x=\"46\" y=\"154\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">ca. -1,9 °C zeewater</text><text x=\"250\" y=\"75\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zee-ijs</text><text x=\"290\" y=\"135\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zout zakt weg</text><text x=\"180\" y=\"210\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zout verlaagt het vriespunt</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er met het zout als zeewater bevriest?",
+    "o": [
+     "Het wordt volledig mee ingevroren in de ijskristallen",
+     "Het verdampt naar de lucht",
+     "Het wordt grotendeels uitgestoten naar het water eronder"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Britannica: Seawater, thermal properties",
+     "u": "https://britannica.com/science/seawater/Thermal-properties"
+    },
+    {
+     "t": "NSIDC: sea ice",
+     "u": "https://nsidc.org/ru/node/26075"
+    },
+    {
+     "t": "Meereisportal: freezing processes",
+     "u": "https://meereisportal.de/en/learn-more/sea-ice-physics/freezing-processes"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een haai heeft geen enkel bot in zijn lijf",
+   "body": "Het skelet van een haai bestaat uit kraakbeen, niet uit bot. Na de dood vergaat dat snel, dus volledige fossiele haaien zijn zeldzaam. Wat wel overblijft, zijn tanden: sommige soorten verslijten er volgens het Natural History Museum in Londen zo'n 30.000 in hun leven. Haaientanden zijn daardoor het talrijkste fossiel van alle gewervelde dieren.",
+   "take": "Vind je een glanzend, driehoekig fossieltje? Denk aan een haaientand: het meest voorkomende fossiel van gewervelde dieren.",
+   "deep": "## Hoe het werkt\n\nHaaien en roggen horen bij de kraakbeenvissen. Hun skelet is opgebouwd uit kraakbeen. Dat is zachter dan bot, en het fossiliseert slecht: na de dood breekt het snel af. Tanden zijn een ander verhaal. Ze bestaan uit dentine met een dun, hard buitenlaagje van glazuurachtig 'enameloïd'. Bovendien vervangt een haai zijn tanden voortdurend, zijn leven lang. Elke verloren tand kan op de zeebodem belanden en in het sediment bewaard blijven.\n\n## Een voorbeeld\n\nDe bekendste uitgestorven haai, de megalodon, kennen we vooral van zijn reusachtige tanden. Uit hun grootte leiden wetenschappers af hoe groot het dier ongeveer was. Uit bijtsporen op fossiele walvisbotten blijkt wat hij at. Zo reconstrueren onderzoekers een dier waarvan het skelet zo goed als verdwenen is.\n\n## Wat onderzoek zegt\n\nHet Natural History Museum in Londen schrijft dat sommige haaiensoorten zo'n 30.000 tanden verslijten in hun leven. Omdat haaien dat al miljoenen jaren doen, zijn haaientanden het meest voorkomende fossiel van gewervelde dieren. Paleontologen halen er veel uit: de vorm verraadt het dieet, en scheikundige analyse van het tandmateriaal toont waar in de voedselketen een soort zat. Onderzoekers van het Florida Museum volgden bijvoorbeeld hoe de tanden van megalodon en zijn voorouders geleidelijk hun kleine zijpunten verloren, tot die rond 7,6 miljoen jaar geleden helemaal verdwenen waren.\n\n## Nuance of misverstand\n\n'Geen bot' betekent niet dat een haai geen skelet heeft: het is er wel, maar uit een ander materiaal dat slecht bewaard blijft. Tanden geven ook maar een onvolledig beeld. Lichaamslengte, vorm en gedrag van uitgestorven haaien zijn schattingen op basis van tanden, vergeleken met haaien die nu leven. Daarom verschillen reconstructies van megalodon nogal van elkaar.\n\n## Wat je ermee doet\n\nOnthoud dat afwezigheid van fossielen niet betekent dat een dier er niet was: het kan zijn dat zijn lichaam gewoon slecht bewaard bleef. En vind je zelf een driehoekig, glanzend fossieltje: grote kans dat het een haaientand is, achtergelaten door een dier waarvan verder niets overbleef.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 100 Q110 60 200 80 L230 40 L240 85 Q300 95 330 70 L320 105 L330 140 Q300 115 240 120 Q150 140 40 100 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 5\"><animate attributeName=\"opacity\" values=\"1;0.2;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><path d=\"M60 102 L66 92 L72 102 Z M76 104 L82 94 L88 104 Z\" fill=\"#ffd166\"/><line x1=\"40\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><g><path d=\"M-6 0 L0 -12 L6 0 Z\" fill=\"#ffd166\"/><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M75 110 Q90 150 120 175\"/></g><text x=\"200\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">skelet = kraakbeen</text><text x=\"240\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kraakbeen vergaat</text><text x=\"120\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tanden blijven: fossiel</text></svg>",
+   "quiz": {
+    "q": "Waarom vinden paleontologen vooral tanden van uitgestorven haaien?",
+    "o": [
+     "Haaien hadden alleen tanden en geen skelet",
+     "Hun kraakbeenskelet vergaat snel, terwijl de harde tanden bewaard blijven",
+     "Botten van haaien werden allemaal door andere dieren opgegeten"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Natural History Museum: shark teeth",
+     "u": "https://www.nhm.ac.uk/discover/what-can-shark-teeth-tell-us.html"
+    },
+    {
+     "t": "AMNH: Why are fossil shark skeletons so rare?",
+     "u": "https://www.amnh.org/explore/videos/research-and-collections/why-are-fossil-shark-skeletons-so-rare"
+    },
+    {
+     "t": "Florida Museum: megalodon teeth",
+     "u": "https://www.floridamuseum.ufl.edu/science/megalodons-teeth-evolved-into-the-ultimate-cutting-tools/"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Je werkgeheugen houdt eerder 4 dan 7 dingen vast",
+   "body": "In 1956 schreef George Miller over het 'magische getal zeven, plus of min twee'. In 2001 zette Nelson Cowan de studies op een rij waarin mensen niet konden groeperen of herhalen. Dan blijven er gemiddeld maar drie à vier brokken over. Wie meer onthoudt, bundelt slim: dat heet chunking.",
+   "take": "Moet je een nummer onthouden? Knip het in drie of vier logische groepjes in plaats van losse cijfers.",
+   "deep": "## Hoe het werkt\n\nJe werkgeheugen is de mentale werkbank waarop je informatie even vasthoudt terwijl je ermee bezig bent: een code, een adres, de stappen van een recept. Die werkbank heeft een beperkte capaciteit. Maar wat telt als één item, is rekbaar. Psychologen spreken van 'chunks': brokken informatie die voor jou een geheel vormen. Losse letters zijn elk een chunk. Een bekend woord is ook één chunk, al bestaat het uit veel letters. Hoe meer je over iets weet, hoe groter de brokken die je kunt maken, en hoe meer je effectief onthoudt.\n\n## Een voorbeeld\n\nNeem een gsm-nummer als 0475 12 34 56. Als tien losse cijfers is dat lastig. Maar 0475 herken je als een bekend begin, en de rest knip je in paren. Plots heb je nog maar vier brokken. Wie een rijksregisternummer of IBAN-nummer probeert te onthouden, doet hetzelfde: groeperen in stukjes die al een betekenis hebben.\n\n## Wat onderzoek zegt\n\nGeorge Miller publiceerde in 1956 zijn beroemde artikel over het 'magische getal zeven'. Volgens latere analyses was dat getal vooral een ruwe schatting en een retorische vondst; Millers echte punt was dat groeperen de capaciteit vergroot. In 2001 verscheen in Behavioral and Brain Sciences het overzichtsartikel van Nelson Cowan (University of Missouri). Hij bekeek situaties waarin mensen niet konden groeperen of in stilte herhalen, bijvoorbeeld omdat de informatie te snel kwam of ze er niet op letten. Dan kwam de capaciteit telkens uit op ongeveer drie tot vier brokken. Ook bij langere eenheden, zoals korte zinnen of uitdrukkingen, onthouden jongvolwassenen er ongeveer drie à vier.\n\n## Nuance of misverstand\n\nHet getal vier is geen harde wet. Onderzoekers discussiëren nog over de vraag of het werkgeheugen echt een vast aantal 'plaatsen' heeft, of eerder beperkt wordt door tijd en aandacht. De capaciteit hangt ook af van de taak en het soort materiaal. En zeven is niet 'fout': met herhalen en groeperen haal je die score vaak wel. Het punt is dat de kale capaciteit lager ligt dan we dachten.\n\n## Wat je ermee doet\n\nOntwerp voor vier. Zet in een presentatie, een to-dolijst of een uitleg aan een collega niet meer dan drie à vier hoofdpunten tegelijk. Groepeer lange reeksen in logische blokjes. En schrijf op wat je echt moet onthouden: dan blijft je werkbank vrij voor het denkwerk.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"70\" y=\"90\" width=\"44\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"92\" cy=\"112\" r=\"10\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><rect x=\"130\" y=\"90\" width=\"44\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"152\" cy=\"112\" r=\"10\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"6s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><rect x=\"190\" y=\"90\" width=\"44\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"212\" cy=\"112\" r=\"10\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><rect x=\"250\" y=\"90\" width=\"44\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"272\" cy=\"112\" r=\"10\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"6s\" begin=\"3s\" repeatCount=\"indefinite\"/></circle><rect x=\"290\" y=\"90\" width=\"44\" height=\"44\" rx=\"6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"180\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">werkgeheugen: ongeveer 4 plaatsen</text><text x=\"312\" y=\"160\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vol</text><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">0475 | 12 | 34 | 56: groepjes</text><text x=\"180\" y=\"210\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">chunking = meer in één plaats</text></svg>",
+   "quiz": {
+    "q": "Hoeveel brokken houdt het werkgeheugen volgens Cowan (2001) ongeveer vast als groeperen en herhalen niet lukt?",
+    "o": [
+     "Ongeveer 3 à 4",
+     "Precies 7",
+     "Ongeveer 12"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Cowan 2001, Behavioral and Brain Sciences (PubMed)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/11515286/"
+    },
+    {
+     "t": "Cowan 2001, volledige tekst (Univ. of Missouri)",
+     "u": "https://memory.psych.missouri.edu/assets/doc/articles/2001/cowan-bbs-2001.pdf"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Kogelgaten op teruggekeerde bommenwerpers tonen net de sterke plekken",
+   "body": "In 1943 schreef statisticus Abraham Wald voor de Statistical Research Group van Columbia University een reeks technische nota's: hoe schat je de kwetsbaarheid van vliegtuigen als je alleen de teruggekeerde ziet? Zijn inzicht: treffers op overlevers tonen waar een toestel schade verdraagt. Het populaire verhaal met de kaart vol rode stippen is grotendeels later verfraaid.",
+   "take": "Vraag bij elk succesverhaal: wie of wat zie ik hier niet, omdat het onderweg is afgevallen?",
+   "deep": "## Hoe het werkt\n\nDe overlevingsfout, of survivorship bias, ontstaat wanneer je alleen kijkt naar wat een selectie heeft overleefd en vergeet dat de rest uit beeld is verdwenen. Bij vliegtuigen werkt dat zo: je telt treffers op toestellen die terugkomen. Als treffers ongeveer willekeurig over het toestel verspreid raken, zou je ook overal gaten verwachten. Zie je op een bepaald onderdeel bij overlevers opvallend weinig gaten, dan is de logische verklaring niet dat daar nooit geschoten werd. Wel dat toestellen die dáár geraakt werden, niet meer terugkwamen.\n\n## Een voorbeeld\n\nDezelfde redenering zie je overal. Succesvolle ondernemers die hun studies niet afmaakten, halen het nieuws; de duizenden bij wie het misliep, niet. Oude huizen in een Vlaams dorp lijken steviger gebouwd dan nieuwe, maar de slecht gebouwde oude huizen zijn al lang afgebroken. Wie alleen naar de overlevers kijkt, trekt de verkeerde les.\n\n## Wat onderzoek zegt\n\nWald werkte tijdens de Tweede Wereldoorlog voor de Statistical Research Group aan Columbia University. In 1943 schreef hij een reeks memoranda over het schatten van de kwetsbaarheid van vliegtuigen op basis van schade bij overlevende toestellen. Die nota's werden nooit extern gepubliceerd, tot het Amerikaanse Center for Naval Analyses ze in 1980 herdrukte. In 1984 vatten Marc Mangel en Francisco Samaniego zijn methode toegankelijker samen in het Journal of the American Statistical Association. Wiskundige Bill Casselman (American Mathematical Society) wijst erop dat de memoranda zwaar technisch zijn en dat ze de enige echt betrouwbare bron zijn over wat Wald deed.\n\n## Nuance of misverstand\n\nHet bekende verhaal, met legerofficieren die pantser willen op de plekken met de meeste gaten en een slimme wiskundige die hen in een vergaderzaal corrigeert, is volgens Casselman een kern van waarheid met weinig bewijs voor de mooiste details. Ook de bekende tekening van een bommenwerper vol rode stippen is een latere illustratie, geen document uit Walds werk. Wald schreef vooral formules om de overlevingskans na een treffer te schatten, en sommige navertellingen schrijven het idee zelfs aan Britse onderzoekers toe.\n\n## Wat je ermee doet\n\nZoek bij elke analyse naar de ontbrekende gevallen. Kijk je naar klanten die bleven, vraag dan ook waarom anderen opzegden. Lees je over strategieën van winnaars, zoek dan wie dezelfde strategie volgde en verloor. De vraag 'wat zie ik niet?' is vaak de belangrijkste.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60 105 L300 105 M175 40 L175 170 M260 90 L285 90 L285 120 L260 120\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"95\" width=\"240\" height=\"20\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M155 45 L195 45 L195 165 L155 165 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"100\" r=\"3\" fill=\"#ff6b9d\"/><circle cx=\"130\" cy=\"112\" r=\"3\" fill=\"#ff6b9d\"/><circle cx=\"215\" cy=\"95\" r=\"3\" fill=\"#ff6b9d\"/><circle cx=\"240\" cy=\"108\" r=\"3\" fill=\"#ff6b9d\"/><circle cx=\"200\" cy=\"140\" r=\"3\" fill=\"#ff6b9d\"/><circle cx=\"225\" cy=\"60\" r=\"3\" fill=\"#ff6b9d\"/><circle cx=\"150\" cy=\"98\" r=\"3\" fill=\"#ff6b9d\"/><circle cx=\"80\" cy=\"105\" r=\"14\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"10;18;10\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"175\" cy=\"105\" r=\"14\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"10;18;10\" dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">terug met gaten = treffers die je overleeft</text><text x=\"110\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geen gaten hier?</text><text x=\"250\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">daar raak = niet terug</text></svg>",
+   "quiz": {
+    "q": "Wat is het betrouwbaarst gedocumenteerd over Abraham Wald en de vliegtuigen?",
+    "o": [
+     "Een bekende tekening van een bommenwerper vol rode stippen die hij zelf maakte",
+     "Een reeks technische memoranda uit 1943 over het schatten van kwetsbaarheid uit schade bij overlevers",
+     "Een vergadering waarin hij generaals publiek terechtwees"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Casselman, The Legend of Abraham Wald (AMS)",
+     "u": "https://www.ams.org/samplings/feature-column/fc-2016-06"
+    },
+    {
+     "t": "CNA: Wald, A Method of Estimating Plane Vulnerability",
+     "u": "https://www.cna.org/analyses/1980/a-method-of-estimating-plane-vulnerability"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Plots een andere persoon voor je: half merkt niets",
+   "body": "In 1998 lieten Daniel Simons en Daniel Levin een onderzoeker op de campus van Cornell de weg vragen aan voorbijgangers. Midden in het gesprek droegen twee mannen een deur tussen hen door, en achter die deur werd de vraagsteller vervangen door iemand anders. Van de 15 voorbijgangers merkte ongeveer de helft niet dat ze plots met een ander praatten.",
+   "take": "Vertrouw niet op 'dat zou ik gezien hebben': benoem bij overdrachten op het werk expliciet wie wat overneemt.",
+   "deep": "## Hoe het werkt\n\nWe hebben het gevoel dat we onze omgeving in detail zien, maar onze hersenen slaan veel minder op dan we denken. Wat we niet bewust in de aandacht hebben, wordt nauwelijks vastgehouden. Als er dan iets verandert tijdens een korte onderbreking, zoals een knipoog, een sprong van de blik of een voorwerp dat voorbijkomt, is er geen goed 'voor'-beeld om mee te vergelijken. Psychologen noemen dat change blindness, veranderingsblindheid. We vullen de gaten in met wat we verwachten: in dit geval dat een persoon met wie we praten niet plots iemand anders wordt.\n\n## Een voorbeeld\n\nStel dat je aan het loket van een station of gemeentehuis staat en de bediende even achter een kast verdwijnt. Een collega komt terug en helpt je verder. Grote kans dat je het niet opmerkt als je niet bewust op het gezicht lette, zeker als beiden een gelijkaardig uniform dragen. Je weet nog wel wat er gezegd werd, maar niet precies wie het zei.\n\n## Wat onderzoek zegt\n\nDaniel Simons en Daniel Levin publiceerden hun deurexperiment in 1998 in Psychonomic Bulletin & Review. Een onderzoeker sprak voorbijgangers op de campus van Cornell University aan met een kaart en vroeg de weg. Na enkele seconden droegen twee mannen een deur tussen hen door. In die korte onderbreking werd de vraagsteller vervangen door een andere man. De twee mannen hadden andere kleren, een andere lengte en een andere stem. Toch merkte ongeveer de helft van de 15 voorbijgangers niets van de wissel. Het doel was om veranderingsblindheid te tonen in een echte, persoonlijke ontmoeting, niet alleen bij foto's op een scherm.\n\n## Nuance of misverstand\n\nHet gaat om een kleine steekproef, en de helft merkte de wissel wél. Het effect betekent niet dat mensen dom of onoplettend zijn: ons brein besteedt aandacht efficiënt aan wat er doorgaans toe doet. Bij een wegbeschrijving is dat de kaart en de route, niet het gezicht.\n\n## Wat je ermee doet\n\nWees voorzichtig met 'ik zou dat zeker gezien hebben'. Dat geldt voor getuigenissen, voor verkeer en voor werk waar overdrachten gebeuren. Bij belangrijke wissels, zoals een dienstoverdracht in een ziekenhuis, helpt het om bewust te benoemen wie wat overneemt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"70\" cy=\"90\" r=\"16\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"70\" y1=\"106\" x2=\"70\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"90\" r=\"16\" fill=\"#ffd166\"><animate attributeName=\"fill\" values=\"#ffd166;#ffd166;#06d6a0;#06d6a0;#ffd166\" keyTimes=\"0;0.45;0.5;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><line x1=\"290\" y1=\"106\" x2=\"290\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"0\" y=\"60\" width=\"50\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"x\" values=\"-60;-60;155;370;370\" keyTimes=\"0;0.3;0.5;0.7;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vraagt de weg ...</text><text x=\"70\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voorbijganger</text><text x=\"290\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">andere persoon</text><text x=\"180\" y=\"210\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ongeveer de helft merkt de wissel niet</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er in het deurexperiment van Simons en Levin (1998)?",
+    "o": [
+     "Voorbijgangers moesten een deur openen en vonden dan een andere kamer",
+     "Proefpersonen keken naar foto's waarin een deur van kleur veranderde",
+     "Achter een voorbijgedragen deur werd de vraagsteller vervangen, en ongeveer de helft merkte het niet"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Simons & Levin 1998, Psychonomic Bulletin & Review (pdf)",
+     "u": "https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/1998-simons.pdf"
+    },
+    {
+     "t": "APA Monitor on Psychology, 2006",
+     "u": "https://www.apa.org/monitor/oct06/eyes"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Met een volle maag onderschat je je latere honger",
+   "body": "Daniel Read en Barbara van Leeuwen lieten in 1998 Nederlandse kantoormedewerkers een snack kiezen die ze een week later zouden krijgen. Wie bij het kiezen honger had, koos vaker iets ongezonds, ook voor later. Op het moment zelf koos iedereen veel vaker ongezond dan bij vooraf kiezen. Je huidige toestand kleurt je voorspelling: de hot-cold empathy gap.",
+   "take": "Plan je snacks voor morgen niet met een volle maag: houd rekening met de honger die je straks wél zult voelen.",
+   "deep": "## Hoe het werkt\n\nAls we voorspellen wat we later zullen willen, gebruiken we onze huidige gevoelens als vertrekpunt. Wie verzadigd is, kan zich moeilijk inleven in hoe sterk honger straks zal trekken. Wie honger heeft, overschat dan weer hoe hongerig hij later zal zijn. Gedragseconoom George Loewenstein noemde dat de empathy gap: een kloof tussen hoe we ons voelen in een 'koele' toestand en in een 'hete' toestand van honger, vermoeidheid of opwinding. We onderschatten hoe sterk zo'n hete toestand ons gedrag zal sturen.\n\n## Een voorbeeld\n\nNa een stevige maaltijd neem je je voor om morgen op het werk alleen een appel te eten. Rond vier uur 's namiddags staat de koffieautomaat naast de snoepautomaat, en de appel blijft in je tas. Je vorige voornemen was oprecht, maar gemaakt door een versie van jezelf die geen honger had.\n\n## Wat onderzoek zegt\n\nRead en van Leeuwen publiceerden hun studie in 1998 in Organizational Behavior and Human Decision Processes. Ze bezochten een Nederlands kantoorgebouw met zo'n 200 deelnemers. Die kozen vooraf uit gezonde en ongezonde snacks, die ze een week later op een vast moment zouden krijgen. Sommigen kozen terwijl ze verzadigd waren, anderen terwijl ze honger hadden. Een week later, op het moment van levering, mochten ze opnieuw kiezen. Wie honger had op het moment van kiezen, koos vaker ongezond, ook voor een moment een week later. En voor directe consumptie kozen deelnemers veel vaker een ongezonde snack dan bij de keuze vooraf.\n\n## Nuance of misverstand\n\nHet gaat om één studie met snacks, en de effecten verschillen per persoon. Het empathy gap-idee is wel breder onderzocht, met pijn, vermoeidheid en verslaving. Het betekent niet dat vooraf plannen zinloos is: vooraf kiezen leidde net tot gezondere keuzes. Het probleem is vooral dat we die keuze later weer overboord gooien.\n\n## Wat je ermee doet\n\nMaak het je toekomstige, hongerige zelf makkelijk. Neem een gezonde snack mee die je echt lekker vindt, zodat je niet hoeft te kiezen bij de automaat. Doe geen boodschappen met een lege maag. En leg vooraf gemaakte keuzes vast, bijvoorbeeld met een online bestelling.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"60\" width=\"110\" height=\"110\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"210\" y=\"60\" width=\"110\" height=\"110\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"155\" y1=\"115\" x2=\"195\" y2=\"115\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M193 108 L205 115 L193 122 Z\" fill=\"#fff\"/><circle cx=\"95\" cy=\"115\" r=\"22\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"22;14;22\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"265\" cy=\"115\" r=\"14\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"14;30;14\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"95\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">nu: volle maag</text><text x=\"265\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">later: honger</text><text x=\"95\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kiest fruit</text><text x=\"265\" y=\"190\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wil chocolade</text><text x=\"180\" y=\"212\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">je voorspelt met je huidige toestand</text></svg>",
+   "quiz": {
+    "q": "Wat ontdekten Read en van Leeuwen (1998) over snackkeuzes?",
+    "o": [
+     "Honger had geen invloed op keuzes voor de volgende week",
+     "Wie bij het kiezen honger had, koos vaker ongezond, ook voor een week later",
+     "Deelnemers kozen voor direct gebruik vaker fruit dan vooraf"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Read & van Leeuwen 1998 (PubMed)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/9831521/"
+    },
+    {
+     "t": "Read & van Leeuwen 1998, volledige tekst (Warwick)",
+     "u": "https://warwick.ac.uk/fac/soc/wbs/subjects/bsci/events/summerschool2017/abstracts/daniel_read_relevant_papers_-_predicting_hunger_the_effects_of_appetite_and.pdf"
+    }
+   ],
+   "date": "2026-12-01T05:40:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Wie je bestelling letterlijk herhaalt, krijgt meer fooi",
+   "body": "Rick van Baaren en collega's (Universiteit Nijmegen) lieten in 2003 een serveerster in een Nederlands restaurant de bestelling van de helft van haar klanten woord voor woord herhalen. Bij de andere helft deed ze dat niet. De nagebootste klanten gaven significant meer fooi. Een tweede experiment, met een vooraf gemeten basislijn, bevestigde het effect.",
+   "take": "Herhaal in een gesprek de woorden van de ander letterlijk bij het bevestigen, in plaats van ze in je eigen woorden samen te vatten.",
+   "deep": "## Hoe het werkt\n\nMensen bootsen elkaar voortdurend onbewust na: we nemen elkaars houding, tempo en woorden over. Psychologen noemen dat mimicry. Nagebootst worden voelt prettig, ook als je niet doorhebt dat het gebeurt. Het geeft een signaal van gelijkgestemdheid en aandacht: de ander heeft echt geluisterd. Volgens de onderzoekers maakt dat mensen ook vriendelijker en behulpzamer, niet alleen tegenover wie hen nabootst. Een letterlijk herhaalde bestelling is een kleine, maar heel duidelijke vorm van verbale nabootsing.\n\n## Een voorbeeld\n\nJe bestelt op een terras in Gent 'een spa rood en een croque monsieur'. De ene ober zegt 'komt eraan'. De andere zegt 'een spa rood en een croque monsieur, komt eraan'. Inhoudelijk verschilt er niets, maar het tweede antwoord geeft je het gevoel dat je gehoord bent. Volgens dit onderzoek vertaalt dat kleine verschil zich in een wat royalere fooi.\n\n## Wat onderzoek zegt\n\nHet artikel 'Mimicry for money' van van Baaren, Holland, Steenaert en van Knippenberg verscheen in 2003 in het Journal of Experimental Social Psychology. In het eerste experiment herhaalde een serveerster bij de helft van haar klanten letterlijk de bestelling, bij de andere helft niet. In de nabootsingsconditie kreeg ze significant hogere fooien. In het tweede experiment werd vooraf gemeten hoeveel fooi er normaal gegeven werd; nabootsen leverde opnieuw meer op dan die basislijn. Omdat in Nederlandse restaurants de bediening al in de prijs zit, is een fooi daar een vrij zuivere maat van hoe tevreden klanten zijn.\n\n## Nuance of misverstand\n\nHet gaat om kleine studies in één restaurant, met in het eerste experiment één serveerster. De exacte bedragen moet je dus niet veralgemenen. Het effect werkt bovendien vooral als het subtiel blijft. Wie opvallend en overdreven na-aapt, komt eerder manipulatief of spottend over. En nabootsen vervangt geen goede service: het versterkt het gevoel dat je echt geholpen wordt.\n\n## Wat je ermee doet\n\nBevestig afspraken, bestellingen of vragen met de woorden van de ander. 'Dus je wilt het rapport tegen vrijdag, met de cijfers per regio' werkt beter dan 'oké, komt in orde'. Je voorkomt er misverstanden mee én de ander voelt zich gehoord.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"70\" cy=\"80\" r=\"18\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"70\" y1=\"98\" x2=\"70\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"80\" r=\"18\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"290\" y1=\"98\" x2=\"290\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"45\" width=\"100\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"160\" y=\"95\" width=\"100\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.3;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><g><circle cx=\"0\" cy=\"0\" r=\"8\" fill=\"#ffd166\"/><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M70 170 Q180 200 280 170\" keyPoints=\"0;0;1;1\" keyTimes=\"0;0.5;0.85;1\" calcMode=\"linear\"/></g><text x=\"150\" y=\"65\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">een cola, aub</text><text x=\"210\" y=\"115\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">een cola, aub</text><text x=\"70\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">klant</text><text x=\"290\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">serveerster</text><text x=\"180\" y=\"212\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">letterlijk herhalen: meer fooi</text></svg>",
+   "quiz": {
+    "q": "Wat deed de serveerster in het experiment van van Baaren e.a. (2003) om meer fooi te krijgen?",
+    "o": [
+     "Ze herhaalde de bestelling letterlijk",
+     "Ze tekende een smiley op de rekening",
+     "Ze raakte klanten licht aan bij het afrekenen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Nature news: Copycat waitresses get bigger tips (2003)",
+     "u": "https://www.nature.com/articles/news030630-8"
+    },
+    {
+     "t": "van Baaren e.a. 2003, JESP (samenvatting)",
+     "u": "https://stafforini.com/works/van-baaren-2003-mimicry-money-behavioral/"
     }
    ],
    "date": "2026-12-01T05:40:00Z"
