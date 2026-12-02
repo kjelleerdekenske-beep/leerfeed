@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:56:15Z",
+ "updated": "2026-12-02T05:56:23Z",
  "cards": [
   {
    "cat": "tech",
@@ -1361,6 +1361,146 @@
     {
      "t": "Personality and Social Psychology Bulletin",
      "u": "https://journals.sagepub.com/doi/10.1177/01461672261506408"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Uitleggen hoe een wc werkt, ontmaskert je kennis",
+   "body": "In 2002 lieten Yale-psychologen Leonid Rozenblit en Frank Keil mensen scoren hoe goed ze alledaagse toestellen, zoals een naaimachine of een wc, begrepen. Daarna moesten ze stap voor stap uitleggen hoe het werkt en opnieuw scoren. Die tweede score lag doorgaans lager. Ze noemden het de illusie van verklarende diepte.",
+   "take": "Twijfel je of je iets echt snapt? Schrijf de oorzaak-gevolgketen stap voor stap uit, zonder op te zoeken.",
+   "deep": "## Hoe het werkt\n\nBij veel dingen die we dagelijks gebruiken, voelen we ons vertrouwd. We weten hoe je doortrekt, hoe je een rits dichttrekt, waar de knop zit. Dat vertrouwde gevoel verwarren we met begrip van het mechanisme. Zolang niemand vraagt naar de tussenstappen, merken we het verschil niet. Pas wanneer je de keten moet uitschrijven (dit duwt op dat, waardoor dat gebeurt) stuit je op de gaten. Het voornemen om uit te leggen werkt dus als een test die het vertrouwde gevoel doorprikt.\n\n## Een voorbeeld\n\nVraag aan tafel wie weet hoe een fiets werkt. Bijna iedereen in Vlaanderen fietst, dus de handen gaan omhoog. De Britse psychologe Rebecca Lawson vroeg mensen in 2006 om een fiets te vervolledigen op een schets. Op haar website meldt ze dat meer dan een derde dacht dat de ketting zowel rond het voorwiel als rond het achterwiel loopt, een fiets die niet zou kunnen sturen. Ze publiceerde dit als 'The science of cycology' in Memory & Cognition.\n\n## Wat onderzoek zegt\n\nRozenblit en Keil beschreven het effect in 2002 in Cognitive Science. Deelnemers gaven eerst een score voor hun begrip, schreven daarna een oorzakelijke uitleg en scoorden opnieuw. De tweede score was meestal lager. Het effect verscheen ook bij natuurverschijnselen zoals getijden en aardbevingen, maar leek groter bij toestellen. In 2013 pasten Philip Fernbach, Steven Sloman en collega's het toe op politiek in Psychological Science: wie een beleidsmaatregel in detail moest uitleggen, voelde zich minder zeker en nam gematigdere standpunten in. Een studie uit 2023 toonde dat uitleggen hoe een rits werkt, mensen zelfs minder zeker maakte over een ander onderwerp, namelijk hoe sneeuw ontstaat.\n\n## Nuance of misverstand\n\nHet gaat niet om domheid. Het is normaal dat we niet elk toestel tot in de details kennen; we vertrouwen op kennis van anderen. Het probleem is enkel de overschatting. Ook staat niet alles even sterk: Sloman en Vives schreven in 2022 dat sommige pogingen om het matigende effect op politieke standpunten te herhalen, mislukten. Volgens hen kan een deel van het effect komen doordat mensen een vraag anders interpreteren, en bij onderwerpen die raken aan diepe waarden bleek het in hun pilootdata niet op te treden.\n\n## Wat je ermee doet\n\nVoor je een uitgesproken mening deelt of een examen ingaat, schrijf je de werking uit in vijf of zes stappen, alsof je het aan een twaalfjarige uitlegt. Lukt stap drie niet, dan weet je waar je moet studeren. In een vergadering kun je vragen 'hoe zou dat concreet werken?' in plaats van 'ben je zeker?'. Dat is minder aanvallend en brengt de gaten vriendelijk aan het licht.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Hoe goed begrijp je een wc-spoeling?</text>\n<line x1=\"60\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"80\" y=\"60\" width=\"60\" height=\"120\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"110\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Score vooraf</text>\n<rect x=\"220\" y=\"60\" width=\"60\" height=\"120\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"120;120;60;60;120\" keyTimes=\"0;0.3;0.6;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"60;60;120;120;60\" keyTimes=\"0;0.3;0.6;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"250\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Na uitleggen</text>\n<text x=\"180\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\" opacity=\"0\">stap 1? 2?<animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.3;0.45;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></text>\n<path d=\"M160 130 L200 130\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"/><path d=\"M200 125 L208 130 L200 135 Z\" fill=\"#06d6a0\"/></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er meestal nadat deelnemers stap voor stap moesten uitleggen hoe een toestel werkt?",
+    "o": [
+     "Ze schatten hun begrip hoger in",
+     "Ze schatten hun begrip lager in",
+     "Hun inschatting bleef gelijk"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Rozenblit & Keil 2002 (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901"
+    },
+    {
+     "t": "Fernbach e.a. 2013 (PubMed)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/23620547/"
+    },
+    {
+     "t": "Lawson, The Science of Cycology",
+     "u": "https://www.liverpool.ac.uk/~rlawson/cycleweb2.html"
+    },
+    {
+     "t": "Judgment and Decision Making 2023",
+     "u": "https://www.cambridge.org/core/product/9B9B8927C3E530EBCF0453504730E3F3/core-reader"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Wordt het bewaard? Dan onthoud je het minder",
+   "body": "In 2011 lieten Betsy Sparrow (Columbia), Jenny Liu en Daniel Wegner (Harvard) mensen weetjes intypen. Wie dacht dat de computer ze bewaarde, onthield er minder dan wie dacht dat ze gewist werden. In een andere proef onthielden mensen eerder in welke map iets stond dan wat erin stond. Het 'Google-effect' verscheen in Science.",
+   "take": "Wil je iets echt kennen, noteer het dan niet 'voor later' maar haal het eerst uit je hoofd op.",
+   "deep": "## Hoe het werkt\n\nOns geheugen is zuinig. Volgens het idee van transactief geheugen, waar Daniel Wegner al lang over schreef, onthouden mensen in een koppel of team niet alles zelf: ze onthouden wie wat weet. Sparrow en collega's stelden dat een computer of zoekmachine dezelfde rol kan krijgen. Als je verwacht dat informatie later makkelijk terug te vinden is, steek je minder moeite in het vastleggen van de inhoud zelf. Wat je wel onthoudt, is de weg ernaartoe: de map, de site, de zoekterm.\n\n## Een voorbeeld\n\nJe zoekt op hoe lang een ei moet koken voor een zachte dooier. De volgende week weet je het weer niet, maar je weet wel dat je het 'gewoon even opzoekt'. Of je fotografeert het bord met de uitleg tijdens een les in plaats van te luisteren. In beide gevallen heeft je brein het werk doorgeschoven naar het toestel.\n\n## Wat onderzoek zegt\n\nSparrow, Liu en Wegner publiceerden in juli 2011 vier experimenten in Science. In één proef typten deelnemers weetjes in. Wie dacht dat de computer ze zou bewaren, onthield ze slechter dan wie dacht dat ze gewist zouden worden. In een andere proef werden de weetjes in een van vijf algemene mappen opgeslagen. Gevraagd om zoveel mogelijk weetjes op te schrijven, herinnerden mensen zich ongeveer een kwart ervan. Kregen ze vage aanwijzingen, dan wisten ze voor ongeveer de helft in welke map het stond. Columbia University en National Geographic brachten de studie onder de aandacht als bewijs dat het internet een soort extern geheugen wordt.\n\n## Nuance of misverstand\n\nNiet alle onderdelen van de studie houden stand. Een ander experiment uit hetzelfde artikel, het zogenaamde 'Google-Stroop-effect' (moeilijke vragen zouden je meteen aan computers doen denken), werd in 2018 opnieuw getest in een groot replicatieproject onder leiding van Colin Camerer. Het effect was daar niet significant, en een studie in PeerJ (2020) vond het evenmin terug. Sparrow wees op verschillen in opzet en op verouderde computertermen. Ook de vergelijking tussen map en weetje is niet helemaal eerlijk: een mapnaam bevat veel minder informatie dan een volledige uitspraak. Het effect betekent bovendien niet dat Google je dom maakt; het toont vooral dat je brein strategisch kiest wat het zelf bijhoudt.\n\n## Wat je ermee doet\n\nMaak bewust onderscheid. Wat je enkel moet kunnen terugvinden, zoals een wachtwoordinstelling of een recept, mag je gerust opslaan. Wat je wil begrijpen of in een gesprek vlot moet gebruiken, zoals studiestof of de namen van nieuwe collega's, probeer je eerst zelf op te halen voor je het opzoekt. Zeg tegen jezelf dat je de notitie straks weggooit: dan neemt je geheugen het werk weer serieus.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wat blijft hangen als het bewaard wordt?</text>\n<rect x=\"20\" y=\"80\" width=\"90\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"65\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Weetje</text>\n<rect x=\"250\" y=\"70\" width=\"90\" height=\"70\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"295\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Computer</text>\n<text x=\"295\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">map FEITEN</text>\n<path d=\"M110 105 L245 105\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path>\n<path d=\"M243 100 L251 105 L243 110 Z\" fill=\"#ffd166\"/>\n<circle cx=\"180\" cy=\"175\" r=\"26\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Jouw geheugen</text>\n<text x=\"180\" y=\"172\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">waar?</text>\n<text x=\"180\" y=\"186\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wat?<animate attributeName=\"opacity\" values=\"1;0.15;1\" dur=\"5s\" repeatCount=\"indefinite\"/></text></svg>",
+   "quiz": {
+    "q": "Wat onthielden deelnemers in Sparrows mappenproef relatief goed?",
+    "o": [
+     "De volledige inhoud van elk weetje",
+     "Het aantal weetjes dat ze typten",
+     "In welke map een weetje stond"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Columbia News",
+     "u": "https://news.columbia.edu/node/999"
+    },
+    {
+     "t": "Sparrow, Liu & Wegner 2011 (Harvard)",
+     "u": "https://dtg.sites.fas.harvard.edu/DANWEGNER/pub/Sparrow%20et%20al.%202011.pdf"
+    },
+    {
+     "t": "Hesselmann 2020, PeerJ",
+     "u": "https://peerj.com/articles/10325"
+    },
+    {
+     "t": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/the-extended-mind-how-google-affects-our-memories"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Tienduizend foto's één keer gezien, toch meestal herkend",
+   "body": "In 1973 toonde psycholoog Standing proefpersonen 10.000 beelden, elk vijf seconden en maar één keer. Ongeveer twee dagen later herkenden ze er in een keuzetest ruim 80 procent van. Beelden bleven ook beter hangen dan woorden. Dat heet het beeldsuperioriteitseffect.",
+   "take": "Zet bij een woord dat je wil onthouden zelf een eenvoudige tekening of mentaal beeld.",
+   "deep": "## Hoe het werkt\n\nDe bekendste verklaring komt van de Canadese psycholoog Allan Paivio, die in 1971 zijn theorie van dubbele codering voorstelde. Volgens hem verwerkt je brein informatie langs twee kanalen: een verbaal kanaal voor woorden en een beeldkanaal voor voorstellingen. Een tekening van een appel krijg je bijna automatisch in beide sporen: je ziet het beeld en je denkt het woord 'appel'. Een geschreven woord gaat vooral langs het verbale spoor, tenzij je er zelf een beeld bij maakt. Twee sporen geven twee kansen om het later terug te vinden.\n\n## Een voorbeeld\n\nJe herkent na een weekend aan zee nog moeiteloos welke foto's in de groepschat van jouw uitstap komen, maar welke zinnen er bij stonden, weet je nauwelijks. Of denk aan verkeersborden: het rode driehoekje met een overstekend hert herken je sneller dan de tekst 'opgelet wild'.\n\n## Wat onderzoek zegt\n\nStanding publiceerde 'Learning 10000 pictures' in 1973 in het Quarterly Journal of Experimental Psychology. De beelden werden één keer getoond, telkens vijf seconden, en ongeveer twee dagen later volgde een herkenningstest waarbij deelnemers moesten kiezen. Ze scoorden ruim 80 procent juist. Bij 1.000 opvallende, levendige beelden berekende hij dat mensen er 992 onthielden. Hij concludeerde dat het herkenningsgeheugen voor beelden 'bijna onbegrensd' is, en beelden versloegen woorden zowel bij herkennen als bij vrij oproepen. Paivio en Csapo toonden in 1973 een sterke voorspelling van zijn theorie: als je mensen vraagt om zich bij elk woord een beeld te vormen, verdwijnt het voordeel van beelden grotendeels.\n\n## Nuance of misverstand\n\nDe spectaculaire cijfers hangen af van de test. Standing koos zijn foute antwoordopties uit andere bronnen dan de getoonde beelden. Een studie uit 1979 vond dat wanneer die afleiders uit dezelfde pool komen, dus sterk lijken op de echte, de prestaties bij grote aantallen veel lager liggen. Ook de verklaring is niet beslecht: een studie uit 2018 in Memory & Cognition paste beter bij het idee dat beelden gewoon meer opvallen en onderscheidend zijn, en bij heel snelle presentatie kan het effect zelfs omkeren. Herkennen is bovendien niet hetzelfde als details kunnen navertellen.\n\n## Wat je ermee doet\n\nStudeer je Franse woordjes, begrippen uit biologie of de namen van nieuwe collega's, koppel dan elk item aan een concreet beeld: teken een kleine schets in de marge of stel je een bizar tafereel voor. In een presentatie werkt één duidelijk beeld met een kort label vaak beter dan een dia vol opsommingstekens. Combineer beide: het woord én het beeld.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Twee sporen naar je geheugen</text>\n<rect x=\"20\" y=\"45\" width=\"80\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<circle cx=\"45\" cy=\"70\" r=\"10\" fill=\"#ffd166\"/><path d=\"M60 85 L72 62 L88 85 Z\" fill=\"#06d6a0\"/>\n<text x=\"60\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Beeld</text>\n<rect x=\"20\" y=\"135\" width=\"80\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"60\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">\"appel\"</text>\n<text x=\"60\" y=\"202\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Woord</text>\n<rect x=\"250\" y=\"40\" width=\"95\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<text x=\"297\" y=\"63\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">beeldcode</text>\n<rect x=\"250\" y=\"140\" width=\"95\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/>\n<text x=\"297\" y=\"163\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">woordcode</text>\n<path d=\"M100 65 L245 58\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M100 75 L245 152\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M100 160 L245 158\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/>\n<circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M100 65 L245 58\" dur=\"3s\" repeatCount=\"indefinite\"/></circle>\n<circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M100 75 L245 152\" dur=\"3s\" repeatCount=\"indefinite\"/></circle>\n<circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M100 160 L245 158\" dur=\"3s\" repeatCount=\"indefinite\"/></circle></svg>",
+   "quiz": {
+    "q": "Wat gebeurde volgens Paivio en Csapo (1973) met het voordeel van beelden als mensen zich bij woorden een beeld vormden?",
+    "o": [
+     "Het verdween grotendeels",
+     "Het werd net groter",
+     "Het gold enkel nog voor kleuren"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Standing 1973 (UPenn pdf)",
+     "u": "https://www.sas.upenn.edu/psych/rust-lab/publications/standing%5F73.pdf"
+    },
+    {
+     "t": "Memory & Cognition 2018 (Springer)",
+     "u": "https://link.springer.com/article/10.3758/s13421-018-0858-9"
+    },
+    {
+     "t": "Perceptual and Motor Skills 1979",
+     "u": "https://journals.sagepub.com/doi/full/10.2466/pms.1979.49.2.619"
+    },
+    {
+     "t": "Picture superiority effect (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Picture_superiority_effect"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Hoe je computer een omgeklapte bit zelf rechtzet",
+   "body": "Richard Hamming ergerde zich bij Bell Labs aan rekenjobs die in het weekend vastliepen op één foute bit uit een ponskaartlezer. In 1950 publiceerde hij een slimme oplossing: zet bij vier databits drie controlebits. Klapt er één bit om, dan wijzen de controles samen aan welke, en de machine zet hem terug.",
+   "take": "Koop je een server of NAS voor belangrijke bestanden, kies dan geheugen met ECC: het corrigeert stille bitfouten.",
+   "deep": "## Hoe het werkt\n\nEen pariteitsbit is een controlebit dat aangeeft of een groepje bits een even of oneven aantal enen bevat. Eén pariteitsbit kan zien dat er iets mis is, maar niet waar. Hamming gebruikte er meerdere, elk over een andere, overlappende groep posities. In de klassieke Hamming(7,4)-code staan de controlebits op posities 1, 2 en 4 en de data op 3, 5, 6 en 7. Elke positie wordt door een unieke combinatie van controles bewaakt. Gaat er een bit fout, dan falen precies de controles die hem bewaken. Tel je de nummers van de falende controles op, dan krijg je de positie van de fout. Faalt controle 1 en 4, dan zit de fout op positie 5. De ontvanger klapt die bit om en het bericht is weer juist.\n\n## Een voorbeeld\n\nJe Belgische rekeningnummer bevat controlecijfers. Die verraden een tikfout, maar zeggen niet welk cijfer fout is: de bank weigert gewoon de overschrijving. Een Hamming-code gaat een stap verder: ze vindt én herstelt de fout, zonder dat iemand opnieuw moet beginnen. Dat is precies wat je wil in een computer die miljarden bits per seconde verwerkt.\n\n## Wat onderzoek zegt\n\nHamming publiceerde 'Error detecting and error correcting codes' in 1950 in het Bell System Technical Journal. Hij werkte toen met elektromechanische computers die hun invoer van ponskaarten lazen. Volgens biografieën van de IEEE Computer Society en de universiteit van St Andrews werden zijn weekendberekeningen afgebroken zodra de machine een fout vond, waardoor het rekenwerk verloren ging. In het artikel introduceerde hij ook de afstand tussen codewoorden, nu de Hamming-afstand genoemd. Bij Hamming(7,4) verschillen geldige codewoorden in minstens drie bits, en dat maakt het herstellen van één fout mogelijk. Moderne ECC-geheugens gebruiken een uitgebreide versie: acht controlebits bij elke 64 databits, een zogenaamde (72,64)-code.\n\n## Nuance of misverstand\n\nEen Hamming-code is geen wondermiddel. De basisversie herstelt één foute bit; bij twee fouten kan ze de verkeerde bit 'herstellen'. Daarom voegt men vaak één extra pariteitsbit toe: dan herstelt de code één fout en detecteert ze er twee, wat men SECDED noemt. Bij drie fouten kan ze zich toch vergissen. Ook het precieze verhaal van het weekend verschilt per bron: sommige plaatsen het cruciale inzicht al in 1947, de publicatie volgde in 1950.\n\n## Wat je ermee doet\n\nThuis heb je zelden ECC-geheugen nodig, maar voor een server, NAS of werkstation met waardevolle data loont het om erop te letten. En het principe is breder bruikbaar: wie gegevens doorgeeft, kan slimme controles inbouwen zodat fouten niet alleen opvallen, maar ook meteen te herstellen zijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">3 controlebits (geel) + 4 databits</text>\n<rect x=\"40\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"58\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"58\" y=\"93\" fill=\"#000\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1</text><rect x=\"82\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2</text><text x=\"100\" y=\"93\" fill=\"#000\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">0</text><rect x=\"124\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"142\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3</text><text x=\"142\" y=\"93\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1</text><rect x=\"166\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"184\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4</text><text x=\"184\" y=\"93\" fill=\"#000\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1</text><rect x=\"208\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"226\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">5</text><rect x=\"250\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"268\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">6</text><text x=\"268\" y=\"93\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1</text><rect x=\"292\" y=\"70\" width=\"36\" height=\"36\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"310\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">7</text><text x=\"310\" y=\"93\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">0</text>\n<text x=\"226\" y=\"93\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\"><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.3;0.32;0.8;0.82\" dur=\"6s\" repeatCount=\"indefinite\"/>0</text>\n<text x=\"226\" y=\"93\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.3;0.32;0.8;0.82\" dur=\"6s\" repeatCount=\"indefinite\"/>1</text>\n<text x=\"180\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\" opacity=\"0\">controles 1 en 4 kloppen niet<animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.4;0.45;0.8;0.82\" dur=\"6s\" repeatCount=\"indefinite\"/></text>\n<text x=\"180\" y=\"185\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\" opacity=\"0\">1 + 4 = positie 5: omklappen<animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.55;0.6;0.8;0.82\" dur=\"6s\" repeatCount=\"indefinite\"/></text>\n<path d=\"M226 145 L226 112\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.55;0.6;0.8;0.82\" dur=\"6s\" repeatCount=\"indefinite\"/></path></svg>",
+   "quiz": {
+    "q": "Wat kan de basisversie van de Hamming(7,4)-code?",
+    "o": [
+     "Twee foute bits tegelijk herstellen",
+     "Eén foute bit vinden en herstellen",
+     "Alleen melden dat er iets mis is"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "IEEE Computer Society: Hamming",
+     "u": "https://history.computer.org/pioneers/hamming.html"
+    },
+    {
+     "t": "St Andrews: Hamming",
+     "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming.html"
+    },
+    {
+     "t": "Hamming code (Wikipedia)",
+     "u": "https://en.wikipedia.org/wiki/Hamming_code"
     }
    ],
    "date": "2026-12-02T06:00:00Z"
