@@ -3,38 +3,6 @@
  "cards": [
   {
    "cat": "tech",
-   "title": "Je touchscreen voelt geen druk, wel je elektrische lading",
-   "body": "Onder het glas van je gsm ligt een raster van doorzichtige geleiders. Je vinger geleidt stroom en verstoort het elektrische veld op één kruispunt. Een chip meet die kleine verandering in capaciteit en berekent zo waar je tikt. Een gewone plastic stylus doet niets: plastic isoleert. Harder duwen helpt dus evenmin.",
-   "take": "Reageert je scherm slecht? Droog je vingers en veeg waterdruppels weg: vocht verstoort het veld net als een vinger.",
-   "deep": "## Hoe het werkt\n\nEen capacitief touchscreen, het type in vrijwel elke smartphone, heeft onder het glas twee lagen flinterdunne, doorzichtige geleiders: rijen en kolommen. Waar ze elkaar kruisen, vormen ze telkens een minuscule condensator. De chip stuurt een kleine wisselspanning door het raster en meet voortdurend hoeveel lading elk kruispunt kan vasthouden: de capaciteit.\n\nJe lichaam is een redelijke geleider. Leg je een vinger op het glas, dan trekt die een deel van het elektrische veld naar zich toe. Op dat ene kruispunt daalt de gemeten capaciteit. De chip scant rij na rij, ziet waar het signaal afwijkt en rekent het midden van de afwijking uit. Zo vindt hij ook twee of meer vingers tegelijk, wat knijpen om in te zoomen mogelijk maakt.\n\n## Een voorbeeld\n\nJe staat aan de bushalte in Leuven en wil met een plastic pennetje uit je pennenzak je ticket openen. Er gebeurt niets. Dat ligt niet aan te zacht drukken: plastic is een isolator en verandert het veld nauwelijks. Een stylus voor touchscreens heeft daarom een geleidende punt die de invloed van je hand doorgeeft.\n\n## Wat onderzoek zegt\n\nNeil Gershenfeld van MIT legt uit dat het wisselsignaal van het toestel een heel kleine stroom in je lichaam opwekt, waardoor je vinger de kring als het ware sluit. Die stroom is veel te zwak om iets te voelen of gevaarlijk te zijn. Technische overzichten onderscheiden twee varianten: bij wederzijdse capaciteit meet de chip de koppeling tussen rij en kolom, bij eigen capaciteit de extra belasting die een vinger op één geleider zet. Ze vermelden ook dat zweet of vocht geleidende vlekjes vormt die de meting kunnen storen.\n\n## Nuance of misverstand\n\nEen veelgehoorde gedachte is dat je scherm reageert op druk. Bij oudere resistieve schermen klopte dat: daar drukte je twee lagen tegen elkaar. Bij een capacitief scherm maakt kracht geen verschil. Ook 'statische elektriciteit' is niet het juiste beeld: het gaat om een wisselend veld dat de chip zelf opwekt.\n\n## Wat je ermee doet\n\nWerkt je scherm slecht, kijk dan eerst naar vocht en vuil: droog je handen, veeg regendruppels weg en verwijder een dikke of beschadigde screenprotector. Wil je een pen gebruiken, koop er dan een die uitdrukkelijk voor capacitieve schermen bedoeld is. En harder duwen? Dat sleten vooral je duim en je geduld.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"70\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.5\"/><line x1=\"70\" y1=\"90\" x2=\"250\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.5\"/><line x1=\"70\" y1=\"130\" x2=\"250\" y2=\"130\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.5\"/><line x1=\"70\" y1=\"170\" x2=\"250\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.5\"/><line x1=\"90\" y1=\"35\" x2=\"90\" y2=\"185\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"185\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"170\" y1=\"35\" x2=\"170\" y2=\"185\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"210\" y1=\"35\" x2=\"210\" y2=\"185\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"250\" y1=\"35\" x2=\"250\" y2=\"185\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"170\" cy=\"90\" r=\"6\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"4;16;4\" dur=\"2.5s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0.3;1\" dur=\"2.5s\" repeatCount=\"indefinite\"/></circle><ellipse cx=\"170\" cy=\"68\" rx=\"14\" ry=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0,-14;0,0;0,-14\" dur=\"2.5s\" repeatCount=\"indefinite\"/></ellipse><text x=\"268\" y=\"94\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">rijen</text><text x=\"226\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">kolommen</text><text x=\"12\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Vinger verstoort het veld op één kruispunt</text><text x=\"12\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">chip meet waar</text></svg>",
-   "quiz": {
-    "q": "Waarom werkt een gewone plastic pen niet op je gsm-scherm?",
-    "o": [
-     "Plastic is een isolator en verstoort het veld nauwelijks",
-     "De punt is te klein om druk te meten",
-     "Het scherm herkent alleen de warmte van huid"
-    ],
-    "a": 0
-   },
-   "src": [
-    {
-     "t": "MIT Engineering – Ask an Engineer",
-     "u": "https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work"
-    },
-    {
-     "t": "Explain That Stuff – Touchscreens",
-     "u": "https://www.explainthatstuff.com/touchscreens.html"
-    },
-    {
-     "t": "Mouser – Resistive and capacitive touch",
-     "u": "https://www.mouser.com/applications/touch_touchscreen_technology/"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
-   "cat": "tech",
    "title": "Draadloos laden werkt als een in tweeën gezaagde transformator",
    "body": "In je laadmatje zit een koperspoel met wisselstroom. Die maakt een wisselend magneetveld, dat in een tweede spoel achter in je gsm weer stroom opwekt. De Qi-standaard van het Wireless Power Consortium bestaat sinds 2010. Omdat het veld snel zwakker wordt met afstand, moet je gsm er vlak boven liggen: Belkin noemt maximaal 8 millimeter.",
    "take": "Laadt je gsm traag of wordt hij warm? Leg hem precies in het midden en haal een dikke hoes of pasjes ertussenuit.",
@@ -61,122 +29,6 @@
     {
      "t": "Mouser – Wireless charging",
      "u": "https://www.mouser.com/applications/wireless-charging"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
-   "cat": "productiviteit",
-   "title": "Dringend voelt belangrijk, ook als het dat niet is",
-   "body": "In vijf experimenten (Journal of Consumer Research, 2018) kozen mensen vaker een taak met een kleinere beloning zodra die een korte deadline had. Onderzoekers Zhu, Yang en Hsee noemen dat het 'mere urgency effect'. De Eisenhower-matrix, genoemd naar de Amerikaanse president, dwingt je om naast dringend ook belangrijk te scoren.",
-   "take": "Schrijf bij elke taak op je lijst wat ze oplevert. Plan wekelijks een vast blok voor belangrijk-maar-niet-dringend werk.",
-   "deep": "## Hoe het werkt\n\nDe Eisenhower-matrix zet je taken op twee assen: hoe dringend is iets, en hoe belangrijk? Dat geeft vier vakken. Dringend en belangrijk doe je meteen: een lekkend dak, een deadline van morgen. Belangrijk maar niet dringend plan je in: sporten, een opleiding, een gesprek over je loopbaan. Dringend maar onbelangrijk is de valkuil: meldingen, de meeste mails, vragen die iemand anders kan beantwoorden. Die beperk je, bundel je of geef je door. Wat geen van beide is, schrap je. Het trucje zit in de tweede as: je dwingt jezelf om los van de klok te vragen wat een taak echt oplevert.\n\n## Een voorbeeld\n\nMaandagochtend. In je inbox staat een vraag van een collega met 'dringend' in de onderwerpregel, er hangt een Teams-melding en je moet nog een offerte nakijken. Ondertussen ligt het voorstel om je team efficiënter te laten werken al drie weken stil. Volgens de matrix blokkeer je eerst een uur in je agenda voor dat voorstel, beantwoord je de mails samen om 11 uur, en vraag je of die 'dringende' vraag echt vandaag moet.\n\n## Wat onderzoek zegt\n\nHet principe wordt toegeschreven aan Dwight D. Eisenhower, die in 1954 in een toespraak in Evanston (Illinois) zei dat hij twee soorten problemen kende: de dringende en de belangrijke. Stephen Covey maakte er in 'The 7 Habits of Highly Effective People' (1989) een tijdmanagementmatrix van. Dat we in die valkuil trappen, is gemeten. Meng Zhu, Yang Yang en Christopher Hsee publiceerden in 2018 in de Journal of Consumer Research vijf experimenten over het 'mere urgency effect'. Deelnemers kozen vaker een taak met een objectief kleinere beloning wanneer die een korte, zelfs schijnbare deadline had, boven een taak met een grotere beloning. Het effect was sterker bij mensen die zichzelf als druk zagen. Wie op het moment van kiezen herinnerd werd aan wat elke taak opleverde, koos vaker de waardevolle taak.\n\n## Nuance of misverstand\n\nDe matrix is een denkhulp, geen bewezen methode die je productiviteit met een vast percentage verhoogt. Eisenhower heeft zelf nooit een tabel met vier vakken getekend: die vorm kwam later. En 'dringend' is niet altijd slecht: sommige deadlines bestaan echt. Het probleem is vooral dat dringendheid aanvoelt als belang, ook als ze dat niet is.\n\n## Wat je ermee doet\n\nZet bij het plannen van je dag naast elke taak wat ze oplevert, niet alleen wanneer ze af moet. Dat sluit aan bij de bevinding van Zhu en collega's dat een herinnering aan de beloning helpt. Reserveer elke week vaste blokken voor het vak 'belangrijk, niet dringend', want daar duwt niemand anders je naartoe.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Dringend trekt, belangrijk loont</text><text x=\"125\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dringend</text><text x=\"255\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">niet dringend</text><text x=\"22\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\" transform=\"rotate(-90 22 95)\">belangrijk</text><text x=\"22\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\" transform=\"rotate(-90 22 170)\">onbelangrijk</text><rect x=\"62\" y=\"50\" width=\"126\" height=\"76\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"192\" y=\"50\" width=\"126\" height=\"76\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"stroke-opacity\" values=\"0.4;1;0.4\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><rect x=\"62\" y=\"130\" width=\"126\" height=\"76\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><rect x=\"192\" y=\"130\" width=\"126\" height=\"76\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"125\" y=\"84\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">nu doen</text><text x=\"125\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">crisis, deadline</text><text x=\"255\" y=\"84\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">inplannen</text><text x=\"255\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">groei, gezondheid</text><text x=\"125\" y=\"164\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">de valkuil</text><text x=\"125\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mails, meldingen</text><text x=\"255\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">schrappen</text><text x=\"255\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tijdvullers</text><circle r=\"6\" fill=\"#ffd166\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" keyPoints=\"0;1;1;0\" keyTimes=\"0;0.4;0.6;1\" calcMode=\"linear\" path=\"M255 120 C230 150 170 140 140 150\"/></circle></svg>",
-   "quiz": {
-    "q": "Wat hielp deelnemers in de studie van Zhu e.a. om vaker de waardevollere taak te kiezen?",
-    "o": [
-     "Een strengere deadline op elke taak",
-     "Meer taken tegelijk aanbieden",
-     "Een herinnering aan wat elke taak opleverde"
-    ],
-    "a": 2
-   },
-   "src": [
-    {
-     "t": "Johns Hopkins Hub (Zhu e.a. 2018)",
-     "u": "https://hub.jhu.edu/2018/05/31/meeting-deadlines-time-management-behaviors"
-    },
-    {
-     "t": "Government Executive",
-     "u": "https://www.govexec.com/management/2018/07/urgency-bias-killing-your-productivity/149909"
-    },
-    {
-     "t": "Mind Tools: Eisenhower-principe",
-     "u": "https://www.mindtools.com/aoitpj5/eisenhowers-urgentimportant-principle-infographic/"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
-   "cat": "productiviteit",
-   "title": "Doe alsof je project al mislukt is",
-   "body": "Bij een premortem, beschreven door onderzoeker Gary Klein in Harvard Business Review (2007), vraagt het team: 'Het is een jaar later en dit is een fiasco geworden. Waarom?' Iedereen schrijft redenen op. Klein verwijst naar onderzoek uit 1989: wie zich inbeeldt dat iets al gebeurd is, vindt zo'n 30 procent beter de oorzaken.",
-   "take": "Neem voor je volgende plan vijf minuten: 'Het is mislukt. Waarom?' Schrijf drie redenen op en pak de grootste nu aan.",
-   "deep": "## Hoe het werkt\n\nEen gewone risicoanalyse vraagt: 'wat zou er kunnen misgaan?' Dat voelt als twijfelen aan het plan, dus mensen blijven vaag of beleefd. Een premortem draait de vraag om. Stap één: iedereen kent het plan. Stap twee: de leider zegt dat het project, laten we zeggen een jaar later, volledig is mislukt. Stap drie: elk teamlid schrijft in stilte een paar minuten alle redenen op die hij of zij kan bedenken. Stap vier: de redenen gaan één voor één op tafel. Stap vijf: het team past het plan aan voor de belangrijkste.\n\nDe truc zit in de zekerheid. Een mislukking die als feit wordt voorgesteld, zet je brein aan het verklaren in plaats van het verdedigen, en kritiek wordt plots een bijdrage in plaats van negativiteit.\n\n## Een voorbeeld\n\nEen jeugdhuis in Mechelen plant een benefietfuif. Bij de premortem schrijft iemand: 'Het regende en we hadden geen tent.' Een ander: 'De vrijwilligers aan de bar waren niet gebriefd over het bonnetjessysteem.' Een derde: 'De fuif viel samen met een groot festival.' Drie problemen die niemand had genoemd toen gevraagd werd of er nog bedenkingen waren.\n\n## Wat onderzoek zegt\n\nGary Klein beschreef de methode in september 2007 in Harvard Business Review. Hij verwijst naar onderzoek van Mitchell, Russo en Pennington, gepubliceerd in 1989 in het Journal of Behavioral Decision Making. Zij noemden het 'prospectieve hindsight': een toekomstige gebeurtenis verklaren alsof ze al plaatsvond. Volgens Klein verhoogt dat het vermogen om de juiste redenen voor een uitkomst te vinden met ongeveer 30 procent.\n\n## Nuance of misverstand\n\nDie 30 procent wordt soms voorgesteld als 'je voorspelt 30 procent beter of iets lukt'. Dat zegt het onderzoek niet: het gaat over het bedenken van oorzaken. Critici wijzen er ook op dat een premortem vaak pas gebeurt als het plan al vastligt, en dan worden de bezwaren weinig gebruikt. Het is geen vervanging voor gegevens of testen, wel een snelle manier om blinde vlekken boven te halen.\n\n## Wat je ermee doet\n\nDoe het vóór je beslist, niet erna. Laat iedereen eerst alleen schrijven, zodat de luidste stem niet bepaalt wat er gezegd wordt. Werkt het ook alleen? Zeker: voor een verhuis, een examenperiode of een sollicitatie kun je jezelf dezelfde vraag stellen en de drie grootste risico's vandaag al aanpakken.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"50\" cy=\"110\" r=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">vandaag</text><circle cx=\"300\" cy=\"110\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"276\" y=\"106\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">project</text><text x=\"276\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">mislukt</text><line x1=\"78\" y1=\"80\" x2=\"266\" y2=\"80\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M266 74 L276 80 L266 86 Z\" fill=\"#fff\"/><text x=\"120\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">1. stel je voor: het faalde</text><line x1=\"266\" y1=\"140\" x2=\"88\" y2=\"140\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M88 134 L78 140 L88 146 Z\" fill=\"#ffd166\"/><text x=\"120\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">2. waarom? schrijf het op</text><rect x=\"110\" y=\"176\" width=\"34\" height=\"18\" fill=\"#06d6a0\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"152\" y=\"176\" width=\"34\" height=\"18\" fill=\"#06d6a0\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><rect x=\"194\" y=\"176\" width=\"34\" height=\"18\" fill=\"#06d6a0\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><rect x=\"236\" y=\"176\" width=\"34\" height=\"18\" fill=\"#06d6a0\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"12\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Premortem: redeneer terug vanaf de flop</text></svg>",
-   "quiz": {
-    "q": "Waar gaat de 30 procent uit het premortem-onderzoek over?",
-    "o": [
-     "Hoeveel vaker projecten slagen",
-     "Beter de redenen vinden voor een uitkomst",
-     "Hoeveel tijd een team bespaart"
-    ],
-    "a": 1
-   },
-   "src": [
-    {
-     "t": "Gary Klein – Performing a Project Premortem (HBR 2007, pdf)",
-     "u": "https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf"
-    },
-    {
-     "t": "Mitchell, Russo & Pennington (1989), JBDM",
-     "u": "https://colab.ws/articles/10.1002%2Fbdm.3960020103"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
-   "cat": "marketing",
-   "title": "Wat je al vasthoudt, wil je duurder verkopen",
-   "body": "In 1990 gaven Kahneman, Knetsch en Thaler aan Cornell-studenten willekeurig een koffiemok. Eigenaars vroegen ruwweg het dubbele van wat niet-eigenaars wilden betalen, zo'n 7 tegenover 3 dollar. Daardoor werd veel minder geruild dan verwacht. Dit 'bezitseffect' verklaart waarom proefritten en 'thuis uitproberen' zo goed werken.",
-   "take": "Bij een gratis proefperiode: zet meteen een herinnering om te beslissen vóór je betaalt, en vraag je af of je het zou kopen.",
-   "deep": "## Hoe het werkt\n\nZodra iets van jou is, verschuift je referentiepunt. Afstand doen voelt dan als een verlies, terwijl hetzelfde voorwerp kopen voelt als een winst die je best kan missen. Omdat verliezen zwaarder wegen dan even grote winsten, vraag je als eigenaar meer dan je als koper zou bieden. Het voorwerp is niet veranderd, alleen de vraag of het al in jouw hand ligt.\n\nMarketeers hoeven je daarvoor geen product te geven. Al een tijdelijk gevoel van bezit kan volstaan: een proefrit, een bank die een week in je woonkamer staat, een abonnement dat een maand gratis loopt.\n\n## Een voorbeeld\n\nJe zet je oude fiets op 2dehands.be en vindt 150 euro een eerlijke prijs. Een week later zoek je zelf een vergelijkbare fiets en vind je 90 euro al veel. Je bent niet gierig of hebzuchtig, je kijkt gewoon vanuit twee posities. Wie een product een maand thuis heeft gehad, merkt hetzelfde: terugsturen voelt als iets kwijtraken.\n\n## Wat onderzoek zegt\n\nDaniel Kahneman, Jack Knetsch en Richard Thaler publiceerden in 1990 in het Journal of Political Economy een reeks experimenten met Cornell-studenten. De helft kreeg willekeurig een mok, daarna werd er een markt georganiseerd. Volgens de klassieke economie zou ongeveer de helft van de mokken van eigenaar moeten wisselen. In werkelijkheid werd telkens veel minder verhandeld, omdat de vraagprijzen van eigenaars veel hoger lagen dan de biedprijzen van kopers; samenvattingen noemen ongeveer 7 tegenover 3 dollar. Het effect bleef bestaan in herhaalde markten waarin deelnemers konden bijleren.\n\n## Nuance of misverstand\n\nHet bezitseffect betekent niet dat mensen altijd irrationeel zijn: wie iets al heeft, kent het ook beter en heeft er misschien echt een band mee. De term zelf komt van Richard Thaler. De precieze verhouding verschilt per studie en per product; 'twee keer zoveel' is een ruwe vuistregel, geen natuurwet.\n\n## Wat je ermee doet\n\nVerkoop je iets, vraag dan een vriend wat hij ervoor zou betalen: zo corrigeer je je eigenaarsbril. Neem je een gratis proefperiode, zet dan de opzegdatum meteen in je agenda en stel jezelf vóór die datum één vraag: zou ik dit vandaag kopen als ik het nog niet had?",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"130\" width=\"60\" height=\"50\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;50;50\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;130;130\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"220\" y=\"70\" width=\"60\" height=\"110\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;110;110\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;70;70\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"70\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">wil betalen</text><text x=\"214\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">wil ontvangen</text><text x=\"96\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">± 3</text><text x=\"238\" y=\"62\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">± 7</text><path d=\"M160 60 h24 v20 h-24 Z M184 64 q10 6 0 12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"12\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Dezelfde mok, andere prijs (dollar)</text></svg>",
-   "quiz": {
-    "q": "Wat gebeurde er in het mokken-experiment van 1990?",
-    "o": [
-     "Bijna alle mokken wisselden van eigenaar",
-     "Kopers boden meer dan eigenaars vroegen",
-     "Er werd veel minder geruild dan verwacht"
-    ],
-    "a": 2
-   },
-   "src": [
-    {
-     "t": "Kahneman, Knetsch & Thaler (1990), JPE – EconPapers",
-     "u": "https://econpapers.repec.org/RePEc:ucp:jpolec:v:98:y:1990:i:6:p:1325-48"
-    },
-    {
-     "t": "Wikipedia – Endowment effect",
-     "u": "https://en.wikipedia.org/wiki/Endowment_effect"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
-   "cat": "marketing",
-   "title": "Wie klein ja zegt, zegt later makkelijker groot ja",
-   "body": "In 1966 vroegen psychologen Freedman en Fraser Californische huiseigenaars eerst om iets kleins, zoals een klein bordje. Twee weken later vroegen ze een groot, lelijk 'Rij voorzichtig'-bord in de voortuin. Van wie eerst ja had gezegd, stemde 76 procent in. Wie meteen het grote bord kreeg voorgelegd: ongeveer 17 procent.",
-   "take": "Krijg je na een klein 'ja' meteen een groter verzoek? Beoordeel dat tweede verzoek alsof het het eerste was.",
-   "deep": "## Hoe het werkt\n\nDe techniek heet 'voet tussen de deur'. Stap één: je vraagt iets kleins dat bijna niemand weigert. Stap twee: de persoon zegt ja en ziet zichzelf daardoor een beetje anders, als iemand die zulke goede doelen steunt of die klant is bij dit merk. Stap drie: bij een groter verzoek in dezelfde richting voelt weigeren als ingaan tegen dat zelfbeeld. Consequent blijven voelt prettiger, dus de drempel om opnieuw ja te zeggen zakt.\n\n## Een voorbeeld\n\nEen webwinkel vraagt eerst alleen je e-mailadres voor 'gratis tips'. Daarna volgt een gratis proefpakket, daarna een abonnement. Of aan de deur: 'Wil je even deze petitie voor een veiliger schoolomgeving tekenen?' Een week later belt dezelfde organisatie met de vraag of je een maandelijkse gift wil doen. Telkens is het tweede verzoek groter, maar het sluit aan bij het eerste ja.\n\n## Wat onderzoek zegt\n\nJonathan Freedman en Scott Fraser publiceerden hun studie in 1966 in het Journal of Personality and Social Psychology onder de titel 'Compliance without pressure'. Ze benaderden huiseigenaars in Californië eerst met een klein verzoek, zoals een klein bordje. Twee weken later volgde de vraag om een groot, weinig aantrekkelijk bord met 'Drive Carefully' in de tuin. Bij wie eerder het kleine bordje had aanvaard, ging 76 procent akkoord. In de groep die alleen het grote verzoek kreeg, was dat ongeveer 17 procent. De voet tussen de deur verviervoudigde zo ruim de kans op een ja.\n\n## Nuance of misverstand\n\nHet klassieke resultaat is spectaculair, maar het blijft één studie uit 1966 in één omgeving. Daarom wordt het nog altijd opnieuw getest, bijvoorbeeld in 2020 in Polen en Oekraïne, en een effect uit een labo of een buurt is geen garantie in jouw situatie. Ook in de oorspronkelijke studie zei bijna een kwart van de 'ja-zeggers' toch nee. Het is dus een duwtje, geen afstandsbediening.\n\n## Wat je ermee doet\n\nAls consument: merk je dat een klein ja wordt opgevolgd door een grotere vraag, neem dan even afstand en beoordeel het tweede verzoek op zich. Als vereniging of zelfstandige mag je het eerlijk gebruiken: laat mensen eerst met iets kleins kennismaken, zoals een gratis proefles, voor je een jaarlidmaatschap voorstelt.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"70\" width=\"40\" height=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"34\" y=\"116\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">klein bordje</text><line x1=\"92\" y1=\"83\" x2=\"140\" y2=\"83\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M140 77 L150 83 L140 89 Z\" fill=\"#fff\"/><text x=\"94\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">2 weken</text><rect x=\"160\" y=\"52\" width=\"80\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"168\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Rij voorzichtig</text><line x1=\"40\" y1=\"200\" x2=\"330\" y2=\"200\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"270\" y=\"124\" width=\"40\" height=\"76\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;76;76\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"200;124;124\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"210\" y=\"183\" width=\"40\" height=\"17\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;17;17\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"200;183;183\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"208\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">17%</text><text x=\"272\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">76%</text><text x=\"40\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">ja op groot bord:</text><text x=\"40\" y=\"166\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">zonder / met eerste ja</text><text x=\"12\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Eerst klein ja, dan groot ja</text></svg>",
-   "quiz": {
-    "q": "Hoeveel huiseigenaars met een eerder 'ja' aanvaardden het grote bord?",
-    "o": [
-     "Ongeveer 76 procent",
-     "Ongeveer 17 procent",
-     "Ongeveer 50 procent"
-    ],
-    "a": 0
-   },
-   "src": [
-    {
-     "t": "Freedman & Fraser (1966) – MIT-leesmap (pdf)",
-     "u": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf"
-    },
-    {
-     "t": "Simply Psychology – Compliance techniques",
-     "u": "https://www.simplypsychology.org/compliance.html"
     }
    ],
    "date": "2026-12-02T06:00:00Z"
@@ -273,38 +125,6 @@
     {
      "t": "The Conversation – Why is the sky dark at night?",
      "u": "https://theconversation.com/why-is-the-sky-dark-at-night-the-200-year-history-of-a-question-that-transformed-our-understanding-of-the-universe-206575"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
-   "cat": "psychologie",
-   "title": "Bijna niemand let zo op jou als je denkt",
-   "body": "In een Cornell-studie uit 2000 moesten studenten een gênant T-shirt met zanger Barry Manilow dragen in een lokaal vol medestudenten. Ze schatten dat ongeveer de helft het zou opmerken. In werkelijkheid was dat ongeveer een kwart. Psychologen Gilovich, Medvec en Savitsky noemden dit het 'spotlighteffect': we overschatten hoeveel anderen op ons letten.",
-   "take": "Schaam je je over een vlek, een versprekking of een slecht kapsel? Halveer in gedachten het aantal mensen dat het merkte.",
-   "deep": "## Hoe het werkt\n\nJij beleeft je eigen dag van binnenuit. Je voelt de vlek op je hemd, hoort je eigen versprekking nog eens en ziet je haar in elke spiegel. Om te schatten wat anderen zien, vertrek je van die eigen ervaring en stel je bij. Dat bijstellen gaat volgens de onderzoekers te weinig ver: je blijft verankerd in je eigen perspectief. Tegelijk zijn alle anderen vooral met zichzelf bezig, met hun eigen vlekken en versprekingen.\n\n## Een voorbeeld\n\nJe komt te laat binnen op een vergadering en struikelt bijna over een stoel. De hele dag denk je eraan. Vraag je een week later aan een collega of hij het nog weet, dan is de kans groot dat hij geen idee heeft waarover je het hebt. Hetzelfde geldt voor die ene keer dat je op een trouwfeest een foute pas zette op de dansvloer.\n\n## Wat onderzoek zegt\n\nThomas Gilovich, Victoria Medvec en Kenneth Savitsky publiceerden hun experimenten in 2000 in het Journal of Personality and Social Psychology. Studenten van Cornell trokken een T-shirt aan met het hoofd van Barry Manilow, een zanger die studenten toen weinig cool vonden, en kwamen zo een lokaal binnen. De dragers schatten dat ongeveer de helft van de aanwezigen het shirt zou opmerken; in werkelijkheid kon ongeveer een kwart het zich herinneren. Toen dragers een shirt mochten kiezen waar ze trots op waren, overschatten ze evengoed hoeveel mensen het zagen. Het effect geldt dus voor gênante en voor positieve dingen.\n\n## Nuance of misverstand\n\nHet spotlighteffect betekent niet dat niemand iets opmerkt. Een kwart van een lokaal is nog altijd een paar mensen. Het punt is dat je de aandacht systematisch overschat, vaak met een factor twee. Het geldt ook niet alleen voor schaamte: ook je nieuwe schoenen of je slimme opmerking vallen minder op dan je denkt.\n\n## Wat je ermee doet\n\nDurf je iets niet te vragen in de les of op het werk uit angst dat iedereen het onthoudt, bedenk dan dat de meesten het morgen al vergeten zijn. Bij een flater: benoem hem kort of lach erom en ga verder. Hoe minder je er zelf de aandacht op vestigt, hoe sneller hij verdwijnt.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M80 30 L40 170 L120 170 Z\" fill=\"rgba(255,255,255,0.14)\"><animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"4s\" repeatCount=\"indefinite\"/></path><circle cx=\"80\" cy=\"140\" r=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"172\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"56\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">jij</text><line x1=\"170\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"190\" y=\"80\" width=\"50\" height=\"100\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;100;100\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;80;80\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"270\" y=\"130\" width=\"50\" height=\"50\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;50;50\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;130;130\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"196\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">± 50%</text><text x=\"276\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">± 25%</text><text x=\"186\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">geschat</text><text x=\"272\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">echt</text><text x=\"12\" y=\"16\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Wie merkte je t-shirt op?</text></svg>",
-   "quiz": {
-    "q": "Hoeveel medestudenten merkten het Barry Manilow-shirt echt op?",
-    "o": [
-     "Ongeveer een kwart",
-     "Ongeveer de helft",
-     "Bijna iedereen"
-    ],
-    "a": 0
-   },
-   "src": [
-    {
-     "t": "Gilovich, Medvec & Savitsky (2000), JPSP – PubMed",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/10707330/"
-    },
-    {
-     "t": "NBC News – The psychological case for being less self-conscious",
-     "u": "https://www.nbcnews.com/better/pop-culture/psychological-case-being-less-self-conscious-ncna847591"
-    },
-    {
-     "t": "Psychology Today – The spotlight effect",
-     "u": "https://www.psychologytoday.com/ie/blog/are-we-born-racist/201206/the-spotlight-effect"
     }
    ],
    "date": "2026-12-02T06:00:00Z"
@@ -654,38 +474,6 @@
    "date": "2026-12-02T06:00:00Z"
   },
   {
-   "cat": "psychologie",
-   "title": "Omstanders grijpen veel vaker in dan de mythe zegt",
-   "body": "In een labo-experiment uit 1968 haalde 85% van de deelnemers hulp als ze alleen waren, tegenover 31% als ze dachten dat er meerdere anderen meeluisterden. Maar camerabeelden van 219 echte conflicten in Engeland, Nederland en Zuid-Afrika toonden in 2019: in 9 op de 10 gevallen kwam minstens één omstander tussen.",
-   "take": "Heb je hulp nodig in een menigte? Wijs één persoon aan: 'Jij, met de rode jas, bel 112.'",
-   "deep": "## Hoe het werkt\n\nHet omstandereffect verklaart waarom één persoon minder snel ingrijpt als er veel anderen bij zijn. Twee mechanismen spelen mee. Eerst verdeelt verantwoordelijkheid zich: met tien omstanders voelt elk individu zich maar voor een tiende verantwoordelijk. Daarnaast kijken mensen naar elkaar om te begrijpen wat er gebeurt. Als niemand reageert, lijkt het minder ernstig. Maar er is een tegenkracht: hoe meer mensen er zijn, hoe groter de kans dat er minstens één toch in actie schiet. Per persoon daalt de hulp, voor de groep als geheel kan ze stijgen.\n\n## Een voorbeeld\n\nOp een volle tram in Antwerpen of Gent krijgen twee passagiers ruzie en het dreigt uit de hand te lopen. Jij twijfelt: zal ik iets zeggen? Je ziet anderen wegkijken en denkt dat iemand anders het wel oplost. Toch is de kans groot dat iemand uiteindelijk tussenbeide komt, al was het maar met een rustig woord of een hand op een schouder.\n\n## Wat onderzoek zegt\n\nJohn Darley en Bibb Latané lieten in 1968 studenten via een intercom praten met anderen. Plots leek een van hen een epileptische aanval te krijgen. Dachten de deelnemers dat ze alleen meeluisterden, dan ging 85% hulp halen. Dachten ze dat er nog anderen meeluisterden, dan zakte dat naar 62% en, in de grootste groep, naar 31%. Het experiment was een reactie op de moord op Kitty Genovese in New York in 1964. In 2019 bekeken Richard Philpot en collega's in American Psychologist beelden van bewakingscamera's van 219 echte openbare conflicten. In 9 op de 10 gevallen deed minstens één omstander iets, meestal meerdere. Dat gold even sterk in het Verenigd Koninkrijk, Nederland als Zuid-Afrika, en meer omstanders betekende een grotere kans dat iemand ingreep.\n\n## Nuance of misverstand\n\nHet beroemde verhaal over 38 buren die Kitty Genovese hoorden en niets deden, wordt vandaag sterk betwist: veel getuigen beseften niet wat er precies gebeurde. Het camera-onderzoek heeft ook beperkingen: 'ingrijpen' werd breed gedefinieerd, en de beelden tonen samenhang, geen oorzaak.\n\n## Wat je ermee doet\n\nBen je getuige, wacht dan niet tot de groep beweegt: jij kunt de eerste zijn die anderen over de streep trekt. Heb je zelf hulp nodig, maak het dan concreet en persoonlijk. Spreek één persoon aan, geef één opdracht. Zo neem je de twijfel weg over wie er verantwoordelijk is.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Meer omstanders: wie grijpt in?</text><circle cx=\"60\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"60\" y1=\"124\" x2=\"60\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"120\" y1=\"124\" x2=\"120\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"180\" y1=\"124\" x2=\"180\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"240\" y1=\"124\" x2=\"240\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"300\" y1=\"124\" x2=\"300\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"110\" r=\"14\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><g opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><text x=\"240\" y=\"88\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ik help!</text></g><g><animate attributeName=\"opacity\" values=\"1;1;0.3;0.3;1\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><text x=\"180\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">iemand anders doet het wel...</text></g><text x=\"180\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">elk afzonderlijk: minder snel</text><text x=\"180\" y=\"198\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de groep samen: in 9 op 10 ruzies helpt iemand</text></svg>",
-   "quiz": {
-    "q": "Wat vonden onderzoekers in 2019 op camerabeelden van echte openbare conflicten?",
-    "o": [
-     "In 9 op de 10 conflicten greep minstens één omstander in",
-     "Omstanders grepen bijna nooit in als er meer dan vijf waren",
-     "Alleen in Nederland grepen omstanders vaak in"
-    ],
-    "a": 0
-   },
-   "src": [
-    {
-     "t": "Philpot e.a. 2019 (Univ. Exeter)",
-     "u": "https://ore.exeter.ac.uk/repository/handle/10871/37604"
-    },
-    {
-     "t": "Darley & Latané 1968 (pdf)",
-     "u": "https://is.muni.cz/el/phil/jaro2020/PSX_512/um/Darley_Latane_bystander_effect.pdf"
-    },
-    {
-     "t": "PsyPost",
-     "u": "https://www.psypost.org/cross-national-cctv-footage-reveals-that-bystanders-intervene-in-9-out-of-10-public-conflicts/"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
    "cat": "geld",
    "title": "Met een kredietkaart boden ze meer dan dubbel",
    "body": "MIT-onderzoekers Drazen Prelec en Duncan Simester veilden onder meer tickets voor de Boston Celtics. De helft van de bieders mocht enkel cash betalen, de andere helft enkel met kredietkaart. De kaartbieders boden gemiddeld meer dan het dubbele. Hun conclusie (2001): betalen met plastic voelt minder als geld uitgeven.",
@@ -862,34 +650,6 @@
    "date": "2026-12-02T06:00:00Z"
   },
   {
-   "cat": "geld",
-   "title": "Al betaald is geen reden om door te zetten",
-   "body": "In 1982 kregen kopers van een abonnement bij het Ohio University Theater willekeurig wel of geen korting. Wie de volle prijs betaalde, zag in het eerste halfjaar gemiddeld 4,11 voorstellingen, tegenover zo'n 3,3 bij wie korting kreeg. Het geld was al uitgegeven, toch stuurde het gedrag. Dat heet het sunkcosteffect.",
-   "take": "Vraag bij twijfel: als ik hier niets voor betaald had, zou ik er dan vandaag nog tijd of geld in steken?",
-   "deep": "## Hoe het werkt\n\nEen verzonken kost (sunk cost) is geld, tijd of moeite die je al kwijt bent en hoe dan ook niet terugkrijgt. Economisch gezien hoort zo'n kost geen rol te spelen bij een nieuwe beslissing: je vergelijkt alleen wat er nog bij komt aan kosten met wat er nog bij komt aan voordeel. Ons hoofd werkt anders. Stoppen voelt als toegeven dat het eerdere geld 'verspild' was, en dat willen we vermijden. Dus gaan we door, soms net omdat we al zoveel investeerden.\n\n## Een voorbeeld\n\nJe kocht een dure festivalticket, maar het regent pijpenstelen en je bent grieperig. De ticket is betaald, of je nu gaat of niet. De enige echte vraag is: wordt deze dag beter in de modder of in je zetel? Toch hoor je vaak 'ik heb ervoor betaald, dus ik ga'. Hetzelfde zie je bij een opleiding die je niet ligt, een oude auto waar je telkens nieuwe herstellingen in stopt, of een aandeel dat je pas wilt verkopen 'als het terug op de aankoopprijs staat'.\n\n## Wat onderzoek zegt\n\nHal Arkes en Catherine Blumer publiceerden in 1985 'The psychology of sunk cost'. In een veldexperiment kregen de eerste zestig kopers van een seizoensabonnement voor het theater van Ohio University (seizoen 1982-1983) willekeurig de volle prijs of een korting. Wie volle prijs betaalde, bezocht in de eerste helft van het seizoen gemiddeld 4,11 voorstellingen, tegenover 3,32 en 3,29 in de twee kortingsgroepen. In de tweede helft was het verschil niet meer significant: het effect hield ongeveer zes maanden stand. Arkes en Peter Ayton schreven in 1999 een overzicht waarin ze het ook het Concorde-effect noemen, naar het Frans-Britse supersonische vliegtuig waarin beide landen bleven investeren, ook toen al bekend was dat het niet rendabel zou worden.\n\n## Nuance of misverstand\n\nDoorzetten is niet altijd fout. Soms leer je onderweg dat iets meer oplevert dan gedacht, of zijn er echte stopkosten, zoals een boete. Dat zijn toekomstige gevolgen en die mag je wel meetellen. Het probleem is alleen het verleden als argument. Ook interessant: Arkes en Ayton vonden geen duidelijke gevallen van deze denkfout bij dieren. Ze vermoeden dat net onze menselijke regel 'verspil niets' ons in de val lokt.\n\n## Wat je ermee doet\n\nHerformuleer de vraag zonder verleden. Niet 'ik heb er al 2.000 euro in gestoken', maar 'is de volgende 500 euro het waard?'. Spreek bij grote projecten vooraf een stopmoment af, met een concreet criterium. En geef jezelf de toestemming om een slecht boek halverwege weg te leggen.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"95\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Al betaald (weg)</text><text x=\"265\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wat nog komt</text><rect x=\"30\" y=\"40\" width=\"130\" height=\"120\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"40\" width=\"130\" height=\"120\" rx=\"10\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M55 150 L55 110 L135 110 L135 150\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"95\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">put</text><circle cx=\"95\" cy=\"55\" r=\"8\" fill=\"#ffd166\"><animate attributeName=\"cy\" values=\"55;135;135\" keyTimes=\"0;0.6;1\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;1;0\" keyTimes=\"0;0.6;1\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"265\" y=\"75\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">extra kosten</text><text x=\"265\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">versus</text><text x=\"265\" y=\"125\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">extra plezier</text><line x1=\"170\" y1=\"100\" x2=\"190\" y2=\"100\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><line x1=\"172\" y1=\"92\" x2=\"188\" y2=\"108\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"180\" y=\"195\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Beslis enkel op basis van rechts</text></svg>",
-   "quiz": {
-    "q": "Wat hoort volgens de economie mee te wegen bij de keuze om door te gaan?",
-    "o": [
-     "Hoeveel je al uitgaf",
-     "Wat het vanaf nu nog kost en oplevert",
-     "Hoe lang je er al mee bezig bent"
-    ],
-    "a": 1
-   },
-   "src": [
-    {
-     "t": "Arkes & Blumer (1985), The psychology of sunk cost",
-     "u": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf"
-    },
-    {
-     "t": "Arkes & Ayton (1999), Psychological Bulletin",
-     "u": "https://www.researchgate.net/profile/Hal-Arkes/publication/228471310_The_Sunk_Cost_and_Concorde_Effects_Are_Humans_Less_Rational_Than_Lower_Animals/links/0c96051dac2e285464000000/The-Sunk-Cost-and-Concorde-Effects-Are-Humans-Less-Rational-Than-Lower-Animals.pdf"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
    "cat": "gezondheid",
    "title": "10.000 stappen was een reclameslogan, geen medisch advies",
    "body": "Rond de Olympische Spelen van Tokio bracht het Japanse Yamasa een stappenteller uit met de naam manpo-kei: '10.000-stappenmeter'. Het getal klonk goed, maar was niet onderzocht. Een grote analyse in The Lancet Public Health (2025) vond dat 7.000 stappen per dag al samenging met 47% minder sterfterisico dan 2.000 stappen.",
@@ -981,98 +741,6 @@
     {
      "t": "IANA: HTTP Status Code Registry",
      "u": "https://www.iana.org/assignments/http-status-codes"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
-   "cat": "productiviteit",
-   "title": "Werk zwelt op tot de tijd die je geeft",
-   "body": "In 1955 schreef marinehistoricus C. Northcote Parkinson in The Economist dat werk uitzet tot het de beschikbare tijd vult. Zijn bewijs was half grap: tussen 1914 en 1928 groeide het aantal ambtenaren bij de Britse Admiraliteit van zo'n 2.000 naar 3.569, terwijl het aantal oorlogsschepen daalde. Het mechanisme herkent bijna iedereen.",
-   "take": "Geef een taak een eigen, krappe maar haalbare tijdsblok in je agenda, in plaats van 'tegen vrijdag'.",
-   "deep": "## Hoe het werkt\n\nEen taak heeft geen vaste omvang. Je kunt een e-mail in vijf minuten schrijven of er een uur aan schaven. Als er veel tijd is, vul je die met extra stappen: nog eens herlezen, opmaak verfijnen, iemand in cc vragen om mee te kijken. Parkinson zag hetzelfde op grotere schaal in overheidsdiensten. Hij gaf twee drijfveren: ambtenaren willen ondergeschikten, geen rivalen, en ambtenaren maken werk voor elkaar. Zo groeit een dienst, ook als het eigenlijke werk niet groeit.\n\n## Een voorbeeld\n\nEen student krijgt drie weken voor een paper en begint pas de laatste vier dagen echt. Een collega krijgt de vraag 'een korte presentatie tegen volgende maand' en eindigt met dertig dia's en drie overlegmomenten. Diezelfde collega maakt een bruikbare versie in een namiddag wanneer de vraag luidt: 'kan je dit morgen om tien uur tonen?'.\n\n## Wat onderzoek zegt\n\nParkinsons essay verscheen in november 1955 in The Economist en werd in 1958 gebundeld in het boek Parkinson's Law. Als illustratie gebruikte hij de Britse Admiraliteit: van ongeveer 2.000 ambtenaren in 1914 naar 3.569 in 1928, terwijl de vloot kromp. Hij deed hetzelfde met het Colonial Office, dat groeide terwijl het aantal kolonies daalde. In 2008 werkten complexiteitsonderzoekers Peter Klimek, Rudolf Hanel en Stefan Thurner zijn ideeën uit tot een wiskundig model van bureaucratische inefficiëntie. Ze wijzen erop dat Parkinsons cijfers voor het personeel van de marinewerven neerkomen op ongeveer 6% groei per jaar. Al in 1967 onderzochten J. F. Bryan en Edwin Locke de wet als een effect van doelen stellen.\n\n## Nuance of misverstand\n\nParkinson schreef een satire, geen wetenschappelijke studie. Zijn cijfers zijn illustraties, en de 'wet' is een herkenbare tendens, geen natuurwet. Niet elk werk rekt uit: sommige taken zijn echt groot en hebben de tijd nodig. Een deadline die onrealistisch krap is, levert vooral stress en slordig werk op.\n\n## Wat je ermee doet\n\nSchat vooraf hoe lang een taak mag duren en blok precies die tijd in je agenda. Bepaal wat 'af' betekent vóór je begint, zodat je niet blijft bijschaven. Splits grote opdrachten in tussenstappen met elk een eigen datum. En vraag bij een vage deadline gewoon: wanneer heb je dit echt nodig?",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Werk zet uit tot de deadline</text><text x=\"30\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">2 uur</text><text x=\"30\" y=\"142\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">1 dag</text><rect x=\"80\" y=\"58\" width=\"100\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"58\" width=\"20\" height=\"22\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"20;100;100\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"80\" y=\"128\" width=\"250\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"128\" width=\"20\" height=\"22\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"20;250;250\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><line x1=\"180\" y1=\"50\" x2=\"180\" y2=\"88\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"330\" y1=\"120\" x2=\"330\" y2=\"158\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"205\" y=\"105\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zelfde taak</text><text x=\"205\" y=\"185\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">meer tijd = meer opsmuk</text></svg>",
-   "quiz": {
-    "q": "Hoe bedoelde Parkinson zijn 'wet' oorspronkelijk?",
-    "o": [
-     "Als resultaat van een labo-experiment",
-     "Als satirisch essay over bureaucratie",
-     "Als officieel rapport voor de Britse regering"
-    ],
-    "a": 1
-   },
-   "src": [
-    {
-     "t": "Wikipedia: Parkinson's law",
-     "u": "https://en.wikipedia.org/wiki/Parkinson%27s_law"
-    },
-    {
-     "t": "Klimek, Hanel & Thurner (2008), Parkinson's Law Quantified (arXiv)",
-     "u": "https://arxiv.org/pdf/0808.1684"
-    },
-    {
-     "t": "World Economic Forum: why work fills up your time",
-     "u": "https://www.weforum.org/stories/2015/11/this-is-why-work-will-always-fill-up-your-time/"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
-   "cat": "productiviteit",
-   "title": "Koppel je guilty pleasure aan wat je uitstelt",
-   "body": "Onderzoekers van Wharton gaven deelnemers iPods met spannende luisterboeken zoals The Hunger Games, die ze enkel in de fitness mochten beluisteren. Die groep ging aanvankelijk 51% vaker sporten dan de controlegroep. Het effect zwakte later af, maar 61% wilde achteraf betalen voor zo'n regeling. Dat heet verleidingsbundeling.",
-   "take": "Kies één serie of podcast die je enkel nog mag volgen tijdens een klus die je uitstelt, zoals strijken of sporten.",
-   "deep": "## Hoe het werkt\n\nVeel goede gewoonten kosten nu moeite en belonen pas later. Verleidingen werken omgekeerd: nu plezier, later spijt. Bij verleidingsbundeling (temptation bundling) koppel je die twee: je staat jezelf iets aangenaams toe, maar alleen tijdens de taak die je uitstelt. Zo krijgt de vervelende taak een directe beloning, en voel je je minder schuldig over het plezier, omdat het nuttig wordt ingezet.\n\n## Een voorbeeld\n\nJe wilt op de hometrainer, maar het komt er nooit van. Je bewaart de nieuwe aflevering van je favoriete serie voortaan enkel voor de fietssessie. Of je luistert die spannende true-crimepodcast alleen terwijl je de was opvouwt of naar je werk fietst. Wie de aflevering wil, moet trappen.\n\n## Wat onderzoek zegt\n\nKatherine Milkman, Julia Minson en Kevin Volpp publiceerden hun experiment in 2014 in Management Science. In de volledige versie kregen deelnemers een iPod met verslavende luisterboeken die in de fitness achtergelaten werd. Een tussengroep kreeg de boeken mee naar huis met de raad ze alleen in de fitness te beluisteren, en een controlegroep kreeg niets. In het begin gingen de volledige groep en de tussengroep respectievelijk 51% en 29% vaker naar de fitness dan de controlegroep. Daarna nam het effect af, vooral na de Thanksgiving-vakantie. Na afloop gaf 61% aan te willen betalen voor zo'n regeling. Een veel grotere follow-up, door Kirgios en collega's in 2020, met 6.792 deelnemers aan een sportprogramma van vier weken, vond kleinere maar blijvende effecten: een luisterboek plus aanmoediging om te bundelen verhoogde de kans op een wekelijkse training met 10 tot 14%, tot zeventien weken na afloop.\n\n## Nuance of misverstand\n\nHet is geen wondermiddel. De beroemde 51% gold voor de eerste weken van een kleine studie, in de grote studie was het effect bescheidener. Het werkt ook alleen als de verleiding echt aantrekkelijk is en je je aan de eigen regel houdt. Wie de serie toch stiekem in de zetel kijkt, breekt de bundel.\n\n## Wat je ermee doet\n\nMaak twee lijstjes: dingen die je graag doet en taken die je uitstelt. Zoek combinaties die tegelijk kunnen, zoals luisteren en bewegen. Maak de regel concreet en eenvoudig, en kies iets nieuws dat je echt wilt volgen, zodat de beloning trekt.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Verleidingsbundeling</text><rect x=\"25\" y=\"60\" width=\"110\" height=\"60\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"80\" y=\"86\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">luisterboek</text><text x=\"80\" y=\"104\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(wil je)</text><rect x=\"225\" y=\"60\" width=\"110\" height=\"60\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"280\" y=\"86\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">sporten</text><text x=\"280\" y=\"104\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(moet je)</text><circle cx=\"180\" cy=\"90\" r=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"16\" text-anchor=\"middle\">+</text><g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;40 0;40 0;0 0\" keyTimes=\"0;0.4;0.7;1\" dur=\"4s\" repeatCount=\"indefinite\"/><rect x=\"135\" y=\"80\" width=\"10\" height=\"20\" fill=\"#06d6a0\"/></g><g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-40 0;-40 0;0 0\" keyTimes=\"0;0.4;0.7;1\" dur=\"4s\" repeatCount=\"indefinite\"/><rect x=\"215\" y=\"80\" width=\"10\" height=\"20\" fill=\"#ffd166\"/></g><line x1=\"180\" y1=\"125\" x2=\"180\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M180 160 L175 152 L185 152 Z\" fill=\"#fff\"/><text x=\"180\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">enkel samen toegestaan</text><text x=\"180\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">start: 51% vaker naar de fitness</text></svg>",
-   "quiz": {
-    "q": "Wat vond de grote follow-upstudie uit 2020 met 6.792 deelnemers?",
-    "o": [
-     "Kleinere maar blijvende effecten",
-     "Helemaal geen effect",
-     "Een nog groter effect dan 51%"
-    ],
-    "a": 0
-   },
-   "src": [
-    {
-     "t": "Knowledge at Wharton: Hunger Games at the gym",
-     "u": "https://knowledge.wharton.upenn.edu/article/researchers-used-hunger-games-encourage-healthier-choices/"
-    },
-    {
-     "t": "Penn Today (2014): guilty pleasures and goals",
-     "u": "https://penntoday.upenn.edu/2014-01-16/research/guilty-pleasures-and-obtaining-goals"
-    },
-    {
-     "t": "Kirgios et al. (2020), OBHDP (RePEc)",
-     "u": "https://econpapers.repec.org/RePEc:eee:jobhdp:v:161:y:2020:i:s:p:20-35"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
-   "cat": "marketing",
-   "title": "Vaker gezien voelt al snel als beter",
-   "body": "In 1968 toonde psycholoog Robert Zajonc mensen onbekende prikkels, zoals Chinese tekens, een verschillend aantal keren. Wat ze vaker zagen, vonden ze achteraf aangenamer, zonder dat er iets aan veranderde. Een meta-analyse van twintig jaar onderzoek bevestigde dat 'mere exposure'-effect. Het is de stille motor achter herhaalde reclame en logo's.",
-   "take": "Twijfel je tussen twee merken? Vraag je af of je er één echt beter vindt, of het gewoon vaker zag.",
-   "deep": "## Hoe het werkt\n\nIets wat je al eens gezien hebt, kan je brein vlotter verwerken. Dat gemak voelt aangenaam en vertrouwd, en dat gevoel schrijven we vaak toe aan het ding zelf: 'dit vind ik mooi' of 'dit lijkt me betrouwbaar'. Je hoeft je de eerdere blootstelling niet eens bewust te herinneren. Herhaling alleen, zonder extra argumenten, verschuift de waardering een beetje in positieve richting.\n\n## Een voorbeeld\n\nEen nieuw liedje op de radio vind je de eerste keer middelmatig. Na een paar weken op elke zender betrap je jezelf erop dat je meezingt. Hetzelfde gebeurt met een logo op een bushokje, een jingle tussen de reclameblokken of een productverpakking die je elke week in de supermarkt passeert. Bij het kiezen grijp je dan net iets sneller naar wat bekend voelt.\n\n## Wat onderzoek zegt\n\nRobert Zajonc publiceerde zijn hypothese in 1968 als monografie in het Journal of Personality and Social Psychology: louter herhaalde blootstelling aan een object verbetert de houding ertegenover. Onder zijn prikkels zaten Chinese tekens die de deelnemers niet kenden. Robert Bornstein verzamelde in 1989 in Psychological Bulletin het onderzoek van 1968 tot 1987 in een meta-analyse. Het gemiddelde effect was matig, een correlatie van ongeveer 0,26. Het effect hing af van onder meer het soort prikkel, de duur van de blootstelling, de leeftijd van de deelnemers en het maximale aantal herhalingen, en was sterker als mensen de prikkels niet duidelijk herkenden. Een latere studie van Bornstein en collega's (1990) vond dat mensen die snel verveeld raken een kleiner effect vertonen.\n\n## Nuance of misverstand\n\nMeer is niet eindeloos beter. In overzichten van het onderzoek vlakt het effect af na een reeks herhalingen, en sommige studies zien de waardering zelfs weer dalen bij lange reeksen. Iets wat je van bij het begin echt afschuwelijk vindt, wordt door herhaling ook niet vanzelf je favoriet. En voor reclame zijn de resultaten op attitudes gemengd: herhaling helpt bekendheid, maar verkoopt niet automatisch.\n\n## Wat je ermee doet\n\nAls consument: wees je bewust dat 'vertrouwd' iets anders is dan 'beter'. Vergelijk bij grote aankopen op prijs en kwaliteit. Als ondernemer: kies een herkenbare, consistente stijl en toon die regelmatig, maar wissel je boodschap af, zodat herhaling vertrouwd blijft voelen en niet gaat irriteren.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Herhaling bouwt vertrouwdheid</text><rect x=\"40\" y=\"60\" width=\"44\" height=\"44\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"62\" y=\"88\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">logo</text><rect x=\"40\" y=\"60\" width=\"44\" height=\"44\" rx=\"6\" fill=\"#ffd166\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0.5;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></rect><text x=\"62\" y=\"124\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zien, zien, zien</text><line x1=\"100\" y1=\"82\" x2=\"150\" y2=\"82\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M150 82 L142 77 L142 87 Z\" fill=\"#fff\"/><line x1=\"175\" y1=\"160\" x2=\"325\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"175\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">neutraal</text><text x=\"325\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">leuk</text><rect x=\"175\" y=\"120\" width=\"10\" height=\"40\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"10;150;150;10\" keyTimes=\"0;0.6;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"250\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">waardering</text><text x=\"180\" y=\"205\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Te veel herhaling vlakt af</text></svg>",
-   "quiz": {
-    "q": "Wanneer was het mere-exposure-effect volgens Bornstein sterker?",
-    "o": [
-     "Als mensen de prikkel lang bestudeerden",
-     "Als de prikkel al heel bekend was",
-     "Als mensen de prikkel niet duidelijk herkenden"
-    ],
-    "a": 2
-   },
-   "src": [
-    {
-     "t": "Bornstein (1989), Psychological Bulletin (ProQuest)",
-     "u": "https://proquest.com/docview/614332207"
-    },
-    {
-     "t": "Wikipedia: Mere-exposure effect",
-     "u": "https://en.wikipedia.org/wiki/Mere-exposure_effect"
     }
    ],
    "date": "2026-12-02T06:00:00Z"
@@ -1185,38 +853,6 @@
     {
      "t": "PMC: gasembolie na helium",
      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8924607/"
-    }
-   ],
-   "date": "2026-12-02T06:00:00Z"
-  },
-  {
-   "cat": "psychologie",
-   "title": "Eén medestander breekt de groepsdruk grotendeels",
-   "body": "In 1951 liet Solomon Asch studenten zeggen welke van drie lijnen even lang was als een voorbeeldlijn. De andere zeven in de kamer waren acteurs die soms bewust fout antwoordden. In zowat een derde van die beurten ging de echte deelnemer mee met de groep. Maar gaf één acteur het juiste antwoord, dan zakte dat meeloopgedrag sterk.",
-   "take": "Twijfel je in een vergadering? Spreek als eerste je afwijkende mening uit: je maakt het voor anderen makkelijker.",
-   "deep": "## Hoe het werkt\n\nGroepsdruk werkt via twee sporen. Je wilt er niet uit liggen, dus je past je aan om aanvaard te worden. En je gaat twijfelen aan je eigen oordeel: als zeven mensen iets anders zien, zie jij het misschien verkeerd. Bij een eensgezinde groep wegen die twee krachten zwaar. Maar zodra één persoon afwijkt, valt de eensgezindheid weg. Je staat niet meer alleen, en de groep is niet langer een muur maar een meningsverschil. Dan durven veel meer mensen te zeggen wat ze echt zien.\n\n## Een voorbeeld\n\nIn een vergadering stelt de baas een plan voor en iedereen knikt. Jij ziet een duidelijk probleem, maar zwijgt, want blijkbaar ziet niemand anders het. Na de vergadering blijken drie collega's dezelfde twijfel te hebben gehad. Had één van hen het meteen gezegd, dan was het gesprek heel anders verlopen.\n\n## Wat onderzoek zegt\n\nSolomon Asch voerde zijn eerste conformiteitsexperimenten uit in 1951 aan Swarthmore College in de Verenigde Staten. Telkens zat één echte deelnemer tussen zeven handlangers die vooraf afgesproken foute antwoorden gaven. De taak was eenvoudig: welke lijn is even lang als de standaardlijn? In ongeveer een derde van de kritieke beurten volgde de deelnemer de foute meerderheid. Rond drie op de vier deelnemers ging minstens één keer mee. In latere varianten voegde Asch één handlanger toe die tegen de groep in ging. Dan daalde het meegaan tot ongeveer een kwart van het oorspronkelijke niveau. Opvallend: zelfs een medestander die een ander fout antwoord gaf, verminderde de druk al.\n\n## Nuance of misverstand\n\nAsch wordt vaak samengevat als 'mensen lopen blind mee'. Dat klopt niet: in ongeveer twee derde van de beurten bleven deelnemers bij het juiste antwoord, ondanks de hele groep. Bovendien vond een Britse herhaling door Perrin en Spencer in 1980 bijna geen meeloopgedrag, wat erop wijst dat de cijfers van Asch ook iets zeggen over het Amerika van de jaren vijftig. De kernles over het belang van één afwijkende stem houdt wel stand.\n\n## Wat je ermee doet\n\nBen je leidinggevende, laat dan mensen eerst individueel hun mening opschrijven voor de groep discussieert. Vraag expliciet naar twijfels. En ben je zelf de twijfelaar: spreek het uit, ook al ben je onzeker. Je hoeft niet gelijk te hebben om anderen de ruimte te geven om eerlijk te zijn.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"20\" width=\"60\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"80\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"50\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">standaard</text><rect x=\"100\" y=\"20\" width=\"110\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"125\" y1=\"40\" x2=\"125\" y2=\"80\" stroke=\"#fff\" stroke-width=\"3\"/><line x1=\"155\" y1=\"30\" x2=\"155\" y2=\"80\" stroke=\"#06d6a0\" stroke-width=\"3\"/><line x1=\"185\" y1=\"55\" x2=\"185\" y2=\"80\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"125\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">A</text><text x=\"155\" y=\"104\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">B</text><text x=\"185\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">C</text><text x=\"290\" y=\"45\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">juist: B</text><text x=\"290\" y=\"65\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">groep zegt: A</text><circle cx=\"40\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"75\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"110\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"1.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"145\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"180\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"2.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"215\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"2.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"250\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"3.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"300\" cy=\"150\" r=\"13\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"13;13;17;13\" keyTimes=\"0;0.55;0.7;1\" dur=\"7s\" repeatCount=\"indefinite\"/></circle><text x=\"145\" y=\"182\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">7 acteurs: 'A'</text><text x=\"300\" y=\"182\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">deelnemer</text><text x=\"180\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">in zowat 1 op 3 kritieke beurten ging men mee</text></svg>",
-   "quiz": {
-    "q": "Wat gebeurde er in Asch' experiment als één handlanger tegen de groep in ging?",
-    "o": [
-     "De deelnemer ging nog vaker mee met de meerderheid",
-     "Er veranderde niets aan het meeloopgedrag",
-     "Het meegaan met de foute meerderheid daalde sterk"
-    ],
-    "a": 2
-   },
-   "src": [
-    {
-     "t": "Swarthmore College",
-     "u": "https://www.swarthmore.edu/a-brief-history/1951-psychologist-solomon-aschs-famous-experiments"
-    },
-    {
-     "t": "EBSCO Research Starters",
-     "u": "https://www.ebsco.com/research-starters/history/asch-conformity-experiments"
-    },
-    {
-     "t": "Lumen Learning: conformiteit",
-     "u": "https://courses.lumenlearning.com/suny-intro-to-sociology/chapter/reading-conformity/"
     }
    ],
    "date": "2026-12-02T06:00:00Z"
