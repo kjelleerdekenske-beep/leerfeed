@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:50:24Z",
+ "updated": "2026-12-02T05:56:15Z",
  "cards": [
   {
    "cat": "tech",
@@ -1189,6 +1189,178 @@
     {
      "t": "NPR",
      "u": "https://www.npr.org/2026/12/01/nx-s1-6060273/pantone-waves-in-aqua-splash-as-color-of-the-year-2027"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Waarom concurrenten vaak pal naast elkaar gaan staan",
+   "body": "Twee ijsverkopers op een strand eindigen rug aan rug in het midden, ook al zouden klanten beter af zijn met elk een kar op een kwart van het strand. Econoom Harold Hotelling beschreef dat in 1929: wie de grootste helft wil, schuift naar het midden. Zo lijken tankstations, producten en zelfs partijen vaak op elkaar.",
+   "take": "Zie je een markt waar iedereen hetzelfde biedt? Zoek bewust een eigen hoek: ander publiek, andere prijs, andere belofte.",
+   "deep": "## Hoe het werkt\n\nStel je een recht strand van één mijl voor, met badgasten gelijk verspreid. Twee verkopers bieden hetzelfde ijsje aan, aan dezelfde prijs. Elke klant loopt naar de dichtstbijzijnde kar. Staat verkoper A links en B rechts, dan krijgt elk de klanten aan zijn kant plus de helft van de strook ertussen. Schuift A een stukje naar B toe, dan wint hij klanten in het midden en verliest hij niemand aan de buitenkant: die moeten toch bij hem zijn. B redeneert net zo. Zo schuiven beide karren op tot ze rug aan rug in het midden staan. Daar kan geen van beiden nog winnen door te verhuizen: een evenwicht.\n\n## Een voorbeeld\n\nJe kent het patroon van steenwegen en winkelstraten: twee tankstations vlak tegenover elkaar, of concurrerende ketens die zich in dezelfde baan naast elkaar vestigen. Het werkt ook voor producten. Wie een nieuwe smartphone, frisdrank of radioformule lanceert, mikt vaak op de grote middengroep en lijkt daardoor sterk op de concurrent. Hetzelfde zie je in de politiek bij twee grote partijen die naar het centrum schuiven.\n\n## Wat onderzoek zegt\n\nDe econoom Harold Hotelling beschreef dit in 1929 in het artikel 'Stability in Competition' in The Economic Journal (volume 39, pagina's 41-57). Hij sprak van een 'overdreven neiging van concurrenten om elkaar na te bootsen' in kwaliteit, locatie en andere wezenlijke zaken. Zijn rekensom toont ook het nadeel: voor de badgasten zou het beter zijn als de karren elk op een kwart mijl van de uiteinden stonden, zodat niemand ver moet lopen. Anthony Downs paste het idee in 1957 toe op verkiezingen, wat leidde tot de mediaankiezerstelling. Het principe kreeg de naam 'principe van minimale differentiatie'.\n\n## Nuance of misverstand\n\nHet is geen natuurwet. In 1979 toonden Claude d'Aspremont, Jean Jaskold Gabszewicz en Jacques-François Thisse aan dat Hotellings conclusie niet klopt zodra bedrijven ook met prijzen concurreren: in hun aangepaste model willen verkopers net zo ver mogelijk uit elkaar gaan, om een prijzenoorlog te vermijden. Het model veronderstelt ook maar twee spelers, gelijk verspreide klanten en één dimensie. Met meer concurrenten of klanten die op meer letten dan afstand, verdwijnt het nette midden.\n\n## Wat je ermee doet\n\nZie je een markt waar iedereen hetzelfde biedt, vraag je dan af of dat slimme keuze is of kuddegedrag. Als ondernemer kan een duidelijke eigen plek (een ander publiek, een andere prijs) je uit een prijzenoorlog houden. Als klant of kiezer weet je: veel gelijkenis betekent niet dat dit het beste aanbod is voor jou.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"30\" y1=\"120\" x2=\"330\" y2=\"120\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"30\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">0</text><text x=\"315\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">1 mijl</text>\n<text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Twee ijskarren op één strand</text>\n<text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Elk wil de grootste helft: beide schuiven naar het midden</text>\n<line x1=\"180\" y1=\"105\" x2=\"180\" y2=\"135\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n<text x=\"180\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">midden</text>\n<rect x=\"95\" y=\"95\" width=\"20\" height=\"20\" fill=\"#ffd166\"><animate attributeName=\"x\" values=\"95;158;158;95\" keyTimes=\"0;0.45;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"245\" y=\"95\" width=\"20\" height=\"20\" fill=\"#ff6b9d\"><animate attributeName=\"x\" values=\"245;182;182;245\" keyTimes=\"0;0.45;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"105\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">A</text><text x=\"255\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">B</text></svg>",
+   "quiz": {
+    "q": "Waar staan Hotellings twee ijsverkopers uiteindelijk volgens zijn model?",
+    "o": [
+     "Elk op een kwart mijl van de uiteinden",
+     "Allebei in het midden van het strand",
+     "Elk aan een uiterste rand"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Hotelling (1929), Stability in Competition",
+     "u": "https://gwern.net/doc/economics/1929-hotelling.pdf"
+    },
+    {
+     "t": "d'Aspremont e.a. (1979), On Hotelling's Stability in Competition",
+     "u": "https://www.di.ens.fr/~aspremon/Claude/PDFs/dAsp79a.pdf"
+    },
+    {
+     "t": "Duke University: Hotelling's Law",
+     "u": "https://people.duke.edu/~dbr1/research/Hotellings-Law.pdf"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Het middelste product lijkt populair, dus kies je het",
+   "body": "Uit drie gelijkaardige producten kiezen mensen vaak het middelste. Ana Valenzuela en Priya Raghubir toonden in 2009 waarom: we geloven dat winkels hun populairste product in het midden zetten. Die plaats werkt dus als stil verkoopargument, niet omdat je er meer naar kijkt, maar omdat 'iedereen het koopt'.",
+   "take": "Grijp je in het rek naar het middelste product? Vergelijk eerst prijs per kilo of liter met de buren links en rechts.",
+   "deep": "## Hoe het werkt\n\nWanneer je meerdere gelijkaardige opties naast elkaar ziet, kies je opvallend vaak de middelste. Volgens marketingonderzoekers Ana Valenzuela en Priya Raghubir komt dat niet doordat je meer naar het midden kijkt, maar doordat je iets gelooft: winkels zetten hun populairste product in het midden. Je hoofd leest de plaats dus als een signaal. In het midden staan wordt 'dit kopen de meeste mensen', en een populaire keuze voelt als een veilige keuze.\n\n## Een voorbeeld\n\nJe staat in de supermarkt voor drie pakken koffie of drie flessen wijn die je niet kent, met ongeveer dezelfde prijs. Zonder voorkeur grijp je makkelijk naar de middelste. Online zie je hetzelfde patroon: op prijspagina's van abonnementen staat de formule die het bedrijf wil verkopen vaak in het midden, soms met een extra label.\n\n## Wat onderzoek zegt\n\nValenzuela en Raghubir publiceerden 'Position-based beliefs: The center-stage effect' in 2009 in de Journal of Consumer Psychology (volume 19, pagina's 185-196). Hun studies toonden dat consumenten geloven dat het midden van een opstelling de populairste producten bevat, en dat dat geloof, niet extra aandacht, de keuze stuurt. Het effect werd sterker wanneer mensen expliciet nadachten over wat anderen zouden kiezen. Het werd zwakker wanneer de opstelling geen informatie leek te bevatten, en wanneer mensen hun eigen voorkeuren over het product zelf voor ogen hadden.\n\n## Nuance of misverstand\n\nHet midden wint niet altijd. Psychologe Maya Bar-Hillel (Hebreeuwse Universiteit Jeruzalem) zette in 2015 in Perspectives on Psychological Science de studies over plaatseffecten op een rij. Ze vond een algemene neiging om randen te mijden bij gewone keuzes zoals een doos ontbijtgranen uit een rek, maar ook uitzonderingen. Bij een studie over restaurantmenu's hadden gerechten die eerst of laatst stonden net een klein maar hardnekkig voordeel. En kandidaten die bovenaan een kieslijst staan, worden vaker gekozen. Hoe je de opties overloopt (alles tegelijk of één voor één) maakt dus veel uit.\n\n## Wat je ermee doet\n\nMerk je dat je in een winkel of op een prijspagina naar het midden grijpt, stel jezelf dan één vraag: kies ik dit om het product, of omdat het daar staat? Kijk naar wat je zelf belangrijk vindt (prijs per kilo, inhoud, voorwaarden). Precies dat bewust maken van je eigen voorkeur verzwakte het effect in het onderzoek.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wat in het midden staat, lijkt populair</text>\n<rect x=\"40\" y=\"70\" width=\"70\" height=\"90\" rx=\"6\" stroke=\"#fff\" stroke-width=\"2\" fill=\"rgba(255,255,255,0.14)\"/>\n<rect x=\"145\" y=\"70\" width=\"70\" height=\"90\" rx=\"6\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"rgba(255,255,255,0.14)\"><animate attributeName=\"stroke-width\" values=\"2;5;2\" dur=\"3s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"250\" y=\"70\" width=\"70\" height=\"90\" rx=\"6\" stroke=\"#fff\" stroke-width=\"2\" fill=\"rgba(255,255,255,0.14)\"/>\n<text x=\"75\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">A</text><text x=\"180\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">B</text><text x=\"285\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">C</text>\n<circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M180 215 L180 165\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"3s\" repeatCount=\"indefinite\"/></circle>\n<text x=\"180\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">\"dit kiest wellicht iedereen\"</text>\n<text x=\"180\" y=\"57\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zelfde product, andere plek</text></svg>",
+   "quiz": {
+    "q": "Waarom kiezen mensen volgens Valenzuela en Raghubir vaak het middelste product?",
+    "o": [
+     "Ze kijken er langer naar",
+     "Het is altijd het goedkoopste",
+     "Ze denken dat het het populairst is"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Valenzuela & Raghubir (2009), Journal of Consumer Psychology",
+     "u": "https://merit.url.edu/en/publications/position-based-beliefs-the-center-stage-effect/"
+    },
+    {
+     "t": "BPS Research Digest: people prefer the middle option",
+     "u": "https://bps.org.uk/research-digest/people-prefer-middle-option"
+    },
+    {
+     "t": "Bar-Hillel (2015), Perspectives on Psychological Science",
+     "u": "https://www.psychologicalscience.org/journals/perspectives/1745691615588092/"
+    },
+    {
+     "t": "APS Observer: mechanics of different types of choice",
+     "u": "https://www.psychologicalscience.org/publications/observer/obsonline/examining-the-mechanics-of-different-types-of-choice.html"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Lippenstift als crisismeter: een verhaal dat niet altijd klopt",
+   "body": "Na 9/11 zag Estée Lauder-baas Leonard Lauder de lippenstiftverkoop stijgen en sprak van een crisisindicator: in slechte tijden koop je kleine luxe. In 2008 daalde die verkoop in de VS echter. Experimenten uit 2012 vonden wel dat recessienieuws vrouwen meer zin gaf in dure, niet goedkope, beautyproducten.",
+   "take": "Hoor je 'lippenstiftverkoop voorspelt een recessie'? Check liever werkloosheid of consumentenvertrouwen voor je conclusies trekt.",
+   "deep": "## Hoe het werkt\n\nDe gedachte achter het lippenstifteffect is simpel: als het economisch slecht gaat, schrappen mensen dure aankopen zoals een nieuwe auto of een verre reis, maar gunnen ze zich wel nog een kleine luxe. Een lippenstift van een bekend merk is zo'n betaalbaar stukje glamour. Voor merken is dat een verleidelijk verhaal: het zou betekenen dat schoonheidsproducten crisisbestendig zijn, en dat een stijgende verkoop een signaal is dat consumenten zich zorgen maken.\n\n## Een voorbeeld\n\nNa de aanslagen van 11 september 2001 zakte de economie in de Verenigde Staten weg. Leonard Lauder, toen voorzitter van cosmeticagroep Estée Lauder, zag de verkoop van lippenstift over al zijn merken heen stijgen en sprak van een 'Leading Lipstick Indicator'. The Wall Street Journal meldde dat de lippenstiftverkoop in de massaretail rond die tijd 11 procent hoger lag. Sindsdien duikt de term bij elke crisis op in krantenartikels.\n\n## Wat onderzoek zegt\n\nDe echte cijfers zijn wisselend. In de financiële crisis van 2008 daalde de lippenstiftverkoop in de VS juist, met bronnen die een daling van ongeveer 6 tot 7 procent vermelden. Lauder zei later zelf tegen Time dat nagellak een betere graadmeter was geworden. Experimenteel onderzoek vond wel iets. Sarah Hill en collega's publiceerden in 2012 experimenten in de Journal of Personality and Social Psychology. Vrouwen die over een recessie lazen, wilden meer dure cosmetica en designerkleding kopen, maar niet meer goedkope beautyproducten die ze minder effectief vonden. Volgens de onderzoekers liep dat via een sterkere voorkeur voor een partner met middelen. Mannen die over een recessie lazen, wilden net minder consumentenproducten kopen.\n\n## Nuance of misverstand\n\nHet effect is dus geen vaste economische wet. De bank Chase noemt de lippenstiftindex economisch niet bewezen. Een experiment over koopintenties in een labo zegt ook iets anders dan echte kassatickets in een hele economie. De verkoop van cosmetica hangt bovendien af van mode, nieuwe merken en sociale media, wat de crisisinvloed moeilijk te isoleren maakt.\n\n## Wat je ermee doet\n\nLees je dat 'de lippenstiftverkoop stijgt, dus komt er een recessie', neem dat dan met een korrel zout. Kijk liever naar gewone indicatoren zoals werkloosheid of consumentenvertrouwen. Voor jezelf: kleine traktaties in moeilijke tijden kunnen deugd doen, maar tel ze wel mee in je budget, want vele kleine luxes worden samen een grote.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Crisis: minder grote, meer kleine luxe?</text>\n<line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"80\" y=\"80\" width=\"50\" height=\"100\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"100;45;100\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"80;135;80\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"230\" y=\"140\" width=\"50\" height=\"40\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"40;80;40\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"140;100;140\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"105\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">grote aankopen</text><text x=\"255\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lippenstift</text>\n<text x=\"180\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill-opacity=\"0.8\">theorie, niet altijd gemeten</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er met de Amerikaanse lippenstiftverkoop tijdens de crisis van 2008?",
+    "o": [
+     "Ze daalde",
+     "Ze verdubbelde",
+     "Ze steeg met 11 procent"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Hill e.a. (2012), JPSP (pdf)",
+     "u": "https://carlsonschool-d8.prd.umn.edu/sites/carlsonschool.umn.edu/files/2018-10/Lipstick_JPSP_2012.pdf"
+    },
+    {
+     "t": "Time: What Lipstick Tells Us About the Economy",
+     "u": "https://business.time.com/2011/09/14/what-lipstick-tells-us-about-the-economy/embed/"
+    },
+    {
+     "t": "Chase: What is the lipstick index",
+     "u": "https://www.chase.com/personal/investments/learning-and-insights/article/what-is-the-lipstick-index"
+    },
+    {
+     "t": "Newswise: recession boosts beauty product sales",
+     "u": "https://www.newswise.com/articles/recession-boosts-beauty-product-sales-study-finds"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "In een tontine krijgt de langstlevende de grootste pot",
+   "body": "Bij een tontine leggen deelnemers samen geld in en delen ze de jaarlijkse rente. Wie sterft, valt af; zijn deel gaat naar de overlevenden. De Napolitaan Lorenzo de Tonti bedacht het rond 1653. Engeland financierde er in 1693 een oorlog mee: de oudst bekende deelnemer werd 100 en kreeg toen duizenden ponden per jaar.",
+   "take": "Bekijk bij elk pensioenproduct twee vragen: wat krijgen je erfgenamen als je vroeg sterft, en wat krijg je als je heel oud wordt?",
+   "deep": "## Hoe het werkt\n\nBij een tontine leggen veel mensen samen geld in, bijvoorbeeld bij een overheid die geld nodig heeft. De overheid betaalt in ruil elk jaar een vaste som rente uit aan de groep. Die som wordt verdeeld onder de deelnemers die nog leven. Sterft iemand, dan valt zijn deel niet terug aan zijn erfgenamen, maar wordt het verdeeld onder de overlevenden. Daardoor stijgt het inkomen van wie lang leeft, jaar na jaar. Wie het langst leeft, ontvangt op het einde het meest. In de basisvorm stopt na de laatste deelnemer de betaling en is de schuld van de overheid afgelost.\n\n## Een voorbeeld\n\nHet idee komt van Lorenzo de Tonti, een Napolitaanse bankier die adviseur was van kardinaal Mazarin, de eerste minister van Lodewijk XIV. Rond 1653 stelde hij het plan voor om de Franse staatskas te spijzen, maar het werd toen niet uitgevoerd. Decennia later gebruikten Frankrijk en Engeland wel varianten. In 1693 gaf de Engelse regering een tontine uit om de oorlog van koning Willem III tegen Lodewijk XIV te betalen. Het doel was een miljoen pond op te halen, maar de inschrijving bleef ver onder dat bedrag.\n\n## Wat onderzoek zegt\n\nDe financieel econoom Moshe Milevsky (York University) reconstrueerde die Engelse tontine in zijn boek 'King William's Tontine' (Cambridge University Press). Een paar duizend mensen kochten er een deel in, en er zijn gedetailleerde archieven over wat er met hen gebeurde. De oudst bekende overlevende werd 100 jaar en ontving toen duizenden ponden per jaar. In de Verenigde Staten verkochten levensverzekeraars later tontinepolissen. Na misbruiken onderzocht een commissie van het parlement van New York in 1905 de sector (het Armstrong-onderzoek), en daarna werden tontines in New York en andere staten verboden.\n\n## Nuance of misverstand\n\nEen tontine wordt vaak afgeschilderd als een moordplan, omdat deelnemers baat hebben bij elkaars dood. Dat beeld komt vooral uit romans en films. Het echte probleem in de VS was dat verzekeraars de winsten niet eerlijk doorgaven aan de overlevenden. Financieel gezien is een tontine een manier om het risico van een lang leven samen te delen, net als een pensioen of lijfrente.\n\n## Wat je ermee doet\n\nJe pensioen werkt deels op hetzelfde principe: wie vroeg sterft, betaalt mee voor wie lang leeft. Vraag je bij een pensioenproduct dus altijd af wat er gebeurt met je geld als je overlijdt, en wat je krijgt als je heel oud wordt. Die twee antwoorden bepalen samen of het product bij je past.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Tontine: de pot blijft, de deelnemers niet</text>\n<circle cx=\"180\" cy=\"120\" r=\"30\" fill=\"#ffd166\"></circle>\n<text x=\"180\" y=\"124\" fill=\"#1a1a1a\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">rente</text>\n<circle cx=\"80\" cy=\"70\" r=\"10\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"1;0;0;1\" keyTimes=\"0;0.25;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></circle>\n<circle cx=\"280\" cy=\"70\" r=\"10\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.4;0.5;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></circle>\n<circle cx=\"80\" cy=\"170\" r=\"10\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.65;0.75;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></circle>\n<circle cx=\"280\" cy=\"170\" r=\"10\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"10;10;14;20;10\" keyTimes=\"0;0.25;0.5;0.8;1\" dur=\"8s\" repeatCount=\"indefinite\"/></circle>\n<text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wie overblijft, krijgt een groter deel</text>\n<text x=\"300\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">laatste</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er in een tontine met het deel van een deelnemer die sterft?",
+    "o": [
+     "Het gaat naar zijn erfgenamen",
+     "Het wordt verdeeld onder de overlevenden",
+     "De overheid houdt het meteen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Britannica: Lorenzo de Tonti",
+     "u": "https://www.britannica.com/biography/Lorenzo-de-Tonti"
+    },
+    {
+     "t": "York University: Milevsky over King William's tontine",
+     "u": "https://yfile.news.yorku.ca/?p=218396"
+    },
+    {
+     "t": "Cambridge University Press: King William's Tontine",
+     "u": "https://www.cambridge.org/core/product/identifier/9781139879316/type/book"
+    },
+    {
+     "t": "NPR: Live Long And Prosper",
+     "u": "https://www.npr.org/2015/11/27/457392597/live-long-and-prosper-reviving-an-idea-for-income-in-old-age"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Wantrouwen in AI beschermt je niet tegen AI-advies",
+   "body": "Psychologen van City St George's (Londen) lieten meer dan 1.250 mensen een beleggingstaak doen met een geldbeloning als prikkel. De meesten verkozen vooraf een menselijke adviseur. Toch stuurden ze hun keuze even sterk bij na AI-advies als na menselijk advies. Wie AI minder vertrouwde, wilde vaker een mens, maar volgde AI-advies niet minder. (Personality and Social Psychology Bulletin, november 2026)",
+   "take": "Beslis eerst zelf en noteer waarom, en bekijk pas daarna het advies van een chatbot of app.",
+   "deep": "Wie AI wantrouwt, denkt vaak dat hij er immuun voor is. Een nieuwe studie van City St George's, University of London, gepubliceerd eind november 2026, laat zien dat dat niet klopt: een afkeer van AI remt de invloed van AI-advies nauwelijks.\n\n## Hoe het werkt\nHet mechanisme zit in het verschil tussen een voorkeur en een beslissing. Stap 1: vooraf vraag je mensen in het algemeen wie ze als adviseur willen, een mens of een AI. Wie AI minder vertrouwt, kiest dan vaker voor de mens. Stap 2: daarna nemen ze een echte beslissing en krijgen ze advies. Op dat moment ligt er een concreet voorstel op tafel, en dat voorstel weegt mee in hun keuze. Stap 3: hoe sterk ze hun keuze bijsturen, blijkt niet af te hangen van wie het advies gaf. De houding (\"ik hou niet van AI\") leeft dus op een ander niveau dan het gebruik van de inhoud. Een algemene afkeer werkt als een mening, niet als een filter dat het advies tegenhoudt zodra het er is.\n\n## Een voorbeeld\nStel: je bankapp in Vlaanderen biedt een 'slimme assistent' die voorstelt om meer in een bepaald fonds te beleggen. Je zegt tegen jezelf dat je zulke chatbots niet vertrouwt en liever met je bankier praat. Toch schuif je je bedrag een stukje op richting het voorstel, omdat het cijfer nu eenmaal voor je ligt. Je afkeer gaf je een vals gevoel van veiligheid.\n\n## Wat onderzoek zegt\nPsychologen Constanza Musso en Andreas Kappes publiceerden hun werk in Personality and Social Psychology Bulletin, met een persbericht op 26 november 2026. Meer dan 1.250 deelnemers gaven eerst aan of ze een menselijke of een AI-adviseur verkozen. Daarna deden ze allemaal dezelfde beleggingstaak met echte geldprikkels en kregen ze advies van een AI of van een mens. In die reeks experimenten vonden de onderzoekers geen verschil in hoeveel deelnemers zich lieten beïnvloeden door AI of door mensen, terwijl de meesten zeiden een menselijke adviseur te verkiezen. Minder vertrouwen in AI voorspelde wel die voorkeur voor mensen, maar niet hoe sterk ze op AI-advies leunden.\n\n## Nuance of misverstand\nDit betekent niet dat AI-advies slecht of goed is. De onderzoekers zien een voordeel: AI kan advies bieden waar een menselijke adviseur duur is. Het risico is dat mensen die denken beschermd te zijn door hun wantrouwen, toch meegaan met onjuiste of bevooroordeelde AI-informatie. Ook gaat het om financiële keuzes in een experiment; of het effect in andere domeinen even sterk is, moet nog blijken.\n\n## Wat je ermee doet\nVertrouw niet op je gevoel van wantrouwen als bescherming. Beslis eerst zelf, noteer je keuze en je reden, en bekijk pas daarna het advies, of het nu van een mens of een machine komt. Vraag bij elk voorstel: waarom precies dit, en wie heeft er baat bij?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Afkeer stopt het advies niet</text>\n<rect x=\"20\" y=\"60\" width=\"80\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"60\" y=\"87\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">AI-advies</text>\n<rect x=\"20\" y=\"130\" width=\"80\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"60\" y=\"157\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Mens-advies</text>\n<line x1=\"160\" y1=\"50\" x2=\"160\" y2=\"185\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/>\n<text x=\"160\" y=\"202\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">\"ik hou niet van AI\"</text>\n<rect x=\"250\" y=\"95\" width=\"90\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/>\n<text x=\"295\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Jouw keuze</text>\n<path d=\"M100 82 L250 112\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path>\n<path d=\"M100 152 L250 122\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path>\n<path d=\"M250 112 l-9 -6 l1 9 z\" fill=\"#fff\"/>\n<path d=\"M250 122 l-8 7 l9 1 z\" fill=\"#fff\"/>\n<circle r=\"5\" fill=\"#ffd166\"><animateMotion dur=\"3s\" repeatCount=\"indefinite\" path=\"M100 82 L250 112\"/></circle>\n<circle r=\"5\" fill=\"#06d6a0\"><animateMotion dur=\"3s\" repeatCount=\"indefinite\" path=\"M100 152 L250 122\"/></circle>\n<text x=\"295\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">even sterk bijgestuurd</text>\n</svg>",
+   "quiz": {
+    "q": "Wat vonden Musso en Kappes bij mensen die AI wantrouwen?",
+    "o": [
+     "Ze negeerden AI-advies grotendeels",
+     "Ze volgden AI-advies sterker dan menselijk advies",
+     "Ze lieten zich even sterk door AI-advies beïnvloeden"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "EurekAlert! (City St George's)",
+     "u": "https://www.eurekalert.org/news-releases/1153193"
+    },
+    {
+     "t": "Phys.org",
+     "u": "https://phys.org/news/2026-11-ai-doesnt-deter.html"
+    },
+    {
+     "t": "Personality and Social Psychology Bulletin",
+     "u": "https://journals.sagepub.com/doi/10.1177/01461672261506408"
     }
    ],
    "date": "2026-12-02T06:00:00Z"
