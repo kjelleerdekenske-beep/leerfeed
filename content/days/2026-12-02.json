@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:45:27Z",
+ "updated": "2026-12-02T05:45:40Z",
  "cards": [
   {
    "cat": "tech",
@@ -609,6 +609,254 @@
     {
      "t": "World Economic Forum",
      "u": "https://www.weforum.org/stories/leadership/positive-thinking-leads-to-success-doesnt-it/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Chili is niet heet: hij misleidt je hittesensor",
+   "body": "Capsaïcine uit chilipepers zet TRPV1 open, een kanaaltje in je zenuwuiteinden dat normaal reageert op pijnlijke hitte. Je brein krijgt dus een 'heet!'-signaal terwijl er niets warm is. David Julius vond die sensor met behulp van capsaïcine en kreeg er in 2021 de Nobelprijs voor. Vogels lijken er weinig last van te hebben: bij kippen reageert TRPV1 niet op capsaïcine.",
+   "take": "Te pikant gegeten? Drink melk in plaats van water: capsaïcine lost slecht op in water, melkeiwit helpt de brand dempen.",
+   "deep": "## Hoe het werkt\n\nIn de zenuwuiteinden van je huid en mondslijmvlies zitten eiwitten die als poortjes werken. Een ervan is TRPV1. Normaal gaat dat poortje open bij temperaturen die je als pijnlijk heet ervaart. Dan stromen geladen deeltjes de zenuwcel in, de zenuw vuurt, en je brein registreert: dit brandt. Capsaïcine, de stof die chilipepers pikant maakt, past precies op TRPV1 en opent het poortje ook, zonder dat er hitte aan te pas komt. Je brein kan het verschil niet zien: het signaal is hetzelfde. Daarom zweet je, krijg je een rood hoofd en lopen je ogen bij een pittig gerecht. Pikant is dus geen smaak zoals zoet of zout, maar een pijn- en temperatuursignaal.\n\n## Een voorbeeld\n\nJe neemt een flinke klodder sambal bij je rijsttafel of een pita met extra pikante saus. Binnen seconden voelt je mond als vuur. Je grijpt naar je glas water, maar dat helpt amper: capsaïcine lost slecht op in water, dus je spoelt het vooral rond. Het omgekeerde ken je ook: muntkauwgom voelt koud, terwijl hij gewoon op kamertemperatuur is.\n\n## Wat onderzoek zegt\n\nHet Nobelcomité bekroonde in 2021 David Julius en Ardem Patapoutian voor hun ontdekking van receptoren voor temperatuur en aanraking. Julius gebruikte capsaïcine als lokaas: zijn team zocht in een grote verzameling genen naar het ene dat cellen gevoelig maakte voor de stof, en vond zo het kanaal dat later TRPV1 heette. Met menthol vonden Julius en Patapoutian ook TRPM8, de sensor voor kou: vandaar het frisse gevoel van munt. In 2002 toonden Julius en Sven-Eric Jordt in Cell waarom kippen geen last hebben van chili: hun TRPV1 reageert niet op capsaïcine, en met een klein stukje van de rattenversie werd het kippenkanaal wel gevoelig. Veldonderzoek suggereert dat dat de plant goed uitkomt: knaagdieren laten de pepers liggen, vogels eten ze en verspreiden de zaden onbeschadigd. Onderzoekers van Penn State vonden dat melk de brand het best dempt, en dat de eiwitten daarbij meetellen, niet alleen het vet.\n\n## Nuance of misverstand\n\nHet verhaal dat vogels helemaal niets voelen, is wellicht te simpel: Audubon meldt recenter onderzoek waarin vogels zeer pikante zaden toch vermijden, al is niet duidelijk waarom. Ook het exacte mechanisme waarmee melk helpt, is niet helemaal opgehelderd. De zogenaamde 'zeepwerking' van het melkeiwit caseïne is een vereenvoudiging.\n\n## Wat je ermee doet\n\nHoud bij pikant eten een glas melk, wat yoghurt of een lassi bij de hand in plaats van water. Plantaardige dranken met weinig eiwit helpen minder. En weet dat het branden geen echte verbranding is: het is je hittesensor die voor de gek gehouden wordt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zenuwuiteinde in je mond</text><rect x=\"20\" y=\"95\" width=\"200\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"95\" y=\"85\" width=\"16\" height=\"50\" fill=\"#06d6a0\"><animate attributeName=\"x\" values=\"103;95;95;103\" keyTimes=\"0;0.3;0.8;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"121\" y=\"85\" width=\"16\" height=\"50\" fill=\"#06d6a0\"><animate attributeName=\"x\" values=\"113;121;121;113\" keyTimes=\"0;0.3;0.8;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"116\" y=\"152\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">TRPV1</text><circle cx=\"116\" cy=\"60\" r=\"7\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"45;80;80;45\" keyTimes=\"0;0.3;0.8;1\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"60\" y=\"50\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">capsaïcine</text><path d=\"M116 140 L116 175 L250 175\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M248 170 L256 175 L248 180 Z\" fill=\"#ffd166\"/><rect x=\"258\" y=\"150\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"303\" y=\"172\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">brein:</text><text x=\"303\" y=\"189\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">HEET!</text><text x=\"290\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zelfde kanaal als</text><text x=\"290\" y=\"76\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bij hitte boven</text><text x=\"290\" y=\"92\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pijngrens</text></svg>",
+   "quiz": {
+    "q": "Waarom voelt chilipeper 'heet' aan in je mond?",
+    "o": [
+     "Capsaïcine verhoogt de temperatuur van je tong met enkele graden",
+     "Capsaïcine opent TRPV1, de sensor die normaal op pijnlijke hitte reageert",
+     "Capsaïcine prikkelt dezelfde smaakpapillen die zout proeven"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nobelprijs 2021, persbericht",
+     "u": "https://www.nobelprize.org/prizes/medicine/2021/press-release/"
+    },
+    {
+     "t": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/2021-nobel-prize-in-physiology-or-medicine-awarded-for-discoveries-in-sensing-temperature-and-touch1/"
+    },
+    {
+     "t": "Scientific American: chili en vogels",
+     "u": "https://www.scientificamerican.com/article/chilis-heat-deters-poor-s/"
+    },
+    {
+     "t": "Penn State",
+     "u": "https://www.psu.edu/news/research/story/proteins-milk-not-just-fat-may-help-reduce-oral-burn-spicy-food"
+    },
+    {
+     "t": "Audubon",
+     "u": "https://www.audubon.org/magazine/hot-take-seems-birds-can-taste-spice-after-all"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Omstanders grijpen veel vaker in dan de mythe zegt",
+   "body": "In een labo-experiment uit 1968 haalde 85% van de deelnemers hulp als ze alleen waren, tegenover 31% als ze dachten dat er meerdere anderen meeluisterden. Maar camerabeelden van 219 echte conflicten in Engeland, Nederland en Zuid-Afrika toonden in 2019: in 9 op de 10 gevallen kwam minstens één omstander tussen.",
+   "take": "Heb je hulp nodig in een menigte? Wijs één persoon aan: 'Jij, met de rode jas, bel 112.'",
+   "deep": "## Hoe het werkt\n\nHet omstandereffect verklaart waarom één persoon minder snel ingrijpt als er veel anderen bij zijn. Twee mechanismen spelen mee. Eerst verdeelt verantwoordelijkheid zich: met tien omstanders voelt elk individu zich maar voor een tiende verantwoordelijk. Daarnaast kijken mensen naar elkaar om te begrijpen wat er gebeurt. Als niemand reageert, lijkt het minder ernstig. Maar er is een tegenkracht: hoe meer mensen er zijn, hoe groter de kans dat er minstens één toch in actie schiet. Per persoon daalt de hulp, voor de groep als geheel kan ze stijgen.\n\n## Een voorbeeld\n\nOp een volle tram in Antwerpen of Gent krijgen twee passagiers ruzie en het dreigt uit de hand te lopen. Jij twijfelt: zal ik iets zeggen? Je ziet anderen wegkijken en denkt dat iemand anders het wel oplost. Toch is de kans groot dat iemand uiteindelijk tussenbeide komt, al was het maar met een rustig woord of een hand op een schouder.\n\n## Wat onderzoek zegt\n\nJohn Darley en Bibb Latané lieten in 1968 studenten via een intercom praten met anderen. Plots leek een van hen een epileptische aanval te krijgen. Dachten de deelnemers dat ze alleen meeluisterden, dan ging 85% hulp halen. Dachten ze dat er nog anderen meeluisterden, dan zakte dat naar 62% en, in de grootste groep, naar 31%. Het experiment was een reactie op de moord op Kitty Genovese in New York in 1964. In 2019 bekeken Richard Philpot en collega's in American Psychologist beelden van bewakingscamera's van 219 echte openbare conflicten. In 9 op de 10 gevallen deed minstens één omstander iets, meestal meerdere. Dat gold even sterk in het Verenigd Koninkrijk, Nederland als Zuid-Afrika, en meer omstanders betekende een grotere kans dat iemand ingreep.\n\n## Nuance of misverstand\n\nHet beroemde verhaal over 38 buren die Kitty Genovese hoorden en niets deden, wordt vandaag sterk betwist: veel getuigen beseften niet wat er precies gebeurde. Het camera-onderzoek heeft ook beperkingen: 'ingrijpen' werd breed gedefinieerd, en de beelden tonen samenhang, geen oorzaak.\n\n## Wat je ermee doet\n\nBen je getuige, wacht dan niet tot de groep beweegt: jij kunt de eerste zijn die anderen over de streep trekt. Heb je zelf hulp nodig, maak het dan concreet en persoonlijk. Spreek één persoon aan, geef één opdracht. Zo neem je de twijfel weg over wie er verantwoordelijk is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Meer omstanders: wie grijpt in?</text><circle cx=\"60\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"60\" y1=\"124\" x2=\"60\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"120\" y1=\"124\" x2=\"120\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"180\" y1=\"124\" x2=\"180\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"240\" y1=\"124\" x2=\"240\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"300\" y1=\"124\" x2=\"300\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"110\" r=\"14\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><g opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><text x=\"240\" y=\"88\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ik help!</text></g><g><animate attributeName=\"opacity\" values=\"1;1;0.3;0.3;1\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><text x=\"180\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">iemand anders doet het wel...</text></g><text x=\"180\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">elk afzonderlijk: minder snel</text><text x=\"180\" y=\"198\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de groep samen: in 9 op 10 ruzies helpt iemand</text></svg>",
+   "quiz": {
+    "q": "Wat vonden onderzoekers in 2019 op camerabeelden van echte openbare conflicten?",
+    "o": [
+     "In 9 op de 10 conflicten greep minstens één omstander in",
+     "Omstanders grepen bijna nooit in als er meer dan vijf waren",
+     "Alleen in Nederland grepen omstanders vaak in"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Philpot e.a. 2019 (Univ. Exeter)",
+     "u": "https://ore.exeter.ac.uk/repository/handle/10871/37604"
+    },
+    {
+     "t": "Darley & Latané 1968 (pdf)",
+     "u": "https://is.muni.cz/el/phil/jaro2020/PSX_512/um/Darley_Latane_bystander_effect.pdf"
+    },
+    {
+     "t": "PsyPost",
+     "u": "https://www.psypost.org/cross-national-cctv-footage-reveals-that-bystanders-intervene-in-9-out-of-10-public-conflicts/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Met een kredietkaart boden ze meer dan dubbel",
+   "body": "MIT-onderzoekers Drazen Prelec en Duncan Simester veilden onder meer tickets voor de Boston Celtics. De helft van de bieders mocht enkel cash betalen, de andere helft enkel met kredietkaart. De kaartbieders boden gemiddeld meer dan het dubbele. Hun conclusie (2001): betalen met plastic voelt minder als geld uitgeven.",
+   "take": "Twijfel je over een aankoop met kaart of gsm? Vraag je af: zou ik dit bedrag ook in briefjes neertellen?",
+   "deep": "## Hoe het werkt\n\nGeld uitgeven voelt een beetje als verlies, een effect dat economen de pijn van betalen noemen. Bij cash is die pijn heel concreet: je ziet de briefjes uit je portemonnee verdwijnen en houdt er minder over. Bij een kaart verdwijnt dat zichtbare moment. Je houdt een plastic kaartje tegen een terminal en krijgt het meteen terug. Bij een kredietkaart komt de rekening bovendien pas weken later. Hoe abstracter en later de betaling, hoe minder ze als verlies aanvoelt, en hoe makkelijker je meer uitgeeft.\n\n## Een voorbeeld\n\nOp de kerstmarkt betaal je jenever, wafels en een cadeautje allemaal contactloos met je kaart of gsm. Elke betaling is maar een kleine tik. Thuis tel je het op en schrik je van het totaal. Had je vooraf vijftig euro cash afgehaald, dan had je bij elk briefje gevoeld hoeveel er nog overbleef.\n\n## Wat onderzoek zegt\n\nPrelec en Simester publiceerden hun studie 'Always leave home without it' in 2001 in Marketing Letters. Ze hielden echte veilingen waarbij deelnemers willekeurig te horen kregen dat ze alleen cash of alleen met kredietkaart konden betalen, zonder te weten dat het om een experiment ging. Kaartbetalers boden gemiddeld meer dan twee keer zoveel. Het verschil was het grootst bij de Celtics-tickets. Een hersenscanstudie van MIT Sloan uit 2021 gaf een andere verklaring: kredietkaarten leken vooral het beloningscircuit in de hersenen aan te zetten, wat koopzin aanwakkert, terwijl aankopen met cash dat niet deden. Volgens die onderzoekers trapt de kaart dus eerder op het gaspedaal dan dat ze de rem loslaat.\n\n## Nuance of misverstand\n\nHet effect werd vooral gemeten met kredietkaarten, waarbij je pas later betaalt. In België betalen de meeste mensen met een debetkaart die het geld meteen afschrijft. Of het effect daar even groot is, is minder duidelijk. Ook voor mobiel betalen zijn de resultaten gemengd. Het mechanisme staat dus ter discussie, het patroon dat kaartbetalers meer uitgeven komt wel vaak terug.\n\n## Wat je ermee doet\n\nGebruik cash als rem waar je weet dat je makkelijk te veel uitgeeft: op uitstap, op festivals, bij kleine impulsaankopen. Stel bij grotere aankopen bewust een denkpauze in. En kijk wekelijks naar je rekeninguittreksels, zodat al die kleine tikken weer zichtbaar worden als één bedrag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Gemiddeld bod op dezelfde tickets</text><rect x=\"40\" y=\"60\" width=\"60\" height=\"36\" rx=\"3\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"83\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">€</text><rect x=\"40\" y=\"130\" width=\"60\" height=\"38\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"40\" y=\"140\" width=\"60\" height=\"6\" fill=\"#fff\"/><text x=\"70\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kaart</text><text x=\"70\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">cash</text><rect x=\"120\" y=\"66\" width=\"0\" height=\"24\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"0;90;90;0\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"120\" y=\"138\" width=\"0\" height=\"24\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;200;200;0\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"160\" y=\"210\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kaartbieders: meer dan het dubbele</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er in de veiling van Prelec en Simester?",
+    "o": [
+     "Cashbetalers boden het meest omdat ze het geld bij zich hadden",
+     "Wie alleen met kredietkaart mocht betalen, bood gemiddeld meer dan het dubbele",
+     "Beide groepen boden ongeveer evenveel"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "MIT Spectrum",
+     "u": "https://betterworld.mit.edu/spectrum/issues/winter-1999/the-psychology-of-spending"
+    },
+    {
+     "t": "MIT Sloan (2021)",
+     "u": "https://mitsloan.mit.edu/press/mit-sloan-study-shows-credit-cards-act-to-step-gas-to-increase-spending"
+    },
+    {
+     "t": "MIT Sloan: Drazen Prelec",
+     "u": "https://mitsloan.mit.edu/faculty/directory/drazen-prelec"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Twee procent opslag kan meer zijn dan vijf",
+   "body": "Ann krijgt 2% opslag zonder inflatie, Barbara 5% bij 4% inflatie. Wie gaat erop vooruit? Ann: haar koopkracht stijgt 2%, die van Barbara amper 1%. Toch dachten de meeste mensen in een studie van Shafir, Diamond en Tversky (1997) dat Barbara gelukkiger zou zijn. Dat heet geldillusie: we kijken naar bedragen, niet naar koopkracht.",
+   "take": "Trek bij elke opslag of spaarrente eerst de inflatie af. Pas wat overblijft, is echte vooruitgang.",
+   "deep": "## Hoe het werkt\n\nGeld heeft twee waarden: het getal op je loonbrief (de nominale waarde) en wat je ermee kunt kopen (de reële waarde of koopkracht). Stijgen je loon en de prijzen samen, dan verandert je nominale loon wel, maar je koopkracht niet. Een snelle vuistregel: je echte vooruitgang is ongeveer je opslag min de inflatie. Bij Barbara is dat 5 min 4, ongeveer 1%. Bij Ann 2 min 0, dus 2%. Ons brein reageert echter sterker op het zichtbare getal dan op die berekening, omdat bedragen concreet zijn en prijzen verspreid over honderden producten stijgen.\n\n## Een voorbeeld\n\nJe spaarrekening geeft 1,5% rente en je ziet je saldo groeien. Maar als de inflatie dat jaar 3% bedraagt, kun je met dat geld na een jaar minder kopen dan ervoor. Omgekeerd: een opslag die net de stijgende prijzen volgt, zoals een indexering, voelt als winst, maar houdt je koopkracht vooral op peil.\n\n## Wat onderzoek zegt\n\nEldar Shafir, Peter Diamond en Amos Tversky publiceerden 'Money Illusion' in 1997 in de Quarterly Journal of Economics. Ze legden mensen het verhaal van Ann en Barbara voor, twee vrouwen met een vergelijkbaar startloon van 30.000 dollar. De meeste deelnemers zagen correct dat Ann er economisch beter voor stond. Maar op de vraag wie gelukkiger zou zijn met haar job, kozen ze overwegend Barbara, die met de 'grotere' opslag. De Federal Reserve Bank van St. Louis omschrijft geldillusie als het gebruik van nominale in plaats van reële bedragen om veranderingen in je inkomen of vermogen te beoordelen.\n\n## Nuance of misverstand\n\nNiet elke voorkeur voor een nominale opslag is dom. Een studie uit 2019 in de European Economic Review suggereert dat werknemers op een nominale loonsverlaging vooral reageren omdat ze er een bedoeling van hun werkgever in lezen, en niet louter door geldillusie. En een IMF-econoom merkte op dat wie binnen één generatie al twee of drie inflatiecrisissen meemaakte, er veel minder in trapt. De illusie is dus sterk, maar niet onvermijdelijk.\n\n## Wat je ermee doet\n\nVergelijk elke opslag, huurstijging of spaarrente met de inflatie van dat jaar, die Statbel maandelijks publiceert. Vraag je bij een spaarproduct af wat de rente na inflatie oplevert. En bij een jobaanbod in een ander land of een andere periode: vergelijk koopkracht, niet het brutobedrag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"90\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Ann</text><text x=\"270\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Barbara</text><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"200\" stroke=\"#fff\" stroke-width=\"1\" opacity=\"0.4\"/><text x=\"90\" y=\"52\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">loon +2%</text><text x=\"90\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">prijzen +0%</text><text x=\"270\" y=\"52\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">loon +5%</text><text x=\"270\" y=\"70\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">prijzen +4%</text><line x1=\"30\" y1=\"190\" x2=\"150\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"210\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"65\" y=\"190\" width=\"50\" height=\"0\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;80;80;0\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"190;110;110;190\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"245\" y=\"190\" width=\"50\" height=\"0\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;40;40;0\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"190;150;150;190\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"90\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">koopkracht +2%</text><text x=\"270\" y=\"140\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">koopkracht ±1%</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voelt gelukkiger: Barbara</text></svg>",
+   "quiz": {
+    "q": "Je loon stijgt 5% terwijl de prijzen 4% stijgen. Met hoeveel stijgt je koopkracht ongeveer?",
+    "o": [
+     "Met 5%",
+     "Met 9%",
+     "Met ongeveer 1%"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Quarterly Journal of Economics (IDEAS/RePEc)",
+     "u": "https://ideas.repec.org/a/oup/qjecon/v112y1997i2p341-374..html"
+    },
+    {
+     "t": "Federal Reserve Bank of St. Louis",
+     "u": "https://www.stlouisfed.org/open-vault/2023/july/real-values-how-they-are-used"
+    },
+    {
+     "t": "European Economic Review (IDEAS/RePEc)",
+     "u": "https://ideas.repec.org/a/eee/eecrev/v119y2019icp166-178.html"
+    },
+    {
+     "t": "IMF (Braumann)",
+     "u": "https://www.imf.org/external/pubs/ft/staffp/2004/01/pdf/braumann.pdf"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Eerste nacht in een hotel? Half je brein waakt",
+   "body": "Slaap je slecht de eerste nacht op een nieuwe plek? Onderzoekers van Brown University zagen in 2016 dat een netwerk in je linkerhersenhelft dan actiever blijft tijdens je diepe slaap. Vreemde geluiden in het rechteroor maakten slapers ook sneller wakker. De tweede nacht was dat verschil verdwenen.",
+   "take": "Belangrijke afspraak op reis? Kom een nacht vroeger aan, zodat je eerste, onrustige nacht niet de nacht ervoor is.",
+   "deep": "## Hoe het werkt\n\nIn een onbekende omgeving houdt je brein een soort nachtwacht. Tijdens de diepe slaap, de fase waarin je normaal het moeilijkst wakker wordt, blijft een netwerk in de linkerhersenhelft alerter dan dat aan de rechterkant. Die helft reageert sterker op afwijkende geluiden. Omdat geluid in je rechteroor vooral in je linkerhersenhelft verwerkt wordt, word je van geluiden aan die kant sneller wakker. Na een nacht beschouwt je brein de plek als vertrouwd en gaat de wacht af.\n\n## Een voorbeeld\n\nJe eerste nacht op schoolreis, in een vakantieappartement aan de kust of op de logeerkamer bij vrienden: je ligt te woelen, je hoort elke deur dichtslaan en je bent 's ochtends gebroken. De tweede nacht slaap je als een blok, terwijl het bed niet veranderd is. Dat is het eerste-nachteffect, en slaaponderzoekers kennen het al decennia uit hun eigen labo's.\n\n## Wat onderzoek zegt\n\nMasako Tamaki, Ji Won Bang, Takeo Watanabe en Yuka Sasaki van Brown University publiceerden hun studie in 2016 in Current Biology. Ze maten de hersenactiviteit van 35 studenten die twee nachten in het slaaplabo doorbrachten. De eerste nacht bleef een netwerk in de linkerhersenhelft tijdens de diepe slaap actiever dan aan de rechterkant. Speelden ze afwijkende tonen af, dan reageerde de linkerhelft sterker, en wekten tonen in het rechteroor de slapers vaker en sneller. De tweede nacht waren die verschillen weg. In 2019 vonden Tamaki en Sasaki aanwijzingen dat een vergelijkbare waakzaamheid ook in de remslaap optreedt.\n\n## Nuance of misverstand\n\nHet onderzoek mat alleen de eerste diepe-slaapfase van de nacht. Of de linkerhelft de hele nacht de wacht houdt of afwisselt met de rechter, weten de onderzoekers niet. Ook is niet zeker of het altijd de linkerkant is. En het is geen slaapstoornis: de onderzoekers zien het als een beschermingsmechanisme dat in een onbekende omgeving zinvol kan zijn.\n\n## Wat je ermee doet\n\nPlan geen zware taak voor de ochtend na je eerste nacht op een nieuwe plek, of kom een dag vroeger aan als het echt belangrijk is. Neem vertrouwde slaapgewoontes mee: je eigen kussen, hetzelfde avondritueel, oordopjes tegen onverwachte geluiden. En maak je geen zorgen als je de eerste nacht slecht slaapt: dat is normaal en gaat meestal snel voorbij.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eerste nacht op een nieuwe plek</text><path d=\"M178 55 Q110 45 105 110 Q110 170 178 165 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M182 55 Q250 45 255 110 Q250 170 182 165 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M178 55 Q110 45 105 110 Q110 170 178 165 Z\" fill=\"#ffd166\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.15;0.6;0.15\" dur=\"3s\" repeatCount=\"indefinite\"/></path><text x=\"140\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">links:</text><text x=\"140\" y=\"128\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">waakt</text><text x=\"220\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">rechts:</text><text x=\"220\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">slaapt diep</text><text x=\"40\" y=\"60\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geluid</text><circle cx=\"40\" cy=\"95\" r=\"4\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"4;22\" dur=\"2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rechteroor → linkerhelft: sneller wakker</text><text x=\"180\" y=\"212\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tweede nacht: verschil weg</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er in de eerste nacht in het Brown-slaaplabo?",
+    "o": [
+     "Beide hersenhelften sliepen dieper dan normaal",
+     "De rechterhersenhelft bleef de hele nacht wakker",
+     "Een netwerk in de linkerhersenhelft bleef alerter tijdens de diepe slaap"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Brown University",
+     "u": "https://www.brown.edu/news/2016-04-21/sleep"
+    },
+    {
+     "t": "NPR",
+     "u": "https://www.npr.org/sections/health-shots/2016/04/21/474691141/half-your-brain-stands-guard-when-sleeping-in-a-new-place"
+    },
+    {
+     "t": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2016/04/160421133630.htm"
+    },
+    {
+     "t": "PMC: Tamaki & Sasaki 2019",
+     "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6828645/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Een slogan was oorspronkelijk een strijdkreet",
+   "body": "Het woord slogan komt uit het Schots-Gaelisch: sluagh-ghairm, van sluagh (leger, menigte) en gairm (roep). Gaelische clans in Schotland en Ierland trokken ten strijde met zo'n gezamenlijke kreet. Het Engels nam het woord op in de vroege zestiende eeuw. Pas veel later werd het een motto, en nog later een reclamezin.",
+   "take": "Schrijf je een slogan? Test hem als een strijdkreet: kan een groep hem na één keer horen samen roepen?",
+   "deep": "## Hoe het werkt\n\nWoorden reizen mee met mensen en veranderen onderweg van vorm en betekenis. Sluagh-ghairm is een samenstelling: sluagh betekent leger of menigte, gairm betekent roep. Samen dus letterlijk 'legerroep', de kreet die een clan samen aanhief om moed te verzamelen en elkaar te herkennen. Toen Engelstalige Schotten het woord overnamen, pasten ze de klanken aan hun eigen taal aan. Zo ontstonden vormen als slogorne en slogane, die uiteindelijk uitkwamen op slogan. Daarna verschoof de betekenis stap voor stap: van strijdkreet naar verzamelkreet, naar het motto van een partij of beweging, en uiteindelijk naar de pakkende zin waarmee een merk zich verkoopt.\n\n## Een voorbeeld\n\nBij verkiezingen hangen in Vlaanderen overal affiches met korte, krachtige zinnen. Tijdens een betoging scanderen mensen een slogan in koor. Dat lijkt nog verrassend veel op het origineel: een groep die met één gedeelde kreet laat zien bij wie ze hoort. Een reclameslogan doet hetzelfde op kleinere schaal, als een zin die je samen met een merk onthoudt.\n\n## Wat onderzoek zegt\n\nMerriam-Webster dateert het eerste bekende Engelse gebruik in 1513 en leidt het af van slogorn, een vervorming van het Gaelische sluagh-ghairm. Het Scottish National Dictionary noemt vormen als slogorne (1513) en slogane (1571) en vertaalt het Gaelische origineel als 'de kreet of roep van de menigte of het leger'. In The Irish Times wees taalcolumnist Frank McNally er in 2024 op dat Gaelische clans steevast met een gezamenlijke strijdkreet ten aanval trokken, en dat Brewer's Dictionary sluagh ghairm letterlijk vertaalt als 'legerkreet'.\n\n## Nuance of misverstand\n\nIn het Engels beschreef slogan eerst alleen de strijdkreten van de Gaelen zelf; de bredere betekenis kwam pas later. Over de exacte data van die latere betekenissen verschillen bronnen. De Gaelische oorsprong en de oorspronkelijke betekenis van strijdkreet staan wel vast.\n\n## Wat je ermee doet\n\nGebruik het verhaal om beter naar slogans te kijken. Een goede slogan doet wat een strijdkreet deed: hij is kort, makkelijk samen te zeggen en vertelt wie erbij hoort. Wil je er zelf een maken voor een vereniging, schoolproject of campagne, maak hem dan zo kort dat een groep hem kan scanderen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van slagveld naar billboard</text><g><rect x=\"8\" y=\"70\" width=\"104\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">sluagh-ghairm</text><text x=\"60\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">strijdkreet</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.9;1\" dur=\"6s\" begin=\"0.00s\" repeatCount=\"indefinite\"/></g><g><rect x=\"128\" y=\"70\" width=\"104\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">slogan</text><text x=\"180\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">partijmotto</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.9;1\" dur=\"6s\" begin=\"2.00s\" repeatCount=\"indefinite\"/></g><g><rect x=\"248\" y=\"70\" width=\"104\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"300\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">slogan</text><text x=\"300\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">reclamezin</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.9;1\" dur=\"6s\" begin=\"4.00s\" repeatCount=\"indefinite\"/></g><line x1=\"112\" y1=\"105\" x2=\"122\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M120 100 L128 105 L120 110 Z\" fill=\"#fff\"/><line x1=\"232\" y1=\"105\" x2=\"242\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M240 100 L248 105 L240 110 Z\" fill=\"#fff\"/><text x=\"60\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Gaelisch</text><text x=\"180\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Engels, 1500s</text><text x=\"300\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nu</text><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">sluagh = leger, gairm = roep</text></svg>",
+   "quiz": {
+    "q": "Wat betekende het Gaelische sluagh-ghairm, de voorloper van 'slogan'?",
+    "o": [
+     "Strijdkreet van het leger",
+     "Handelsmerk van een clan",
+     "Spreuk op een grafsteen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Merriam-Webster",
+     "u": "https://www.merriam-webster.com/dictionary/slogan"
+    },
+    {
+     "t": "Scottish National Dictionary",
+     "u": "https://dsl.ac.uk/entry/snd/slogan"
+    },
+    {
+     "t": "The Irish Times",
+     "u": "https://www.irishtimes.com/opinion/an-irish-diary/2024/01/25/words-of-war-frank-mcnally-on-the-fighting-irish-origins-of-the-word-slogan"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Het Engelse 'yacht' is ons Nederlandse jachtschip",
+   "body": "Yacht komt van het Nederlandse jacht, kort voor jachtschip: een licht, snel schip om mee te 'jagen', onder meer op piraten en smokkelaars. Het Engels kent het woord sinds 1557. In 1660 schonk Amsterdam het jacht Mary aan de Engelse koning Karel II, die het als plezierboot gebruikte. Zo kreeg yacht zijn luxueuze klank.",
+   "take": "Zie je in het Engels yacht, sloop of boom op een zeilboot? Denk aan jacht, sloep en boom.",
+   "deep": "## Hoe het werkt\n\nTalen lenen woorden vaak samen met de techniek of de dingen die ze beschrijven. In de zestiende en zeventiende eeuw waren de Nederlanden een van de grootste zeevarende machten van Europa. Wie schepen bouwde en zeilde, gebruikte vaak Nederlandse woorden, en zo kwamen ze in het Engels terecht. Jacht is afgeleid van jagen: een jachtschip was een snel vaartuig om iets achterna te zitten. Toen het type schip vooral een plezierboot werd, nam het woord die betekenis mee.\n\n## Een voorbeeld\n\nWandel door de jachthaven van Nieuwpoort of Blankenberge en je ziet het hele rijtje: het jacht, de sloep, de boom van het zeil. Een Engelse zeiler herkent veel van die woorden, want in zijn taal heten ze yacht, sloop en boom. Het Nederlands deed eeuwen geleden wat het Engels vandaag doet: het leverde vakjargon aan de rest van de wereld.\n\n## Wat onderzoek zegt\n\nMerriam-Webster leidt yacht af van het verouderde Nederlandse jaght, een verkorting van jachtschip, letterlijk 'jachtschip', met als eerste bekende Engelse vermelding 1557. Britannica schrijft dat de Nederlanders het woord in de zestiende en zeventiende eeuw gebruikten, en dat de Engelse jachtsport begon bij koning Karel II, die tijdens zijn ballingschap in de Lage Landen met die schepen kennismaakte. Na zijn terugkeer op de troon in 1660 schonk de stad Amsterdam hem het jacht Mary, gebouwd door de Verenigde Oostindische Compagnie. In 1662 hield Karel al een wedstrijd met zijn broer. Volgens Merriam-Webster komt ook sloop van het Nederlandse sloep, en Etymonline herleidt het zeilwoord boom naar het Nederlandse boom, 'boom, paal'.\n\n## Nuance of misverstand\n\nNiet elk zeilwoord dat Nederlands klinkt, is zeker van bij ons. Bij sloop is de diepere herkomst van het Nederlandse sloep onzeker, en skipper komt volgens het Oxford-taalblog uit het Middelnederlands of het Nederduits, dat er sterk op leek. En jacht betekende in het Nederlands niet meteen luxe: dat was een snel werkschip. De plezierbetekenis groeide pas aan het Engelse hof.\n\n## Wat je ermee doet\n\nLees je een Engelstalige zeilgids, kijk dan eens naar de woorden die je zonder vertaling begrijpt. Vaak is het geen toeval. En vertel het gerust aan wie denkt dat yacht een chique Engels woord is: het is een stukje Nederlands dat met de koning meevoer.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"60\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Amsterdam</text><text x=\"300\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Engeland</text><path d=\"M20 170 Q90 160 180 170 T340 170\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"10 8\"><animate attributeName=\"stroke-dashoffset\" values=\"36;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;200 0;200 0\" keyTimes=\"0;0.8;1\" dur=\"7s\" repeatCount=\"indefinite\"/><path d=\"M30 145 L110 145 L98 162 L42 162 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"70\" y1=\"145\" x2=\"70\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M72 88 L105 140 L72 140 Z\" fill=\"#ffd166\"/></g><text x=\"60\" y=\"52\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">jacht(schip)</text><text x=\"300\" y=\"52\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">yacht</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1660: Amsterdam schenkt Karel II het jacht Mary</text></svg>",
+   "quiz": {
+    "q": "Waar komt het Engelse woord 'yacht' vandaan?",
+    "o": [
+     "Van het Franse 'aller à la chasse'",
+     "Van het Nederlandse 'jacht', kort voor jachtschip",
+     "Van een Schotse familienaam"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Merriam-Webster: yacht",
+     "u": "https://www.merriam-webster.com/dictionary/yacht"
+    },
+    {
+     "t": "Britannica: yacht",
+     "u": "https://www.britannica.com/technology/yacht"
+    },
+    {
+     "t": "Merriam-Webster: sloop",
+     "u": "https://www.merriam-webster.com/dictionary/sloop"
+    },
+    {
+     "t": "Etymonline: boom",
+     "u": "https://www.etymonline.com/word/boom"
+    },
+    {
+     "t": "OUPblog",
+     "u": "https://blog.oup.com/2011/09/ship-2/"
     }
    ],
    "date": "2026-12-02T06:00:00Z"
