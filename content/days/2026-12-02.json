@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:46:15Z",
+ "updated": "2026-12-02T05:49:18Z",
  "cards": [
   {
    "cat": "tech",
@@ -1141,6 +1141,154 @@
     {
      "t": "VRT NWS: afschaffing opkomstplicht en jongeren",
      "u": "https://www.vrt.be/vrtnws/nl/2025/04/22/opkomstplicht-afschaffing-impact-jongeren-crevits-herinvoeren/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Helium maakt je stem niet hoger, wel anders",
+   "body": "Wie helium inademt, klinkt als een tekenfilmfiguur. Toch trillen je stembanden even snel als anders: de grondtoon blijft bijna gelijk. Wat verandert, is je klankkleur. Geluid gaat in helium bijna drie keer zo snel als in lucht, waardoor de resonanties van je keel en mond naar hogere frequenties schuiven. Dat hoor je als een piepstem.",
+   "take": "Probeer het niet met een feestballon of gasfles: helium verdringt zuurstof uit je longen en kan je laten flauwvallen.",
+   "deep": "## Hoe het werkt\n\nJe stem ontstaat in twee stappen. Eerst trillen je stembanden en maken ze een toon met een grondfrequentie en een reeks boventonen. Die frequentie hangt af van het weefsel van je stembanden en de spanning erop, niet van het gas dat erlangs stroomt. Daarna gaat dat geluid door je keel, mond en neus, een buis die als klankkast werkt. Die buis versterkt bepaalde frequenties, de resonanties of formanten. Juist die resonanties bepalen of je een a of een oe hoort, en hoe iemands stem klinkt. Hoe hoog ze liggen, hangt af van de geluidssnelheid in het gas in die buis. Helium is veel lichter dan lucht, dus geluid reist er bijna drie keer zo snel in. De resonanties schuiven daardoor naar boven: de hoge boventonen worden versterkt, de lage minder. Je oor hoort dat als een hogere, dunne stem.\n\n## Een voorbeeld\n\nOp een verjaardagsfeestje zuigt iemand een teug uit een ballon en zegt 'gelukkige verjaardag'. Iedereen lacht om het eendenstemmetje. Zou je die opname analyseren, dan zie je dat de basistoon nauwelijks verschoven is. Wat wel verschoven is, is de verdeling van de klank over de frequenties, een beetje alsof je de lage tonen wegdraait op een equalizer.\n\n## Wat onderzoek zegt\n\nFysici van de University of New South Wales in Sydney leggen uit dat de frequentie van je stem nauwelijks verandert door helium, terwijl de resonanties van het spraakkanaal naar hogere frequenties schuiven. Het effect lijkt volgens hen op een hoogdoorlaatfilter. Live Science en BBC Science Focus beschrijven hetzelfde: de stembanden trillen in hetzelfde tempo, de klankkleur verandert. Medische literatuur waarschuwt intussen voor de risico's. Een overzichtsartikel in PMC beschrijft helium als niet giftig maar wel verstikkend, omdat het zuurstof in de longen verdringt. Een andere casus beschrijft iemand die na het inademen van helium rechtstreeks uit een gasfles onder hoge druk binnen enkele seconden het bewustzijn verloor en een gasembolie in de hersenen opliep.\n\n## Nuance of misverstand\n\nJe leest soms dat helium je stembanden sneller laat trillen. Dat klopt niet, al vindt niet elke bron de klankkleurverklaring even sterk: sommige demonstratiehandleidingen spreken nog over een hogere toonhoogte. De gangbare fysische uitleg is dat vooral de resonanties verschuiven. Dat het toch hoger klinkt, komt doordat ons brein toonhoogte en klankkleur niet strikt gescheiden waarneemt.\n\n## Wat je ermee doet\n\nGebruik het als voorbeeld om uit te leggen hoe een stem werkt: een bron (de stembanden) plus een filter (je mond en keel). Wil je het effect horen, zoek dan een opname op in plaats van het zelf te proberen. Laat kinderen nooit helium inademen, zeker niet rechtstreeks uit een gasfles.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Stembanden: zelfde toon. Mondholte: andere klankkleur</text><text x=\"90\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">lucht</text><text x=\"270\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">helium</text><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"200\" stroke=\"#fff\" stroke-width=\"1\" opacity=\"0.4\"/><path d=\"M20 90 Q35 70 50 90 T80 90 T110 90 T140 90 T170 90\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M190 90 Q205 70 220 90 T250 90 T280 90 T310 90 T340 90\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><text x=\"90\" y=\"118\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">trilling stembanden</text><text x=\"270\" y=\"118\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dezelfde trilling</text><line x1=\"20\" y1=\"185\" x2=\"170\" y2=\"185\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"190\" y1=\"185\" x2=\"340\" y2=\"185\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"45\" y=\"145\" width=\"12\" height=\"40\" fill=\"#ff6b9d\"/><rect x=\"95\" y=\"160\" width=\"12\" height=\"25\" fill=\"#ff6b9d\"/><rect x=\"215\" y=\"145\" width=\"12\" height=\"40\" fill=\"#ff6b9d\"><animate attributeName=\"x\" values=\"215;285;285;215\" keyTimes=\"0;0.4;0.85;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"265\" y=\"160\" width=\"12\" height=\"25\" fill=\"#ff6b9d\"><animate attributeName=\"x\" values=\"265;320;320;265\" keyTimes=\"0;0.4;0.85;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"95\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">resonanties</text><text x=\"265\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">schuiven omhoog</text><text x=\"95\" y=\"203\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">laag  →  hoog</text><text x=\"265\" y=\"203\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">laag  →  hoog</text></svg>",
+   "quiz": {
+    "q": "Wat verandert er vooral aan je stem als je helium inademt?",
+    "o": [
+     "Je stembanden gaan veel sneller trillen",
+     "De resonanties in je keel en mond schuiven naar hogere frequenties",
+     "Je stembanden worden tijdelijk dunner"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "UNSW Physics",
+     "u": "https://newt.phys.unsw.edu.au/jw/speechmodel.html"
+    },
+    {
+     "t": "UNSW Acoustics FAQ",
+     "u": "https://newt.phys.unsw.edu.au/jw/musFAQ.html"
+    },
+    {
+     "t": "Live Science",
+     "u": "https://www.livescience.com/34163-helium-voice-squeaky.html"
+    },
+    {
+     "t": "BBC Science Focus",
+     "u": "https://www.sciencefocus.com/the-human-body/why-does-helium-change-your-voice/"
+    },
+    {
+     "t": "PMC: heliumballonnen",
+     "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11624142/"
+    },
+    {
+     "t": "PMC: gasembolie na helium",
+     "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8924607/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Eén medestander breekt de groepsdruk grotendeels",
+   "body": "In 1951 liet Solomon Asch studenten zeggen welke van drie lijnen even lang was als een voorbeeldlijn. De andere zeven in de kamer waren acteurs die soms bewust fout antwoordden. In zowat een derde van die beurten ging de echte deelnemer mee met de groep. Maar gaf één acteur het juiste antwoord, dan zakte dat meeloopgedrag sterk.",
+   "take": "Twijfel je in een vergadering? Spreek als eerste je afwijkende mening uit: je maakt het voor anderen makkelijker.",
+   "deep": "## Hoe het werkt\n\nGroepsdruk werkt via twee sporen. Je wilt er niet uit liggen, dus je past je aan om aanvaard te worden. En je gaat twijfelen aan je eigen oordeel: als zeven mensen iets anders zien, zie jij het misschien verkeerd. Bij een eensgezinde groep wegen die twee krachten zwaar. Maar zodra één persoon afwijkt, valt de eensgezindheid weg. Je staat niet meer alleen, en de groep is niet langer een muur maar een meningsverschil. Dan durven veel meer mensen te zeggen wat ze echt zien.\n\n## Een voorbeeld\n\nIn een vergadering stelt de baas een plan voor en iedereen knikt. Jij ziet een duidelijk probleem, maar zwijgt, want blijkbaar ziet niemand anders het. Na de vergadering blijken drie collega's dezelfde twijfel te hebben gehad. Had één van hen het meteen gezegd, dan was het gesprek heel anders verlopen.\n\n## Wat onderzoek zegt\n\nSolomon Asch voerde zijn eerste conformiteitsexperimenten uit in 1951 aan Swarthmore College in de Verenigde Staten. Telkens zat één echte deelnemer tussen zeven handlangers die vooraf afgesproken foute antwoorden gaven. De taak was eenvoudig: welke lijn is even lang als de standaardlijn? In ongeveer een derde van de kritieke beurten volgde de deelnemer de foute meerderheid. Rond drie op de vier deelnemers ging minstens één keer mee. In latere varianten voegde Asch één handlanger toe die tegen de groep in ging. Dan daalde het meegaan tot ongeveer een kwart van het oorspronkelijke niveau. Opvallend: zelfs een medestander die een ander fout antwoord gaf, verminderde de druk al.\n\n## Nuance of misverstand\n\nAsch wordt vaak samengevat als 'mensen lopen blind mee'. Dat klopt niet: in ongeveer twee derde van de beurten bleven deelnemers bij het juiste antwoord, ondanks de hele groep. Bovendien vond een Britse herhaling door Perrin en Spencer in 1980 bijna geen meeloopgedrag, wat erop wijst dat de cijfers van Asch ook iets zeggen over het Amerika van de jaren vijftig. De kernles over het belang van één afwijkende stem houdt wel stand.\n\n## Wat je ermee doet\n\nBen je leidinggevende, laat dan mensen eerst individueel hun mening opschrijven voor de groep discussieert. Vraag expliciet naar twijfels. En ben je zelf de twijfelaar: spreek het uit, ook al ben je onzeker. Je hoeft niet gelijk te hebben om anderen de ruimte te geven om eerlijk te zijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"20\" width=\"60\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"80\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"50\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">standaard</text><rect x=\"100\" y=\"20\" width=\"110\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"125\" y1=\"40\" x2=\"125\" y2=\"80\" stroke=\"#fff\" stroke-width=\"3\"/><line x1=\"155\" y1=\"30\" x2=\"155\" y2=\"80\" stroke=\"#06d6a0\" stroke-width=\"3\"/><line x1=\"185\" y1=\"55\" x2=\"185\" y2=\"80\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"125\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">A</text><text x=\"155\" y=\"104\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">B</text><text x=\"185\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">C</text><text x=\"290\" y=\"45\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">juist: B</text><text x=\"290\" y=\"65\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">groep zegt: A</text><circle cx=\"40\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"75\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"110\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"1.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"145\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"180\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"2.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"215\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"2.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"250\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.8;1\" dur=\"7s\" begin=\"3.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"300\" cy=\"150\" r=\"13\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"13;13;17;13\" keyTimes=\"0;0.55;0.7;1\" dur=\"7s\" repeatCount=\"indefinite\"/></circle><text x=\"145\" y=\"182\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">7 acteurs: 'A'</text><text x=\"300\" y=\"182\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">deelnemer</text><text x=\"180\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">in zowat 1 op 3 kritieke beurten ging men mee</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er in Asch' experiment als één handlanger tegen de groep in ging?",
+    "o": [
+     "De deelnemer ging nog vaker mee met de meerderheid",
+     "Er veranderde niets aan het meeloopgedrag",
+     "Het meegaan met de foute meerderheid daalde sterk"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Swarthmore College",
+     "u": "https://www.swarthmore.edu/a-brief-history/1951-psychologist-solomon-aschs-famous-experiments"
+    },
+    {
+     "t": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/asch-conformity-experiments"
+    },
+    {
+     "t": "Lumen Learning: conformiteit",
+     "u": "https://courses.lumenlearning.com/suny-intro-to-sociology/chapter/reading-conformity/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Vers zweet ruikt niet: bacteriën maken de geur",
+   "body": "Het zweet uit je oksels is bij het naar buiten komen geurloos. De typische zweetgeur ontstaat pas als huidbacteriën, vooral Staphylococcus hominis, stoffen uit dat zweet afbreken tot zwavelhoudende thioalcoholen. Onderzoekers van de universiteit van York ontrafelden in 2020 het enzym dat die laatste stap zet. Het zit alleen in staphylococcen die geur produceren.",
+   "take": "Wil je minder geur? Was je oksels met zeep, want de bacteriën maken de geur. Anti-transpirant beperkt het zweet zelf.",
+   "deep": "## Hoe het werkt\n\nJe hebt twee soorten zweetklieren. Eccriene klieren zitten over bijna je hele lichaam en maken vooral water en zout om je af te koelen. Apocriene klieren zitten vooral in je oksels en schaamstreek, en worden pas actief rond de puberteit. Zij scheiden stoffen af die op zich niet ruiken. Op je huid leven bacteriën die deze stoffen als voedsel gebruiken. Ze nemen ze op, knippen ze met enzymen in stukken en geven daarbij thioalcoholen af: zwavelhoudende moleculen die we al in heel kleine hoeveelheden ruiken. Die bacteriële stap maakt van geurloos zweet okselgeur.\n\n## Een voorbeeld\n\nNa een fietstocht naar het werk ben je bezweet, maar je ruikt nog niet. Als je dezelfde T-shirt de hele dag aanhoudt, merk je 's avonds wel de geur. Dat is geen verse transpiratie, maar het resultaat van uren bacteriële afbraak. Ook daarom beginnen kinderen pas rond de puberteit naar zweet te ruiken: dan worden de apocriene klieren actief.\n\n## Wat onderzoek zegt\n\nIn 2020 publiceerden onderzoekers van de universiteit van York in Scientific Reports de structuur van wat ze het 'BO-enzym' noemen, een cysteïne-thiol-lyase. Dit enzym komt alleen voor bij staphylococcen die geur maken. Toen ze het in geurloze staphylococcen inbrachten, konden die plots ook geur produceren. Volgens de onderzoekers zou het enzym zo'n 60 miljoen jaar oud zijn. Een vervolgstudie uit 2024 vond een tweede enzym dat een eerdere stap in dezelfde keten zet. Een studie van de universiteit van Bristol uit 2013 bij bijna 6.500 moeders vond dat ongeveer 2% een zeldzame variant van het gen ABCC11 had, waardoor ze vrijwel geen okselgeur maken. Toch gebruikte 78% van hen bijna dagelijks deodorant.\n\n## Nuance of misverstand\n\nZweet is dus niet vies of stinkend van zichzelf. De geur hangt minder af van hoeveel je zweet dan van de stoffen uit de apocriene klieren en de bacteriën die erop leven. Deodorant en anti-transpirant zijn verschillend: deodorant pakt de geur aan, anti-transpirant vermindert het zweten door de uitgangen van de zweetklieren tijdelijk af te sluiten met aluminiumzouten.\n\n## Wat je ermee doet\n\nWas je oksels dagelijks met water en zeep, droog ze goed en draag schone kleren. Kies deodorant als geur je probleem is, anti-transpirant als je vooral last hebt van natte plekken. En maak je geen zorgen als je weinig ruikt: dat kan gewoon in je genen zitten.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Zweet ruikt pas na een bacteriële stap</text><rect x=\"20\" y=\"70\" width=\"80\" height=\"60\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zweet</text><text x=\"60\" y=\"113\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geurloos</text><circle cx=\"180\" cy=\"100\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 180 100;360 180 100\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"180\" cy=\"72\" r=\"5\" fill=\"#ffd166\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 180 100;360 180 100\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"97\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bacterie</text><text x=\"180\" y=\"112\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+ enzym</text><line x1=\"102\" y1=\"100\" x2=\"142\" y2=\"100\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M140 95 L148 100 L140 105 Z\" fill=\"#fff\"/><line x1=\"212\" y1=\"100\" x2=\"252\" y2=\"100\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M250 95 L258 100 L250 105 Z\" fill=\"#fff\"/><rect x=\"260\" y=\"70\" width=\"80\" height=\"60\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"300\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">thio-</text><text x=\"300\" y=\"113\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">alcoholen</text><circle cx=\"300\" cy=\"65\" r=\"3\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"65;35\" dur=\"2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"315\" cy=\"65\" r=\"3\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"65;35\" dur=\"2s\" begin=\"1s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"2s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><text x=\"60\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">okselklieren</text><text x=\"180\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">o.a. Staphylococcus</text><text x=\"180\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hominis</text><text x=\"300\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de typische geur</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">deodorant: tegen geur  |  anti-transpirant: minder zweet</text></svg>",
+   "quiz": {
+    "q": "Waar komt de typische zweetgeur van je oksels vandaan?",
+    "o": [
+     "Huidbacteriën breken geurloze stoffen uit je zweet af tot geurmoleculen",
+     "Zweet bevat van bij het begin sterk ruikende zouten",
+     "De geur komt uit je longen via je huid"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "University of York (2020)",
+     "u": "https://york.ac.uk/news-and-events/news/2020/research/enzyme-body-odour"
+    },
+    {
+     "t": "Scientific Reports",
+     "u": "https://www.nature.com/articles/s41598-020-68860-z"
+    },
+    {
+     "t": "University of Bristol (2013)",
+     "u": "https://bristol.ac.uk/news/2013/9060.html"
+    },
+    {
+     "t": "University of York (2015)",
+     "u": "https://www.york.ac.uk/news-and-events/news/2015/research/body-odour-genetics/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Je appendix is mogelijk een schuilplaats voor darmbacteriën",
+   "body": "Een blindedarmontsteking is eigenlijk een ontsteking van het wormvormig aanhangsel, de appendix. Lang leek dat orgaantje nutteloos. Onderzoekers van Duke University opperden in 2007 dat het een schuilplaats is voor goede darmbacteriën, die na zware diarree de darm opnieuw bevolken. Bij zoogdieren ontstond de appendix meer dan dertig keer apart.",
+   "take": "Pijn rechts onderaan in je buik met koorts of braken? Ga snel naar een arts: de appendix sparen is nooit een reden om te wachten.",
+   "deep": "## Hoe het werkt\n\nWat we een blindedarmontsteking noemen, is eigenlijk een ontsteking van het wormvormig aanhangsel (appendix vermiformis). Dat smalle buisje van een paar centimeter hangt aan de blinde darm, het begin van de dikke darm rechts onderaan in je buik. Lang gold het als een nutteloos overblijfsel. Maar de appendix bevat veel lymfeweefsel, onderdeel van je afweer, en aan de darmwand vormen goede bacteriën een biofilm: een dun, kleverig laagje. Het idee: in dat doodlopende zijstraatje zit zo'n reservevoorraad darmbacteriën goed beschermd tegen wat er door de hoofdbuis stroomt.\n\n## Een voorbeeld\n\nJe krijgt op reis een stevige buikgriep met waterdiarree. De inhoud van je dikke darm wordt dagenlang zowat weggespoeld, en daarmee ook veel nuttige bacteriën. Volgens de hypothese overleeft een deel van die bacteriën in de appendix en koloniseert het daarna opnieuw de darm, zodat je darmflora sneller herstelt.\n\n## Wat onderzoek zegt\n\nIn 2007 stelden William Parker, Randal Bollinger en collega's van Duke University in het Journal of Theoretical Biology voor dat de appendix werkt als 'safe house' voor nuttige darmbacteriën. Ze baseerden zich op de biofilm in de dikke darm, het lymfeweefsel in de appendix en de bouw van de darm. Volgens de persmededeling van Duke gaven ze zelf toe dat er geen sluitend bewijs was, wel sterk indirect bewijs. In 2017 bestudeerden Heather Smith en collega's (Midwestern University) 533 zoogdiersoorten in Comptes Rendus Palevol. De appendix ontstond meer dan dertig keer onafhankelijk in verschillende afstammingslijnen en verdween bijna nooit meer zodra hij er was. Soorten met een appendix hadden ook meer lymfeweefsel in de blinde darm. Een studie van Im en collega's (2011) vond bij mensen zonder appendix vaker een terugkerende infectie met de darmbacterie Clostridioides difficile: 45% tegenover 18%.\n\n## Nuance of misverstand\n\nHet blijft een onbewezen hypothese. Andere studies vonden het verband met C. difficile niet terug, en één studie suggereerde zelfs het omgekeerde. Een overzichtsartikel oppert dat de schuilplaatsfunctie minder belangrijk is in landen met proper drinkwater. Mensen zonder appendix leven ook gewoon gezond verder. Een ontstoken appendix moet je dus niet laten zitten om de bacteriën te sparen: blindedarmontsteking blijft een reden om snel naar een arts te gaan.\n\n## Wat je ermee doet\n\nOnthoud dat 'nutteloos' in de geneeskunde vaak 'nog niet begrepen' betekent. Heb je aanhoudende pijn rechts onderaan in je buik, laat je dan snel onderzoeken. En geef je darmflora na een stevige diarree tijd en gevarieerde voeding om te herstellen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Appendix als schuilplaats (hypothese)</text><path d=\"M40 60 L230 60 L230 120 L40 120\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"135\" y=\"52\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dikke darm</text><path d=\"M230 120 Q245 165 222 195\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"10\" stroke-linecap=\"round\"/><text x=\"290\" y=\"182\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">appendix</text><circle cx=\"70\" cy=\"90\" r=\"5\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.25;0.35;0.75;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"110\" cy=\"90\" r=\"5\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.25;0.35;0.75;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"150\" cy=\"90\" r=\"5\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.25;0.35;0.75;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"190\" cy=\"90\" r=\"5\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.25;0.35;0.75;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><path d=\"M40 75 L200 75\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"8 6\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;0;0\" keyTimes=\"0;0.25;0.35;0.5;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"95\" y=\"145\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">diarree spoelt uit</text><circle r=\"5\" fill=\"#06d6a0\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" keyPoints=\"0;0;1;1\" keyTimes=\"0;0.55;0.85;1\" calcMode=\"linear\" path=\"M224 188 Q244 160 230 120 L60 90\"/></circle><text x=\"300\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bacteriën keren</text><text x=\"300\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">terug</text></svg>",
+   "quiz": {
+    "q": "Wat is er bij een 'blindedarmontsteking' eigenlijk ontstoken?",
+    "o": [
+     "De hele dikke darm",
+     "Het wormvormig aanhangsel",
+     "De dunne darm"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Duke Health: appendix isn't useless at all",
+     "u": "https://corporate.dukehealth.org/news/appendix-isnt-useless-all-its-safe-house-bacteria"
+    },
+    {
+     "t": "EurekAlert/Midwestern University (2017): appendix evolved 30+ times",
+     "u": "https://www.eurekalert.org/news-releases/540024"
+    },
+    {
+     "t": "Review: Appendicectomy and C. difficile infection",
+     "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4039093/"
+    },
+    {
+     "t": "Gezondheid en Wetenschap: acute appendicitis",
+     "u": "https://www.gezondheidenwetenschap.be/richtlijnen/acute-appendicitis"
     }
    ],
    "date": "2026-12-02T06:00:00Z"
