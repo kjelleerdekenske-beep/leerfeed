@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:56:23Z",
+ "updated": "2026-12-02T05:56:54Z",
  "cards": [
   {
    "cat": "tech",
@@ -1501,6 +1501,146 @@
     {
      "t": "Hamming code (Wikipedia)",
      "u": "https://en.wikipedia.org/wiki/Hamming_code"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Precrastinatie: liever nu sjouwen, ook als het zwaarder is",
+   "body": "In 2014 lieten Penn State-psychologen David Rosenbaum en collega's studenten een emmer naar het eind van een gang dragen. Velen pakten de emmer die het dichtst bij hen stond, ook al moesten ze die zo verder sjouwen. Ze noemden het precrastinatie: een deeltaak zo snel mogelijk afvinken, zelfs als dat extra moeite kost.",
+   "take": "Merk je dat je 'even snel' iets afwerkt? Vraag eerst: is dit nu het slimste moment, of wil ik het gewoon kwijt?",
+   "deep": "Uitstellen kent iedereen. Het omgekeerde krijgt veel minder aandacht: dingen té vroeg doen, alleen om ze van je lijstje te hebben. Psychologen noemen dat precrastinatie.\n\n## Hoe het werkt\nJe hoofd houdt onafgewerkte deeltaken actief vast, en dat kost werkgeheugen. Een taak meteen afronden voelt als een last die wegvalt. Rosenbaum vermoedt daarom dat precrastinatie het werkgeheugen ontlast: je ruilt een beetje extra fysieke moeite in voor minder om aan te denken. Dat lijkt een goede ruil, maar soms betaal je meer dan het oplevert.\n\n## Een voorbeeld\nJe verhuist en zet de eerste dozen al meteen in de auto, nog voor je weet hoe alles moet passen. Straks haal je de helft er weer uit. Of je beantwoordt een mail meteen, terwijl de collega een uur later nog extra informatie stuurt en je alles opnieuw moet schrijven.\n\n## Wat onderzoek zegt\nRosenbaum, Gong en Potts publiceerden hun studie in 2014 in Psychological Science, met negen experimenten. Studenten liepen door een gang met links en rechts een emmer en moesten er één naar het eindpunt brengen. Vaak kozen ze de emmer vlak bij de start, hoewel die verder gedragen moest worden dan de emmer die dichter bij het doel stond. In hun commentaren zeiden deelnemers dat ze de taak 'zo snel mogelijk' wilden afwerken. Een overzichtsartikel uit 2019 in Current Directions in Psychological Science stelde dat veel studies het verschijnsel intussen bevestigd hebben, en legde de nadruk op het verminderen van mentale belasting.\n\n## Nuance of misverstand\nPrecrastinatie is geen diagnose en ook geen bewijs dat vroeg beginnen slecht is. Vaak is meteen doen net verstandig. Rosenbaum gaf zelf toe dat zijn verklaring nog in ontwikkeling is. Uitstelonderzoeker Timothy Pychyl is sceptisch: als de neiging bestaat, gaat ze volgens hem vooral over triviale taakjes. Emmers dragen in een labo is ook iets anders dan een rapport schrijven.\n\n## Wat je ermee doet\nLet op het gevoel 'ik wil dit even kwijt'. Stel jezelf dan twee vragen: wordt dit later makkelijker of beter, bijvoorbeeld omdat er nog info komt? En kost het nu meer moeite dan straks? Schrijf de taak anders op papier, zodat je hoofd ze niet hoeft vast te houden, en doe ze op het moment dat het echt het minste kost.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"30\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" x=\"20\" y=\"30\">Start</text><text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" x=\"290\" y=\"30\">Doel</text>\n<circle cx=\"35\" cy=\"110\" r=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"85\" y=\"125\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"70\" y=\"172\">dichte emmer</text>\n<rect x=\"245\" y=\"125\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"225\" y=\"172\">verre emmer</text>\n<line x1=\"320\" y1=\"120\" x2=\"320\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M314 120 L320 108 L326 120 Z\" fill=\"#fff\"/>\n<circle r=\"7\" fill=\"#ffd166\"><animateMotion dur=\"5s\" repeatCount=\"indefinite\" path=\"M97 118 L310 118\"/></circle>\n<path d=\"M97 100 L310 100\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"110\" y=\"90\">langer sjouwen, maar meteen 'klaar'</text>\n<path d=\"M257 205 L310 205\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"140\" y=\"208\">korter, slimmer</text></svg>",
+   "quiz": {
+    "q": "Wat deden veel studenten in de emmerproef van Rosenbaum?",
+    "o": [
+     "Ze kozen de emmer die het dichtst bij het doel stond",
+     "Ze lieten de emmers staan en gaven op",
+     "Ze pakten de dichtste emmer, ook al moesten ze verder sjouwen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "PubMed: Rosenbaum e.a. (2014), Psychological Science",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/24815613/"
+    },
+    {
+     "t": "Penn State News",
+     "u": "https://www.psu.edu/news/research/story/study-finds-some-people-finish-difficult-tasks-first"
+    },
+    {
+     "t": "APS: Get It Over With",
+     "u": "https://www.psychologicalscience.org/news/releases/get-it-over-with-people-choose-more-difficult-tasks-to-get-jobs-done-more-quickly.html"
+    },
+    {
+     "t": "Scientific American",
+     "u": "https://www.scientificamerican.com/blog/observations/are-you-a-pre-crastinator/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Eén vergadering kan een hele werkmiddag breken",
+   "body": "In zijn essay 'Maker's Schedule, Manager's Schedule' (2009) onderscheidt Paul Graham twee agenda's. Managers werken in blokjes van een uur. Makers, zoals programmeurs en schrijvers, hebben minstens een halve dag nodig. Voor hen is één vergadering midden in de middag volgens Graham als een 'exception' in een programma: alles valt stil.",
+   "take": "Plan vergaderingen aan de rand van de dag of bundel ze, zodat makers minstens één ononderbroken halve dag overhouden.",
+   "deep": "Twee mensen kijken naar dezelfde agenda en zien iets anders. De ene ziet een vrij uurtje om 14 uur, de andere een middag die net verloren ging.\n\n## Hoe het werkt\nPaul Graham, programmeur, essayist en medeoprichter van startup-investeerder Y Combinator, schreef in juli 2009 dat er twee soorten werkschema's bestaan. Het managerschema is opgedeeld in uren: elk uur een ander gesprek, en een extra afspraak is gewoon een vrij vakje vullen. Het makerschema werkt in eenheden van minstens een halve dag, omdat je pas na een aanloop diep in een probleem zit. Een vergadering midden in zo'n blok kost dus niet een uur, maar knipt het blok in twee stukken die elk te kort zijn om iets moeilijks aan te vatten.\n\n## Een voorbeeld\nEen softwareontwikkelaar in Gent heeft een vrije namiddag van 13 tot 17 uur. Iemand plant om 15 uur een 'kort' overleg. Om 13 uur begint ze niet meer aan de lastige bug, want om 15 uur moet ze toch weg. Na het overleg is het half vier en voelt opnieuw beginnen niet de moeite. Eén uur vergaderen, vier uur weg.\n\n## Wat onderzoek zegt\nLeslie Perlow volgde in 1999 negen maanden lang een team software-ingenieurs bij een groot bedrijf, gepubliceerd in Administrative Science Quarterly als 'The Time Famine'. Ze zag dat de ingenieurs elkaar voortdurend onderbraken, waardoor iedereen tijdgebrek voelde. Toen het team zijn gebruik van werktijd anders organiseerde, steeg de collectieve productiviteit. Intel testte in 2008 een vorm van 'quiet time': volgens Bloomberg deden 300 ingenieurs op twee Amerikaanse sites mee, die vaste stille werkmomenten kregen.\n\n## Nuance of misverstand\nGrahams essay is een scherpe observatie, geen experiment. Populaire sites koppelen Perlows studie vaak aan '65 procent meer productiviteit', maar dat cijfer is lastig terug te vinden in de samenvatting van de oorspronkelijke studie. Bovendien heeft niet iedereen dezelfde behoefte: wie vooral coördineert, werkt prima in uurblokken, en ook makers hebben overleg nodig.\n\n## Wat je ermee doet\nSpreek in je team vaste vergadermomenten af, bijvoorbeeld alleen in de voormiddag of na 16 uur. Graham zelf deed dat met vaste 'office hours' voor de bedrijven waarin Y Combinator investeerde. Blokkeer als maker in je agenda halve dagen voor diep werk. En vraag je bij een nieuwe afspraak af: in wiens schema valt dit uur, en wat kost het die persoon echt?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" x=\"20\" y=\"28\">Maker: werk in halve dagen</text>\n<rect x=\"20\" y=\"45\" width=\"320\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"20\" y=\"45\" width=\"0\" height=\"40\" fill=\"#06d6a0\" opacity=\"0.6\"><animate attributeName=\"width\" values=\"0;150;150;0\" keyTimes=\"0;0.45;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"180\" y=\"45\" width=\"0\" height=\"40\" fill=\"#06d6a0\" opacity=\"0.6\"><animate attributeName=\"width\" values=\"0;0;160;0\" keyTimes=\"0;0.45;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"70\" y=\"70\">diep blok</text><text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"235\" y=\"70\">diep blok</text>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" x=\"20\" y=\"120\">Zelfde dag, één vergadering om 11 uur</text>\n<rect x=\"20\" y=\"135\" width=\"320\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"150\" y=\"135\" width=\"40\" height=\"40\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0.4;1;0.4\" dur=\"3s\" repeatCount=\"indefinite\"/></rect>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"152\" y=\"160\">mtg</text>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"30\" y=\"160\">te kort</text><text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"200\" y=\"160\">opgeknipt</text>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"20\" y=\"205\">Een uur kost de maker vaak een halve dag</text></svg>",
+   "quiz": {
+    "q": "Waarom kost één vergadering een 'maker' volgens Paul Graham zoveel?",
+    "o": [
+     "Ze knipt een lang werkblok in stukken die te kort zijn",
+     "Makers praten trager dan managers",
+     "Vergaderingen duren bij makers altijd langer"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Paul Graham: Maker's Schedule, Manager's Schedule",
+     "u": "https://www.paulgraham.com/makersschedule.html"
+    },
+    {
+     "t": "Perlow (1999), The Time Famine (MIT)",
+     "u": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Group_Dynamics/Perlow_1999_The_time_famine.pdf"
+    },
+    {
+     "t": "Bloomberg: Quiet Time at Intel",
+     "u": "https://www.bloomberg.com/news/articles/2008-07-02/quiet-time-at-intel"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Wet van Gall: bouw eerst iets kleins dat werkt",
+   "body": "De Amerikaan John Gall schreef in 1975 in zijn boek 'General Systemantics': een complex systeem dat werkt, is altijd gegroeid uit een eenvoudig systeem dat werkte. Een complex systeem dat je van nul ontwerpt, werkt nooit. Je moet dan opnieuw beginnen vanuit een werkend eenvoudig systeem.",
+   "take": "Start je een groot project? Lever eerst de kleinste versie die echt werkt, en breid pas daarna uit.",
+   "deep": "Grote plannen willen vaak alles tegelijk: elke functie, elk scenario, van dag één. De wet van Gall zegt dat je dat beter niet probeert.\n\n## Hoe het werkt\nIn 1975 verscheen 'General Systemantics', twee jaar later heruitgegeven als 'Systemantics: How Systems Work and Especially How They Fail'. Daarin staat de regel dat een werkend complex systeem steeds gegroeid is uit een werkend eenvoudig systeem. Het mechanisme: een eenvoudig systeem kan je testen in de echte wereld. Fouten zijn klein en zichtbaar, en je leert wat gebruikers echt doen. Elke uitbreiding bouwt voort op iets dat al bewezen werkt. Ontwerp je alles in één keer, dan duiken de fouten pas op als alle onderdelen tegelijk draaien, en dan weet niemand meer waar ze vandaan komen.\n\n## Een voorbeeld\nWil je met je vereniging een ledenadministratie, een webshop en een nieuwsbrief tegelijk lanceren? Begin met een gedeelde spreadsheet die iedereen gebruikt. Werkt dat, voeg dan een eenvoudig inschrijfformulier toe. Pas als dat loopt, komt er betaling bij.\n\n## Wat onderzoek zegt\nDe wet is een vuistregel, geen gecontroleerd experiment. Maar grote projecten tonen het patroon. Bent Flyvbjerg verzamelde met Dan Gardner voor 'How Big Things Get Done' (2023) gegevens van meer dan 16.000 projecten: slechts 8,5 procent bleef binnen budget en planning, en maar 0,5 procent leverde ook de beloofde baten. Projecten die opgebouwd zijn uit kleine, herhaalbare modules deden het volgens hen beter. Een bekend tegenvoorbeeld van alles tegelijk: de Amerikaanse zorgverzekeringssite HealthCare.gov ging in oktober 2013 in één keer live, en volgens interne notities raakten op de eerste dag maar zes mensen volledig ingeschreven.\n\n## Nuance of misverstand\nGall zelf gaf de regel geen naam: de term 'wet van Gall' werd pas later gebruikt, met een vroegst bekende vermelding door Ken Orr in 1981. Het boek is bovendien deels met een knipoog geschreven. 'Eenvoudig beginnen' betekent ook niet slordig beginnen: de kleine versie moet echt werken, en sommige dingen, zoals een brug, kan je moeilijk half bouwen.\n\n## Wat je ermee doet\nVraag bij elk project: wat is de kleinste versie die al nuttig is en die ik kan testen? Lever die eerst. Breid dan stap voor stap uit, en controleer na elke stap of alles nog werkt. Loopt een groot geheel helemaal vast, keer dan terug naar de laatste eenvoudige versie die wel draaide.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"150\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"25\" y=\"210\">eenvoudig</text><text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"30\" y=\"140\">werkt</text>\n<g opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/>\n<rect x=\"110\" y=\"110\" width=\"80\" height=\"80\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"125\" y=\"210\">uitgebreid</text></g>\n<g opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.3;0.5;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/>\n<rect x=\"225\" y=\"50\" width=\"110\" height=\"140\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"250\" y=\"210\">complex</text><text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"245\" y=\"40\">en werkt nog</text></g>\n<line x1=\"75\" y1=\"170\" x2=\"100\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M100 164 L108 170 L100 176 Z\" fill=\"#fff\"/>\n<line x1=\"195\" y1=\"150\" x2=\"215\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M215 144 L223 150 L215 156 Z\" fill=\"#fff\"/>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" x=\"20\" y=\"28\">Wet van Gall: groei stap voor stap</text>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" x=\"20\" y=\"60\" fill-opacity=\"0.9\">van nul complex: <tspan fill=\"#ff6b9d\">faalt</tspan></text></svg>",
+   "quiz": {
+    "q": "Wat stelt de wet van Gall?",
+    "o": [
+     "Elk systeem wordt vanzelf complexer",
+     "Werkende complexe systemen groeiden uit werkende eenvoudige systemen",
+     "Complexe systemen moet je volledig vooraf ontwerpen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Systemantics",
+     "u": "https://en.wikipedia.org/wiki/Systemantics"
+    },
+    {
+     "t": "Wikipedia: John Gall (author)",
+     "u": "https://en.wikipedia.org/wiki/John_Gall_(author)"
+    },
+    {
+     "t": "The Independent Review: How Big Things Get Done",
+     "u": "https://www.independent.org/tir/2023-fall/how-big-things-get-done/"
+    },
+    {
+     "t": "PolitiFact: zes inschrijvingen op dag één",
+     "u": "https://www.politifact.com/factchecks/2013/nov/03/jan-crawford/cbss-crawford-says-6-people-signed-obamacares-firs"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Bij planning poker schat iedereen tegelijk, zonder napraten",
+   "body": "Planning poker werd in 2002 bedacht door softwareontwikkelaar James Grenning en later bekend gemaakt door Mike Cohn. Elk teamlid kiest stil een kaart met een schatting, bijvoorbeeld 1, 2, 3, 5, 8, 13, 20, 40 of 100. Iedereen draait tegelijk om. Wie het hoogst en laagst zit, legt uit waarom. Zo domineert niet de luidste stem.",
+   "take": "Laat bij je volgende teamschatting iedereen eerst stil een getal noteren, en pas daarna praten.",
+   "deep": "Wie in een vergadering als eerste een getal noemt, zet vaak de toon. Planning poker is een eenvoudig trucje om dat te vermijden.\n\n## Hoe het werkt\nHet team bespreekt kort een taak. Daarna kiest elk lid in stilte een kaart met een schatting van de omvang. Alle kaarten gaan tegelijk open. Liggen ze ver uit elkaar, dan vertellen de hoogste en de laagste schatter wat zij zien dat de anderen misten: een verborgen moeilijkheid, of net een bestaande oplossing. Daarna volgt een nieuwe ronde, tot de schattingen dicht genoeg bij elkaar liggen. De kaarten volgen meestal een reeks die lijkt op die van Fibonacci, zodat de stappen groter worden naarmate de taak groter en onzekerder is.\n\n## Een voorbeeld\nEen team bij een Vlaamse webwinkel moet inschatten hoeveel werk een nieuwe betaaloptie is. Drie mensen leggen een 5, één iemand een 13. Die laatste weet dat de bank een extra veiligheidscontrole vraagt. Na die uitleg komt het team in de tweede ronde uit op 8.\n\n## Wat onderzoek zegt\nGrenning bedacht de methode in 2002 omdat volgens hem in overleg te veel gepraat werd en enkelen het schatten domineerden. Mike Cohn maakte ze populair met zijn boek 'Agile Estimating and Planning'. Moløkken-Østvold en Haugen testten de techniek in 2007 in een echt softwareproject: de groepsschattingen na planning poker waren minder optimistisch en nauwkeuriger dan individuele schattingen die gewoon wiskundig gecombineerd werden. Ze waren wel ongeveer even nauwkeurig als schattingen van individuele experts. Ritesh Tamrakar en Magne Jørgensen vonden in 2012 dat de kaartenreeks zelf meetelt: met een Fibonacci-reeks in plaats van een lineaire schaal lagen de schattingen in hun eerste studie (met studenten) mediaan 60 procent lager, in hun tweede (met professionele teams) 26 procent.\n\n## Nuance of misverstand\nPlanning poker is geen wondermiddel: in het onderzoek van 2007 deed een ervaren expert het alleen even goed. De kracht zit vooral in het blootleggen van verschillende kennis. Bovendien kan de schaal je richting het midden van de kaarten duwen, een vorm van verankering.\n\n## Wat je ermee doet\nGebruik het principe ook buiten software: laat bij elke groepsschatting iedereen eerst stil noteren, en onthul alles tegelijk. Vraag de uitersten om uitleg in plaats van gewoon het gemiddelde te nemen. En wees je ervan bewust dat de getallen op je kaarten je schatting mee kunnen sturen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" x=\"20\" y=\"28\">1. Iedereen kiest stil een kaart</text>\n<g><rect x=\"30\" y=\"60\" width=\"50\" height=\"70\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"110\" y=\"60\" width=\"50\" height=\"70\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"190\" y=\"60\" width=\"50\" height=\"70\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"270\" y=\"60\" width=\"50\" height=\"70\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/></g>\n<g opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.3;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" x=\"50\" y=\"100\">3</text><text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" x=\"130\" y=\"100\">5</text>\n<text fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" x=\"207\" y=\"100\">13</text><text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" x=\"290\" y=\"100\">5</text>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" x=\"20\" y=\"160\">2. Tegelijk omdraaien</text>\n<text fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" x=\"20\" y=\"185\">3. Hoogste en laagste leggen uit</text>\n<text fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" x=\"20\" y=\"210\">4. Opnieuw tot het team dichtbij zit</text></g>\n<rect x=\"30\" y=\"140\" width=\"0\" height=\"4\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"0;290;290\" keyTimes=\"0;0.3;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect></svg>",
+   "quiz": {
+    "q": "Wat is de kern van planning poker?",
+    "o": [
+     "De teamleider beslist na een korte stemming",
+     "Iedereen schat eerst stil en onthult tegelijk",
+     "Je neemt altijd het gemiddelde van alle kaarten"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Planning poker",
+     "u": "https://en.wikipedia.org/wiki/Planning_poker"
+    },
+    {
+     "t": "Simula: Combining Estimates With Planning Poker",
+     "u": "https://www.simula.no/research/combining-estimates-planning-poker-empirical-study"
+    },
+    {
+     "t": "Simula: Fibonacci numbers in planning poker",
+     "u": "https://www.simula.no/research/does-use-fibonacci-numbers-planning-poker-affect-effort-estimates"
+    },
+    {
+     "t": "Mountain Goat Software (Mike Cohn)",
+     "u": "https://www.mountaingoatsoftware.com/agile/why-the-fibonacci-sequence-works-well-for-estimating"
     }
    ],
    "date": "2026-12-02T06:00:00Z"
