@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:49:18Z",
+ "updated": "2026-12-02T05:50:24Z",
  "cards": [
   {
    "cat": "tech",
@@ -1289,6 +1289,298 @@
     {
      "t": "Gezondheid en Wetenschap: acute appendicitis",
      "u": "https://www.gezondheidenwetenschap.be/richtlijnen/acute-appendicitis"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Lux meet licht voor mensen, niet voor motten",
+   "body": "Straatlicht meten we in lux: een maat afgestemd op het menselijk oog. Een internationale groep, met onder meer de Groningse chronobioloog Roelof Hut, stelt in PLOS Biology (30 november) 'biologische' meetcurves voor die blauw en kortere golflengten zwaarder laten wegen. Volgens de Groningers stoort amberrood licht rond 650 nanometer de natuur het minst.",
+   "take": "Kies voor tuin- of gevelverlichting een warme, amberkleurige lamp, richt ze naar beneden en zet ze op een timer.",
+   "deep": "## Hoe het werkt\n\nEen luxmeter weegt elke golflengte zoals het menselijk oog dat overdag doet: groengeel rond 555 nanometer telt het zwaarst, blauw en rood minder, ultraviolet helemaal niet. Voor een leeslamp is dat logisch, maar niet voor een mot, een vleermuis of een boom. Veel insecten zien ultraviolet en blauw juist goed, en de lichtgevoelige cellen die de biologische klok bijsturen, reageren vooral op kortere golflengten. Twee lampen met evenveel lux kunnen dus een heel verschillend effect hebben op het leven buiten.\n\nDe auteurs stellen daarom twee weegcurves voor: één voor dieren (BP_A) en één voor alle organismen samen (BP_E). Je meet het spectrum van een lamp, vermenigvuldigt het per golflengte met zo'n curve en telt alles op. Hoe meer licht in de kortere golflengten zit, hoe hoger die 'biologische' score.\n\n## Een voorbeeld\n\nStel dat een gemeente de witte ledlampen langs een fietspad vervangt door amberkleurige met hetzelfde aantal lux. Voor de fietser verandert de zichtbaarheid weinig. Op de biologische schaal scoort de amberlamp veel lager, omdat ze nauwelijks blauw uitstraalt. Zo kan een schepencollege twee offertes vergelijken met een getal dat iets zegt over natuurschade, en niet alleen over helderheid.\n\n## Wat onderzoek zegt\n\nHet artikel verscheen op 30 november 2026 in PLOS Biology als 'Consensus View', met onder meer Nicholas Roberts, Roelof Hut (Rijksuniversiteit Groningen), Peter Thorns en Gaël Obein als auteurs. De gangbare, op de mens gerichte fotometrische eenheden negeren volgens hen hoe verschillend organismen op golflengten reageren. Volgens de Groningse samenvatting is amberrood licht rond 650 nanometer bruikbaar voor mensen en richt het weinig schade aan in de natuur. Eerder Gronings onderzoek vond al dat vliegen vooral op groen en blauw licht afkomen en motten vooral op ultraviolet.\n\n## Nuance of misverstand\n\nAmberrood is niet onschuldig, alleen minder schadelijk. Sommige soorten reageren wel op rood licht, en hoeveel licht er brandt en hoe lang blijft minstens zo belangrijk als de kleur. De auteurs noemen hun curves zelf een benadering: een beste poging om biologische gevoeligheid samen te vatten, geen exacte maat voor elke soort. En lux verdwijnt niet: voor wat mensen zien, blijft het de juiste eenheid.\n\n## Wat je ermee doet\n\nKijk bij buitenverlichting naar de kleurtemperatuur op de verpakking: een lager aantal kelvin betekent warmer licht en minder blauw. Richt lampen naar beneden, gebruik een bewegingsmelder of timer en laat niets de hele nacht branden. Wie in een vereniging of gemeenteraad meepraat over openbare verlichting, kan naar het spectrum vragen, niet alleen naar de lux.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"100\" y1=\"70\" x2=\"100\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"260\" y1=\"70\" x2=\"260\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"60\" r=\"22\" fill=\"rgba(255,255,255,0.14)\"><animate attributeName=\"r\" values=\"18;26;18\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"100\" cy=\"60\" r=\"10\" fill=\"#fff\"/><circle cx=\"260\" cy=\"60\" r=\"16\" fill=\"rgba(255,209,102,0.2)\"/><circle cx=\"260\" cy=\"60\" r=\"10\" fill=\"#ffd166\"/><circle r=\"3\" fill=\"#ff6b9d\"><animateMotion dur=\"2.5s\" repeatCount=\"indefinite\" path=\"M100,30 A30,30 0 1,1 99,30 Z\"/></circle><circle r=\"3\" fill=\"#ff6b9d\"><animateMotion dur=\"3.5s\" repeatCount=\"indefinite\" path=\"M70,60 A30,22 0 1,0 71,60 Z\"/></circle><circle r=\"3\" fill=\"#ff6b9d\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M320,30 C300,20 300,50 320,45 C340,40 335,20 320,30 Z\"/></circle><rect x=\"80\" y=\"130\" width=\"40\" height=\"70\" fill=\"#fff\"><animate attributeName=\"height\" values=\"0;70;70\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"200;130;130\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"240\" y=\"180\" width=\"40\" height=\"20\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;20;20\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"200;180;180\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><line x1=\"40\" y1=\"200\" x2=\"320\" y2=\"200\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koud wit (veel blauw)</text><text x=\"260\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">amber ~650 nm</text><text x=\"180\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">biologische score</text><text x=\"180\" y=\"214\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zelfde lux, ander effect</text></svg>",
+   "quiz": {
+    "q": "Waarom is lux geen goede maat voor de impact van licht op dieren?",
+    "o": [
+     "Lux meet alleen de warmte van een lamp",
+     "Lux weegt golflengten zoals het menselijk oog",
+     "Lux telt alleen ultraviolet licht mee"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PLOS Biology",
+     "u": "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3004116"
+    },
+    {
+     "t": "Rijksuniversiteit Groningen via Brightsurf",
+     "u": "https://www.brightsurf.com/news/LPE4PR08/which-colour-of-artificial-light-causes-the-least-disruption-to-nature.html"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Diepzeehengelvis zuigt haar prooi in als een stofzuiger",
+   "body": "Voor het eerst is vastgelegd hoe een diepzeehengelvis eet. Een vrouwtje van zo'n 10 centimeter van de soort Melanocetus johnsonii, opgevist op ongeveer 500 meter diepte voor Namibië, sperde haar bek open en zoog een lantaarnvisje naar binnen. Solvin Zankl en Eva Paulus beschreven die 'gape-and-suck'-techniek op 25 november in Marine Biodiversity.",
+   "take": "Zie je spectaculaire diepzeebeelden? Check of ze ter plaatse gefilmd zijn of in een aquarium na de vangst: dat verandert wat ze bewijzen.",
+   "deep": "## Hoe het werkt\n\nEen diepzeehengelvis jaagt niet, ze wacht. Op haar kop staat een omgebouwde vinstraal met aan het uiteinde een lichtgevend lokaas. Zwemt een visje erop af, dan gebeurt alles in een flits. Eerst gaat de enorme bek wijd open: de 'gape'. Daardoor wordt de mondholte plots veel groter, daalt de druk binnenin en stroomt water naar binnen, met de prooi erin: de 'suck'. Naar binnen gerichte tanden zorgen dat wat binnen is, er niet meer uit raakt.\n\nZuigvoeding komt bij veel vissen voor. Bij diepzeehengelvissen was ze tot nu alleen afgeleid uit hun bouw, omdat bijna niemand ze ooit levend zag eten.\n\n## Een voorbeeld\n\nVergelijk het met een injectiespuit in een glas water. Trek je de zuiger snel terug, dan schiet het water mee naar binnen. Hoe sneller en groter de volumeverandering, hoe sterker de stroming. De hengelvis doet hetzelfde met haar kaken en kieuwdeksels. Een lantaarnvisje dat net naar het lichtje zwemt, heeft geen tijd om te ontsnappen.\n\n## Wat onderzoek zegt\n\nHet artikel van Solvin Zankl en Eva Paulus verscheen op 25 november 2026 in Marine Biodiversity. Volgens het verslag in Science ging het om een vrouwtje van ongeveer 10 centimeter dat in 2021, tijdens een onderzoeksreis, met een sleepnet werd opgehaald van zo'n 500 meter diepte voor de kust van Namibië. Het dier bleef aan boord in leven. Toen de onderzoekers een lantaarnvisje tot in haar bek brachten, legden ze de volledige vangstbeweging vast. De auteurs schrijven dat directe waarnemingen van etende diepzeehengelvissen uitzonderlijk zeldzaam zijn, omdat ze zelden levend boven komen. Volgens Science kan de techniek ook verklaren waarom gevangen exemplaren soms volgepropt zitten met andere vissen uit hetzelfde net.\n\n## Nuance of misverstand\n\nDit is geen opname in de diepzee zelf. Het gaat om één dier, in gevangenschap, en de prooi werd haar aangereikt. De techniek klopt met wat biologen uit de anatomie afleidden, maar hoe vaak en hoe snel ze in het donker zo toeslaat, weten we nog niet. Het onderzoeksinstituut MBARI filmde de soort in 2014 wel levend op zo'n 600 meter diepte, maar niet terwijl ze at.\n\n## Wat je ermee doet\n\nOnthoud het principe: een snelle volumevergroting maakt onderdruk, en onderdruk zuigt. Je ziet het ook bij een karper die aan het wateroppervlak hapt of bij een aquariumvis die voer opzuigt. En lees diepzeenieuws met een vraag in je achterhoofd: 'in situ' (ter plaatse) of 'ex situ' (na de vangst)? Dat bepaalt hoeveel het beeld zegt over gedrag in het wild.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><ellipse cx=\"110\" cy=\"120\" rx=\"70\" ry=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"100\" r=\"6\" fill=\"#fff\"/><path d=\"M110,72 C120,40 150,30 170,45\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"172\" cy=\"48\" r=\"6\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><line x1=\"178\" y1=\"120\" x2=\"215\" y2=\"100\" stroke=\"#fff\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 178 120;-12 178 120;0 178 120\" dur=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"178\" y1=\"125\" x2=\"215\" y2=\"145\" stroke=\"#fff\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 178 125;14 178 125;0 178 125\" dur=\"3s\" repeatCount=\"indefinite\"/></line><path d=\"M320,122 L200,122\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"0;24\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M310,90 C260,95 230,110 205,118\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"0;24\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M310,155 C260,150 230,135 205,128\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"0;24\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M0,0 l10,-5 l0,10 z\" fill=\"#ff6b9d\"><animateMotion dur=\"3s\" repeatCount=\"indefinite\" path=\"M300,122 L190,122\" keyPoints=\"0;0;1;1\" keyTimes=\"0;0.3;0.55;1\" calcMode=\"linear\"/></path><text x=\"110\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1 bek wijd open</text><text x=\"255\" y=\"60\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2 onderdruk</text><text x=\"255\" y=\"190\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3 prooi zuigt mee</text><text x=\"172\" y=\"32\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lokaas</text></svg>",
+   "quiz": {
+    "q": "Hoe vangt de diepzeehengelvis Melanocetus johnsonii haar prooi?",
+    "o": [
+     "Ze sperd haar bek open en zuigt de prooi met water naar binnen",
+     "Ze verlamt de prooi met een elektrische schok",
+     "Ze achtervolgt de prooi over lange afstand"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Marine Biodiversity (Springer)",
+     "u": "https://link.springer.com/article/10.1007/s12526-026-01734-1"
+    },
+    {
+     "t": "Science",
+     "u": "https://www.science.org/content/article/gruesome-feeding-behavior-deep-sea-anglerfish-captured-first-time"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Hoe dunner deze draadjes, hoe beter ze stroom geleiden",
+   "body": "Koperen verbindingen in chips geleiden slechter naarmate ze krimpen. Onderzoekers van Stanford rond Eric Pop toonden op 25 november in Nature het omgekeerde bij niobiumfosfide: lintjes van 5 à 6 nanometer breed en 1,5 nanometer dik kregen een lagere weerstand naarmate ze smaller werden. Bij een doorsnede van ongeveer 9 nm² mat het team 18 microhm-centimeter.",
+   "take": "Lees je 'beter dan koper', vraag dan meteen: bij welke dikte? Materialen winnen of verliezen pas op een bepaalde schaal.",
+   "deep": "## Hoe het werkt\n\nIn een chip lopen kilometers piepkleine koperdraadjes tussen de transistors. In een dikke koperdraad botsen elektronen vooral op trillende atomen. Is de draad maar enkele nanometer dik, dan botsen ze ook voortdurend op de randen en op de grenzen tussen kristalkorrels. De weerstand loopt dan fors op, en dat betekent warmte en energieverlies.\n\nNiobiumfosfide (NbP) is een zogenoemd topologisch halfmetaal. Naast het binnenste van het materiaal heeft het geleidende toestanden aan het oppervlak en aan de randen, en die zijn opvallend ongevoelig voor ruwe randen of oxidatie. Hoe dunner het lintje, hoe groter het oppervlak in verhouding tot het volume, en dus hoe groter het aandeel van die oppervlaktepaden in de totale stroom. Daardoor daalt de weerstand net als het lintje krimpt.\n\n## Een voorbeeld\n\nDenk aan een autoweg met drukke middenrijstroken en een vlotte busbaan langs de rand. Op een brede weg maakt die busbaan weinig uit. Versmal je de weg tot er bijna alleen rand overblijft, dan rijdt plots het meeste verkeer over de busbaan en gaat alles vlotter. Bij koper is die rand net de plek waar auto's tegen de vangrail schuren.\n\n## Wat onderzoek zegt\n\nHet artikel 'Unconventional resistivity reduction in NbP semimetal nanoribbons' van Haotian Su, Eric Pop en collega's verscheen op 25 november 2026 in Nature. De lintjes waren 5 à 6 nanometer breed en ongeveer 1,5 nanometer dik. De laagste soortelijke weerstand was 18 ± 4,1 microhm-centimeter bij een doorsnede van circa 9 vierkante nanometer, bij kamertemperatuur. Volgens Science is dat een record voor topologische geleiders en lager dan koper bij een vergelijkbare doorsnede. Pop zelf zegt dat ze 'niet meteen beter koper' vonden, maar wel een soort materiaal dat in nanodraden beter kan werken.\n\n## Nuance of misverstand\n\nIn gewone draden blijft koper veel beter: zuiver koper zit rond 1,7 microhm-centimeter. Het voordeel van NbP geldt alleen op de allerkleinste schaal. Externe onderzoekers, onder wie een fysicus van IBM, wijzen er bovendien op dat onder de lintjes een geleidend laagje niobium lag. Het team moest de stroom door dat laagje eruit rekenen om de daling te zien, en die interpretatie steunt op aannames. Duurzaamheid, temperatuurgedrag en massaproductie zijn nog niet getest.\n\n## Wat je ermee doet\n\nOnthoud dat materiaaleigenschappen afhangen van de schaal: wat in een stroomkabel ideaal is, kan in een chip een flessenhals worden. Wie chipnieuws volgt, kan letten op de 'interconnects', de verbindingsdraadjes tussen transistors. Daar loopt koper tegen zijn grenzen aan, en topologische halfmetalen zoals NbP zijn een van de kandidaten om het over te nemen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"50\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"30\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M330,180 l-8,-4 l0,8 z\" fill=\"#fff\"/><path d=\"M50,30 l-4,8 l8,0 z\" fill=\"#fff\"/><path id=\"cu\" d=\"M60,150 C160,145 240,120 320,50\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M60,90 C160,95 240,120 320,145\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion dur=\"4s\" repeatCount=\"indefinite\" path=\"M60,150 C160,145 240,120 320,50\"/></circle><circle r=\"5\" fill=\"#06d6a0\"><animateMotion dur=\"4s\" repeatCount=\"indefinite\" path=\"M60,90 C160,95 240,120 320,145\"/></circle><text x=\"290\" y=\"40\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">koper</text><text x=\"285\" y=\"165\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">NbP</text><text x=\"190\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">draad wordt dunner</text><text x=\"60\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">weerstand</text><text x=\"190\" y=\"214\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kleinste lintjes: ±1,5 nm dik</text></svg>",
+   "quiz": {
+    "q": "Waarom geleidt een niobiumfosfide-lintje beter naarmate het dunner wordt?",
+    "o": [
+     "Het materiaal koelt sneller af",
+     "Er zitten minder atomen in de weg",
+     "Geleidende randen en oppervlak nemen een groter aandeel in"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Nature",
+     "u": "https://www.nature.com/articles/s41586-026-11288-8"
+    },
+    {
+     "t": "Science",
+     "u": "https://www.science.org/content/article/strange-topological-wires-conduct-electricity-better-thinner-they-get"
+    },
+    {
+     "t": "Stanford University",
+     "u": "https://news.stanford.edu/stories/2026/11/energy-efficient-semimetals-copper-wires-computer-chips"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Amazons nieuwe AI-model: 1,1 biljoen parameters, 55 miljard actief",
+   "body": "Amazon lanceerde op 1 december op re:Invent in Las Vegas Ergo, zijn eerste 'open-weight'-model. Het telt 1,1 biljoen parameters, maar gebruikt er per token maar 55 miljard: een zogenoemd mixture-of-experts-model. Via Bedrock kost het 1 dollar per miljoen tokens invoer en 3 dollar per miljoen uitvoer; de gewichten staan gratis op Hugging Face.",
+   "take": "Vergelijk AI-modellen op actieve parameters, prijs per miljoen tokens en licentievoorwaarden, niet op het grootste getal in de aankondiging.",
+   "deep": "## Hoe het werkt\n\nEen taalmodel maakt tekst stukje per stukje, telkens één token. In een klassiek 'dicht' model rekent elk token door alle parameters heen. Bij mixture-of-experts (MoE) is een groot deel van het netwerk opgesplitst in vele 'experts': kleinere deelnetwerken. Een router, zelf een klein netwerkje, kiest per token welke handvol experts het mogen verwerken. De rest blijft stil. Zo kan een model veel kennis opslaan in zijn totale parameters, terwijl de rekenkost per token bepaald wordt door het actieve deel. Bij Ergo is dat volgens Amazon 55 miljard van de 1,1 biljoen, ongeveer 5 procent.\n\n'Open weights' betekent dat je het getrainde model zelf kunt downloaden, draaien en aanpassen. Dat is niet hetzelfde als open source: trainingsdata en code hoeven niet mee, en de licentie kan voorwaarden opleggen.\n\n## Een voorbeeld\n\nDenk aan een groot ziekenhuis. Er werken honderden specialisten, maar wie met een gebroken pols binnenkomt, ziet de triageverpleegkundige, een radioloog en een orthopedist. Het ziekenhuis heeft veel kennis in huis, maar jouw bezoek kost maar een paar mensen tijd. De router is de triage.\n\n## Wat onderzoek zegt\n\nAmazon stelde Ergo voor op 1 december 2026 tijdens AWS re:Invent. Volgens AWS is het bedoeld voor softwareontwikkeling en 'agentische' taken, waarbij een model zelf stappen zet. Via Amazon Bedrock kost het 1 dollar per miljoen invoertokens en 3 dollar per miljoen uitvoertokens. Tegelijk toonde Amazon de Trainium3SR-chip, die het model volgens het bedrijf ongeveer vijf keer sneller draait dan de bestaande Trainium3. Op Amazons eigen interne tests was Ergo het beste open-weight-model dat het bedrijf testte; onafhankelijke verslaggeving merkt op dat het nog achterloopt op de nieuwste gesloten modellen van OpenAI en Anthropic.\n\n## Nuance of misverstand\n\n'Open' is hier niet onbeperkt. Volgens de Ergo-licentie hebben aanbieders die het model als dienst verkopen en over twaalf maanden samen meer dan 20 miljoen dollar omzet halen, een aparte schriftelijke overeenkomst met Amazon nodig. Een test die een bedrijf zelf kiest en uitvoert, is bovendien geen onafhankelijke vergelijking. En 'maar' 55 miljard actieve parameters betekent niet dat het model op een laptop draait: alle 1,1 biljoen parameters moeten nog altijd in het geheugen passen.\n\n## Wat je ermee doet\n\nKijk bij een AI-aankondiging naar drie getallen: actieve parameters (rekenkost per token), totale parameters (geheugen) en prijs per miljoen tokens. Lees daarna de licentie: wie een model in een product wil inbouwen, moet weten wat mag. En wacht op onafhankelijke vergelijkingen voor je overstapt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"110\" y=\"90\" width=\"56\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"22\" width=\"50\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"44\" width=\"50\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"66\" width=\"50\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"88\" width=\"50\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"110\" width=\"50\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"132\" width=\"50\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"154\" width=\"50\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"176\" width=\"50\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"66\" width=\"50\" height=\"16\" fill=\"#ffd166\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.35;0.45;0.7;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"200\" y=\"132\" width=\"50\" height=\"16\" fill=\"#ffd166\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.35;0.45;0.7;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><line x1=\"166\" y1=\"105\" x2=\"200\" y2=\"74\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><line x1=\"166\" y1=\"105\" x2=\"200\" y2=\"140\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><line x1=\"250\" y1=\"74\" x2=\"300\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"250\" y1=\"140\" x2=\"300\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M310,105 l-10,-5 l0,10 z\" fill=\"#fff\"/><circle r=\"6\" fill=\"#06d6a0\"><animateMotion dur=\"4s\" repeatCount=\"indefinite\" path=\"M30,105 L110,105 L166,105 L200,74 L250,74 L305,105\"/></circle><circle r=\"6\" fill=\"#06d6a0\"><animateMotion dur=\"4s\" repeatCount=\"indefinite\" path=\"M30,105 L110,105 L166,105 L200,140 L250,140 L305,105\"/></circle><text x=\"30\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">token</text><text x=\"138\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">router</text><text x=\"225\" y=\"215\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maar 2 experts rekenen</text><text x=\"330\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">uit</text><text x=\"80\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1,1 biljoen totaal</text><text x=\"80\" y=\"46\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">55 miljard actief</text></svg>",
+   "quiz": {
+    "q": "Wat betekent '55 miljard actieve parameters' bij Amazons Ergo?",
+    "o": [
+     "Het model werd 55 miljard keer getraind",
+     "Per token rekent maar een deel van het model mee",
+     "Het model past daardoor op elke laptop"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "AWS News Blog",
+     "u": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    },
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+    },
+    {
+     "t": "GeekWire",
+     "u": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Afslankmiddelen laten borsten op mammografie vaak 'denser' lijken",
+   "body": "Vrouwen die flink afvallen met GLP-1-middelen, zoals semaglutide, krijgen op hun mammografie vaak een hogere borstdensiteit. In een studie van het Brigham and Women's Hospital steeg die bij 65 van 104 vrouwen minstens één categorie; bij niemand daalde ze. Radiologe Eva Gombos stelde het werk op 1 december voor op het RSNA-congres in Chicago.",
+   "take": "Neem je een GLP-1-middel en ben je flink afgevallen? Meld dat bij je borstonderzoek, zodat de radioloog de beelden juist vergelijkt.",
+   "deep": "## Hoe het werkt\n\nEen borst bestaat grofweg uit vetweefsel en klier- en bindweefsel. Op een mammografie laat vet veel röntgenstraling door en ziet het er donker uit; klier- en bindweefsel houdt meer straling tegen en kleurt wit. 'Densiteit' is het aandeel wit. Radiologen delen dat in vier BI-RADS-categorieën in, van vooral vet (A) tot extreem dens (D).\n\nWie veel gewicht verliest, verliest ook vet in de borst. Blijft de hoeveelheid klierweefsel gelijk, dan stijgt het aandeel ervan: de borst ziet er op de foto 'witter' uit, ook al kwam er niets bij. Dat heet relatieve densiteit. Ze telt mee omdat dens weefsel tumoren kan maskeren (die zijn ook wit) en omdat densiteit kan meewegen in de beslissing om extra beelden te maken.\n\n## Een voorbeeld\n\nNeem een fruitsla met 80 procent appel en 20 procent druiven. Eet iemand de helft van de appels op, dan bestaat de schaal plots voor een derde uit druiven, zonder dat er één druif bijkwam. Zo kan een vrouw die bij een eerdere screening categorie B kreeg, na een flink gewichtsverlies categorie C krijgen.\n\n## Wat onderzoek zegt\n\nEva Gombos en collega's van het Brigham and Women's Hospital in Boston bekeken achteraf 107 vrouwen met een screeningsmammografie vóór en na minstens een jaar gewichtsverlies door GLP-1-medicatie. Bij 104 van hen kon de densiteit automatisch gemeten worden. Bij 65 (62,5 procent) steeg ze minstens één BI-RADS-categorie, bij niemand daalde ze. Meer gewichtsverlies ging samen met een grotere stijging, al was dat verband zwak. De RSNA verspreidde het persbericht op 24 november; de presentatie stond op 1 december 2026 op het programma van het jaarcongres van de Radiological Society of North America in Chicago.\n\n## Nuance of misverstand\n\nDit is een congrespresentatie die nog niet in een vaktijdschrift verscheen, met een kleine groep en zonder controlegroep. Een hogere densiteit op de foto betekent niet automatisch meer klierweefsel of een hoger kankerrisico. Gombos zegt zelf dat de resultaten geen reden tot ongerustheid zijn en ook geen reden om met de medicatie te stoppen. Wat dit op lange termijn betekent, is nog onbekend.\n\n## Wat je ermee doet\n\nGa gewoon naar het borstkankeronderzoek waarvoor je uitgenodigd wordt; in Vlaanderen is dat om de twee jaar voor vrouwen van 50 tot 74. Meld bij de afspraak dat je een GLP-1-middel neemt en hoeveel je bent afgevallen. Krijg je een brief voor bijkomend onderzoek, volg die dan op: een veranderde densiteit is een mogelijke verklaring, geen reden om het over te slaan.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"100\" cy=\"110\" r=\"65\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"110\" r=\"24\" fill=\"#fff\"/><circle cx=\"260\" cy=\"110\" r=\"65\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"65;42;42;65\" keyTimes=\"0;0.45;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"260\" cy=\"110\" r=\"24\" fill=\"#fff\"/><line x1=\"175\" y1=\"110\" x2=\"185\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M192,110 l-8,-4 l0,8 z\" fill=\"#fff\"/><text x=\"100\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">voor</text><text x=\"260\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">na gewichtsverlies</text><text x=\"100\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">veel vet = donker</text><text x=\"260\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vet krimpt, klier blijft</text><text x=\"180\" y=\"214\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">aandeel wit stijgt = 'denser'</text></svg>",
+   "quiz": {
+    "q": "Waarom lijkt een borst na veel gewichtsverlies vaak 'denser' op een mammografie?",
+    "o": [
+     "Er groeit nieuw klierweefsel bij",
+     "GLP-1-middelen kleuren het weefsel wit",
+     "Vet verdwijnt, waardoor het aandeel klierweefsel stijgt"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "RSNA",
+     "u": "https://www.rsna.org/media/press/2026/2683"
+    },
+    {
+     "t": "HealthDay",
+     "u": "https://www.healthday.com/healthpro-news/womens-health/rsna-glp-1-receptor-agonist-linked-weight-loss-may-alter-mammographic-appearance"
+    },
+    {
+     "t": "US News",
+     "u": "https://www.usnews.com/news/health-news/articles/2026-11-24/glp-1-can-increase-breast-density-seen-on-mammograms"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Inflatie eurozone zakt naar 3,7%: let op het basiseffect",
+   "body": "Volgens de snelle raming van Eurostat (1 december) daalde de inflatie in de eurozone in november naar 3,7 procent, na 4,0 procent in oktober. Energie werd op jaarbasis nog 18,1 procent duurder, tegen 21,0 procent een maand eerder. De kerninflatie zakte van 2,6 naar 2,4 procent. Litouwen (6,1%) zat het hoogst, Slowakije (2,2%) het laagst.",
+   "take": "Daalt de inflatie? Kijk ook naar dezelfde maand vorig jaar: een prijssprong toen kan nu een daling veroorzaken.",
+   "deep": "## Hoe het werkt\n\nInflatie zoals Eurostat ze rapporteert, is een jaar-op-jaarcijfer: het prijspeil van deze maand vergeleken met dezelfde maand een jaar eerder. Elke maand schuift het vergelijkingsvenster één maand op: er komt een nieuwe maand bij en de oudste valt eruit. Het jaarcijfer verandert dus niet alleen door wat prijzen nu doen, maar ook door wat ze precies twaalf maanden geleden deden. Dat tweede deel heet het basiseffect.\n\nRekenkundig is het jaarcijfer ongeveer de som van de twaalf laatste maandstijgingen. Valt er een maand met een grote stijging uit het venster, dan zakt het jaarcijfer, ook als de prijzen deze maand niet dalen. Valt er een maand met een prijsdaling uit, dan veert het jaarcijfer op.\n\n## Een voorbeeld\n\nNeem een energiefactuur van 100 euro per maand. Stel dat ze in november vorig jaar plots naar 120 euro sprong en sindsdien op 120 bleef. Twaalf maanden lang toont het jaarcijfer een stijging van 20 procent. Een jaar na de sprong is de factuur nog altijd 120 euro, niets werd goedkoper, maar de jaarstijging valt in één klap naar 0 procent.\n\n## Wat onderzoek zegt\n\nEurostat publiceerde op 1 december 2026 de snelle raming voor november: 3,7 procent in de eurozone, na 4,0 procent in oktober. Energie: 18,1 procent (oktober 21,0). Diensten: 3,1 procent (3,3). Kerninflatie zonder energie, voeding, alcohol en tabak: 2,4 procent (2,6). Duitsland zat op 2,7 procent, Frankrijk op 3,2 procent. Een snelle raming zegt niet welk deel van de beweging uit basiseffecten komt; daarvoor moet je de maandcijfers van dit jaar en vorig jaar naast elkaar leggen. De volledige novembercijfers volgen op 17 december.\n\n## Nuance of misverstand\n\nEen dalende inflatie betekent niet dat prijzen dalen: ze stijgen trager. Bij 3,7 procent is het leven nog altijd 3,7 procent duurder dan een jaar geleden. Een snelle raming is bovendien voorlopig en kan nog bijgesteld worden. En het Europese cijfer (de geharmoniseerde HICP) is niet hetzelfde als de Belgische index die je loon en huur bepaalt.\n\n## Wat je ermee doet\n\nKijk bij een inflatiebericht naar drie dingen: de maandstijging (wat gebeurt er nu?), de kerninflatie (hoe breed is de stijging?) en de vergelijkingsbasis van vorig jaar. Wil je een loonsverhoging of huurindexering inschatten, kijk dan naar de Belgische gezondheidsindex van Statbel, niet naar het cijfer van de eurozone.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"160\" width=\"14\" height=\"10\" fill=\"#fff\"/><rect x=\"43\" y=\"124\" width=\"14\" height=\"46\" fill=\"#ff6b9d\"/><rect x=\"66\" y=\"158\" width=\"14\" height=\"12\" fill=\"#fff\"/><rect x=\"89\" y=\"161\" width=\"14\" height=\"9\" fill=\"#fff\"/><rect x=\"112\" y=\"156\" width=\"14\" height=\"14\" fill=\"#fff\"/><rect x=\"135\" y=\"159\" width=\"14\" height=\"11\" fill=\"#fff\"/><rect x=\"158\" y=\"162\" width=\"14\" height=\"8\" fill=\"#fff\"/><rect x=\"181\" y=\"157\" width=\"14\" height=\"13\" fill=\"#fff\"/><rect x=\"204\" y=\"160\" width=\"14\" height=\"10\" fill=\"#fff\"/><rect x=\"227\" y=\"158\" width=\"14\" height=\"12\" fill=\"#fff\"/><rect x=\"250\" y=\"161\" width=\"14\" height=\"9\" fill=\"#fff\"/><rect x=\"273\" y=\"159\" width=\"14\" height=\"11\" fill=\"#fff\"/><rect x=\"296\" y=\"160\" width=\"14\" height=\"10\" fill=\"#fff\"/><rect x=\"319\" y=\"161\" width=\"14\" height=\"9\" fill=\"#fff\"/><line x1=\"12\" y1=\"170\" x2=\"348\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"37\" y=\"105\" width=\"276\" height=\"74\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 0;23 0;23 0\" keyTimes=\"0;0.4;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">jaarcijfer = som van 12 maanden</text><text x=\"60\" y=\"95\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">grote sprong vorig jaar</text><text x=\"180\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">venster schuift: de sprong valt eruit</text><text x=\"180\" y=\"214\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jaarinflatie zakt, prijzen niet</text></svg>",
+   "quiz": {
+    "q": "Prijzen stijgen deze maand niet, toch zakt het jaarcijfer van de inflatie. Hoe kan dat?",
+    "o": [
+     "Een maand met een grote prijsstijging valt uit de vergelijking",
+     "Eurostat telt energie niet meer mee",
+     "De kerninflatie is gestegen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Eurostat",
+     "u": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "OPEC+ laat olievelden doorlichten, maar stelt quota's uit",
+   "body": "Op 29 november legde OPEC+ nog geen productiequota's voor 2027 vast. Het Amerikaanse bureau DeGolyer and MacNaughton mat twee jaar lang hoeveel olie elk lid duurzaam kan oppompen; die capaciteit wordt het vertrekpunt. Irak betwist zijn score van ongeveer 4,9 miljoen vaten per dag. Nieuwe beslissing: uiterlijk 6 juni 2027. Olie verloor in november zo'n 20 procent.",
+   "take": "Volg bij olienieuws niet alleen de quota, maar ook wat landen echt oppompen: dat verschil weegt op de prijs.",
+   "deep": "## Hoe het werkt\n\nOPEC+ is de groep van OPEC-landen en partners zoals Rusland en Kazachstan. Ze proberen de olieprijs te sturen door af te spreken hoeveel elk land maximaal oppompt. Die quota's worden afgeleid van een 'baseline', een referentieniveau per land. Wie een hogere baseline krijgt, mag meer verkopen. Daarom wil elk land een zo hoog mogelijk vertrekpunt, en daarom is de discussie over die baseline de echte strijd.\n\nLang werd die baseline vooral onderhandeld. Sinds een akkoord in november 2025 wil de groep ze baseren op een onafhankelijke meting van de 'maximale duurzame productiecapaciteit': hoeveel olie een land langdurig kan oppompen zonder zijn velden te beschadigen. Een extern bureau beoordeelt daarvoor reservoirs, putten en installaties.\n\n## Een voorbeeld\n\nStel dat een zuivelcoöperatie elke boer laat leveren in verhouding tot wat zijn stal maximaal aankan. Dan heeft elke boer er belang bij dat zijn stal zo groot mogelijk wordt ingeschat. Een onafhankelijke keurder maakt het eerlijker, maar wie een lage score krijgt, tekent bezwaar aan. Zolang dat bezwaar loopt, blijven de oude afspraken gelden.\n\n## Wat onderzoek zegt\n\nOp 29 november 2026 aanvaardde OPEC+ de resultaten van de capaciteitsbeoordeling als referentie, maar schoof de eigenlijke quota's voor 2027 door naar de ministeriële vergadering van 6 juni 2027, 'of vroeger als de marktomstandigheden het toelaten'. Sommige leden vroegen extra overleg met de consultants, af te ronden tegen eind maart 2027. De beoordeling werd volgens de vakpers na twee jaar analyse gemaakt door het Amerikaanse DeGolyer and MacNaughton. Irak betwist een capaciteit van ongeveer 4,9 miljoen vaten per dag en wil 5,9 miljoen; ook Kazachstan maakte bezwaar. Brent en Amerikaanse ruwe olie stevenden af op een verlies van ongeveer 20 procent in november, na vier maanden van stijging.\n\n## Nuance of misverstand\n\nQuota's zijn plafonds, geen productiecijfers. Volgens berichtgeving pompen verschillende leden nu minder op dan toegelaten, onder meer door verstoorde export via de Straat van Hormuz. Een uitgestelde beslissing verandert op korte termijn dus weinig aan het aanbod. En een daling van 20 procent in één maand zegt weinig over waar de prijs volgend jaar staat.\n\n## Wat je ermee doet\n\nAan de pomp merk je olieprijzen pas met vertraging, en ook accijnzen en de dollarkoers wegen mee. Lees je nieuws over OPEC+, stel dan drie vragen: verandert het plafond, verandert de echte productie, en hoe groot is het verschil tussen beide? Dat verschil, niet de krantenkop, bepaalt of er meer of minder olie op de markt komt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40,170 L60,70 L80,170 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"48\" y1=\"130\" x2=\"72\" y2=\"130\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M80,160 L150,160\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"4\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.2s\" repeatCount=\"indefinite\"/></path><rect x=\"150\" y=\"135\" width=\"30\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"200\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"215\" y=\"82\" width=\"40\" height=\"98\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;98;98\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;82;82\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"280\" y=\"62\" width=\"40\" height=\"118\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;118;118\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;62;62\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"235\" y=\"75\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">4,9</text><text x=\"300\" y=\"55\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">5,9</text><text x=\"235\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">meting</text><text x=\"300\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eis Irak</text><text x=\"270\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mln vaten/dag</text><text x=\"100\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">capaciteit = vertrekpunt quota</text><text x=\"110\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">duurzame productie</text></svg>",
+   "quiz": {
+    "q": "Waarom is de 'baseline' zo belangrijk voor OPEC+-landen?",
+    "o": [
+     "Ze legt de olieprijs per vat vast",
+     "Quota's worden ervan afgeleid: hoger vertrekpunt, meer verkopen",
+     "Ze bepaalt hoeveel belasting een land betaalt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Oil & Gas Journal",
+     "u": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes"
+    },
+    {
+     "t": "Oil & Gas Middle East",
+     "u": "https://www.oilandgasmiddleeast.com/news/opec-defers-2027-quotas"
+    },
+    {
+     "t": "Stock Analysis (Reuters)",
+     "u": "https://stockanalysis.com/news/oil-first-monthly-decline-november-2026/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Van elke programmatic reclamedollar haalt 43 cent zijn doel",
+   "body": "De Amerikaanse adverteerdersvereniging ANA analyseerde over het derde kwartaal 175,5 miljoen dollar aan programmatic advertenties van 102 adverteerders, goed voor 23,1 miljard vertoningen. Maar 43,1 procent van het geld belandde bij vertoningen die meetbaar, zichtbaar, fraudevrij en niet op clickbaitsites waren, tegen 45,1 procent een kwartaal eerder. Bij connected tv was 24 procent onmeetbaar.",
+   "take": "Vraag bij online campagnes niet alleen de CPM, maar de kost per duizend écht zichtbare, fraudevrije vertoningen.",
+   "deep": "## Hoe het werkt\n\nBij programmatic reclame wordt advertentieruimte automatisch per vertoning geveild, in milliseconden, terwijl een pagina of app laadt. Tussen het budget van een merk en het scherm van een kijker zitten meerdere schakels: een aankoopplatform (DSP), een verkoopplatform, databedrijven en verificatietools. Elke schakel neemt een vergoeding, en niet elke gekochte vertoning is iets waard. Sommige zijn niet meetbaar, sommige verschijnen buiten beeld, sommige worden door bots 'bekeken', en een deel staat op 'made for advertising'-sites: pagina's vol advertenties die vooral bestaan om reclamegeld op te halen.\n\nDe ANA-benchmark pelt die lagen af. Een 'TrueImpression' is een vertoning die zowel in de logbestanden van het aankoopplatform als in die van de verificatietool opduikt, vrij is van ongeldig verkeer, meetbaar is en zichtbaar volgens de MRC-norm (voor display: minstens de helft van de advertentie minstens één seconde in beeld). De TrueCPM is wat duizend zulke vertoningen echt kosten.\n\n## Een voorbeeld\n\nEen Vlaamse webwinkel koopt een miljoen vertoningen aan 5 euro per duizend: 5.000 euro. Voldoet maar 43 procent aan alle voorwaarden, dan betaalt de winkel eigenlijk zo'n 11,60 euro per duizend vertoningen die meetellen. Dezelfde campagne is dan ruim dubbel zo duur als ze op papier leek.\n\n## Wat onderzoek zegt\n\nDe benchmark over het derde kwartaal van 2026 omvatte volgens Digiday 175,5 miljoen dollar uitgaven, 23,1 miljard vertoningen en 102 adverteerders. Het aandeel dat kwaliteitsvertoningen bereikte, daalde van 45,1 naar 43,1 procent. Bij connected tv, reclame op slimme tv's en streamingtoestellen, steeg het niet-meetbare deel van 16,9 naar 24 procent. De gewone CPM daar steeg nauwelijks, van 19,97 naar 20,37 dollar, maar de TrueCPM sprong van 26,97 naar 32,26 dollar: bijna 20 procent duurder na correctie voor kwaliteit.\n\n## Nuance of misverstand\n\nDe overige 57 procent is niet allemaal weggegooid geld: een niet-meetbare vertoning kan best gezien zijn. Je kunt het alleen niet aantonen. Het gaat om Amerikaanse adverteerders die aan de benchmark meedoen, geen steekproef van de hele markt. En de MRC-norm voor zichtbaarheid is een minimum, geen bewijs dat iemand echt keek.\n\n## Wat je ermee doet\n\nVraag aan je bureau of platform een uitsplitsing van de kosten per schakel, een lijst van sites waar je advertenties verschenen en het aandeel meetbare, zichtbare vertoningen. Werk met een lijst van goedgekeurde sites in plaats van alleen een lijst van uitgesloten sites. En stuur bij op kost per echte vertoning, niet op de laagste CPM.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60,30 L300,30 L230,160 L130,160 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"77\" y1=\"62\" x2=\"283\" y2=\"62\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"95\" y1=\"95\" x2=\"265\" y2=\"95\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"112\" y1=\"128\" x2=\"248\" y2=\"128\" stroke=\"#fff\" stroke-width=\"1\"/><circle r=\"5\" fill=\"#ffd166\"><animateMotion dur=\"3s\" repeatCount=\"indefinite\" path=\"M180,20 L180,190\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\" path=\"M150,20 L150,62 L40,90\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\" path=\"M210,20 L210,95 L330,120\"/></circle><text x=\"180\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">100% budget</text><text x=\"180\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">fees, niet meetbaar</text><text x=\"180\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">buiten beeld, bots</text><text x=\"180\" y=\"148\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">clickbaitsites</text><text x=\"180\" y=\"208\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">43,1% bereikt echte, zichtbare vertoning</text></svg>",
+   "quiz": {
+    "q": "Wat meet de TrueCPM van de ANA?",
+    "o": [
+     "De prijs per duizend vertoningen, ongeacht kwaliteit",
+     "Het aantal klikken per duizend dollar",
+     "De kost per duizend meetbare, zichtbare, fraudevrije vertoningen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "ANA",
+     "u": "https://www.ana.net/miccontent/show/id/rr-2026-11-programmatic-transparency-benchmark-q3"
+    },
+    {
+     "t": "Digiday",
+     "u": "https://digiday.com/media-buying/ad-tech-briefing-ctv-ad-costs-rose-nearly-20-in-q3-after-adjusting-for-quality/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Pantone kiest Aqua Splash: zo verkoopt een kleur zichzelf",
+   "body": "Het Pantone Color Institute koos op 1 december PANTONE 14-4812 Aqua Splash als kleur van 2027: een blauwgroene tint die volgens Pantone technologie, natuur en emotioneel welzijn verbindt. Na het bruine Mocha Mousse (2025) en het witte Cloud Dancer (2026) is het weer een uitgesproken kleur, en de vierde keer dat Pantone voor blauwgroen kiest.",
+   "take": "Wil je meesurfen op een trendkleur? Gebruik ze als tijdelijk accent in een campagne of verpakking, niet als basis van je huisstijl.",
+   "deep": "## Hoe het werkt\n\nPantone verkoopt in de eerste plaats een kleurentaal: elke tint heeft een code, zodat een ontwerper in Antwerpen en een drukker aan de andere kant van de wereld exact dezelfde kleur bedoelen. 14-4812 is zo'n code. De 'kleur van het jaar' is een jaarlijkse marketingactie rond die taal. Het instituut volgt maandenlang kunst, mode, technologie, materialen en maatschappelijke stemming, en kiest dan één tint met een verhaal erbij.\n\nDaarna begint het mechanisme dat de voorspelling deels zelfvervullend maakt. Merken sluiten samenwerkingen om de kleur te gebruiken, Pantone lanceert paletten en eigen producten, media schrijven erover en ontwerpers die een frisse kleur zochten, hebben een kant-en-klaar argument. Hoe meer bedrijven meedoen, hoe vaker je de kleur ziet, en hoe 'trendy' ze aanvoelt. Dat is het mere-exposure-effect: wat we vaker zien, gaan we vanzelf leuker vinden.\n\n## Een voorbeeld\n\nEen Gentse koffiebar laat haar wintercampagne en afhaalbekers in een aquatint drukken en verwijst op sociale media naar 'de kleur van 2027'. De zaak liftt mee op de aandacht die Pantone en de media al genereren, zonder dat ze zelf moet uitleggen waarom die kleur nu fris oogt. Na het seizoen gaat ze gewoon terug naar haar vaste huisstijl.\n\n## Wat onderzoek zegt\n\nPantone maakte Aqua Splash bekend op 1 december 2026. Volgens Time volgde de keuze op maanden onderzoek, met aandacht voor kunsttentoonstellingen, levensstijlen, sociaaleconomische omstandigheden, nieuwe technologieën en materialen. In het persbericht staan partners als gordijnenmaker TWOPAGES, horlogemerk Bulova en papiermaker Colorplan, die de kleur als beperkte papiereditie uitbrengt. NPR meldt dat de kleur ook opduikt op paraplu's, notitieboekjes, draagtassen, wasmiddel en horloges. Pantone kiest al sinds 1999 een kleur van het jaar; de eerste was Cerulean, voor 2000.\n\n## Nuance of misverstand\n\nPantone is geen neutrale waarnemer: het bedrijf heeft er belang bij dat de kleur aanslaat en verdient aan samenwerkingen en producten. Er bestaat ook geen openbaar, toetsbaar selectieproces. De kleur van het jaar zegt dus meer over marketing en sfeer dan over wat consumenten echt zullen kopen. En een merk dat er alles op inzet, kan er een jaar later gedateerd uitzien.\n\n## Wat je ermee doet\n\nGebruik een trendkleur als tijdelijk accent: een seizoensverpakking, een campagnebeeld, een etalage. Houd je huisstijl stabiel, want herkenbaarheid groeit door herhaling over jaren, niet door elk jaar mee te springen. Test het eerst klein, bijvoorbeeld met twee versies van een advertentie, en meet of het iets oplevert.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"50\" width=\"90\" height=\"120\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"38\" y=\"58\" width=\"74\" height=\"74\" fill=\"#06d6a0\"/><text x=\"75\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">14-4812</text><text x=\"75\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Aqua Splash</text><circle cx=\"250\" cy=\"110\" r=\"50\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/><circle r=\"7\" fill=\"#ffd166\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M250,60 A50,50 0 1,1 249.9,60 Z\"/></circle><text x=\"250\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">keuze</text><text x=\"330\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">licenties</text><text x=\"250\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">media</text><text x=\"165\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vaker gezien</text><text x=\"250\" y=\"114\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lijkt trendy</text><line x1=\"125\" y1=\"110\" x2=\"160\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M168,110 l-8,-4 l0,8 z\" fill=\"#fff\"/><text x=\"180\" y=\"212\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">een voorspelling die zichzelf helpt uitkomen</text></svg>",
+   "quiz": {
+    "q": "Wat maakt Pantones kleur van het jaar deels zelfvervullend?",
+    "o": [
+     "Merken en media gebruiken de kleur, dus zie je ze vaker",
+     "Pantone verbiedt andere kleuren dat jaar",
+     "De kleur wordt gekozen via een publieksstemming"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Pantone",
+     "u": "https://www.pantone.com/na/en-us/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+    },
+    {
+     "t": "NPR",
+     "u": "https://www.npr.org/2026/12/01/nx-s1-6060273/pantone-waves-in-aqua-splash-as-color-of-the-year-2027"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "55 slimme duwtjes, amper effect: experts overschatten hun ideeën",
+   "body": "Onderzoeksteams ontwierpen 55 manieren om Amerikanen warmer te maken voor een CO2-prijs. Getest bij 19.558 mensen verhoogden ze de steun met amper 1,1 tot 2,4 procentpunt; slechts 11 hadden afzonderlijk een significant effect, twee werkten averechts. De ontwerpers zelf hadden veel grotere effecten verwacht, meldt Nature Human Behaviour op 25 november.",
+   "take": "Klinkt een gedragstruc overtuigend? Schat het effect vooraf zelf in, vraag naar de effectgrootte en test twee versies naast elkaar.",
+   "deep": "## Hoe het werkt\n\nEen megastudie test veel ideeën tegelijk, bij één grote groep, met dezelfde uitkomstmaat. Deelnemers worden willekeurig verdeeld over de interventies en een controlegroep. Zo kun je effecten eerlijk vergelijken: geen enkel team heeft een gunstigere steekproef dan een ander. In deze studie ontwierp bovendien elk team zijn eigen aanpak, een 'many designs'-opzet. Je meet dus niet alleen of één truc werkt, maar hoe groot het effect van gedragsinterventies op dit thema doorgaans is.\n\nWaarom zitten experts er zo naast? Een mogelijke verklaring: onderzoekers lezen vooral gepubliceerde, opvallende resultaten, terwijl studies zonder effect vaker in de schuif blijven. Wie zelf een interventie bedenkt, ziet bovendien vooral de redenen waarom ze zou moeten werken. Samen geeft dat een systematisch te rooskleurig beeld.\n\n## Een voorbeeld\n\nStel dat een stad steun zoekt voor een nieuwe parkeerheffing waarvan de opbrengst terugvloeit naar de bewoners. Team A benadrukt de teruggave, team B toont dat de buren al akkoord gaan, team C legt uit waar het geld naartoe gaat. Elk team is overtuigd van zijn aanpak. Pas wanneer je ze naast elkaar test bij duizenden inwoners, zie je dat ze de mening hooguit een paar procentpunt verschuiven.\n\n## Wat onderzoek zegt\n\nIn Nature Human Behaviour (25 november 2026) rapporteert een team onder leiding van onderzoekers uit Innsbruck over 55 onafhankelijk ontworpen experimenten met in totaal 19.558 Amerikaanse deelnemers. De interventies verhoogden de steun voor koolstofbeprijzing met 1,1 tot 2,4 procentpunt, een effectgrootte (Cohen's d) van ongeveer 0,06. Slechts 11 interventies hadden op zichzelf een statistisch significant effect, en twee verlaagden de steun. De deelnemende onderzoekers schatten de effecten van hun eigen en andermans interventies duidelijk groter in dan wat gemeten werd.\n\n## Nuance of misverstand\n\nKlein is niet nul: twee procentpunt kan bij een nipte stemming het verschil maken. Het ging wel om eenmalige online boodschappen en gemeten meningen, niet om gedrag of om campagnes die maanden lopen. En het resultaat geldt voor dit thema in dit land; bij minder beladen onderwerpen kunnen duwtjes sterker werken. De les is vooral dat je van zo'n interventie een bescheiden effect mag verwachten.\n\n## Wat je ermee doet\n\nZet je een campagne op, op het werk, bij een vereniging of thuis, test dan twee versies naast elkaar in plaats van op je gevoel te vertrouwen. Noteer vooraf hoeveel effect je verwacht en vergelijk achteraf. En wantrouw verhalen waarin één kleine ingreep plots alles veranderde.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"50\" width=\"70\" height=\"130\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;130;130\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;50;50\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"210\" y=\"170\" width=\"70\" height=\"10\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;10;10\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;170;170\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"115\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">verwacht</text><text x=\"245\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">gemeten</text><text x=\"245\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">+1,1 à 2,4 pp</text><text x=\"180\" y=\"25\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">55 interventies, 19.558 deelnemers</text><text x=\"180\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">steun voor CO2-prijs</text></svg>",
+   "quiz": {
+    "q": "Wat vond de megastudie met 55 interventies over steun voor een CO2-prijs?",
+    "o": [
+     "De interventies verdubbelden de steun",
+     "Het effect was klein, en kleiner dan de onderzoekers verwachtten",
+     "Alle interventies werkten averechts"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nature Human Behaviour",
+     "u": "https://www.nature.com/articles/s41562-026-02628-9"
+    },
+    {
+     "t": "Phys.org",
+     "u": "https://phys.org/news/2026-11-plausible-ideas-carbon-pricing.html"
     }
    ],
    "date": "2026-12-02T06:00:00Z"
