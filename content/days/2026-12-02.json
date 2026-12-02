@@ -1,0 +1,400 @@
+{
+ "updated": "2026-12-02T05:43:44Z",
+ "cards": [
+  {
+   "cat": "tech",
+   "title": "Je touchscreen voelt geen druk, wel je elektrische lading",
+   "body": "Onder het glas van je gsm ligt een raster van doorzichtige geleiders. Je vinger geleidt stroom en verstoort het elektrische veld op één kruispunt. Een chip meet die kleine verandering in capaciteit en berekent zo waar je tikt. Een gewone plastic stylus doet niets: plastic isoleert. Harder duwen helpt dus evenmin.",
+   "take": "Reageert je scherm slecht? Droog je vingers en veeg waterdruppels weg: vocht verstoort het veld net als een vinger.",
+   "deep": "## Hoe het werkt\n\nEen capacitief touchscreen, het type in vrijwel elke smartphone, heeft onder het glas twee lagen flinterdunne, doorzichtige geleiders: rijen en kolommen. Waar ze elkaar kruisen, vormen ze telkens een minuscule condensator. De chip stuurt een kleine wisselspanning door het raster en meet voortdurend hoeveel lading elk kruispunt kan vasthouden: de capaciteit.\n\nJe lichaam is een redelijke geleider. Leg je een vinger op het glas, dan trekt die een deel van het elektrische veld naar zich toe. Op dat ene kruispunt daalt de gemeten capaciteit. De chip scant rij na rij, ziet waar het signaal afwijkt en rekent het midden van de afwijking uit. Zo vindt hij ook twee of meer vingers tegelijk, wat knijpen om in te zoomen mogelijk maakt.\n\n## Een voorbeeld\n\nJe staat aan de bushalte in Leuven en wil met een plastic pennetje uit je pennenzak je ticket openen. Er gebeurt niets. Dat ligt niet aan te zacht drukken: plastic is een isolator en verandert het veld nauwelijks. Een stylus voor touchscreens heeft daarom een geleidende punt die de invloed van je hand doorgeeft.\n\n## Wat onderzoek zegt\n\nNeil Gershenfeld van MIT legt uit dat het wisselsignaal van het toestel een heel kleine stroom in je lichaam opwekt, waardoor je vinger de kring als het ware sluit. Die stroom is veel te zwak om iets te voelen of gevaarlijk te zijn. Technische overzichten onderscheiden twee varianten: bij wederzijdse capaciteit meet de chip de koppeling tussen rij en kolom, bij eigen capaciteit de extra belasting die een vinger op één geleider zet. Ze vermelden ook dat zweet of vocht geleidende vlekjes vormt die de meting kunnen storen.\n\n## Nuance of misverstand\n\nEen veelgehoorde gedachte is dat je scherm reageert op druk. Bij oudere resistieve schermen klopte dat: daar drukte je twee lagen tegen elkaar. Bij een capacitief scherm maakt kracht geen verschil. Ook 'statische elektriciteit' is niet het juiste beeld: het gaat om een wisselend veld dat de chip zelf opwekt.\n\n## Wat je ermee doet\n\nWerkt je scherm slecht, kijk dan eerst naar vocht en vuil: droog je handen, veeg regendruppels weg en verwijder een dikke of beschadigde screenprotector. Wil je een pen gebruiken, koop er dan een die uitdrukkelijk voor capacitieve schermen bedoeld is. En harder duwen? Dat sleten vooral je duim en je geduld.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"70\" y1=\"50\" x2=\"250\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.5\"/><line x1=\"70\" y1=\"90\" x2=\"250\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.5\"/><line x1=\"70\" y1=\"130\" x2=\"250\" y2=\"130\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.5\"/><line x1=\"70\" y1=\"170\" x2=\"250\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.5\"/><line x1=\"90\" y1=\"35\" x2=\"90\" y2=\"185\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"130\" y1=\"35\" x2=\"130\" y2=\"185\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"170\" y1=\"35\" x2=\"170\" y2=\"185\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"210\" y1=\"35\" x2=\"210\" y2=\"185\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"250\" y1=\"35\" x2=\"250\" y2=\"185\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"170\" cy=\"90\" r=\"6\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"4;16;4\" dur=\"2.5s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0.3;1\" dur=\"2.5s\" repeatCount=\"indefinite\"/></circle><ellipse cx=\"170\" cy=\"68\" rx=\"14\" ry=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0,-14;0,0;0,-14\" dur=\"2.5s\" repeatCount=\"indefinite\"/></ellipse><text x=\"268\" y=\"94\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">rijen</text><text x=\"226\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">kolommen</text><text x=\"12\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Vinger verstoort het veld op één kruispunt</text><text x=\"12\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">chip meet waar</text></svg>",
+   "quiz": {
+    "q": "Waarom werkt een gewone plastic pen niet op je gsm-scherm?",
+    "o": [
+     "Plastic is een isolator en verstoort het veld nauwelijks",
+     "De punt is te klein om druk te meten",
+     "Het scherm herkent alleen de warmte van huid"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "MIT Engineering – Ask an Engineer",
+     "u": "https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work"
+    },
+    {
+     "t": "Explain That Stuff – Touchscreens",
+     "u": "https://www.explainthatstuff.com/touchscreens.html"
+    },
+    {
+     "t": "Mouser – Resistive and capacitive touch",
+     "u": "https://www.mouser.com/applications/touch_touchscreen_technology/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Draadloos laden werkt als een in tweeën gezaagde transformator",
+   "body": "In je laadmatje zit een koperspoel met wisselstroom. Die maakt een wisselend magneetveld, dat in een tweede spoel achter in je gsm weer stroom opwekt. De Qi-standaard van het Wireless Power Consortium bestaat sinds 2010. Omdat het veld snel zwakker wordt met afstand, moet je gsm er vlak boven liggen: Belkin noemt maximaal 8 millimeter.",
+   "take": "Laadt je gsm traag of wordt hij warm? Leg hem precies in het midden en haal een dikke hoes of pasjes ertussenuit.",
+   "deep": "## Hoe het werkt\n\nEen transformator heeft twee spoelen rond één ijzeren kern. Draadloos laden haalt die kern weg en legt de spoelen boven elkaar: de zendspoel in het matje, de ontvangstspoel achter in je gsm. Door de zendspoel loopt wisselstroom. Die maakt een magneetveld dat voortdurend van richting wisselt. Volgens de wet van Faraday wekt zo'n veranderend veld in de tweede spoel een spanning op. De elektronica in je gsm zet die wisselstroom om in gelijkstroom voor de batterij.\n\nDe gsm praat ook terug. Hij varieert telkens even de belasting op zijn spoel, waardoor de lader een ander stroomverbruik ziet. Zo geeft het toestel door hoeveel vermogen het wil.\n\n## Een voorbeeld\n\nJe legt 's avonds je gsm op het laadmatje op je nachtkastje, maar 's ochtends staat hij op 60 procent. Waarschijnlijk lag hij net naast het midden, of zat je bankkaart tussen gsm en hoes. Hoe verder de spoelen uit elkaar of hoe schever ze liggen, hoe minder van het veld de ontvanger bereikt. Metaal ertussen is extra slecht: daarin ontstaan stroompjes die alleen warmte opleveren.\n\n## Wat onderzoek zegt\n\nHet Wireless Power Consortium introduceerde Qi in 2010. De basisversie levert tot 5 watt, het uitgebreide profiel tot 15 watt. De nieuwere Qi2 voegt een ring magneten toe die toestel en lader automatisch uitlijnt; volgens het consortium verbetert dat zowel de efficiëntie als de laadsnelheid. Technische overzichten benadrukken dat de koppeling tussen de spoelen afhangt van afstand, grootte, vorm en hoek. Belkin raadt aan om niet meer dan 8 millimeter tussen toestel en laadspoel te laten.\n\n## Nuance of misverstand\n\nDraadloos laden is niet 'door de lucht' zoals wifi: het werkt alleen op enkele millimeters. Het is ook minder zuinig dan een kabel, omdat een deel van de energie onderweg als warmte verloren gaat. Het magneetveld zelf is zwak en beperkt tot vlak boven het matje.\n\n## Wat je ermee doet\n\nLeg je gsm zo centraal mogelijk, haal pasjes en metalen ringen uit de hoes en kies een hoes die niet te dik is. Wordt het toestel merkbaar warm of laadt het traag, verschuif het dan een beetje of gebruik voor snel bijladen gewoon de kabel.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><ellipse cx=\"180\" cy=\"170\" rx=\"90\" ry=\"18\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><ellipse cx=\"180\" cy=\"170\" rx=\"60\" ry=\"11\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><ellipse cx=\"180\" cy=\"70\" rx=\"80\" ry=\"16\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><ellipse cx=\"180\" cy=\"70\" rx=\"52\" ry=\"9\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M140 155 C128 130 152 110 140 88\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.2s\" repeatCount=\"indefinite\"/></path><path d=\"M180 155 C168 130 192 110 180 88\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.2s\" repeatCount=\"indefinite\"/></path><path d=\"M220 155 C208 130 232 110 220 88\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.2s\" repeatCount=\"indefinite\"/></path><rect x=\"300\" y=\"40\" width=\"30\" height=\"60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"308\" y=\"34\" width=\"14\" height=\"6\" fill=\"#fff\"/><rect x=\"304\" y=\"44\" width=\"22\" height=\"52\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"4;52;52\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"92;44;44\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"12\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Wisselend magneetveld duwt stroom over</text><text x=\"40\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">spoel gsm</text><text x=\"20\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">spoel lader</text><text x=\"236\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">enkele mm</text><text x=\"292\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">batterij</text></svg>",
+   "quiz": {
+    "q": "Waarom moet je gsm vlak op het laadmatje liggen?",
+    "o": [
+     "Omdat het matje anders geen wifi-signaal vindt",
+     "Omdat het magneetveld snel zwakker wordt met afstand",
+     "Omdat de batterij alleen via contactpunten laadt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia – Qi (standard)",
+     "u": "https://en.wikipedia.org/wiki/Qi_(standard)"
+    },
+    {
+     "t": "Belkin – How does wireless charging work?",
+     "u": "https://www.belkin.com/products/product-resources/wireless-charging/how-it-works"
+    },
+    {
+     "t": "Mouser – Wireless charging",
+     "u": "https://www.mouser.com/applications/wireless-charging"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Een nieuwe maandag voelt als een schone lei",
+   "body": "Wharton-onderzoekers Dai, Milkman en Riis zagen in 2014 dat Google-zoekopdrachten naar 'diet' pieken bij het begin van een week, maand of jaar en na feestdagen. Studenten gingen vaker naar de fitness na de start van een semester en na hun verjaardag. Zo'n 'tijdsmijlpaal' laat je oude mislukkingen voelen als iets van een vroeger ik.",
+   "take": "Plan een nieuwe gewoonte bewust op een mijlpaal: de eerste van de maand, je verjaardag of de start na een vakantie.",
+   "deep": "## Hoe het werkt\n\nWe beleven tijd niet als een gelijkmatige lijn, maar als hoofdstukken. Bepaalde dagen werken als scheidingslijnen: een maandag, de eerste van de maand, nieuwjaar, een verjaardag, de eerste schooldag. Volgens de onderzoekers doen zulke 'tijdsmijlpalen' twee dingen. Ze leggen afstand tussen jou en je vorige mislukte pogingen, die voelen dan als iets van een 'oud ik'. En ze doen je even uitzoomen, waardoor je meer aan grote doelen denkt dan aan de waan van de dag.\n\n## Een voorbeeld\n\nIn Vlaanderen is 1 september voor veel gezinnen een tweede nieuwjaar: nieuwe boekentassen, nieuwe uurroosters, nieuwe voornemens. Wie in juni vastliep met elke dag gaan lopen, voelt in september vaak weer zin om te beginnen. Hetzelfde gebeurt op een kleinere schaal elke maandag: 'vanaf maandag eet ik gezonder' is geen toeval, maar een mijlpaal die je zelf kiest.\n\n## Wat onderzoek zegt\n\nHengchen Dai, Katherine Milkman en Jason Riis publiceerden in 2014 in Management Science drie veldstudies. Zoekopdrachten naar 'diet' op Google stegen aan het begin van elke week, maand en jaar en na nationale feestdagen. Bezoeken aan de fitness van een grote Amerikaanse universiteit namen toe bij een nieuwe week, maand, jaar en semester, en na een verjaardag. In een derde studie legden mensen online ook vaker een persoonlijk doel vast na zo'n mijlpaal. Scientific American rekende voor dat het verjaardagseffect op fitnessbezoek ongeveer even groot was als de fitness twee uur langer openhouden. Opvallende uitzondering: na hun 21ste verjaardag gingen studenten juist minder.\n\n## Nuance of misverstand\n\nHet effect gaat over beginnen, niet over volhouden. Een nieuw begin geeft een duwtje, maar zonder plan zakt het enthousiasme weer weg. Bovendien zijn dit gegevens uit het dagelijkse leven, geen strak gecontroleerd experiment: ze tonen een patroon, niet hoe groot het effect bij jou is. En wie elke maandag opnieuw begint, kan zichzelf ook in een kringetje laten draaien.\n\n## Wat je ermee doet\n\nKies voor een nieuwe gewoonte een concrete mijlpaal en schrijf die in je agenda: 'vanaf 1 januari', 'na de herfstvakantie'. Ben je halverwege gestruikeld, wacht dan niet tot nieuwjaar: maak de volgende maandag of de eerste van de maand je nieuwe startlijn, en koppel er meteen een concreet plan aan.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"20\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"60\" x2=\"40\" y2=\"175\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"18\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">maandag</text><rect x=\"44\" y=\"110\" width=\"22\" height=\"60\" fill=\"#06d6a0\" opacity=\"0.9\"><animate attributeName=\"height\" values=\"10;60;10\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;110;160\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></rect><line x1=\"125\" y1=\"60\" x2=\"125\" y2=\"175\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"103\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">1 september</text><rect x=\"129\" y=\"110\" width=\"22\" height=\"60\" fill=\"#06d6a0\" opacity=\"0.9\"><animate attributeName=\"height\" values=\"10;60;10\" dur=\"6s\" begin=\"1.5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;110;160\" dur=\"6s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></rect><line x1=\"210\" y1=\"60\" x2=\"210\" y2=\"175\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"188\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">nieuwjaar</text><rect x=\"214\" y=\"110\" width=\"22\" height=\"60\" fill=\"#06d6a0\" opacity=\"0.9\"><animate attributeName=\"height\" values=\"10;60;10\" dur=\"6s\" begin=\"3.0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;110;160\" dur=\"6s\" begin=\"3.0s\" repeatCount=\"indefinite\"/></rect><line x1=\"290\" y1=\"60\" x2=\"290\" y2=\"175\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"268\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">verjaardag</text><rect x=\"294\" y=\"110\" width=\"22\" height=\"60\" fill=\"#06d6a0\" opacity=\"0.9\"><animate attributeName=\"height\" values=\"10;60;10\" dur=\"6s\" begin=\"4.5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;110;160\" dur=\"6s\" begin=\"4.5s\" repeatCount=\"indefinite\"/></rect><text x=\"12\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Na een tijdsmijlpaal: meer goede voornemens</text></svg>",
+   "quiz": {
+    "q": "Na welke verjaardag gingen studenten in de studie juist minder naar de fitness?",
+    "o": [
+     "Hun 18de",
+     "Hun 30ste",
+     "Hun 21ste"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Knowledge at Wharton – Need a fresh start?",
+     "u": "https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/"
+    },
+    {
+     "t": "Scientific American – Is it the right time for a fresh start?",
+     "u": "https://www.scientificamerican.com/article/is-it-the-right-time-for-a-fresh-start/"
+    },
+    {
+     "t": "Dai, Milkman & Riis (2014), Management Science",
+     "u": "https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Dai-Milkman-Riis_FreshStartEffect_2014_Mgmt_Sci.pdf"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Doe alsof je project al mislukt is",
+   "body": "Bij een premortem, beschreven door onderzoeker Gary Klein in Harvard Business Review (2007), vraagt het team: 'Het is een jaar later en dit is een fiasco geworden. Waarom?' Iedereen schrijft redenen op. Klein verwijst naar onderzoek uit 1989: wie zich inbeeldt dat iets al gebeurd is, vindt zo'n 30 procent beter de oorzaken.",
+   "take": "Neem voor je volgende plan vijf minuten: 'Het is mislukt. Waarom?' Schrijf drie redenen op en pak de grootste nu aan.",
+   "deep": "## Hoe het werkt\n\nEen gewone risicoanalyse vraagt: 'wat zou er kunnen misgaan?' Dat voelt als twijfelen aan het plan, dus mensen blijven vaag of beleefd. Een premortem draait de vraag om. Stap één: iedereen kent het plan. Stap twee: de leider zegt dat het project, laten we zeggen een jaar later, volledig is mislukt. Stap drie: elk teamlid schrijft in stilte een paar minuten alle redenen op die hij of zij kan bedenken. Stap vier: de redenen gaan één voor één op tafel. Stap vijf: het team past het plan aan voor de belangrijkste.\n\nDe truc zit in de zekerheid. Een mislukking die als feit wordt voorgesteld, zet je brein aan het verklaren in plaats van het verdedigen, en kritiek wordt plots een bijdrage in plaats van negativiteit.\n\n## Een voorbeeld\n\nEen jeugdhuis in Mechelen plant een benefietfuif. Bij de premortem schrijft iemand: 'Het regende en we hadden geen tent.' Een ander: 'De vrijwilligers aan de bar waren niet gebriefd over het bonnetjessysteem.' Een derde: 'De fuif viel samen met een groot festival.' Drie problemen die niemand had genoemd toen gevraagd werd of er nog bedenkingen waren.\n\n## Wat onderzoek zegt\n\nGary Klein beschreef de methode in september 2007 in Harvard Business Review. Hij verwijst naar onderzoek van Mitchell, Russo en Pennington, gepubliceerd in 1989 in het Journal of Behavioral Decision Making. Zij noemden het 'prospectieve hindsight': een toekomstige gebeurtenis verklaren alsof ze al plaatsvond. Volgens Klein verhoogt dat het vermogen om de juiste redenen voor een uitkomst te vinden met ongeveer 30 procent.\n\n## Nuance of misverstand\n\nDie 30 procent wordt soms voorgesteld als 'je voorspelt 30 procent beter of iets lukt'. Dat zegt het onderzoek niet: het gaat over het bedenken van oorzaken. Critici wijzen er ook op dat een premortem vaak pas gebeurt als het plan al vastligt, en dan worden de bezwaren weinig gebruikt. Het is geen vervanging voor gegevens of testen, wel een snelle manier om blinde vlekken boven te halen.\n\n## Wat je ermee doet\n\nDoe het vóór je beslist, niet erna. Laat iedereen eerst alleen schrijven, zodat de luidste stem niet bepaalt wat er gezegd wordt. Werkt het ook alleen? Zeker: voor een verhuis, een examenperiode of een sollicitatie kun je jezelf dezelfde vraag stellen en de drie grootste risico's vandaag al aanpakken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"50\" cy=\"110\" r=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">vandaag</text><circle cx=\"300\" cy=\"110\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"276\" y=\"106\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">project</text><text x=\"276\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">mislukt</text><line x1=\"78\" y1=\"80\" x2=\"266\" y2=\"80\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M266 74 L276 80 L266 86 Z\" fill=\"#fff\"/><text x=\"120\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">1. stel je voor: het faalde</text><line x1=\"266\" y1=\"140\" x2=\"88\" y2=\"140\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M88 134 L78 140 L88 146 Z\" fill=\"#ffd166\"/><text x=\"120\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">2. waarom? schrijf het op</text><rect x=\"110\" y=\"176\" width=\"34\" height=\"18\" fill=\"#06d6a0\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"152\" y=\"176\" width=\"34\" height=\"18\" fill=\"#06d6a0\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><rect x=\"194\" y=\"176\" width=\"34\" height=\"18\" fill=\"#06d6a0\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><rect x=\"236\" y=\"176\" width=\"34\" height=\"18\" fill=\"#06d6a0\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"12\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Premortem: redeneer terug vanaf de flop</text></svg>",
+   "quiz": {
+    "q": "Waar gaat de 30 procent uit het premortem-onderzoek over?",
+    "o": [
+     "Hoeveel vaker projecten slagen",
+     "Beter de redenen vinden voor een uitkomst",
+     "Hoeveel tijd een team bespaart"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Gary Klein – Performing a Project Premortem (HBR 2007, pdf)",
+     "u": "https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf"
+    },
+    {
+     "t": "Mitchell, Russo & Pennington (1989), JBDM",
+     "u": "https://colab.ws/articles/10.1002%2Fbdm.3960020103"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Wat je al vasthoudt, wil je duurder verkopen",
+   "body": "In 1990 gaven Kahneman, Knetsch en Thaler aan Cornell-studenten willekeurig een koffiemok. Eigenaars vroegen ruwweg het dubbele van wat niet-eigenaars wilden betalen, zo'n 7 tegenover 3 dollar. Daardoor werd veel minder geruild dan verwacht. Dit 'bezitseffect' verklaart waarom proefritten en 'thuis uitproberen' zo goed werken.",
+   "take": "Bij een gratis proefperiode: zet meteen een herinnering om te beslissen vóór je betaalt, en vraag je af of je het zou kopen.",
+   "deep": "## Hoe het werkt\n\nZodra iets van jou is, verschuift je referentiepunt. Afstand doen voelt dan als een verlies, terwijl hetzelfde voorwerp kopen voelt als een winst die je best kan missen. Omdat verliezen zwaarder wegen dan even grote winsten, vraag je als eigenaar meer dan je als koper zou bieden. Het voorwerp is niet veranderd, alleen de vraag of het al in jouw hand ligt.\n\nMarketeers hoeven je daarvoor geen product te geven. Al een tijdelijk gevoel van bezit kan volstaan: een proefrit, een bank die een week in je woonkamer staat, een abonnement dat een maand gratis loopt.\n\n## Een voorbeeld\n\nJe zet je oude fiets op 2dehands.be en vindt 150 euro een eerlijke prijs. Een week later zoek je zelf een vergelijkbare fiets en vind je 90 euro al veel. Je bent niet gierig of hebzuchtig, je kijkt gewoon vanuit twee posities. Wie een product een maand thuis heeft gehad, merkt hetzelfde: terugsturen voelt als iets kwijtraken.\n\n## Wat onderzoek zegt\n\nDaniel Kahneman, Jack Knetsch en Richard Thaler publiceerden in 1990 in het Journal of Political Economy een reeks experimenten met Cornell-studenten. De helft kreeg willekeurig een mok, daarna werd er een markt georganiseerd. Volgens de klassieke economie zou ongeveer de helft van de mokken van eigenaar moeten wisselen. In werkelijkheid werd telkens veel minder verhandeld, omdat de vraagprijzen van eigenaars veel hoger lagen dan de biedprijzen van kopers; samenvattingen noemen ongeveer 7 tegenover 3 dollar. Het effect bleef bestaan in herhaalde markten waarin deelnemers konden bijleren.\n\n## Nuance of misverstand\n\nHet bezitseffect betekent niet dat mensen altijd irrationeel zijn: wie iets al heeft, kent het ook beter en heeft er misschien echt een band mee. De term zelf komt van Richard Thaler. De precieze verhouding verschilt per studie en per product; 'twee keer zoveel' is een ruwe vuistregel, geen natuurwet.\n\n## Wat je ermee doet\n\nVerkoop je iets, vraag dan een vriend wat hij ervoor zou betalen: zo corrigeer je je eigenaarsbril. Neem je een gratis proefperiode, zet dan de opzegdatum meteen in je agenda en stel jezelf vóór die datum één vraag: zou ik dit vandaag kopen als ik het nog niet had?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"130\" width=\"60\" height=\"50\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;50;50\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;130;130\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"220\" y=\"70\" width=\"60\" height=\"110\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;110;110\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;70;70\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"70\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">wil betalen</text><text x=\"214\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">wil ontvangen</text><text x=\"96\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">± 3</text><text x=\"238\" y=\"62\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">± 7</text><path d=\"M160 60 h24 v20 h-24 Z M184 64 q10 6 0 12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"12\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Dezelfde mok, andere prijs (dollar)</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er in het mokken-experiment van 1990?",
+    "o": [
+     "Bijna alle mokken wisselden van eigenaar",
+     "Kopers boden meer dan eigenaars vroegen",
+     "Er werd veel minder geruild dan verwacht"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Kahneman, Knetsch & Thaler (1990), JPE – EconPapers",
+     "u": "https://econpapers.repec.org/RePEc:ucp:jpolec:v:98:y:1990:i:6:p:1325-48"
+    },
+    {
+     "t": "Wikipedia – Endowment effect",
+     "u": "https://en.wikipedia.org/wiki/Endowment_effect"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Wie klein ja zegt, zegt later makkelijker groot ja",
+   "body": "In 1966 vroegen psychologen Freedman en Fraser Californische huiseigenaars eerst om iets kleins, zoals een klein bordje. Twee weken later vroegen ze een groot, lelijk 'Rij voorzichtig'-bord in de voortuin. Van wie eerst ja had gezegd, stemde 76 procent in. Wie meteen het grote bord kreeg voorgelegd: ongeveer 17 procent.",
+   "take": "Krijg je na een klein 'ja' meteen een groter verzoek? Beoordeel dat tweede verzoek alsof het het eerste was.",
+   "deep": "## Hoe het werkt\n\nDe techniek heet 'voet tussen de deur'. Stap één: je vraagt iets kleins dat bijna niemand weigert. Stap twee: de persoon zegt ja en ziet zichzelf daardoor een beetje anders, als iemand die zulke goede doelen steunt of die klant is bij dit merk. Stap drie: bij een groter verzoek in dezelfde richting voelt weigeren als ingaan tegen dat zelfbeeld. Consequent blijven voelt prettiger, dus de drempel om opnieuw ja te zeggen zakt.\n\n## Een voorbeeld\n\nEen webwinkel vraagt eerst alleen je e-mailadres voor 'gratis tips'. Daarna volgt een gratis proefpakket, daarna een abonnement. Of aan de deur: 'Wil je even deze petitie voor een veiliger schoolomgeving tekenen?' Een week later belt dezelfde organisatie met de vraag of je een maandelijkse gift wil doen. Telkens is het tweede verzoek groter, maar het sluit aan bij het eerste ja.\n\n## Wat onderzoek zegt\n\nJonathan Freedman en Scott Fraser publiceerden hun studie in 1966 in het Journal of Personality and Social Psychology onder de titel 'Compliance without pressure'. Ze benaderden huiseigenaars in Californië eerst met een klein verzoek, zoals een klein bordje. Twee weken later volgde de vraag om een groot, weinig aantrekkelijk bord met 'Drive Carefully' in de tuin. Bij wie eerder het kleine bordje had aanvaard, ging 76 procent akkoord. In de groep die alleen het grote verzoek kreeg, was dat ongeveer 17 procent. De voet tussen de deur verviervoudigde zo ruim de kans op een ja.\n\n## Nuance of misverstand\n\nHet klassieke resultaat is spectaculair, maar het blijft één studie uit 1966 in één omgeving. Daarom wordt het nog altijd opnieuw getest, bijvoorbeeld in 2020 in Polen en Oekraïne, en een effect uit een labo of een buurt is geen garantie in jouw situatie. Ook in de oorspronkelijke studie zei bijna een kwart van de 'ja-zeggers' toch nee. Het is dus een duwtje, geen afstandsbediening.\n\n## Wat je ermee doet\n\nAls consument: merk je dat een klein ja wordt opgevolgd door een grotere vraag, neem dan even afstand en beoordeel het tweede verzoek op zich. Als vereniging of zelfstandige mag je het eerlijk gebruiken: laat mensen eerst met iets kleins kennismaken, zoals een gratis proefles, voor je een jaarlidmaatschap voorstelt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"70\" width=\"40\" height=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"34\" y=\"116\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">klein bordje</text><line x1=\"92\" y1=\"83\" x2=\"140\" y2=\"83\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M140 77 L150 83 L140 89 Z\" fill=\"#fff\"/><text x=\"94\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">2 weken</text><rect x=\"160\" y=\"52\" width=\"80\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"168\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Rij voorzichtig</text><line x1=\"40\" y1=\"200\" x2=\"330\" y2=\"200\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"270\" y=\"124\" width=\"40\" height=\"76\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;76;76\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"200;124;124\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"210\" y=\"183\" width=\"40\" height=\"17\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;17;17\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"200;183;183\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"208\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">17%</text><text x=\"272\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">76%</text><text x=\"40\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">ja op groot bord:</text><text x=\"40\" y=\"166\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">zonder / met eerste ja</text><text x=\"12\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Eerst klein ja, dan groot ja</text></svg>",
+   "quiz": {
+    "q": "Hoeveel huiseigenaars met een eerder 'ja' aanvaardden het grote bord?",
+    "o": [
+     "Ongeveer 76 procent",
+     "Ongeveer 17 procent",
+     "Ongeveer 50 procent"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Freedman & Fraser (1966) – MIT-leesmap (pdf)",
+     "u": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Freedman_Fraser_Foot-in-the-door.pdf"
+    },
+    {
+     "t": "Simply Psychology – Compliance techniques",
+     "u": "https://www.simplypsychology.org/compliance.html"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Een Bruggeling leerde Europa rekenen met kommagetallen",
+   "body": "In 1585 publiceerde Simon Stevin uit Brugge 'De Thiende', een boekje van een dertigtal bladzijden in het Nederlands. Het leerde handelaars rekenen met tiendelige breuken in plaats van lastige gewone breuken. Stevin pleitte ook voor tiendelige maten, gewichten en munten. De komma gebruikte hij nog niet: hij zette omcirkelde cijfertjes achter elk cijfer.",
+   "take": "Vind je procenten of breuken lastig? Zet ze om naar kommagetallen, zoals Stevin aanraadde: 3/8 wordt 0,375.",
+   "deep": "## Hoe het werkt\n\nVoor Stevin rekenden kooplieden en landmeters met gewone breuken: een derde plus drie achtsten, op een gemeenschappelijke noemer zetten, vereenvoudigen. Foutgevoelig en traag. Stevins idee was eenvoudig: verdeel een eenheid altijd in tienden, honderdsten, duizendsten. Dan kun je breuken optellen, aftrekken en vermenigvuldigen zoals gewone hele getallen, want elke positie is tien keer kleiner dan de vorige.\n\nHij noteerde dat met een omcirkeld cijfer na elk cijfer: een 0 in een cirkeltje achter de eenheden, een 1 achter de tienden, een 2 achter de honderdsten. 3,27 lees je dan als 327 honderdsten. Onze komma of punt kwam pas later als kortere schrijfwijze.\n\n## Een voorbeeld\n\nElke keer dat je in de supermarkt 2,49 euro ziet staan of op je loonbrief een bedrag met twee cijfers na de komma leest, gebruik je het systeem dat Stevin populariseerde. Dat we in België een tiendelige munt en het metrisch stelsel hebben, sluit aan bij wat hij al voorstelde voor munten en maten, al werd dat pas eeuwen later werkelijkheid.\n\n## Wat onderzoek zegt\n\nWiskundehistorici, onder meer van de Universiteit van St Andrews, situeren Stevin tussen 1548 en 1620. Hij schreef zich in Leiden in als 'Simon Stevinus Brugensis', Simon Stevin uit Brugge. 'De Thiende' verscheen in 1585 in het Nederlands, met datzelfde jaar een Franse versie, 'La Disme'. Een Engelse vertaling volgde in 1608. Stevin werd later leraar wiskunde en raadgever van prins Maurits van Oranje, en hij bedacht Nederlandse vakwoorden, zoals 'wisconst', de voorloper van 'wiskunde'.\n\n## Nuance of misverstand\n\nStevin heeft de tiendelige breuk niet uitgevonden. Arabische wiskundigen gebruikten ze al eerder: al-Uqlidisi rond 952 en al-Kashi in 1427. Stevins verdienste was dat hij het idee helder en praktisch uitlegde, in de volkstaal en voor gewone gebruikers, waardoor het in Europa doorbrak. Ook de schrijfwijze met een komma of punt is niet van hem.\n\n## Wat je ermee doet\n\nMoet je snel breuken vergelijken of optellen, zet ze dan om naar kommagetallen: 3/8 is 0,375 en 2/5 is 0,4, dus 2/5 is groter. Rond pas op het einde af, niet tussendoor. En zie je in Brugge de naam Stevin, dan weet je nu waarom de stad trots op hem is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"12\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Hoe Stevin 3,27 schreef (1585)</text><text x=\"70\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">3</text><circle cx=\"96\" cy=\"106\" r=\"9\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"92\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">0</text><text x=\"120\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">2</text><circle cx=\"146\" cy=\"106\" r=\"9\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"142\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">1</text><text x=\"170\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">7</text><circle cx=\"196\" cy=\"106\" r=\"9\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"192\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">2</text><g opacity=\"1\"><animate attributeName=\"opacity\" values=\"1;1;0.25;0.25;1\" dur=\"6s\" repeatCount=\"indefinite\"/><text x=\"230\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Stevin</text></g><line x1=\"130\" y1=\"128\" x2=\"130\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M124 150 L130 160 L136 150 Z\" fill=\"#fff\"/><g opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0.25;0.25;1;1;0.25\" dur=\"6s\" repeatCount=\"indefinite\"/><text x=\"110\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\">3,27</text><text x=\"230\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">vandaag</text></g><text x=\"12\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">omcirkeld cijfer = welke tiende macht</text></svg>",
+   "quiz": {
+    "q": "Wat deed Simon Stevin met 'De Thiende' in 1585?",
+    "o": [
+     "Hij vond de decimale komma uit",
+     "Hij maakte rekenen met tiendelige breuken populair",
+     "Hij voerde de euro-centen in"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "MacTutor (St Andrews) – Simon Stevin",
+     "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Stevin/"
+    },
+    {
+     "t": "Wikipedia – De Thiende",
+     "u": "https://en.wikipedia.org/wiki/De_Thiende"
+    },
+    {
+     "t": "Wikipedia – Simon Stevin",
+     "u": "https://en.wikipedia.org/wiki/Simon_Stevin"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Je BMI werd bedacht door een Gentse sterrenkundige",
+   "body": "De Gentenaar Adolphe Quetelet (1796-1874), sterrenkundige en statisticus, beschreef in 1832 dat het gewicht van volwassenen ongeveer meegroeit met het kwadraat van hun lengte. Hij zocht naar 'de gemiddelde mens', niet naar overgewicht. Pas in 1972 doopte de Amerikaanse fysioloog Ancel Keys zijn formule om tot 'body mass index'.",
+   "take": "Gebruik je BMI als ruwe eerste schatting, en kijk daarnaast naar je buikomtrek en hoe fit je bent.",
+   "deep": "## Hoe het werkt\n\nDe formule is simpel: gewicht in kilogram gedeeld door lengte in meter, in het kwadraat. Waarom het kwadraat? Quetelet zag in zijn metingen dat volwassenen die langer zijn, niet evenredig met hun lengte zwaarder worden, maar sneller. Door te delen door de lengte in het kwadraat krijg je een getal dat voor korte en lange mensen ongeveer vergelijkbaar is. Wie 80 kilo weegt en 1,80 meter is, komt uit op 80 gedeeld door 3,24, ongeveer 24,7.\n\n## Een voorbeeld\n\nBij de huisarts of op een online rekentool krijg je dat getal te zien met een kleurcode. Het idee erachter komt uit Gent, waar Quetelet in 1796 werd geboren. Hij werkte later als sterrenkundige en statisticus in Brussel en paste de rekenmethodes van de sterrenkunde toe op mensen: lengte, gewicht, geboortes, misdaad.\n\n## Wat onderzoek zegt\n\nIn 1835 verscheen zijn bekendste boek, 'Sur l'homme et le développement de ses facultés', waarin hij het idee van 'l'homme moyen', de gemiddelde mens, uitwerkt. Volgens historici was hij een van de eersten die de klokvormige normaalverdeling gebruikte om menselijke kenmerken te beschrijven. Zijn gewichtsverhouding stond lang bekend als de Quetelet-index. In 1972 vergeleek Ancel Keys verschillende gewichtsindices met metingen van lichaamsvet via huidplooien en onderwaterweging. Hij bevestigde de bruikbaarheid van de Quetelet-index en gaf hem de naam body mass index.\n\n## Nuance of misverstand\n\nQuetelet bedoelde zijn index niet om individuele mensen als te dik of te dun te beoordelen; hij wilde een bevolking beschrijven. Ook Keys zag hem vooral als hulpmiddel voor onderzoek bij grote groepen. De BMI zegt niets over waar het vet zit en maakt geen onderscheid tussen spieren en vet: een gespierde wielrenner kan een 'te hoge' BMI hebben. Historici merken op dat Keys niet aantoonde dat de BMI hartziekte beter voorspelde dan andere maten.\n\n## Wat je ermee doet\n\nGebruik de BMI als snelle, ruwe aanwijzing, niet als oordeel. Meet ook je buikomtrek, en let op conditie, bloeddruk en hoe je je voelt. Twijfel je, bespreek het dan met je huisarts in plaats van één getal te laten beslissen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 180 C110 180 130 60 180 60 C230 60 250 180 330 180\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"180\" y1=\"60\" x2=\"180\" y2=\"180\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"150\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">de gemiddelde mens</text><circle r=\"6\" fill=\"#06d6a0\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M30 180 C110 180 130 60 180 60 C230 60 250 180 330 180\"/></circle><text x=\"12\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Quetelet (1832): gewicht / lengte²</text><text x=\"262\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">kg / m²</text></svg>",
+   "quiz": {
+    "q": "Wie gaf de formule van Quetelet de naam 'body mass index'?",
+    "o": [
+     "Ancel Keys, in 1972",
+     "Adolphe Quetelet zelf, in 1832",
+     "De Wereldgezondheidsorganisatie, in 1990"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Britannica – Adolphe Quetelet",
+     "u": "https://www.britannica.com/biography/Adolphe-Quetelet"
+    },
+    {
+     "t": "Eknoyan (2008) – Quetelet, the average man and indices of obesity",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17890752/"
+    },
+    {
+     "t": "MacTutor (St Andrews) – Quetelet",
+     "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Quetelet/"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een donkere nacht verraadt dat het heelal begon",
+   "body": "Als het heelal oneindig groot, oud en vol sterren was, zou je in elke richting op een ster botsen en zou de nachthemel fel gloeien. Johannes Kepler zag dat probleem al in 1610, Heinrich Olbers maakte het in 1823 bekend. Het antwoord: het heelal heeft een begin, licht reist niet oneindig snel, en sterren doven uit.",
+   "take": "Kijk op een heldere nacht naar het donker tussen de sterren: je ziet daar letterlijk de grens van de tijd die licht had.",
+   "deep": "## Hoe het werkt\n\nStel je een eindeloos bos voor. Waar je ook kijkt, uiteindelijk zie je een boomstam. In een oneindig, eeuwig heelal met overal sterren zou elke kijklijn ook op een ster eindigen. Verre sterren lijken wel zwakker, maar er zijn er ook veel meer: die twee effecten heffen elkaar op. Het resultaat zou een hemel zijn die overal even fel is als het oppervlak van een ster.\n\nWaarom is dat niet zo? Ten eerste is het heelal niet oneindig oud. Licht reist met een eindige snelheid, dus we zien alleen sterren waarvan het licht ons al heeft kunnen bereiken. Ten tweede leven sterren niet eeuwig: de meeste, zoals de zon, schijnen een paar miljard jaar en doven dan uit. Ten derde dijt het heelal uit. Daardoor wordt het licht van verre bronnen uitgerekt naar langere golflengtes en zwakker.\n\n## Een voorbeeld\n\nWie in een donker stuk van de Ardennen naar boven kijkt, ziet duizenden sterren, maar daartussen vooral zwart. Dat zwart is geen leegte in de zin van 'er is niets', maar een plek waar het licht van verderop nog niet aangekomen is, of zo uitgerekt is dat je ogen het niet meer zien.\n\n## Wat onderzoek zegt\n\nVolgens astronomiebronnen stelde Johannes Kepler de vraag al in 1610. De Duitse sterrenkundige Heinrich Olbers schreef er in 1823 over; hij dacht dat iets in de ruimte het licht onderweg opslorpte. Die verklaring volstaat niet. Opvallend genoeg gaf schrijver Edgar Allan Poe in zijn essay 'Eureka' (1848) al een redelijk antwoord: het licht van de verste sterren heeft ons nog niet bereikt. Lord Kelvin kwam in 1901 tot een gelijkaardige oplossing. Vandaag zien astronomen de eindige leeftijd en de uitdijing samen als de oplossing.\n\n## Nuance of misverstand\n\nDe naam 'paradox van Olbers' is misleidend: hij was niet de eerste en zijn oplossing klopte niet. Bovendien is de hemel niet helemaal donker. Overal gloeit zwak de kosmische achtergrondstraling, het oude licht van het jonge heelal, alleen zo sterk uitgerekt dat je het als microgolven moet meten.\n\n## Wat je ermee doet\n\nGebruik het als denkoefening: soms vertelt het ontbreken van iets meer dan wat er wel is. En bij een donkere nacht weg van straatverlichting heb je nu een verhaal voor wie naast je staat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"180\" cy=\"115\" r=\"5\" fill=\"#fff\"/><circle cx=\"180\" cy=\"115\" r=\"20\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"20;95\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0.3\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><circle cx=\"60\" cy=\"40\" r=\"3\" fill=\"rgba(255,255,255,0.14)\"/><circle cx=\"300\" cy=\"50\" r=\"3\" fill=\"rgba(255,255,255,0.14)\"/><circle cx=\"250\" cy=\"180\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"90\" cy=\"190\" r=\"3\" fill=\"rgba(255,255,255,0.14)\"/><circle cx=\"320\" cy=\"130\" r=\"3\" fill=\"rgba(255,255,255,0.14)\"/><circle cx=\"30\" cy=\"110\" r=\"3\" fill=\"rgba(255,255,255,0.14)\"/><circle cx=\"210\" cy=\"48\" r=\"3\" fill=\"#ffd166\"/><circle cx=\"150\" cy=\"200\" r=\"3\" fill=\"#ffd166\"/><text x=\"190\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">wij</text><text x=\"12\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Licht had beperkt tijd om ons te bereiken</text><text x=\"12\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">groene cirkel: hoe ver het licht al kwam</text></svg>",
+   "quiz": {
+    "q": "Wat is de belangrijkste reden dat de nachthemel donker is?",
+    "o": [
+     "Stof in de ruimte houdt het meeste sterrenlicht tegen",
+     "Het heelal heeft een eindige leeftijd en licht een eindige snelheid",
+     "Er zijn te weinig sterren in het heelal"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "AMNH – Olbers' Paradox",
+     "u": "https://amnh.org/exhibitions/journey-to-the-stars/educator-resources/stars/olbers-paradox"
+    },
+    {
+     "t": "Penn State Astro 801 – Olbers' Paradox",
+     "u": "https://courses.ems.psu.edu/astro801/content/l10_p2.html"
+    },
+    {
+     "t": "The Conversation – Why is the sky dark at night?",
+     "u": "https://theconversation.com/why-is-the-sky-dark-at-night-the-200-year-history-of-a-question-that-transformed-our-understanding-of-the-universe-206575"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Bijna niemand let zo op jou als je denkt",
+   "body": "In een Cornell-studie uit 2000 moesten studenten een gênant T-shirt met zanger Barry Manilow dragen in een lokaal vol medestudenten. Ze schatten dat ongeveer de helft het zou opmerken. In werkelijkheid was dat ongeveer een kwart. Psychologen Gilovich, Medvec en Savitsky noemden dit het 'spotlighteffect': we overschatten hoeveel anderen op ons letten.",
+   "take": "Schaam je je over een vlek, een versprekking of een slecht kapsel? Halveer in gedachten het aantal mensen dat het merkte.",
+   "deep": "## Hoe het werkt\n\nJij beleeft je eigen dag van binnenuit. Je voelt de vlek op je hemd, hoort je eigen versprekking nog eens en ziet je haar in elke spiegel. Om te schatten wat anderen zien, vertrek je van die eigen ervaring en stel je bij. Dat bijstellen gaat volgens de onderzoekers te weinig ver: je blijft verankerd in je eigen perspectief. Tegelijk zijn alle anderen vooral met zichzelf bezig, met hun eigen vlekken en versprekingen.\n\n## Een voorbeeld\n\nJe komt te laat binnen op een vergadering en struikelt bijna over een stoel. De hele dag denk je eraan. Vraag je een week later aan een collega of hij het nog weet, dan is de kans groot dat hij geen idee heeft waarover je het hebt. Hetzelfde geldt voor die ene keer dat je op een trouwfeest een foute pas zette op de dansvloer.\n\n## Wat onderzoek zegt\n\nThomas Gilovich, Victoria Medvec en Kenneth Savitsky publiceerden hun experimenten in 2000 in het Journal of Personality and Social Psychology. Studenten van Cornell trokken een T-shirt aan met het hoofd van Barry Manilow, een zanger die studenten toen weinig cool vonden, en kwamen zo een lokaal binnen. De dragers schatten dat ongeveer de helft van de aanwezigen het shirt zou opmerken; in werkelijkheid kon ongeveer een kwart het zich herinneren. Toen dragers een shirt mochten kiezen waar ze trots op waren, overschatten ze evengoed hoeveel mensen het zagen. Het effect geldt dus voor gênante en voor positieve dingen.\n\n## Nuance of misverstand\n\nHet spotlighteffect betekent niet dat niemand iets opmerkt. Een kwart van een lokaal is nog altijd een paar mensen. Het punt is dat je de aandacht systematisch overschat, vaak met een factor twee. Het geldt ook niet alleen voor schaamte: ook je nieuwe schoenen of je slimme opmerking vallen minder op dan je denkt.\n\n## Wat je ermee doet\n\nDurf je iets niet te vragen in de les of op het werk uit angst dat iedereen het onthoudt, bedenk dan dat de meesten het morgen al vergeten zijn. Bij een flater: benoem hem kort of lach erom en ga verder. Hoe minder je er zelf de aandacht op vestigt, hoe sneller hij verdwijnt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M80 30 L40 170 L120 170 Z\" fill=\"rgba(255,255,255,0.14)\"><animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"4s\" repeatCount=\"indefinite\"/></path><circle cx=\"80\" cy=\"140\" r=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"172\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"56\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">jij</text><line x1=\"170\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"190\" y=\"80\" width=\"50\" height=\"100\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;100;100\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;80;80\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"270\" y=\"130\" width=\"50\" height=\"50\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;50;50\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;130;130\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"196\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">± 50%</text><text x=\"276\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">± 25%</text><text x=\"186\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">geschat</text><text x=\"272\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">echt</text><text x=\"12\" y=\"16\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Wie merkte je t-shirt op?</text></svg>",
+   "quiz": {
+    "q": "Hoeveel medestudenten merkten het Barry Manilow-shirt echt op?",
+    "o": [
+     "Ongeveer een kwart",
+     "Ongeveer de helft",
+     "Bijna iedereen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Gilovich, Medvec & Savitsky (2000), JPSP – PubMed",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/10707330/"
+    },
+    {
+     "t": "NBC News – The psychological case for being less self-conscious",
+     "u": "https://www.nbcnews.com/better/pop-culture/psychological-case-being-less-self-conscious-ncna847591"
+    },
+    {
+     "t": "Psychology Today – The spotlight effect",
+     "u": "https://www.psychologytoday.com/ie/blog/are-we-born-racist/201206/the-spotlight-effect"
+    }
+   ],
+   "date": "2026-12-02T06:00:00Z"
+  }
+ ],
+ "dives": [
+  {
+   "id": "2026-12-02",
+   "title": "Hoe werkt een sluis? Van schutkolk tot scheepslift",
+   "emoji": "🚢",
+   "cat": "tech",
+   "date": "2026-12-02T06:00:00Z",
+   "chapters": [
+    {
+     "h": "Water loopt niet bergop",
+     "text": "Een schip kan geen helling op varen. Water zoekt altijd het laagste punt, dus een kanaal dat door heuvelachtig land loopt, moet worden opgedeeld in vlakke stukken die op verschillende hoogtes liggen. Waterbouwers noemen zo'n vlak stuk een pand. Tussen twee panden zit een hoogtesprong, en daar heb je een kunstwerk nodig dat schepen veilig van het ene niveau naar het andere brengt.\n\n## Een trap van water\n\nHet Albertkanaal is daar een mooi voorbeeld van. Tussen Luik en Antwerpen daalt het kanaal ruim 55 meter. Dat hoogteverschil wordt niet in één keer genomen, maar in zes trappen: zes sluizencomplexen die elk ongeveer tien meter overbruggen. Wie van Genk naar Antwerpen vaart, daalt dus zes keer een flinke verdieping.\n\n## Twee soorten oplossingen\n\nIngenieurs hebben in grote lijnen twee manieren bedacht. De klassieke is de schutsluis: een bak met deuren waarin je het waterpeil laat stijgen of zakken, met het schip erin. De tweede familie tilt het schip echt op: scheepsliften en hellende vlakken, die een bak water mét schip omhoog of omlaag bewegen. Daarnaast is er een speciaal geval aan de kust en in zeehavens: daar verandert het hoogteverschil voortdurend door het getij. In de volgende hoofdstukken bekijken we ze een voor een.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 70 H110 V110 H200 V150 H290 V190 H340\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"20\" y=\"58\" width=\"90\" height=\"12\" fill=\"rgba(255,255,255,0.14)\"/><rect x=\"110\" y=\"98\" width=\"90\" height=\"12\" fill=\"rgba(255,255,255,0.14)\"/><rect x=\"200\" y=\"138\" width=\"90\" height=\"12\" fill=\"rgba(255,255,255,0.14)\"/><rect x=\"290\" y=\"178\" width=\"50\" height=\"12\" fill=\"rgba(255,255,255,0.14)\"/><g><path d=\"M-14 0 H14 L10 8 H-10 Z\" fill=\"#ffd166\"/><animateMotion dur=\"8s\" repeatCount=\"indefinite\" path=\"M40 56 H100 V96 H190 V136 H280 V176 H330\"/></g><text x=\"65\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">hoog pand</text><text x=\"315\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">laag pand</text><path d=\"M150 30 V80\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M145 72 L150 82 L155 72 Z\" fill=\"#06d6a0\"/><text x=\"158\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">elke trap = sluis</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Albertkanaal: ruim 55 m daling in 6 trappen</text></svg>"
+    },
+    {
+     "h": "De schutsluis stap voor stap",
+     "text": "Een schutsluis bestaat uit een kolk, de schutkolk, met aan elk uiteinde een deur of een stel deuren. Het principe is eenvoudig: je brengt het water in de kolk op dezelfde hoogte als het pand waar het schip vandaan komt, laat het schip binnen, sluit de deuren en brengt het water dan op het peil van het andere pand.\n\n## Omhoog in vier stappen\n\nEen schip dat omhoog moet, vaart eerst de kolk in terwijl die op het lage peil staat. De benedendeur gaat dicht. Daarna laat men water uit het hoge pand in de kolk stromen tot het peil gelijk is. Pas dan kan de bovendeur open, want tegen een hoogteverschil in krijg je een deur niet open: de waterdruk duwt ze dicht. Naar beneden gaat het omgekeerd: water uit de kolk weglaten naar het lage pand.\n\n## Waar het water langs gaat\n\nBij kleine sluizen, met een verval tot ongeveer zes meter, laat men het water vaak door schuiven in de deur zelf binnen. Bij grotere hoogteverschillen, tot zo'n 25 meter, gebruikt men omloopriolen: kanalen in de wanden die met schuiven worden geopend. Bij nog grotere sprongen komt het water via openingen in de vloer. Snel vullen verhoogt de capaciteit, maar te snel geeft golven en stroming die aan de schepen rukken.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M10 80 H110 V190 H250 V130 H350\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"10\" y=\"80\" width=\"100\" height=\"110\" fill=\"rgba(255,255,255,0.14)\"/><rect x=\"250\" y=\"130\" width=\"100\" height=\"60\" fill=\"rgba(255,255,255,0.14)\"/><rect x=\"110\" y=\"140\" width=\"140\" height=\"50\" fill=\"rgba(6,214,160,0.35)\"><animate attributeName=\"y\" values=\"140;80;80;140\" keyTimes=\"0;0.6;0.8;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"height\" values=\"50;110;110;50\" keyTimes=\"0;0.6;0.8;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"106\" y=\"60\" width=\"8\" height=\"130\" fill=\"#fff\"/><rect x=\"246\" y=\"60\" width=\"8\" height=\"130\" fill=\"#fff\"/><path d=\"M60 200 H180\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M60 190 V200 M180 200 V190\" stroke=\"#ffd166\" stroke-width=\"3\"/><text x=\"60\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">bovenpand</text><text x=\"300\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">benedenpand</text><text x=\"180\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">schutkolk</text><text x=\"120\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">omloopriool vult de kolk</text><text x=\"110\" y=\"52\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">deur</text><text x=\"250\" y=\"52\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">deur</text></svg>"
+    },
+    {
+     "h": "Zeesluizen en het getij in Antwerpen",
+     "text": "In een zeehaven is het hoogteverschil niet vast. Op de Schelde stijgt en daalt het water twee keer per dag met enkele meters door het getij. De dokken achter de sluizen worden daarentegen op een stabiel peil gehouden, zodat schepen aan de kaaien rustig kunnen laden en lossen zonder dat ze meters op en neer gaan. De zeesluis is de poort tussen beide werelden, en is tegelijk een deel van de waterkering.\n\n## De Kieldrechtsluis\n\nDe bekendste is de Kieldrechtsluis, die op 10 juni 2016 in aanwezigheid van koning Filip werd ingehuldigd. Ze is 500 meter lang, 68 meter breed en 17,8 meter diep. Ze vormt een tweede, grotere toegang tot de Waaslandhaven op de linkeroever, vanuit het Deurganckdok. De Vlaamse overheid en het Havenbedrijf investeerden samen ongeveer 382 miljoen euro, en voor sluis, bruggen en toebehoren was zo'n 22.000 ton constructiestaal nodig.\n\n## Deuren die opzij rollen\n\nZo'n brede kolk sluit je niet af met puntdeuren die als twee vleugels draaien. De Antwerpse zeesluizen gebruiken roldeuren: enorme stalen caissons die zijdelings in een deurkas wegrollen. Aan beide kanten zitten twee deuren, zodat de sluis kan blijven werken als één deur onderhoud nodig heeft.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M10 60 V190 H350 V60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"10\" y=\"110\" width=\"110\" height=\"80\" fill=\"rgba(255,255,255,0.14)\"><animate attributeName=\"y\" values=\"140;90;140\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"height\" values=\"50;100;50\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"240\" y=\"100\" width=\"110\" height=\"90\" fill=\"rgba(6,214,160,0.35)\"/><rect x=\"120\" y=\"60\" width=\"8\" height=\"130\" fill=\"#fff\"/><rect x=\"132\" y=\"60\" width=\"8\" height=\"130\" fill=\"#fff\"/><rect x=\"220\" y=\"60\" width=\"8\" height=\"130\" fill=\"#fff\"/><rect x=\"232\" y=\"60\" width=\"8\" height=\"130\" fill=\"#fff\"/><text x=\"65\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Schelde: getij</text><text x=\"295\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">dok: vast peil</text><text x=\"180\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">sluis</text><text x=\"180\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2 deuren</text><text x=\"180\" y=\"136\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">per kant</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Kieldrechtsluis: 500 m lang, 68 m breed</text></svg>"
+    },
+    {
+     "h": "Scheepsliften: een lift vol water",
+     "text": "Als het hoogteverschil echt groot wordt, heb je met een schutsluis veel water en veel tijd nodig. Een alternatief is de scheepslift: een bak vol water waar het schip in vaart, die daarna in zijn geheel omhoog of omlaag wordt bewogen.\n\n## Strépy-Thieu\n\nHet Belgische paradepaardje staat op het Centrumkanaal in Henegouwen. De scheepslift van Strépy-Thieu overbrugt 73,15 meter, de hoogte van een flinke torenflat. De bouw begon in 1982 en het geheel werd in 2002 voltooid. De lift is gemaakt voor binnenvaartschepen tot 1.350 ton en een tocht duurt maar enkele minuten.\n\n## Archimedes doet het zware werk\n\nHet slimme zit in de natuurkunde. Een varend schip verplaatst precies zijn eigen gewicht aan water. Daardoor weegt een bak met schip evenveel als een bak met alleen water, zolang het peil gelijk is. Elke bak hangt aan 144 kabels: 112 daarvan lopen in acht groepen over katrollen naar tegengewichten van 800 ton, de rest dient om de beweging te sturen. Omdat bak en tegengewicht elkaar in evenwicht houden, hoeven de elektromotoren vooral wrijving en kleine verschillen te overwinnen.\n\n## Voorgangers op de werelderfgoedlijst\n\nStrépy-Thieu verving een traject met vier oudere hydraulische scheepsliften van ongeveer zestien meter, in gebruik genomen tussen 1888 en 1919. Die staan nog overeind en zijn UNESCO-werelderfgoed.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M10 180 H120 M240 60 H350\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"10\" y=\"180\" width=\"110\" height=\"20\" fill=\"rgba(255,255,255,0.14)\"/><rect x=\"240\" y=\"60\" width=\"110\" height=\"20\" fill=\"rgba(255,255,255,0.14)\"/><path d=\"M130 20 V200 M230 20 V200\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"20\" r=\"8\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><g><rect x=\"140\" y=\"0\" width=\"80\" height=\"24\" fill=\"rgba(6,214,160,0.35)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M160 6 H200 L196 14 H164 Z\" fill=\"#ffd166\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0,160;0,160;0,40;0,40;0,160\" keyTimes=\"0;0.15;0.5;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g><g><rect x=\"248\" y=\"0\" width=\"16\" height=\"30\" fill=\"#ff6b9d\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0,120;0,120;0,160;0,160;0,120\" keyTimes=\"0;0.15;0.5;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g><text x=\"65\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">laag kanaal</text><text x=\"295\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hoog kanaal</text><text x=\"300\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tegengewicht</text><text x=\"65\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">73 m</text><text x=\"65\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Strépy-Thieu</text></svg>"
+    },
+    {
+     "h": "Beheer, water en energie",
+     "text": "Elke keer dat een schutsluis een schip naar beneden laat, stroomt een kolk vol water van het hogere naar het lagere pand. Op een druk kanaal loopt dat snel op. In natte periodes is dat geen probleem, maar in droge zomers kan het bovenste deel van een kanaal te weinig water krijgen om schepen genoeg diepgang te geven.\n\n## Pompen én turbines\n\nOp het Albertkanaal heeft men daar een slimme oplossing voor bedacht. Bij de sluizencomplexen kwamen installaties die in droge tijden water terugpompen naar het hogere pand. Bij een overschot aan water draaien diezelfde machines als turbines en wekken ze groene stroom op. Een installatie zoals die bij de sluizen van Godsheide in Hasselt kostte volgens de VRT 7,5 miljoen euro. Samen moesten zes zulke installaties genoeg stroom leveren voor minstens 3.000 gezinnen. Omdat er vissen door de machines kunnen zwemmen, onderzoekt het Instituut voor Natuur- en Bosonderzoek hoe visveilig ze zijn.\n\n## Slim schutten\n\nSluiswachters besparen ook water door te plannen: ze wachten tot meerdere schepen samen in de kolk passen, in plaats van voor elk schip apart te schutten. Daarnaast houden ze rekening met de stroming bij het vullen, zodat de schepen rustig aan hun trossen liggen. Zo is een sluis veel meer dan een bak met deuren: het is een stukje waterbeheer voor een hele regio.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M10 70 H170 V160 H350\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"10\" y=\"70\" width=\"160\" height=\"20\" fill=\"rgba(255,255,255,0.14)\"/><rect x=\"170\" y=\"160\" width=\"180\" height=\"20\" fill=\"rgba(255,255,255,0.14)\"/><path d=\"M250 170 V120 H120 V80\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.2s\" repeatCount=\"indefinite\"/></path><path d=\"M114 88 L120 76 L126 88 Z\" fill=\"#06d6a0\"/><circle cx=\"250\" cy=\"120\" r=\"14\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M250 108 V132 M238 120 H262\" stroke=\"#ffd166\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 250 120\" to=\"360 250 120\" dur=\"3s\" repeatCount=\"indefinite\"/></path><text x=\"80\" y=\"55\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">hoger pand</text><text x=\"290\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lager pand</text><text x=\"250\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pomp / turbine</text><text x=\"120\" y=\"140\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">droog: oppompen</text><text x=\"120\" y=\"155\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nat: stroom maken</text></svg>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Waarom kan de bovendeur van een schutsluis pas open als het water in de kolk even hoog staat als in het bovenpand?",
+     "o": [
+      "Omdat de waterdruk de deur bij een hoogteverschil dichtduwt",
+      "Omdat de motor anders oververhit raakt",
+      "Omdat het schip anders niet past"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Waarom hoeven de motoren van de scheepslift van Strépy-Thieu weinig kracht te leveren?",
+     "o": [
+      "Omdat het schip uit het water wordt getild",
+      "Omdat een bak met schip even zwaar is als een bak met enkel water en tegengewichten hem in evenwicht houden",
+      "Omdat de bak altijd leeg naar boven gaat"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Wat doen de pompinstallaties bij de sluizen van het Albertkanaal als er te veel water is?",
+     "o": [
+      "Ze sluiten het kanaal af",
+      "Ze pompen extra water naar Luik",
+      "Ze draaien als turbine en wekken groene stroom op"
+     ],
+     "a": 2
+    }
+   ],
+   "src": [
+    {
+     "t": "VRT NWS – Kieldrechtsluis geopend (2016)",
+     "u": "https://www.vrt.be/vrtnws/nl/2016/06/10/kieldrechtsluis_feestelijkgeopenddoorkoningfilip-1-2678066/"
+    },
+    {
+     "t": "VRT NWS – Albertkanaal krijgt groene waterkrachtcentrales",
+     "u": "https://www.vrt.be/vrtnws/nl/2018/05/30/albertkanaal-krijgt-6-groene-waterkrachtcentrales/"
+    },
+    {
+     "t": "TU Delft – Inleiding civiele techniek: waterbouwconstructies",
+     "u": "https://ocw.tudelft.nl/wp-content/uploads/Inleiding_Civiele_Techniek_slides_waterbouwconstructies.pdf"
+    },
+    {
+     "t": "Structurae – Strépy-Thieu lift lock",
+     "u": "https://structurae.net/en/structures/strepy-thieu-lift-lock"
+    },
+    {
+     "t": "Wikipedia – Strépy-Thieu boat lift",
+     "u": "https://en.wikipedia.org/wiki/Str%C3%A9py-Thieu_boat_lift"
+    }
+   ]
+  }
+ ]
+}
