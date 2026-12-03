@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:45:11Z",
+ "updated": "2026-12-03T05:46:28Z",
  "cards": [
   {
    "cat": "geld",
@@ -1197,6 +1197,282 @@
     {
      "t": "BLS MLR: Is the workweek really overestimated?",
      "u": "https://www.bls.gov/opub/mlr/2014/article/is-the-workweek-really-overestimated.htm"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Gaia zet 2,8 miljard sterren in één nieuwe kaart",
+   "body": "Op 2 december stelde ESA de vierde grote datavrijgave van ruimtetelescoop Gaia open: zo'n 400 terabyte over ongeveer 2,8 miljard sterren en andere objecten, op basis van 66 maanden metingen. Sterbewegingen zijn ongeveer 2,6 keer nauwkeuriger dan in de vorige catalogus, afstanden 1,4 keer. Voor het eerst staan alle afzonderlijke metingen per object erin.",
+   "take": "Verken de nieuwe sterrenkaart zelf: het gratis programma Gaia Sky toont Gaia-gegevens als 3D-ruimtereis op je computer.",
+   "deep": "## Hoe het werkt\n\nGaia was een ruimtetelescoop van de Europese ruimtevaartorganisatie ESA die jarenlang dezelfde sterren opnieuw en opnieuw opmat. Omdat Gaia samen met de aarde rond de zon draaide, keek hij telkens vanuit een iets andere plek. Een nabije ster lijkt daardoor een klein beetje heen en weer te schuiven tegenover verre achtergrondsterren. Die schijnbare verschuiving heet parallax: hoe kleiner ze is, hoe verder de ster staat. Door de positie vaak te meten, ziet Gaia ook hoe een ster echt beweegt, en of ze een onzichtbare begeleider heeft die haar laat wiebelen.\n\n## Een voorbeeld\n\nSteek je duim omhoog op armlengte en kijk afwisselend met je linker- en rechteroog. Je duim springt heen en weer tegen de achtergrond, bijvoorbeeld tegen de kerktoren in de verte. Breng je duim dichter bij je gezicht, dan springt hij meer. Gaia doet precies dat, alleen zijn de 'ogen' de posities van de telescoop op verschillende momenten in zijn baan, en zijn de verschuivingen ontzettend klein.\n\n## Wat onderzoek zegt\n\nESA maakte Gaia Data Release 4 (DR4) op 2 december 2026 publiek via het Gaia-archief. Volgens het Max-Planck-Institut für Astronomie in Heidelberg, dat meewerkte aan de verwerking, steunt DR4 op 66 maanden aan gegevens, bijna twee keer zoveel als de vorige release DR3. De catalogus beslaat ongeveer 2,8 miljard sterren en andere objecten en is zo'n 400 terabyte groot. Sterbewegingen zijn ongeveer 2,6 keer en afstanden ongeveer 1,4 keer nauwkeuriger dan in DR3. Nieuw is dat voor elk object alle afzonderlijke metingen (de 'epochedata') vrijkomen, niet alleen een eindresultaat. Daarmee kunnen astronomen zelf zoeken naar sterren die wiebelen door een planeet of een zwart gat in hun buurt.\n\n## Nuance of misverstand\n\n'Een kaart van de Melkweg' klinkt alsof alles erin staat, maar onze Melkweg telt naar schatting honderden miljarden sterren. Gaia bracht dus een klein deel in kaart, vooral sterren die helder genoeg zijn. Koppen over aantallen ontdekte planeten of zwarte gaten moet je ook voorzichtig lezen: veel objecten zijn eerst kandidaten die nog bevestigd moeten worden. En dit is niet het laatste woord: de finale release, DR5, wordt niet vóór eind 2030 verwacht.\n\n## Wat je ermee doet\n\nBen je nieuwsgierig, installeer dan Gaia Sky, een gratis programma dat Gaia-gegevens gebruikt om door de ruimte te 'vliegen'. Zie je later nieuws over een nieuw zwart gat of een verborgen planeet die 'met Gaia' gevonden is, dan weet je nu hoe dat werkt: niet met een foto, maar door een ster heel precies te zien wiebelen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<circle cx=\"180\" cy=\"150\" r=\"14\" fill=\"#ffd166\"/>\n<text x=\"180\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Zon</text>\n<ellipse cx=\"180\" cy=\"150\" rx=\"70\" ry=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n<circle r=\"6\" fill=\"#06d6a0\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M110,150 A70,22 0 1,0 250,150 A70,22 0 1,0 110,150\"/></circle>\n<text x=\"40\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Gaia draait mee</text>\n<circle cx=\"180\" cy=\"60\" r=\"5\" fill=\"#fff\"/>\n<text x=\"192\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">nabije ster</text>\n<g fill=\"#ff6b9d\"><circle cx=\"90\" cy=\"30\" r=\"3\"/><circle cx=\"140\" cy=\"22\" r=\"3\"/><circle cx=\"230\" cy=\"26\" r=\"3\"/><circle cx=\"280\" cy=\"34\" r=\"3\"/></g>\n<text x=\"300\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verre</text>\n<text x=\"300\" y=\"34\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sterren</text>\n<line x1=\"110\" y1=\"150\" x2=\"180\" y2=\"60\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.5\"><animate attributeName=\"opacity\" values=\"0.8;0.1;0.8\" dur=\"6s\" repeatCount=\"indefinite\"/></line>\n<line x1=\"250\" y1=\"150\" x2=\"180\" y2=\"60\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.1\"><animate attributeName=\"opacity\" values=\"0.1;0.8;0.1\" dur=\"6s\" repeatCount=\"indefinite\"/></line>\n<text x=\"20\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">verschuiving</text>\n<text x=\"20\" y=\"126\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">= afstand</text>\n</svg>",
+   "quiz": {
+    "q": "Hoe bepaalt Gaia de afstand tot een nabije ster?",
+    "o": [
+     "Door te meten hoe fel de ster schijnt",
+     "Door de kleine schijnbare verschuiving vanuit verschillende posities",
+     "Door een radarsignaal terug te kaatsen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "MPIA: Gaia DR4 goes public",
+     "u": "https://www.mpia.de/6498503/2026_12_GaiaDR4_EN"
+    },
+    {
+     "t": "ESA Cosmos: Gaia DR4",
+     "u": "https://www.cosmos.esa.int/web/gaia/dr4"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Afgeschermde beerdiertjes zouden 1.000 jaar Mars kunnen doorstaan",
+   "body": "Een team van Penn State Altoona stelde bijna 6.000 uitgedroogde beerdiertjes 28 dagen bloot aan nagebootste Marsomstandigheden: een CO2-atmosfeer, uv-straling en namaak-Marsbodem. De ijle lucht deerde ze niet, straling en bodem wel. Modellen suggereren dat exemplaren die tegen uv beschermd zijn, er meer dan 1.000 jaar kunnen overleven. De studie verscheen in Astrobiology.",
+   "take": "Lees '1.000 jaar' in nieuws als doorrekening: vraag altijd wat echt gemeten werd en wat een model voorspelt.",
+   "deep": "## Hoe het werkt\n\nBeerdiertjes of tardigraden zijn diertjes van minder dan een millimeter. Als hun omgeving uitdroogt, trekken ze hun pootjes in, verliezen ze bijna al hun water en worden ze een 'tun': een soort tonnetje waarin het leven bijna stilvalt. In die toestand verdragen ze extreme kou, droogte en straling veel beter dan andere dieren. Onderzoekers gebruiken ze daarom als maatstaf: als zelfs een tun iets niet overleeft, is het voor aards leven waarschijnlijk erg moeilijk.\n\n## Een voorbeeld\n\nDenk aan een zakje gedroogde gist uit de supermarkt: het ligt maanden in de kast, maar met lauw water komt het weer tot leven. Een tun werkt in dat opzicht gelijkaardig. De vraag van dit onderzoek was dus: als zo'n 'gedroogd' diertje meereist op een sonde en op Mars belandt, hoe lang blijft het dan in staat om weer wakker te worden?\n\n## Wat onderzoek zegt\n\nEen team onder leiding van Penn State Altoona publiceerde het werk in het vaktijdschrift Astrobiology; de universiteit bracht het nieuws op 2 december 2026. De onderzoekers stelden bijna 6.000 beerdiertjes in tun-toestand 28 dagen bloot aan een koolstofdioxide-atmosfeer, ultraviolette straling en MGS-1, een nagemaakte Marsbodem. De Marsatmosfeer had geen significante invloed op de overleving, vermoedelijk omdat het lage zuurstofgehalte de slapende dieren helpt bewaren. De nagemaakte bodem en de straling, apart en samen, verminderden de overleving wel sterk; bij de hoogste stralingsdosis overleefden er weinig. Op basis van die metingen schatten de onderzoekers dat beerdiertjes die tegen uv zijn afgeschermd, meer dan 1.000 jaar zouden kunnen overleven. Microbioloog Corien Bakermans noemt beerdiertjes 'een eindpunt van overleving voor aards leven'.\n\n## Nuance of misverstand\n\nNiemand heeft beerdiertjes 1.000 jaar op Mars gevolgd: dat getal is een modelmatige doortrekking van een proef van 28 dagen. De onderzoekers waarschuwen ook dat echte Marsbodem kan verschillen van het namaakmengsel, en dat giftige stoffen in de bodem het herstel na rehydratatie kunnen belemmeren. 'Overleven' betekent hier bovendien: als tun blijven bestaan, niet vrolijk rondkruipen en zich voortplanten op Mars.\n\n## Wat je ermee doet\n\nZulke proeven zijn belangrijk voor 'planetaire bescherming': ruimtevaartorganisaties willen voorkomen dat sondes aards leven naar Mars brengen en dat we het later per vergissing 'ontdekken'. Lees je nog eens een kop als 'dier overleeft eeuwen op Mars', kijk dan wat er echt gemeten werd, hoe lang, en onder welke voorwaarden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">28 dagen nagebootste Mars</text>\n<ellipse cx=\"180\" cy=\"120\" rx=\"34\" ry=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"180\" y=\"124\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tun</text>\n<rect x=\"20\" y=\"50\" width=\"90\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<text x=\"65\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">CO2-lucht</text>\n<text x=\"65\" y=\"78\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen effect</text>\n<rect x=\"250\" y=\"50\" width=\"90\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/>\n<text x=\"295\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">uv-straling</text>\n<text x=\"295\" y=\"78\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">schadelijk</text>\n<rect x=\"135\" y=\"170\" width=\"90\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/>\n<text x=\"180\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Marsbodem</text>\n<text x=\"180\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">schadelijk</text>\n<line x1=\"250\" y1=\"76\" x2=\"210\" y2=\"108\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line>\n<rect x=\"222\" y=\"86\" width=\"40\" height=\"6\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"300\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" dur=\"6s\" repeatCount=\"indefinite\"/>met schild:</text>\n<text x=\"300\" y=\"136\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" dur=\"6s\" repeatCount=\"indefinite\"/>1.000+ jaar?</text>\n</svg>",
+   "quiz": {
+    "q": "Welke Marsfactor had in de proef géén significant effect op de beerdiertjes?",
+    "o": [
+     "De CO2-atmosfeer",
+     "De uv-straling",
+     "De nagemaakte Marsbodem"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Penn State Altoona",
+     "u": "https://altoona.psu.edu/story/87891/2026/12/02/dehydrated-water-bears-may-be-able-survive-millennium-mars"
+    },
+    {
+     "t": "Penn State News",
+     "u": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Telkens opschuiven in de rij verhoogt je virusblootstelling",
+   "body": "Fysici van de Ben-Gurion Universiteit en Princeton brachten met laserbeelden en 3D-stromingssimulaties in kaart hoe uitgeademde lucht zich in een wachtrij gedraagt. Wie vaak kleine stapjes zet, loopt telkens een vers wolkje adem binnen. Langere pauzes geven ventilatie tijd om op te ruimen. In slecht verluchte ruimtes blijven wolkjes minutenlang hangen. Studie: PLOS ONE, december 2026.",
+   "take": "Kies bij griep- of covidgolven liefst een goed verluchte of buitenrij; daar verdwijnt uitgeademde lucht binnen enkele seconden.",
+   "deep": "## Hoe het werkt\n\nWie ademt of praat, stoot een wolkje van piepkleine druppeltjes uit, aerosolen. Die kunnen virussen bevatten en blijven even in de lucht zweven. In een wachtrij gebeurt iets speciaals: de persoon voor je schuift op, zijn ademwolk drijft in de vrijgekomen ruimte, en net op dat moment stap jij erin. Hoe vaker de rij met kleine stapjes vooruitschuift, hoe vaker je in zo'n vers wolkje terechtkomt. Ventilatie bepaalt hoe snel die wolkjes verdwijnen.\n\n## Een voorbeeld\n\nDenk aan de rij aan de bakker op zondagmorgen, of de wachtrij voor de kassa in een volle supermarkt in december. Iedereen schuift telkens een halve meter op. In een kleine, slecht verluchte winkel blijft de lucht van de klant voor je dan hangen tot jij op diezelfde plek staat. Buiten op de stoep waait dezelfde ademwolk veel sneller weg.\n\n## Wat onderzoek zegt\n\nOnderzoekers van de Ben-Gurion Universiteit van de Negev (Israël) en Princeton University (VS) publiceerden begin december 2026 in PLOS ONE het artikel 'Public health strategy to minimize infection spread of airborne diseases in a queue setting'. Ze combineerden hogesnelheidsbeelden met laserlicht en driedimensionale stromingssimulaties. In goed verluchte ruimtes duurde de piekblootstelling maar enkele seconden, in slecht verluchte ruimtes konden aerosolwolken minutenlang blijven hangen. Volgens de auteurs houdt de klassieke afstandsregel van 2 meter uit de coronatijd geen rekening met die blijvende wolkjes. Hun advies voor winkels en stations: splits lange rijen in meerdere korte, parallelle rijen waar de ventilatie goed is, en gebruik één snel bewegende gezamenlijke rij waar de ventilatie slecht is. Dat zou kunnen zonder dat de wachttijd stijgt.\n\n## Nuance of misverstand\n\nDit is een studie met beeldvorming en computermodellen, geen telling van echte besmettingen. Meer virusdeeltjes inademen verhoogt het risico, maar betekent niet automatisch dat je ziek wordt: dat hangt ook af van het virus, je immuniteit en hoe lang je blootgesteld bent. Het advies vraagt ook praktische aanpassingen van winkels en stations, die niet overal haalbaar zijn.\n\n## Wat je ermee doet\n\nJe kunt zelf weinig aan de opstelling van een rij veranderen, maar wel kiezen waar je wacht. In drukke griepweken: vermijd kleine, benauwde wachtruimtes als het kan, kies een rij buiten of in een ruime, goed verluchte hal, en draag eventueel een goed aansluitend mondmasker als je kwetsbaar bent.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wachtrij: stap in de wolk</text>\n<line x1=\"20\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/>\n<g fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\">\n<circle cx=\"260\" cy=\"110\" r=\"10\"/><rect x=\"250\" y=\"122\" width=\"20\" height=\"44\" rx=\"6\"/>\n<circle cx=\"190\" cy=\"110\" r=\"10\"/><rect x=\"180\" y=\"122\" width=\"20\" height=\"44\" rx=\"6\"/>\n</g>\n<circle cx=\"160\" cy=\"110\" r=\"14\" fill=\"#ff6b9d\" opacity=\"0.5\"><animate attributeName=\"r\" values=\"4;22;4\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.7;0.2;0.7\" dur=\"4s\" repeatCount=\"indefinite\"/></circle>\n<g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0,0;0,0;40,0;40,0\" keyTimes=\"0;0.4;0.6;1\" dur=\"4s\" repeatCount=\"indefinite\"/>\n<circle cx=\"120\" cy=\"110\" r=\"10\" fill=\"#ffd166\"/><rect x=\"110\" y=\"122\" width=\"20\" height=\"44\" rx=\"6\" fill=\"#ffd166\" opacity=\"0.6\"/></g>\n<text x=\"120\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jij schuift op</text>\n<text x=\"300\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">adem blijft</text>\n<text x=\"300\" y=\"84\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hangen</text>\n<text x=\"40\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">goede ventilatie</text>\n<text x=\"40\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">= wolk weg in sec.</text>\n</svg>",
+   "quiz": {
+    "q": "Wanneer stap je volgens de studie in een vers wolkje uitgeademde lucht?",
+    "o": [
+     "Als je lang stil blijft staan",
+     "Als iedereen tegelijk praat",
+     "Als je opschuift naar de plek waar de voorganger net stond"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Medical Xpress",
+     "u": "https://medicalxpress.com/news/2026-12-line-sick-physicists-common-airborne.html"
+    },
+    {
+     "t": "EurekAlert! persbericht",
+     "u": "https://www.eurekalert.org/news-releases/1153800"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "8,8 miljoen mensen: veel ultrabewerkt eten, meer ziekterisico",
+   "body": "Een meta-analyse van 51 langlopende cohortstudies met samen 8,8 miljoen volwassenen koppelt veel ultrabewerkt voedsel aan hogere risico's op spijsverteringsziekten (+31%), depressie en angst (+27%), hart- en vaatproblemen (+24%) en vroegtijdig overlijden (+18%). Per 100 gram extra per dag steeg het risico op hart- en vaatproblemen met 14%. Verschenen eind november 2026.",
+   "take": "Vervang één ultrabewerkt dagproduct, zoals frisdrank of verpakte koeken, door een weinig bewerkt alternatief zoals water of fruit.",
+   "deep": "## Hoe het werkt\n\n'Ultrabewerkt' komt uit de NOVA-indeling van voeding. Het gaat om industriële producten die vooral bestaan uit bewerkte ingrediënten en toevoegingen die je in je eigen keuken zelden gebruikt, zoals emulgatoren, smaakversterkers, kleurstoffen en zoetstoffen. Denk aan frisdrank, chips, ontbijtgranen met suiker, verpakte koeken en veel kant-en-klare snacks. Onderzoekers vergelijken mensen die daar veel van eten met mensen die er weinig van eten, en kijken wie later vaker ziek wordt.\n\n## Een voorbeeld\n\nEen werkdag met cornflakes, een verpakte koek om tien uur, een broodje met bewerkte vleeswaren, frisdrank en 's avonds een diepvriespizza haalt al snel een groot aandeel ultrabewerkt. Een dag met havermout, een appel, boterhammen met kaas, water en een zelfgemaakte stoofpot zit veel lager, ook al is die niet per se 'perfect'.\n\n## Wat onderzoek zegt\n\nDe studie verscheen eind november 2026 in het tijdschrift Family Medicine and Community Health, onderdeel van de BMJ-groep, en werd onder meer door ScienceDaily op 29 november besproken. Het is een dosis-respons-meta-analyse: de onderzoekers bundelden 51 prospectieve cohortstudies met in totaal 8.819.894 volwassenen. Hoge consumptie hing samen met 31% meer risico op spijsverteringsziekten, 27% op depressie en angst, 24% op hart- en vaatproblemen en ook 24% op metabool syndroom met diabetes, en met 18% meer sterfte door alle oorzaken. Per 100 gram ultrabewerkt voedsel extra per dag lag het risico op hart- en vaatproblemen 14% hoger. De auteurs stellen dat minder ultrabewerkt eten en vervangen door weinig bewerkte alternatieven relevant kan zijn voor preventie.\n\n## Nuance of misverstand\n\nDit zijn verbanden, geen bewijs dat ultrabewerkt eten zelf de ziektes veroorzaakt. De auteurs wijzen er zelf op dat grote gebruikers vaak ook andere leefgewoonten delen die hun gezondheid beïnvloeden, en dat alle studies steunden op wat deelnemers zelf rapporteerden over hun eten. Ook gaat het om relatieve risico's: 24% meer van een klein risico blijft een vrij klein risico. En 'ultrabewerkt' is een brede groep: niet elk product erin is even ongezond.\n\n## Wat je ermee doet\n\nJe hoeft niet alles om te gooien. Kies één product dat je dagelijks eet en dat duidelijk ultrabewerkt is, bijvoorbeeld frisdrank of een verpakte koek, en vervang het door iets eenvoudigs. Kijk op de ingrediëntenlijst: hoe langer de lijst met stoffen die je niet in je keuken hebt, hoe groter de kans dat het ultrabewerkt is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Extra risico bij veel ultrabewerkt</text>\n<text x=\"20\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Spijsvertering</text>\n<text x=\"20\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Depressie/angst</text>\n<text x=\"20\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Hart en vaten</text>\n<text x=\"20\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Overlijden</text>\n<rect x=\"130\" y=\"48\" height=\"16\" width=\"155\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"0;155;155\" dur=\"5s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"130\" y=\"83\" height=\"16\" width=\"135\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;135;135\" dur=\"5s\" begin=\"0.3s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"130\" y=\"118\" height=\"16\" width=\"120\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"0;120;120\" dur=\"5s\" begin=\"0.6s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"130\" y=\"153\" height=\"16\" width=\"90\" fill=\"#fff\"><animate attributeName=\"width\" values=\"0;90;90\" dur=\"5s\" begin=\"0.9s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"300\" y=\"61\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">+31%</text>\n<text x=\"300\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">+27%</text>\n<text x=\"300\" y=\"131\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">+24%</text>\n<text x=\"300\" y=\"166\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">+18%</text>\n<text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verband, geen bewijs van oorzaak</text>\n</svg>",
+   "quiz": {
+    "q": "Wat toont deze meta-analyse wel en wat niet?",
+    "o": [
+     "Ze bewijst dat emulgatoren depressie veroorzaken",
+     "Ze toont een verband, maar geen bewezen oorzaak",
+     "Ze toont geen enkel verband met sterfte"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm"
+    },
+    {
+     "t": "Medical Dialogues",
+     "u": "https://medicaldialogues.in/diet-nutrition/news/massive-study-of-88-million-people-links-ultra-processed-foods-to-eight-major-health-risks-suggests-study-184425"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "NASA deelt gratis AI-model dat genactiviteit leert lezen",
+   "body": "NASA bracht op 1 december BridgeRNA uit, een open AI-model dat patronen leert in genexpressie: welke genen in een cel actief zijn. Het werd getraind op bijna een miljoen stalen van mensen en muizen, deels uit experimenten op het ISS. Zelfs toen 70% van de gegevens wegviel, bleef de voorspelling sterk, met een correlatie van bijna 0,90.",
+   "take": "Onderzoeker of student biologie? Je kunt BridgeRNA gratis downloaden via Hugging Face; de volledige code staat op GitHub.",
+   "deep": "## Hoe het werkt\n\nElke cel heeft dezelfde genen, maar niet elk gen staat even hard 'aan'. Genexpressie meet hoeveel boodschapper-RNA een cel van elk gen maakt: een soort momentopname van wat de cel aan het doen is. BridgeRNA is een zogenoemd foundation model: een groot AI-model dat eerst algemene patronen leert uit enorm veel data en daarna voor veel taken bruikbaar is. Het model leert welke genen samen op- en neergaan, en kan zo ontbrekende waarden inschatten en resultaten van muizen naar mensen 'vertalen'.\n\n## Een voorbeeld\n\nStel dat een onderzoeker een klein experiment heeft met muizen die enkele weken op het ISS verbleven, en wil weten wat dat zou betekenen voor astronauten. Er zijn maar een handvol stalen. Een model dat al patronen kent uit honderdduizenden andere stalen, kan helpen om in zo'n kleine dataset toch betrouwbare signalen te vinden. Hetzelfde geldt voor een onderzoeksgroep in Gent of Leuven die kankerweefsel bestudeert.\n\n## Wat onderzoek zegt\n\nNASA kondigde BridgeRNA op 1 december 2026 aan. Het model werd ontwikkeld door Walter Alvarado van NASA's Ames Research Center. Het is getraind op gegevens uit NASA's Open Science Data Repository, uit de Gene Expression Omnibus van de Amerikaanse NIH (verwerkt via ARCHS4) en uit andere open bronnen, samen bijna een miljoen menselijke en muizenstalen. Volgens NASA bleef de correlatie tussen voorspelde en gemeten genexpressie bijna 0,90 (1,0 is perfect), zelfs toen het team 70% van de data weghaalde. NASA meldt ook dat BridgeRNA beter presteerde dan andere geteste modellen, waaronder een model dat meer dan drie keer zo groot was. In een test over 32 kankersoorten bewaarde het model informatie die nuttig is om overlevingsrisico in te schatten.\n\n## Nuance of misverstand\n\nBridgeRNA is uitdrukkelijk bedoeld voor onderzoek, niet als medisch diagnosemiddel: een arts gebruikt dit niet om jouw kanker te beoordelen. De prestatiecijfers komen van NASA zelf; onafhankelijke onderzoekers moeten ze nog bevestigen in hun eigen toepassingen. Een correlatie van 0,90 is sterk, maar niet foutloos.\n\n## Wat je ermee doet\n\nHet model staat gratis op Hugging Face, de code op GitHub, en er is een webportaal om resultaten te verkennen. Werk je zelf met biologische data, dan kun je het testen op je eigen vraag. Voor iedereen anders is het een mooi voorbeeld van hoe ruimteonderzoek, zoals eerder met NASA's open modellen voor aarde- en zonwaarneming, ook gewone geneeskunde kan helpen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Genen aan of uit in een staal</text>\n<text x=\"30\" y=\"68\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">deel verborgen (grijs)</text>\n<rect x=\"30\" y=\"80\" width=\"24\" height=\"24\" rx=\"4\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"60\" y=\"80\" width=\"24\" height=\"24\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"#555;#555;rgba(255,255,255,0.14);rgba(255,255,255,0.14)\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"90\" y=\"80\" width=\"24\" height=\"24\" rx=\"4\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"120\" y=\"80\" width=\"24\" height=\"24\" rx=\"4\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"#555;#555;#06d6a0;#06d6a0\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"150\" y=\"80\" width=\"24\" height=\"24\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"180\" y=\"80\" width=\"24\" height=\"24\" rx=\"4\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"210\" y=\"80\" width=\"24\" height=\"24\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"#555;#555;rgba(255,255,255,0.14);rgba(255,255,255,0.14)\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"240\" y=\"80\" width=\"24\" height=\"24\" rx=\"4\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"270\" y=\"80\" width=\"24\" height=\"24\" rx=\"4\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"#555;#555;#06d6a0;#06d6a0\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"300\" y=\"80\" width=\"24\" height=\"24\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect>\n<line x1=\"180\" y1=\"115\" x2=\"180\" y2=\"140\" stroke=\"#fff\" stroke-width=\"2\"/>\n<path d=\"M174,136 L180,146 L186,136 Z\" fill=\"#fff\"/>\n<rect x=\"110\" y=\"150\" width=\"140\" height=\"30\" rx=\"8\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"180\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">BridgeRNA vult aan</text>\n<text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mens, muis en ruimtevaart-data</text>\n</svg>",
+   "quiz": {
+    "q": "Waarvoor is NASA's BridgeRNA uitdrukkelijk NIET bedoeld?",
+    "o": [
+     "Als diagnosemiddel bij patiënten",
+     "Om muisdata naar mensen te vertalen",
+     "Om patronen in genexpressie te vinden"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "NASA Science",
+     "u": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/"
+    },
+    {
+     "t": "Medical Xpress",
+     "u": "https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Chemische cocktail maakt levende robotspieren zestien keer sterker",
+   "body": "Onderzoekers van de Universiteit van Tokio rond Shoji Takeuchi kweekten met een mengsel van toevoegingen, NODA, rijpere en sterkere spierweefsels uit gekweekte muisspiercellen. De trekkracht steeg volgens hen ongeveer zestien keer. Gestapelde weefselstroken van 3 tot 4 centimeter tilden met stroompulsjes een muntstuk van 5 gram twintig keer op. Publicatie: Science Advances, december 2026.",
+   "take": "Lees je 'biohybride robot'? Dan drijft echt levend spierweefsel de beweging aan, aangestuurd met kleine elektrische pulsjes.",
+   "deep": "## Hoe het werkt\n\nEen biohybride robot combineert een kunstmatig skelet met levende cellen als motor. Onderzoekers kweken spiercellen die samensmelten tot spiervezels. Geef je die een stroompulsje, dan trekken ze samen, net als je eigen spieren. Vaak gebruikt men de cellijn C2C12, muisspiercellen die zich eindeloos laten vermenigvuldigen. Dat is handig, maar de spiervezels blijven meestal onvolgroeid en zwak. Het Japanse team zocht daarom een betere 'voedingsmix' die de cellen laat uitrijpen.\n\n## Een voorbeeld\n\nHet muntje dat werd opgetild, weegt 5 gram: iets lichter dan een Belgische munt van 1 euro, die 7,5 gram weegt. Dat lijkt weinig, maar het gaat om een strookje gekweekt weefsel van een paar centimeter dat dat gewicht twintig keer na elkaar optilt. Vergelijk het met een spier die van slap naar getraind gaat, maar dan in een petrischaaltje in het lab.\n\n## Wat onderzoek zegt\n\nHet team van Shoji Takeuchi aan de Universiteit van Tokio publiceerde het werk begin december 2026 in Science Advances (eerste auteur Shota Noda); de universiteit bracht het nieuws op 2 december. De cocktail heet NODA, wat staat voor Neural-medium Optimized Differentiation Additives. Volgens het persbericht maakt hij de samentrekkingskracht van de spierweefsels ongeveer 16 keer groter; een samenvatting van het artikel spreekt van een 15,6-voudige toename van de maximale (tetanische) kracht. Door weefselstroken van 30 tot 40 millimeter te stapelen in een speciaal gebouwde actuator, tilde het team een muntstuk van 5 gram twintig keer op met elektrische stimulatie.\n\n## Nuance of misverstand\n\nDit zijn nog altijd grammen, geen kilo's: een levende robotspier vervangt voorlopig geen elektromotor. Levend weefsel heeft voedingsstoffen, warmte en een steriele omgeving nodig en gaat niet eeuwig mee. 'Zestien keer sterker' is bovendien een vergelijking met de zwakke uitgangssituatie van deze cellijn, niet met een echte menselijke spier.\n\n## Wat je ermee doet\n\nBiohybride robots zijn vooral interessant voor heel zachte, kleine toepassingen en voor onderzoek: wie spierweefsel betrouwbaar kan kweken en laten werken, kan er bijvoorbeeld ook geneesmiddelen op testen zonder proefdieren. Zie je in het nieuws een robot 'met echte spieren', vraag dan: hoeveel kracht, hoe lang blijft het werken, en onder welke omstandigheden?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Levende spier tilt een muntje</text>\n<line x1=\"60\" y1=\"50\" x2=\"300\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"165\" y=\"50\" width=\"30\" height=\"80\" rx=\"10\" fill=\"#ff6b9d\" opacity=\"0.8\"><animate attributeName=\"height\" values=\"80;55;80\" dur=\"2s\" repeatCount=\"indefinite\"/></rect>\n<circle cx=\"180\" cy=\"150\" r=\"16\" fill=\"#ffd166\"><animate attributeName=\"cy\" values=\"150;125;150\" dur=\"2s\" repeatCount=\"indefinite\"/></circle>\n<text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">muntstuk van 5 gram</text>\n<path d=\"M60,120 L80,120 L85,100 L92,140 L98,120 L120,120\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.2;1\" dur=\"2s\" repeatCount=\"indefinite\"/></path>\n<text x=\"90\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stroompuls</text>\n<text x=\"280\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">NODA-mix:</text>\n<text x=\"280\" y=\"116\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ca. 16x kracht</text>\n</svg>",
+   "quiz": {
+    "q": "Wat tilde de levende spieractuator van de Universiteit van Tokio op?",
+    "o": [
+     "Een glas water",
+     "Een muntstuk van 5 gram",
+     "Een smartphone"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "EurekAlert! persbericht",
+     "u": "https://www.eurekalert.org/news-releases/1153973"
+    },
+    {
+     "t": "Tech Xplore",
+     "u": "https://techxplore.com/news/2026-12-chemical-cocktail-stronger-muscles-robots.html"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Werkloosheid in de eurozone kruipt op naar 6,6 procent",
+   "body": "Eurostat meldde op 2 december dat de seizoensgezuiverde werkloosheid in de eurozone in oktober 2026 steeg naar 6,6%, tegen 6,5% in september en 6,3% een jaar eerder. Dat zijn 11,6 miljoen werklozen. In de hele Europese Unie bleef het cijfer stabiel op 6,2%, goed voor 13,9 miljoen mensen.",
+   "take": "Kijk bij werkloosheidscijfers naar de trend over twaalf maanden, niet naar één maand: een tiende procent kan later nog herzien worden.",
+   "deep": "## Hoe het werkt\n\nEurostat volgt de internationale definitie van de Internationale Arbeidsorganisatie (ILO). Werkloos ben je als je geen werk hebt, binnen twee weken kunt beginnen en de voorbije vier weken actief naar werk zocht. De werkloosheidsgraad is het aantal werklozen gedeeld door de beroepsbevolking: iedereen die werkt of werk zoekt, niet de hele bevolking. 'Seizoensgezuiverd' betekent dat vaste schommelingen, zoals jobs in toerisme of de bouw, eruit gerekend zijn, zodat je maanden eerlijk kunt vergelijken.\n\n## Een voorbeeld\n\nIemand in Antwerpen die stopt met werken om voor een ziek familielid te zorgen en niet zoekt, telt niet mee als werkloos; hij valt buiten de beroepsbevolking. Een afgestudeerde in Hasselt die solliciteert en meteen kan starten, telt wel mee. Daarom verschilt het Eurostat-cijfer ook van de cijfers van VDAB, die werkzoekenden telt volgens eigen registraties.\n\n## Wat onderzoek zegt\n\nVolgens het persbericht dat Eurostat op 2 december 2026 publiceerde, bedroeg de seizoensgezuiverde werkloosheid in de eurozone in oktober 2026 6,6%, tegenover 6,5% in september 2026 en 6,3% in oktober 2025. In de hele EU was het 6,2%, stabiel tegenover september en hoger dan de 6,0% van oktober 2025. Eurostat schat dat 13,870 miljoen mensen in de EU werkloos waren, van wie 11,632 miljoen in de eurozone. Eurostat publiceert die cijfers elke maand, ongeveer een maand na de periode waarover ze gaan, en past eerdere maanden geregeld aan wanneer er nieuwe gegevens binnenkomen.\n\n## Nuance of misverstand\n\nEen stijging met een tiende procentpunt is klein en kan bij de volgende publicatie nog worden bijgesteld; maandcijfers worden geregeld herzien. Tegelijk is de richting wel duidelijk: over een jaar steeg de werkloosheid in de eurozone van 6,3% naar 6,6%. Historisch blijft dat laag: rond 2013 lag het cijfer boven 12%. Gemiddelden verbergen ook grote verschillen tussen landen en tussen jongeren en ouderen.\n\n## Wat je ermee doet\n\nEen licht stijgende werkloosheid maakt de arbeidsmarkt wat minder krap. Overweeg je van job te veranderen, dan is het verstandig je buffer op peil te houden, bijvoorbeeld drie tot zes maanden vaste kosten op een spaarrekening. En lees koppen over 'stijgende werkloosheid' altijd samen met het jaarcijfer: één maand zegt weinig, een trend van twaalf maanden veel meer.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Werkloosheid eurozone</text>\n<line x1=\"50\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"90\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">okt 2025</text>\n<text x=\"190\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sep 2026</text>\n<text x=\"290\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">okt 2026</text>\n<rect x=\"70\" y=\"54\" width=\"40\" height=\"126\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"170\" y=\"50\" width=\"40\" height=\"130\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"270\" y=\"48\" width=\"40\" height=\"132\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"90\" y=\"46\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">6,3%</text>\n<text x=\"190\" y=\"42\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">6,5%</text>\n<text x=\"290\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">6,6%</text>\n<circle r=\"5\" fill=\"#06d6a0\"><animateMotion dur=\"4s\" repeatCount=\"indefinite\" path=\"M90,70 L190,66 L290,64\"/></circle>\n</svg>",
+   "quiz": {
+    "q": "Wie telt volgens de ILO-definitie als werkloos?",
+    "o": [
+     "Iedereen zonder betaald werk",
+     "Iedereen met een uitkering",
+     "Wie geen werk heeft, actief zoekt en snel kan starten"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Eurostat: Euro area unemployment at 6.6%",
+     "u": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "EU-handelstekort: energie kost 96 miljard euro per kwartaal",
+   "body": "In het derde kwartaal van 2026 voerde de EU voor €730,0 miljard goederen in van buiten de Unie en voor €694,0 miljard uit: een tekort van €36,0 miljard, meldde Eurostat op 25 november. Energie woog het zwaarst, met een negatief saldo van €96,3 miljard. Elk kwartaal van 2026 tot nu toe sloot de EU af met een handelstekort.",
+   "take": "Stijgen gas- en olieprijzen, verwacht dan ook een zwakker handelssaldo: meer van ons geld vloeit dan naar het buitenland.",
+   "deep": "## Hoe het werkt\n\nDe handelsbalans is de waarde van wat je uitvoert min wat je invoert. Bij de EU gaat het enkel om handel met landen buiten de Unie; handel tussen België en Duitsland telt hier niet mee. Is de invoer groter dan de uitvoer, dan is er een tekort. Europa heeft zelf weinig olie en gas en koopt die massaal in. Als energie duurder wordt, stijgt de invoerrekening, ook als we niet meer verbruiken.\n\n## Een voorbeeld\n\nEen Vlaams gezin dat met aardgas verwarmt, merkt de energieprijs rechtstreeks op de factuur. Volgens Statbel lag aardgas in november 2026 in België 65,6% duurder dan een jaar eerder. Dat geld gaat voor een groot deel naar buitenlandse producenten. Tel al die facturen en tankbeurten in de EU op, en je ziet waarom energie het handelssaldo zo zwaar naar beneden trekt.\n\n## Wat onderzoek zegt\n\nEurostat publiceerde de cijfers op 25 november 2026. In het derde kwartaal van 2026 voerde de EU voor €730,0 miljard goederen in van buiten de Unie en voor €694,0 miljard uit, wat een tekort van €36,0 miljard oplevert (seizoensgezuiverd). Het tekort kwam vooral van energieproducten (€96,3 miljard negatief), andere industriële goederen (€12,0 miljard) en grondstoffen (€9,2 miljard). Tel je die drie op, dan kom je aan zo'n €117 miljard tekort; andere productgroepen maakten dus samen een overschot van ongeveer €81 miljard. Volgens Eurostat kende elk kwartaal van 2026 tot nu toe een handelstekort.\n\n## Nuance of misverstand\n\nEen handelstekort is niet automatisch slecht, en een overschot niet automatisch goed. Het is vooral een spiegel van prijzen: tijdens de energiecrisis van 2022 dook de EU ook diep in het rood. De OESO wees in haar vooruitzichten van juni 2026 op een energieschok door het conflict in het Midden-Oosten. Dalen de energieprijzen, dan kan het saldo snel weer verbeteren, zonder dat de Europese industrie plots veel meer verkoopt.\n\n## Wat je ermee doet\n\nWat voor Europa geldt, geldt in het klein voor je gezinsbudget: energie is een post waar geld 'wegvloeit'. Wie minder afhankelijk wil zijn van schommelende prijzen, kan kijken naar isolatie, een zuiniger verwarming of een vast contract op een gunstig moment. En lees je 'handelstekort', vraag dan eerst: is dat prijs of volume?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">EU-handel, 3e kwartaal 2026</text>\n<line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"/>\n<path d=\"M60,60 L150,60\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"4\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" from=\"28\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path>\n<path d=\"M150,54 L160,60 L150,66 Z\" fill=\"#06d6a0\"/>\n<text x=\"20\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">uitvoer: 694 mld euro</text>\n<path d=\"M300,120 L210,120\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"4\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" from=\"28\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path>\n<path d=\"M210,114 L200,120 L210,126 Z\" fill=\"#ff6b9d\"/>\n<text x=\"200\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">invoer: 730 mld euro</text>\n<rect x=\"95\" y=\"175\" width=\"170\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/>\n<text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tekort: 36 mld euro</text>\n<text x=\"20\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">EU</text>\n<text x=\"300\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">buiten EU</text>\n</svg>",
+   "quiz": {
+    "q": "Welke productgroep zorgde in het derde kwartaal van 2026 voor het grootste EU-tekort?",
+    "o": [
+     "Energieproducten",
+     "Auto's en machines",
+     "Voeding en dranken"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Eurostat: EU trade deficit in Q3 2026",
+     "u": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261125-1"
+    },
+    {
+     "t": "Statbel: consumptieprijsindex",
+     "u": "https://statbel.fgov.be/en/themes/consumer-prices/consumer-price-index"
+    },
+    {
+     "t": "OESO, juni 2026",
+     "u": "https://www.oecd.org/en/about/news/press-releases/2026/06/global-economic-outlook-weakens-amid-energy-shock-and-rising-inflationary-pressures.html"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Merken weten niet hoe ze AI-zoekresultaten moeten meten",
+   "body": "De Britse adverteerdersfederatie ISBA en adviesbureau Mediasense interviewden marketeers bij 13 adverteerders, onder wie P&G, Sainsbury's en Rightmove. Niemand heeft een volledig beeld van hoe zijn merk scoort in antwoorden van AI-chatbots. 'Zichtbaarheidsscores' hangen af van gekozen prompts, platformen en rekenmethodes, en een verband met verkoop is nog niet aangetoond.",
+   "take": "Test je merk in ChatGPT of Gemini? Noteer exact welke vragen en welk platform, en herhaal telkens dezelfde test.",
+   "deep": "## Hoe het werkt\n\nSteeds meer mensen stellen hun vraag niet meer aan een zoekmachine, maar aan een AI-chatbot. Merken willen weten of ze in die antwoorden opduiken. Meetbedrijven sturen daarom honderden vragen (prompts) naar chatbots en tellen hoe vaak en hoe positief een merk genoemd wordt. Dat levert een 'AI-zichtbaarheidsscore' op. Maar elk bureau kiest andere vragen, andere chatbots en een andere rekenwijze, en dezelfde chatbot geeft niet altijd hetzelfde antwoord.\n\n## Een voorbeeld\n\nEen Vlaamse fietsenwinkel vraagt een bureau hoe zichtbaar hij is. Bureau A test de vraag 'beste e-bike voor woon-werkverkeer' in één chatbot en vindt 40%. Bureau B test tien andere vragen in drie chatbots en vindt 12%. Beide getallen kunnen 'kloppen', maar ze zijn niet vergelijkbaar, en geen van beide bewijst dat er daardoor één fiets meer verkocht wordt.\n\n## Wat onderzoek zegt\n\nMarketing Week berichtte op 1 december 2026 over een tussentijds rapport van ISBA, de Britse vereniging van adverteerders, en het bureau Mediasense, getiteld 'AI Search: Building Brands' Confidence to Act'. Het steunt op interviews met 13 adverteerders uit onder meer retail, financiële diensten, consumentengoederen, gezondheidszorg, energie en vastgoed, met P&G, Sainsbury's en Rightmove als bekende namen. Belangrijkste vaststelling: marketeers weten niet hoe AI-zichtbaarheid zich verhoudt tot bekende maatstaven zoals 'share of search' of marktaandeel, en hun metingen zijn onderling niet vergelijkbaar. Geen enkel AI-platform geeft een controleerbaar overzicht van wat klanten precies vragen. ISBA beschrijft zes taken voor adverteerders, van publiek begrijpen tot waarde bewijzen, en raadt aan één team eigenaar te maken van AI-zichtbaarheid. Een eindrapport volgt in het eerste kwartaal van 2027.\n\n## Nuance of misverstand\n\nDertien interviews zijn geen representatieve enquête, en het rapport zegt niet dat AI-zoeken onbelangrijk is. ISBA's Nick Louisson vat het zo samen: merken moeten niet wachten op perfecte metingen, maar wel begrijpen wat de cijfers wel en niet vertellen voor ze grote beslissingen nemen. Een mooie score in een dashboard is dus geen bewijs van effect.\n\n## Wat je ermee doet\n\nWerk je in marketing of heb je een eigen zaak: maak een vaste lijst van vragen die klanten echt stellen, test die op vaste tijdstippen in dezelfde chatbots en noteer de antwoorden. Vergelijk die evolutie met harde cijfers zoals websitebezoek, aanvragen of verkoop. En vraag aan elk meetbureau hoe zijn score precies berekend wordt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wat meet een AI-zichtbaarheidsscore?</text>\n<rect x=\"20\" y=\"50\" width=\"80\" height=\"28\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"60\" y=\"68\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">prompts</text>\n<rect x=\"20\" y=\"96\" width=\"80\" height=\"28\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"60\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">platform</text>\n<rect x=\"20\" y=\"142\" width=\"80\" height=\"28\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"60\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rekenwijze</text>\n<path d=\"M100,64 L160,110 M100,110 L160,110 M100,156 L160,110\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path>\n<circle cx=\"190\" cy=\"110\" r=\"28\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/>\n<text x=\"190\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\"><animate attributeName=\"opacity\" values=\"1;0.3;1\" dur=\"3s\" repeatCount=\"indefinite\"/>score</text>\n<line x1=\"220\" y1=\"110\" x2=\"270\" y2=\"110\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/>\n<text x=\"300\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">?</text>\n<text x=\"300\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verkoop</text>\n<text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">andere keuzes = ander getal</text>\n</svg>",
+   "quiz": {
+    "q": "Wat is volgens het ISBA-rapport het grootste meetprobleem bij AI-zoeken?",
+    "o": [
+     "Chatbots weigeren merknamen te noemen",
+     "AI-zoeken wordt nog door niemand gebruikt",
+     "Scores hangen af van gekozen prompts en methodes en zijn niet vergelijkbaar"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Marketing Week",
+     "u": "https://www.marketingweek.com/ai-search-certainty/"
+    },
+    {
+     "t": "Decision Marketing",
+     "u": "https://www.decisionmarketing.co.uk/news/isba-urges-clients-to-get-a-grip-on-ai-search-or-lose-out"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Kinderen spelen pas met 10,8 jaar alleen buiten",
+   "body": "In de British Children's Play Survey 2025 vertelden 1.974 Britse ouders over hun kinderen van 5 tot 11 jaar. Die mochten gemiddeld pas op 10,8 jaar zonder toezicht buiten spelen, de ouders zelf destijds op 9,7 jaar. Jongens rond 10,5, meisjes rond 11,2 jaar. Kinderen spelen wel zo'n 3,5 uur per dag. Gepubliceerd in PLOS One, 2 december 2026.",
+   "take": "Laat je kind één korte, vertrouwde route zelfstandig doen, zoals naar de bakker, en breid stap voor stap uit.",
+   "deep": "## Hoe het werkt\n\nPsychologen spreken van 'zelfstandige mobiliteit': de vrijheid van kinderen om zonder volwassene buiten te spelen of zich te verplaatsen. Tijdens zulk spel oefenen kinderen dingen die moeilijk aan te leren zijn: zelf risico's inschatten, ruzies oplossen, verveling opvangen en vertrouwen opbouwen dat ze iets alleen kunnen. Als ouders die vrijheid later geven, schuift die oefentijd op naar een leeftijd waarop andere uitdagingen, zoals de overstap naar de middelbare school, al op de deur kloppen.\n\n## Een voorbeeld\n\nDenk aan een tienjarige in een Vlaamse gemeente die nog altijd met de auto naar de voetbaltraining gebracht wordt, terwijl zijn ouders op die leeftijd zelf met de fiets door het dorp crosten. Niemand heeft daar bewust voor gekozen: het voelt gewoon 'normaal' omdat de andere ouders het ook zo doen. Zo verschuift een norm zonder dat iemand het merkt.\n\n## Wat onderzoek zegt\n\nOnderzoekers van de Universiteit van Exeter, met eerste auteur McCrorie, publiceerden op 2 december 2026 in PLOS One de resultaten van de British Children's Play Survey 2025. Ze bevroegen 1.974 ouders en verzorgers van kinderen van 5 tot 11 jaar in Groot-Brittannië. Kinderen begonnen gemiddeld op 10,8 jaar zonder toezicht buiten te spelen, tegenover 9,7 jaar bij hun ouders. Bij jongens lag dat rond 10,5 jaar, bij meisjes rond 11,2 jaar. Kinderen speelden gemiddeld zo'n 3,5 uur per dag, ongeveer de helft daarvan buiten en ongeveer 13% in de natuur. Op straat spelen kwam gemiddeld op minder dan 25 minuten per week. Als mogelijke oorzaken noemen de auteurs beperkte speelruimte, verkeer, schermgebruik en sociale normen. Ze wijzen erop dat zelfstandig buitenspelen samenhangt met minder angst, meer positieve emoties en meer beweging.\n\n## Nuance of misverstand\n\nHet gaat om Britse kinderen; Vlaanderen kan anders scoren. De leeftijd van de ouders zelf is gebaseerd op herinneringen van tientallen jaren terug, en die kunnen vertekend zijn. En het verband met welzijn bewijst nog niet dat later buiten spelen angst veroorzaakt. Het goede nieuws: kinderen spelen nog altijd veel, alleen minder vaak zonder volwassene.\n\n## Wat je ermee doet\n\nKies samen met je kind een korte, overzichtelijke route of plek, bijvoorbeeld naar de bakker of het speelpleintje om de hoek. Oefen ze eerst samen, laat je kind daarna alleen gaan en spreek een vast tijdstip af om terug te zijn. Praat ook met andere ouders: als meerdere kinderen samen mogen gaan, voelt het voor iedereen veiliger.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Leeftijd: eerste keer alleen buiten</text>\n<line x1=\"40\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#fff\" stroke-width=\"2\"/>\n<g fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">\n<text x=\"40\" y=\"140\">8</text><text x=\"110\" y=\"140\">9</text><text x=\"180\" y=\"140\">10</text><text x=\"250\" y=\"140\">11</text><text x=\"320\" y=\"140\">12</text></g>\n<circle cx=\"159\" cy=\"120\" r=\"7\" fill=\"#06d6a0\"/>\n<text x=\"150\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ouders 9,7</text>\n<circle cx=\"236\" cy=\"120\" r=\"7\" fill=\"#ffd166\"><animate attributeName=\"cx\" values=\"159;236;236\" dur=\"4s\" repeatCount=\"indefinite\"/></circle>\n<text x=\"250\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nu 10,8</text>\n<circle cx=\"215\" cy=\"170\" r=\"6\" fill=\"#ff6b9d\"/><text x=\"190\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jongens 10,5</text>\n<circle cx=\"264\" cy=\"170\" r=\"6\" fill=\"#ff6b9d\"/><text x=\"290\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">meisjes 11,2</text>\n</svg>",
+   "quiz": {
+    "q": "Op welke leeftijd mochten Britse kinderen volgens de studie gemiddeld alleen buiten spelen?",
+    "o": [
+     "10,8 jaar",
+     "9,7 jaar",
+     "12,1 jaar"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "EurekAlert! persbericht",
+     "u": "https://www.eurekalert.org/news-releases/1153424"
     }
    ],
    "date": "2026-12-03T06:00:00Z"
