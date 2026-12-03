@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:45:01Z",
+ "updated": "2026-12-03T05:45:11Z",
  "cards": [
   {
    "cat": "geld",
@@ -901,6 +901,302 @@
     {
      "t": "IVDNT: WNT algemene informatie",
      "u": "https://ivdnt.org/wp-content/uploads/2020/08/wnt_enige_algemene_informatie_moerdijk.pdf"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je hele huis deelt één publiek IP-adres",
+   "body": "Je laptop, gsm en tv hebben elk een privéadres zoals 192.168.1.20, dat op het internet niets betekent. Je router vervangt dat bij elk uitgaand pakket door zijn eigen publieke adres plus een uniek poortnummer, en onthoudt dat in een tabel. Zo delen tientallen toestellen één adres. Nodig, want IPv4 telt maar zo'n 4,3 miljard adressen.",
+   "take": "Is je camera of gameserver van buitenaf onbereikbaar? Dan ontbreekt er een regel in de NAT-tabel: stel port forwarding in.",
+   "deep": "## Hoe het werkt\n\nElk toestel thuis krijgt van je router een privéadres, meestal uit de reeks 192.168.x.x. Die reeksen zijn in RFC 1918 vastgelegd als privé: duizenden gezinnen gebruiken exact dezelfde adressen, en internetrouters sturen ze nergens heen. Wil je gsm een website openen, dan vervangt de router het privé-afzenderadres door het ene publieke adres dat je provider hem gaf. Om antwoorden terug bij het juiste toestel te krijgen, wijzigt hij ook het poortnummer en noteert hij in een vertaaltabel: publieke poort 61001 hoort bij 192.168.1.20, poort 22433. Die variant heet NAPT of PAT; in de volksmond gewoon NAT.\n\n## Een voorbeeld\n\nZondagavond: jij streamt een serie op de tv, je dochter zit op TikTok en je laptop downloadt updates. Voor de buitenwereld komt al dat verkeer van één adres van je provider. Komt er een antwoord binnen op poort 61001, dan zoekt de router de regel op en stuurt het pakket naar de tv. Komt er een pakket binnen waar geen regel voor bestaat, bijvoorbeeld een onbekende die je slimme deurbel probeert te bereiken, dan weet de router niet waarheen en gooit het weg. Daarom moet je voor een eigen server of sommige games zelf een regel toevoegen: port forwarding.\n\n## Wat onderzoek zegt\n\nIPv4-adressen zijn 32 bits lang, goed voor zo'n 4,3 miljard combinaties. Dat leek in de jaren 1980 ruim, maar met smartphones en slimme toestellen raakte de voorraad op. De centrale pool van IANA was op 3 februari 2011 uitgeput, zo noteert RFC 6269 van de internetstandaardenorganisatie IETF. Het Europese register RIPE NCC deelde op 25 november 2019 zijn laatste blok uit. Nieuwe adressen moeten sindsdien op een tweedehandsmarkt gekocht worden. NAT, ingebouwd in elke thuisrouter, is een van de belangrijkste redenen waarom het internet ondanks dat tekort bleef groeien.\n\n## Nuance of misverstand\n\nNAT wordt vaak een firewall genoemd, maar dat is het niet echt. Dat ongevraagde pakketten worden weggegooid, is een bijeffect van de tabel, geen doordachte beveiliging. Bovendien zetten sommige providers er nog een laag bovenop (carrier-grade NAT): dan deel je je publieke adres ook met andere klanten, wat port forwarding onmogelijk maakt. De echte oplossing voor het tekort is IPv6, met zoveel adressen dat elk toestel weer een eigen publiek adres kan krijgen.\n\n## Wat je ermee doet\n\nZoek in je routerinstellingen de lijst met verbonden toestellen: dat zijn je privéadressen. Vergelijk dat met wat een site als 'wat is mijn IP' toont: dat is het gedeelde publieke adres. Moet iets thuis bereikbaar zijn van buitenaf, voeg dan bewust één port-forwardingregel toe en verwijder ze als je ze niet meer nodig hebt. Elke open regel is een deur naar binnen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<rect x=\"14\" y=\"30\" width=\"80\" height=\"34\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"54\" y=\"52\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gsm .1.20</text>\n<rect x=\"14\" y=\"93\" width=\"80\" height=\"34\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"54\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">laptop .1.21</text>\n<rect x=\"14\" y=\"156\" width=\"80\" height=\"34\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"54\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tv .1.22</text>\n<line x1=\"94\" y1=\"47\" x2=\"140\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/>\n<line x1=\"94\" y1=\"110\" x2=\"140\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/>\n<line x1=\"94\" y1=\"173\" x2=\"140\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"140\" y=\"80\" width=\"80\" height=\"60\" rx=\"8\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/>\n<text x=\"180\" y=\"105\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">router</text>\n<text x=\"180\" y=\"124\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">NAT-tabel</text>\n<line x1=\"220\" y1=\"110\" x2=\"268\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 4\">\n<animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line>\n<path d=\"M268 104 L278 110 L268 116 Z\" fill=\"#fff\"/>\n<ellipse cx=\"315\" cy=\"110\" rx=\"38\" ry=\"28\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"315\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">internet</text>\n<text x=\"180\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">één publiek adres, veel poorten</text>\n<text x=\"250\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">:61001 → .1.20</text>\n<text x=\"250\" y=\"178\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">:61002 → .1.21</text>\n<circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M94 47 L140 110 L220 110 L277 110\" dur=\"3s\" repeatCount=\"indefinite\"/></circle>\n<circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M94 110 L140 110 L220 110 L277 110\" dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle>\n</svg>",
+   "quiz": {
+    "q": "Hoe weet je router naar welk toestel thuis een antwoord moet?",
+    "o": [
+     "Elk toestel heeft een eigen publiek IP-adres",
+     "Via een tabel die poortnummers koppelt aan privéadressen",
+     "De website stuurt het naar alle toestellen tegelijk"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "IETF RFC 6269 (2011)",
+     "u": "https://www.rfc-editor.org/rfc/rfc6269.html"
+    },
+    {
+     "t": "RIPE NCC: IPv4 op (2019)",
+     "u": "https://www.ripe.net/about-us/news/the-ripe-ncc-has-run-out-of-ipv4-addresses/"
+    },
+    {
+     "t": "APNIC: NATs aren't evil",
+     "u": "https://blog.apnic.net/2021/09/24/basic-routing-concepts-part-4-nats-arent-evil/"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je USB-C-lader onderhandelt eerst, pas dan stroomt het",
+   "body": "Een USB-C-lader start op veilige 5 volt. Via USB Power Delivery vraagt je toestel daarna meer: 9, 15 of 20 V, tot 100 W bij 5 ampère. Sinds PD 3.1 (2021) komen daar 28, 36 en 48 V bij, goed voor 240 W. Ook de kabel telt: zonder e-markerchip gaat de lader uit van maximaal 3 A.",
+   "take": "Laadt je laptop traag? Check of de kabel 5 A, 100 W of 240 W vermeldt; een gewone 3A-kabel stopt bij 60 W.",
+   "deep": "## Hoe het werkt\n\nWanneer je een USB-C-stekker insteekt, levert de lader eerst gewoon 5 volt. Over een aparte draad in de kabel begint dan een gesprek. De lader somt op welke spanningen en stromen hij kan leveren; het toestel kiest wat het nodig heeft; pas daarna schakelt de lader naar die spanning. Dat protocol heet USB Power Delivery (USB PD). In de standaardversie (Standard Power Range) gaat het om vaste niveaus van 5, 9, 15 en 20 volt. Bij 20 V en 5 A haal je 100 watt. Met PD 3.1, aangekondigd in mei 2021, kwam de Extended Power Range bij: 28, 36 en 48 volt, telkens bij 5 A, goed voor 140, 180 en 240 watt.\n\n## Een voorbeeld\n\nJe steekt de 65W-lader van je laptop in je gsm. Geen probleem: de gsm vraagt bijvoorbeeld 9 V en krijgt niet meer. Omgekeerd kan een kleine 20W-gsmlader je laptop wel voeden, alleen veel trager, of soms niet als de laptop meer eist. En dan de kabel: een kabel zonder chip wordt behandeld als 3A-kabel, dus maximaal 60 W bij 20 V. Pas een kabel met een e-marker, een chipje dat meldt 'ik kan 5 A aan', laat 100 W of meer toe. Voor 240 W heb je een speciale EPR-kabel nodig.\n\n## Wat onderzoek zegt\n\nDit is geen psychologie maar een standaard, en Europa schreef hem mee in de wet. Volgens EU-richtlijn 2022/2380 moeten toestellen die sneller laden dan 5 V, 3 A of 15 W USB PD ondersteunen. Ze mogen daarnaast een eigen snellaadprotocol hebben, maar dat mag laden via USB PD niet hinderen. Zulke toestellen dragen het label 'USB PD fast charging'. Sinds 28 april 2026 geldt de USB-C-plicht in de EU ook voor laptops.\n\n## Nuance of misverstand\n\nEen hogere spanning betekent niet dat je toestel gevaar loopt: de lader geeft nooit meer dan gevraagd. Wel kan een 'merkloze' kabel zich anders voordoen dan hij is. Een opdruk '100W' bewijst niet dat er een e-marker in zit. En 240W-laders bestaan, maar weinig toestellen gebruiken die Extended Power Range nu al.\n\n## Wat je ermee doet\n\nKoop één goede lader met voldoende vermogen voor je zwaarste toestel en één of twee gecertificeerde 5A-kabels. Dan laad je gsm, tablet en laptop met dezelfde set. Laadt iets trager dan verwacht, probeer dan eerst een andere kabel: dat is vaak de bottleneck, niet de lader.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<rect x=\"16\" y=\"70\" width=\"80\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"56\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lader</text>\n<rect x=\"264\" y=\"60\" width=\"80\" height=\"90\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"304\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">laptop</text>\n<line x1=\"96\" y1=\"105\" x2=\"264\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"166\" y=\"97\" width=\"28\" height=\"16\" rx=\"3\" fill=\"#ffd166\"/>\n<text x=\"180\" y=\"132\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">e-marker</text>\n<text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">eerst praten, dan laden</text>\n<g opacity=\"0\"><text x=\"180\" y=\"60\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">\"Wat kun je?\"</text>\n<animate attributeName=\"opacity\" values=\"0;1;1;0;0\" keyTimes=\"0;0.05;0.25;0.3;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g>\n<g opacity=\"0\"><text x=\"180\" y=\"60\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">\"5, 9, 15, 20 V\"</text>\n<animate attributeName=\"opacity\" values=\"0;0;1;1;0;0\" keyTimes=\"0;0.3;0.35;0.55;0.6;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g>\n<g opacity=\"0\"><text x=\"180\" y=\"60\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">\"Geef me 20 V\"</text>\n<animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.6;0.65;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g>\n<rect x=\"40\" y=\"200\" width=\"0\" height=\"10\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"20;20;20;280;280\" keyTimes=\"0;0.6;0.65;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"40\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">vermogen: 5 V → 20 V</text>\n</svg>",
+   "quiz": {
+    "q": "Wat gebeurt er als je een 100W-lader met een gewone 3A-kabel zonder e-marker gebruikt?",
+    "o": [
+     "De kabel smelt door de hoge stroom",
+     "De lader levert toch 100 W",
+     "Het vermogen blijft beperkt tot ongeveer 60 W"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "EUR-Lex: richtlijn 2022/2380",
+     "u": "https://eur-lex.europa.eu/eli/dir/2022/2380/oj/eng"
+    },
+    {
+     "t": "AnandTech: PD 3.1 tot 240 W",
+     "u": "https://anandtech.com/print/16712/usbc-power-delivery-hits-240w-with-extended-power-range"
+    },
+    {
+     "t": "TI: USB PD EPR",
+     "u": "https://ti.com/document-viewer/lit/html/SSZTD49"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je nachtfoto is een stapel van tot vijftien foto's",
+   "body": "Druk je af in het donker, dan schiet je gsm een salvo beelden en voegt die samen. Googles HDR+ gebruikt 2 tot 15 bewust onderbelichte opnames; Night Sight (2018) tot 15. Software lijnt ze uit, verwerpt stukken die niet passen en middelt de rest. Zo daalt de ruis en blijven lichte partijen als lampen en lucht bewaard.",
+   "take": "Hou je gsm in nachtmodus enkele seconden stil of steun tegen een muur: hoe minder beweging, hoe meer beelden bruikbaar.",
+   "deep": "## Hoe het werkt\n\nEen gsm-sensor is piepklein en vangt per opname weinig licht. Wie lang belicht, krijgt bewogen foto's; wie kort belicht, krijgt ruis. Computational photography omzeilt dat door niet één maar een hele reeks foto's te nemen. Google beschreef zijn HDR+-methode uitgebreid: de camera neemt een salvo ruwe beelden die allemaal even veel onderbelicht zijn. Onderbelichten beschermt de lichtste delen tegen uitbijten. De donkere delen worden wel ruizig, maar door 2 tot 15 beelden uit te lijnen en samen te voegen, middel je die toevallige ruis grotendeels weg. Wat overblijft is één 'computationeel' ruw beeld met meer detail in zowel schaduw als licht.\n\n## Een voorbeeld\n\nJe fotografeert de verlichte Grote Markt in Brussel op een decemberavond. Eén korte opname zou ofwel de gevels korrelig donker laten, ofwel de lampen tot witte vlekken opblazen. Je gsm neemt in een fractie van een seconde een reeks donkere beelden, kiest een scherp referentiebeeld, schuift de andere er pixelnauwkeurig op en voegt ze samen. Loopt er iemand door het beeld, dan beslist de software per stukje of het mee mag tellen. Zo voorkom je 'spookfiguren'.\n\n## Wat onderzoek zegt\n\nGoogle-onderzoekers onder leiding van Samuel Hasinoff publiceerden de HDR+-techniek in 2016 als wetenschappelijk artikel. In november 2018 volgde Night Sight voor Pixel-toestellen. Volgens de Google-onderzoekers neemt die modus tot 15 beelden, bijvoorbeeld 15 beelden van 1/15 seconde of 6 beelden van 1 seconde, afhankelijk van hoe stil je toestel is en hoe donker het is. Het moeilijkste deel is volgens hen niet het middelen, maar het uitlijnen wanneer je uit de hand fotografeert. Stukken die niet goed passen, worden verworpen. In 2021 kwam er 'bracketing' bij: naast korte ook enkele langere opnames, om schaduwen nog schoner te krijgen.\n\n## Nuance of misverstand\n\nEen nachtfoto toont dus geen enkel moment, maar een berekend gemiddelde van een korte tijdspanne. Dat maakt hem niet 'nep', maar wel bewerkt: kleuren, helderheid en contrast worden door software gekozen. Ook andere merken gebruiken vergelijkbare stapeltechnieken, elk met hun eigen afwegingen. Bewegende onderwerpen blijven lastig: wat te veel verschuift, valt weg of wordt wazig.\n\n## Wat je ermee doet\n\nGeef de camera tijd. Hou je gsm stil tot de opname echt klaar is, leun tegen een paal of leg het toestel op een vaste ondergrond. Vraag mensen op de foto om even stil te staan. En verwacht van snel bewegende dingen in het donker geen wonderen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">salvo → uitlijnen → middelen</text>\n<rect x=\"30\" y=\"60\" width=\"70\" height=\"50\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.1;0.8;1\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></rect><rect x=\"40\" y=\"70\" width=\"70\" height=\"50\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.1;0.8;1\" dur=\"6s\" begin=\"0.4s\" repeatCount=\"indefinite\"/></rect><rect x=\"50\" y=\"80\" width=\"70\" height=\"50\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.1;0.8;1\" dur=\"6s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></rect><rect x=\"60\" y=\"90\" width=\"70\" height=\"50\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.1;0.8;1\" dur=\"6s\" begin=\"1.2000000000000002s\" repeatCount=\"indefinite\"/></rect><rect x=\"70\" y=\"100\" width=\"70\" height=\"50\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.1;0.8;1\" dur=\"6s\" begin=\"1.6s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"80\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">5 donkere opnames</text>\n<line x1=\"160\" y1=\"110\" x2=\"220\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"1.2s\" repeatCount=\"indefinite\"/></line>\n<path d=\"M220 104 L230 110 L220 116 Z\" fill=\"#fff\"/>\n<rect x=\"245\" y=\"75\" width=\"90\" height=\"70\" rx=\"6\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/>\n<circle cx=\"290\" cy=\"110\" r=\"10\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"4;22;4\" dur=\"6s\" repeatCount=\"indefinite\"/></circle>\n<text x=\"290\" y=\"170\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">één heldere foto</text>\n<text x=\"290\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">minder ruis</text>\n</svg>",
+   "quiz": {
+    "q": "Waarom neemt HDR+ bewust onderbelichte foto's?",
+    "o": [
+     "Om lichte delen niet te laten uitbijten",
+     "Om de batterij te sparen",
+     "Omdat de sensor niet meer licht kan meten"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Google Research: Night Sight",
+     "u": "https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/"
+    },
+    {
+     "t": "Google Research: HDR+ bracketing",
+     "u": "https://research.google/blog/hdr-with-bracketing-on-pixel-phones/"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Elke pixel in je gsm-camera kijkt met twee ogen",
+   "body": "Contrastdetectie stelt scherp door de lens te verschuiven tot het beeld het scherpst oogt, vaak met heen-en-weer 'zoeken'. Fasedetectie vergelijkt licht van de linker- en rechterkant van de lens en weet meteen welke kant op en hoe ver. Bij dual pixel, in 2016 voor het eerst in een gsm (Galaxy S7), heeft elke pixel twee lichtgevoelige helften.",
+   "take": "Focust je gsm traag in weinig licht? Tik op een rand met contrast, zoals een raamkader, in plaats van een egale muur.",
+   "deep": "## Hoe het werkt\n\nBij contrastdetectie kijkt de camera naar het beeld zelf: hoe scherper, hoe groter het contrast tussen naburige pixels. Maar uit één meting weet de camera niet of hij de lens naar voren of naar achteren moet bewegen. Hij schuift dus, meet opnieuw en schiet soms voorbij het scherpste punt om dan terug te keren. Fasedetectie werkt anders. Licht dat door de linkerhelft van de lens komt, wordt vergeleken met licht door de rechterhelft. Staat het onderwerp scherp, dan vallen beide beelden samen. Staat het onscherp, dan zijn ze verschoven, en uit die verschuiving volgt meteen de richting en de afstand waarover de lens moet bewegen.\n\n## Een voorbeeld\n\nJe filmt je kind dat op een speelplein naar je toe loopt. Met contrastdetectie zie je het beeld soms even 'ademen': wazig, scherp, weer wazig. Fasedetectie volgt vlotter, omdat de camera bij elke meting weet hoe ver het kind verschoven is. Bij dual pixel is elke pixel opgesplitst in twee fotodiodes, links en rechts. Die meten elk een helft van de lens, en voor de foto zelf worden ze gewoon samengeteld.\n\n## Wat onderzoek zegt\n\nCanon introduceerde Dual Pixel CMOS AF in spiegelreflexcamera's. Samsung bracht de techniek in februari 2016 naar de Galaxy S7, volgens Samsung de eerste smartphone met zo'n sensor. Samsung schreef dat elke pixel meedoet aan fasedetectie, terwijl gewone gsm-camera's met fasedetectie daarvoor minder dan 1 procent van hun pixels gebruikten. Die klassieke aanpak werkt met verspreide, speciale meetpixels. Canon benadrukt in zijn uitleg dat contrastdetectie niet meteen weet welke richting de lens uit moet, en fasedetectie wel.\n\n## Nuance of misverstand\n\nContrastdetectie is niet slecht: ze is eenvoudig en kan heel precies zijn. Veel camera's combineren beide: fasedetectie voor de snelle grove stap, contrastdetectie om bij te schaven. Ook fasedetectie heeft structuur nodig om te vergelijken. Een witte muur of een mistige ochtend geeft weinig houvast, en in het donker wordt elke meting ruiziger. Moderne toestellen gebruiken soms ook laser- of dieptesensoren als hulp.\n\n## Wat je ermee doet\n\nTik bij het scherpstellen op een plek met duidelijke randen of tekst. Fotografeer je bewegende kinderen of dieren, gebruik dan de videomodus of serieopnames, zodat de autofocus kan blijven volgen. En als je camera blijft zoeken in weinig licht, zet er even een lamp bij.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">twee beelden vallen samen = scherp</text>\n<ellipse cx=\"80\" cy=\"110\" rx=\"14\" ry=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\">\n<animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;30 0;30 0;0 0\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></ellipse>\n<text x=\"95\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lens</text>\n<line x1=\"20\" y1=\"80\" x2=\"250\" y2=\"110\" stroke=\"#ffd166\" stroke-width=\"2\"/>\n<line x1=\"20\" y1=\"140\" x2=\"250\" y2=\"110\" stroke=\"#06d6a0\" stroke-width=\"2\"/>\n<rect x=\"250\" y=\"60\" width=\"16\" height=\"100\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"258\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pixel</text>\n<circle cx=\"300\" cy=\"100\" r=\"8\" fill=\"#ffd166\"><animate attributeName=\"cy\" values=\"80;110;110;80\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle>\n<circle cx=\"300\" cy=\"120\" r=\"8\" fill=\"#06d6a0\" opacity=\"0.8\"><animate attributeName=\"cy\" values=\"140;110;110;140\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle>\n<text x=\"300\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">L</text>\n<text x=\"300\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">R</text>\n</svg>",
+   "quiz": {
+    "q": "Wat weet fasedetectie dat contrastdetectie uit één meting niet weet?",
+    "o": [
+     "Hoeveel licht er in de kamer is",
+     "In welke richting en hoe ver de lens moet bewegen",
+     "Welke kleur het onderwerp heeft"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Canon: Dual Pixel CMOS AF",
+     "u": "https://www.usa.canon.com/learning/training-articles/training-articles-list/canon-autofocus-series-dual-pixel-cmos-af-explained"
+    },
+    {
+     "t": "Samsung Newsroom: Galaxy S7-camera",
+     "u": "https://news.samsung.com/global/setting-a-new-standard-in-mobile-photography-the-camera-of-the-galaxy-s7"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Hoe een e-mail bewijst van welk domein hij komt",
+   "body": "Met SPF publiceert een domein welke servers namens hem mogen mailen. DKIM zet een digitale handtekening op elk bericht. DMARC controleert of één van beide klopt mét het afzenderdomein dat jij ziet, en zegt wat er bij falen moet gebeuren. Sinds februari 2024 eist Gmail alle drie van wie dagelijks zo'n 5.000 mails of meer stuurt.",
+   "take": "Lees bij een verdachte mail het exacte domein letter per letter: een lookalike met één teken verschil kan alle controles doorstaan.",
+   "deep": "## Hoe het werkt\n\nE-mail werd in een tijd ontworpen waarin niemand aan oplichters dacht: iedereen kon elk afzenderadres invullen. Drie latere standaarden, die allemaal in het DNS van het domein staan, dichten dat gat. SPF is een lijst van servers die mail voor het domein mogen versturen. DKIM laat de verzendende server een cryptografische handtekening zetten; de ontvanger haalt de publieke sleutel op en controleert of de mail onderweg niet gewijzigd is. Het probleem: SPF controleert een technisch 'envelopadres' dat je nooit ziet, en een DKIM-handtekening mag van een ander domein komen. DMARC maakt de koppeling: het eist dat SPF of DKIM slaagt voor hetzelfde domein als in het zichtbare Van-veld. De domeineigenaar kiest ook een beleid: niets doen (p=none), in quarantaine (spam) of weigeren (reject).\n\n## Een voorbeeld\n\nJe krijgt een mail die zegt van je bank te komen, met het juiste domein in het Van-veld. Komt hij van een server van een oplichter, dan faalt SPF, ontbreekt een geldige DKIM-handtekening van de bank en faalt dus DMARC. Staat het beleid van de bank op reject, dan bereikt de mail je inbox niet eens. Daarom wijken oplichters uit naar een domein dat erop lijkt, bijvoorbeeld met een cijfer 0 in plaats van de letter o, of met een extra woord erbij. Dat domein is van hen. Ze stellen er gewoon correcte SPF, DKIM en DMARC voor in, en hun mail slaagt.\n\n## Wat onderzoek zegt\n\nDe afdwinging komt vooral van de grote mailbedrijven. Volgens de richtlijnen van Google moeten sinds 1 februari 2024 alle afzenders minstens SPF of DKIM hebben. Wie bijna 5.000 of meer berichten per dag naar Gmail-adressen stuurt, heeft SPF, DKIM én DMARC nodig, met minstens beleid p=none, en het Van-domein moet aligned zijn met SPF of DKIM. Wie niet voldoet, ziet berichten tijdelijk geweigerd of in de spammap belanden.\n\n## Nuance of misverstand\n\nEen groen slotje of 'geverifieerd' betekent dus alleen: deze mail komt echt van dit domein. Het zegt niets over of dat domein te vertrouwen is. DMARC beschermt evenmin tegen een misleidende weergavenaam, zoals 'Klantendienst Bank' boven een willekeurig Gmail-adres. Bovendien hebben veel domeinen DMARC alleen op p=none staan: dan wordt er gerapporteerd maar niets tegengehouden.\n\n## Wat je ermee doet\n\nKlik bij twijfel op de afzender om het volledige adres te zien en lees het domein van rechts naar links. Heb je een eigen domein, voor een vereniging of een zaak, stel dan SPF, DKIM en DMARC in, begin met p=none en schuif op naar quarantine of reject zodra de rapporten in orde zijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">drie controles op één mail</text>\n<rect x=\"14\" y=\"90\" width=\"64\" height=\"44\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<path d=\"M14 90 L46 114 L78 90\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<line x1=\"14\" y1=\"112\" x2=\"330\" y2=\"112\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\" opacity=\"0.5\"/>\n<g>\n<rect x=\"100\" y=\"45\" width=\"60\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"130\" y=\"65\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">SPF</text>\n<rect x=\"100\" y=\"45\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0.5;0.5;0\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"130\" y=\"94\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">server ok?</text>\n</g>\n<g>\n<rect x=\"180\" y=\"45\" width=\"60\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"210\" y=\"65\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">DKIM</text>\n<rect x=\"180\" y=\"45\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;0.5;0.5;0\" keyTimes=\"0;0.35;0.45;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"210\" y=\"94\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">handtekening?</text>\n</g>\n<g>\n<rect x=\"260\" y=\"140\" width=\"80\" height=\"30\" rx=\"6\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/>\n<text x=\"300\" y=\"160\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">DMARC</text>\n<rect x=\"260\" y=\"140\" width=\"80\" height=\"30\" rx=\"6\" fill=\"#ffd166\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;0.4;0.4;0\" keyTimes=\"0;0.6;0.7;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"300\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">past bij Van:?</text>\n</g>\n<circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M78 112 L130 112 L210 112 L300 112 L300 140\" dur=\"6s\" repeatCount=\"indefinite\"/></circle>\n</svg>",
+   "quiz": {
+    "q": "Waarom houdt DMARC phishing met een lookalike-domein niet tegen?",
+    "o": [
+     "Omdat DMARC alleen werkt op zakelijke mail",
+     "Omdat lookalike-domeinen DKIM niet ondersteunen",
+     "Omdat de oplichter dat domein bezit en het correct kan instellen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Google: Email sender guidelines FAQ",
+     "u": "https://support.google.com/mail/answer/14229414?hl=en"
+    },
+    {
+     "t": "Proofpoint: SPF, DKIM en DMARC",
+     "u": "https://proofpoint.com/us/threat-reference/spf-dkim-dmarc"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Het wekelijkse uur dat je takenlijst betrouwbaar houdt",
+   "body": "David Allen noemt de wekelijkse review de 'critical success factor' van zijn methode Getting Things Done (2001). Elke 7 tot 10 dagen loop je in één à twee uur drie fases door: leegmaken (get clear), bijwerken (get current) en vooruitkijken (get creative). Zonder dat onderhoud raakt je systeem verouderd en vertrouw je het niet meer.",
+   "take": "Blok elke vrijdagmiddag een uur: inboxen leeg, agenda terug en vooruit bekijken, elk project een concrete volgende stap.",
+   "deep": "## Hoe het werkt\n\nGetting Things Done draait om één idee: alles wat je nog moet doen, haal je uit je hoofd en zet je in een betrouwbaar systeem. Maar lijsten verouderen snel. Daarom voorziet Allen een vast moment om alles bij te werken. Fase één, get clear: verwerk losse papiertjes, notities, mails en berichten, en schrijf alles op wat nog in je hoofd rondspookt. Fase twee, get current: overloop je actielijsten, je agenda van de vorige en de komende weken, je lijst 'wachten op' en je projecten. Elk project moet een concrete volgende actie hebben. Fase drie, get creative: bekijk je lijst 'ooit/misschien' en noteer nieuwe ideeën.\n\n## Een voorbeeld\n\nVrijdag, drie uur 's middags. Je maakt je mailbox leeg, verwerkt de notities uit drie vergaderingen en ziet dat je nog wacht op een offerte van de schilder. Je zet een herinnering om hem maandag te bellen. In je agenda staat volgende week een oudercontact: je noteert de vragen die je wilt stellen. Bij het project 'badkamer vernieuwen' stond geen volgende stap, dus je schrijft: 'drie tegelwinkels opzoeken'. Een uur later ga je het weekend in zonder dat gevoel dat je iets vergeet.\n\n## Wat onderzoek zegt\n\nGTD zelf is nauwelijks in gecontroleerde experimenten getest. In 2008 betoogden Francis Heylighen en Clément Vidal, onderzoekers aan de VUB in Brussel, in het vakblad Long Range Planning dat inzichten uit psychologie en cognitiewetenschap de aanpak ondersteunen. Een relevante studie is die van E.J. Masicampo en Roy Baumeister uit 2011. Onafgewerkte doelen blijven in je gedachten opduiken en storen bij andere taken. Maar als proefpersonen een concreet plan voor zo'n doel opschreven, verdwenen die storende effecten, zelfs zonder dat het doel al bereikt was. Dat is precies wat de review doet: aan elk open eind een volgende stap hangen.\n\n## Nuance of misverstand\n\nDe review is geen evaluatie van hoe productief je was, en ook geen schuldgevoelmoment. Het is onderhoud. Veel mensen laten hem als eerste vallen bij drukte, terwijl hij dan het meest oplevert. Allen zelf spreekt over elke 7 tot 10 dagen; een strikt vaste dag is niet heilig. En wie geen GTD gebruikt, haalt er toch iets uit: het principe werkt met elke lijst of app.\n\n## Wat je ermee doet\n\nZet een terugkerende afspraak met jezelf in je agenda, op een moment dat je zelden gestoord wordt. Maak een korte checklist met de drie fases en houd hem bij de hand. Begin met dertig minuten als een uur te veel lijkt; regelmaat is belangrijker dan volledigheid.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wekelijkse review in drie fases</text>\n<rect x=\"30\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0.45;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"75\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">leegmaken</text><rect x=\"135\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"135\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"#ffd166\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0.45;0\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">bijwerken</text><rect x=\"240\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"240\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"#ff6b9d\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0.45;0\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"285\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vooruitkijken</text>\n<line x1=\"120\" y1=\"105\" x2=\"135\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/>\n<line x1=\"225\" y1=\"105\" x2=\"240\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/>\n<path d=\"M75 145 Q180 205 285 145\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" from=\"0\" to=\"-20\" dur=\"2s\" repeatCount=\"indefinite\"/></path>\n<path d=\"M80 141 L70 142 L75 151 Z\" fill=\"#fff\"/>\n<text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">elke 7 tot 10 dagen opnieuw</text>\n</svg>",
+   "quiz": {
+    "q": "Wat moet volgens GTD elk project hebben na de wekelijkse review?",
+    "o": [
+     "Een concrete volgende actie",
+     "Een deadline binnen de week",
+     "Een verantwoordelijke collega"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Getting Things Done: Weekly Review",
+     "u": "https://gettingthingsdone.com/2011/11/gtd-best-practices-review-part-4-of-5/"
+    },
+    {
+     "t": "PubMed: Masicampo & Baumeister 2011",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21688924/"
+    },
+    {
+     "t": "Heylighen & Vidal: GTD Science",
+     "u": "https://web-archive.southampton.ac.uk/cogprints.org/6289/"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Werk je echt in vaste blokken van 90 minuten?",
+   "body": "Slaaponderzoeker Nathaniel Kleitman zag 's nachts cycli van ongeveer 90 minuten en vermoedde dat zo'n basic rest-activity cycle ook overdag doorloopt. Productiviteitsgoeroes maakten daar vaste werkblokken van 90 minuten van. Maar al in 1977 wezen studies erop dat de REM-cyclus vooral aan slaap gebonden is. Overdag zijn ritmes veel vager.",
+   "take": "Gebruik 90 minuten als vertrekpunt, geen wet: noteer een week wanneer je concentratie wegzakt en stem je blokken daarop af.",
+   "deep": "## Hoe het werkt\n\nTijdens de slaap wissel je af tussen diepe slaap en REM-slaap in cycli van ongeveer anderhalf uur. Nathaniel Kleitman, een pionier van het slaaponderzoek aan de Universiteit van Chicago, stelde in de jaren 1960 voor dat dit een uiting is van een dieper ritme dat ook overdag doorloopt: de basic rest-activity cycle (BRAC). Volgens dat idee zou je alertheid ook wakker telkens zo'n 90 tot 110 minuten stijgen en weer dalen. Dat 'ultradiane' ritme (korter dan een dag) is de basis van het populaire advies om in blokken van 90 minuten te werken, met telkens een pauze.\n\n## Een voorbeeld\n\nEen student plant zijn blokdagen strak: 8.30 tot 10 uur studeren, kwartier pauze, 10.15 tot 11.45 uur opnieuw. Werkt dat, dan is dat mooi. Maar of het komt door een biologische klok van precies 90 minuten, of gewoon doordat een vast ritme, regelmatige pauzes en een duidelijk einddoel helpen, valt daaruit niet af te leiden. Een collega die het best gedijt bij blokken van 50 minuten, doet niets verkeerd.\n\n## Wat onderzoek zegt\n\nHet BRAC-idee kreeg al snel tegenwind. In 1977 publiceerden Julie Moses en collega's in Nature een studie met verschoven slaap-waakschema's. Hun conclusie: de REM-cyclus is een slaapafhankelijk ritme en geen uiting van een klok die los van activiteit doorloopt. Dat jaar verscheen ook een artikel van Daniel Kripke en collega's met de veelzeggende titel 'There's no basic rest-activity cycle'. Later onderzoek vond wel aanwijzingen voor schommelingen van ongeveer 90 tot 100 minuten in taakprestaties overdag. Maar die zijn subtiel, verschillen tussen mensen en worden makkelijk overstemd door motivatie, aandacht, cafeïne of een boeiende taak. Het tijdstip van de dag (het circadiane ritme) en hoe lang je al wakker bent, hebben een duidelijker effect op je aandacht.\n\n## Nuance of misverstand\n\nHet misverstand is dus niet dat pauzes nemen helpt, wel dat er een vast biologisch metronoom van 90 minuten zou tikken waar je je werk op moet afstemmen. Dat is uit nachtelijk slaaponderzoek naar de dag doorgetrokken, zonder sterk bewijs. Ritmes overdag bestaan mogelijk, maar zijn te variabel om er een klok op gelijk te zetten.\n\n## Wat je ermee doet\n\nTest zelf. Werk een week in blokken en noteer telkens wanneer je merkt dat je aandacht verslapt: na 40, 60 of 100 minuten? Plan je zwaarste denkwerk op het tijdstip van de dag waarop je het scherpst bent, en neem een echte pauze wanneer je merkt dat je zinnen drie keer leest.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">slaap: duidelijke cycli, overdag: vaag</text>\n<line x1=\"20\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"90\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nacht</text>\n<text x=\"260\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dag</text>\n<line x1=\"175\" y1=\"40\" x2=\"175\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"3 5\" opacity=\"0.6\"/>\n<path d=\"M20 150 Q45 70 70 150 T120 150 T170 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"300\" stroke-dashoffset=\"300\"><animate attributeName=\"stroke-dashoffset\" values=\"300;0;0\" keyTimes=\"0;0.5;1\" dur=\"7s\" repeatCount=\"indefinite\"/></path>\n<path d=\"M180 120 Q195 100 210 125 Q230 150 245 110 Q255 95 275 130 Q300 145 315 115 Q325 105 340 125\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"300\" stroke-dashoffset=\"300\"><animate attributeName=\"stroke-dashoffset\" values=\"300;300;0\" keyTimes=\"0;0.5;1\" dur=\"7s\" repeatCount=\"indefinite\"/></path>\n<text x=\"95\" y=\"55\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">~90 min</text>\n<text x=\"260\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wisselend</text>\n</svg>",
+   "quiz": {
+    "q": "Wat concludeerde een Nature-studie uit 1977 over de 90-minutencyclus?",
+    "o": [
+     "Dat ze overdag sterker is dan 's nachts",
+     "Dat de REM-cyclus vooral aan slaap gebonden is",
+     "Dat ze alleen bij kinderen voorkomt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nature: Moses e.a. 1977",
+     "u": "https://www.nature.com/articles/265360a0"
+    },
+    {
+     "t": "PubMed: ultradiane ritmes in taakprestatie",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/7870505/"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Koks beginnen niet met koken, maar met klaarzetten",
+   "body": "Mise en place betekent letterlijk 'op zijn plaats zetten'. In de keukenbrigade van Auguste Escoffier, die vanaf 1889 de keuken van het Londense Savoy leidde, heeft elke kok een vaste post en ligt alles klaar voor de service begint. Journalist Dan Charnas vertaalde die werkwijze in zijn boek Work Clean naar kantoor- en studiewerk.",
+   "take": "Zet vóór je begint alles klaar: bestanden open, notities erbij, meldingen uit. Ruim op terwijl je werkt, niet pas achteraf.",
+   "deep": "## Hoe het werkt\n\nIn een professionele keuken is er tijdens de service geen tijd om uien te zoeken of een mes te slijpen. Daarom maakt elke kok vooraf zijn mise en place: groenten gesneden, sauzen klaar, gereedschap op een vaste plek. Die discipline past in het brigadesysteem dat Auguste Escoffier (1846-1935) uitwerkte. Volgens Britannica liet hij zich inspireren door zijn tijd in het leger tijdens de Frans-Duitse oorlog: elke persoon in de keuken kreeg een specialisatie, wat efficiënter werkte, de communicatie vlotter maakte en de chef het overzicht gaf. Mise en place is het persoonlijke deel daarvan: jouw post, jouw voorbereiding.\n\n## Een voorbeeld\n\nJe moet vanavond een subsidieaanvraag voor de jeugdbeweging indienen. Zonder voorbereiding spring je tussen mailbox, oude documenten en een rekenblad, en raak je telkens de draad kwijt. Met mise en place leg je eerst alles klaar: het formulier, de begroting van vorig jaar, de cijfers van de penningmeester, een lijstje van de stappen. Je zet je meldingen uit. Daarna schrijf je in één ruk door, en wat je niet meer nodig hebt, sluit je meteen.\n\n## Wat onderzoek zegt\n\nMise en place is een praktijktraditie, geen wetenschappelijk geteste methode. NPR liet in 2014 Dan Charnas vertellen wat hij bij chefs en koksstudenten zag. Sous-chef Greg Barr noemde werken met een propere werkplek misschien wel het kernprincipe. Docent Dwayne LiPuma van het Culinary Institute of America zei dat mise en place koks dwingt rekenschap af te leggen over elke minuut en elke beweging. Chef Bill Telepan liet een kok liever een minuut of twee extra nemen om het juist te doen, omdat een gemiste bestelling opnieuw maken veel meer tijd kost. Volgens Charnas draait het minder om de lijst dan om de voorbereidende houding.\n\n## Nuance of misverstand\n\nMise en place betekent niet eindeloos voorbereiden in plaats van beginnen. In de keuken is de voorbereiding begrensd: de service start op een vast uur. Wie blijft ordenen om het echte werk uit te stellen, gebruikt de methode verkeerd. Ook de strenge brigade zelf is grotendeels verdwenen: Britannica merkt op dat stijgende loonkosten en de vraag naar snellere service de strikt afgebakende taken hebben afgebroken.\n\n## Wat je ermee doet\n\nNeem aan het eind van je werkdag vijf minuten om je mise en place voor morgen te maken: welke taak eerst, welke documenten, wat moet al open staan. Begin de volgende ochtend meteen met die taak. Ruim tussendoor op, zodat je werkplek, op je bureau en op je scherm, nooit een chaos wordt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">eerst klaarzetten, dan koken</text>\n<rect x=\"30\" y=\"120\" width=\"210\" height=\"60\" rx=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<circle cx=\"60\" cy=\"150\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"150\" r=\"14\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0.6;0.6;0\" keyTimes=\"0;0.1;0.85;1\" dur=\"7s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"110\" cy=\"150\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"150\" r=\"14\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0.6;0.6;0\" keyTimes=\"0;0.1;0.85;1\" dur=\"7s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></circle><circle cx=\"160\" cy=\"150\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"150\" r=\"14\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0.6;0.6;0\" keyTimes=\"0;0.1;0.85;1\" dur=\"7s\" begin=\"1.6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"210\" cy=\"150\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"150\" r=\"14\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0.6;0.6;0\" keyTimes=\"0;0.1;0.85;1\" dur=\"7s\" begin=\"2.4000000000000004s\" repeatCount=\"indefinite\"/></circle>\n<text x=\"135\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alles op zijn plaats</text>\n<line x1=\"250\" y1=\"150\" x2=\"278\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/>\n<path d=\"M278 144 L288 150 L278 156 Z\" fill=\"#fff\"/>\n<rect x=\"292\" y=\"125\" width=\"50\" height=\"50\" rx=\"25\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/>\n<text x=\"317\" y=\"154\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">start</text>\n<circle cx=\"317\" cy=\"80\" r=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<line x1=\"317\" y1=\"80\" x2=\"317\" y2=\"64\" stroke=\"#ffd166\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 317 80\" to=\"360 317 80\" dur=\"7s\" repeatCount=\"indefinite\"/></line>\n</svg>",
+   "quiz": {
+    "q": "Wat noemde een sous-chef bij NPR misschien wel het kernprincipe van mise en place?",
+    "o": [
+     "Zo snel mogelijk werken",
+     "Alles zelf willen doen",
+     "Werken met een propere werkplek"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "NPR: Organize like a chef (2014)",
+     "u": "https://www.npr.org/sections/thesalt/2014/08/11/338850091/for-a-more-ordered-life-organize-like-a-ch"
+    },
+    {
+     "t": "Britannica: Auguste Escoffier",
+     "u": "https://www.britannica.com/biography/Auguste-Escoffier"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Beste job gezocht, minder tevreden gevonden",
+   "body": "Psycholoog Barry Schwartz onderscheidt maximizers, die alle opties willen vergelijken, en satisficers, die kiezen zodra iets goed genoeg is. In een studie uit 2006 bij afstuderende studenten vonden maximizers jobs met zo'n 20 procent hoger startloon. Toch waren ze minder tevreden met die job en voelden ze zich slechter tijdens het zoeken.",
+   "take": "Leg vóór een grote keuze je criteria vast. Voldoet een optie aan allemaal? Kies ze en stop met verder vergelijken.",
+   "deep": "## Hoe het werkt\n\nEen maximizer wil de best mogelijke keuze maken en blijft dus zoeken en vergelijken, ook als hij al iets goeds gevonden heeft. Een satisficer, een term van Nobelprijswinnaar Herbert Simon, legt vooraf een lat en kiest de eerste optie die erover gaat. Dat klinkt als een verschil in ambitie, maar het gaat om een denkstijl. Het probleem voor maximizers is dat elke gekozen optie concurreert met alle opties die ze níet kozen. Hoe meer keuze, hoe meer ruimte voor twijfel en spijt.\n\n## Een voorbeeld\n\nTwee pas afgestudeerde ingenieurs zoeken werk. De ene heeft drie voorwaarden: interessant werk, haalbare pendel, correct loon. Bij het tweede aanbod dat aan alles voldoet, tekent ze. De andere solliciteert overal, vergelijkt elk extralegaal voordeel, vraagt rond wat vrienden verdienen en blijft twijfelen. Hij landt een beter betaalde job, maar denkt maanden later nog aan dat andere aanbod met de bedrijfswagen.\n\n## Wat onderzoek zegt\n\nBarry Schwartz en collega's, onder wie Sonja Lyubomirsky, publiceerden in 2002 in het Journal of Personality and Social Psychology een schaal om maximaliseren te meten. Maximizers rapporteerden duidelijk minder levenstevredenheid, geluk, optimisme en zelfwaardering, en meer spijt, perfectionisme en depressieve gevoelens. Ze vergeleken zich ook vaker met anderen. In 2006 volgden Sheena Iyengar, Rachael Wells en Schwartz in Psychological Science afstuderende studenten tijdens hun zoektocht naar werk. Maximizers haalden jobs met een startloon dat ongeveer 20 procent hoger lag; Schwartz sprak bij NPR over zo'n 7.500 dollar. Toch waren ze minder tevreden met de job die ze kregen en voelden ze zich tijdens het hele proces negatiever. Volgens de onderzoekers kwam dat doordat ze sterker leunden op wat anderen deden en bleven hangen bij opties die ze niet hadden genomen.\n\n## Nuance of misverstand\n\nSatisficen is geen genoegen nemen met middelmaat: de lat kan hoog liggen, zolang ze vastligt. Later onderzoek toont ook dat de meetschaal van 2002 meerdere dingen door elkaar meet, zoals hoge normen en moeilijk kunnen kiezen. Vooral dat laatste lijkt samen te hangen met ontevredenheid, niet ambitie op zich. Bovendien gaat het om verbanden: wie al somber is, zoekt misschien ook anders.\n\n## Wat je ermee doet\n\nMaximaliseer alleen bij keuzes die echt veel uitmaken en die je moeilijk kunt terugdraaien. Voor al de rest, van een nieuwe stofzuiger tot een restaurant, kies je de eerste optie die aan je vooraf bepaalde criteria voldoet. Begrens ook je zoektijd, en stop met vergelijken nadat je gekozen hebt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">beter loon, minder tevreden</text>\n<line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"110\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">loon</text>\n<text x=\"250\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tevredenheid</text>\n<rect x=\"70\" y=\"80\" width=\"30\" height=\"100\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;100;100\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;80;80\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"120\" y=\"97\" width=\"30\" height=\"83\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;83;83\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;97;97\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"210\" y=\"110\" width=\"30\" height=\"70\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;0;70;70\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;180;110;110\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"260\" y=\"80\" width=\"30\" height=\"100\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;0;100;100\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;180;80;80\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect>\n<rect x=\"40\" y=\"40\" width=\"12\" height=\"12\" fill=\"#ffd166\"/>\n<text x=\"58\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">maximizer</text>\n<rect x=\"150\" y=\"40\" width=\"12\" height=\"12\" fill=\"#06d6a0\"/>\n<text x=\"168\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">satisficer</text>\n</svg>",
+   "quiz": {
+    "q": "Wat vonden Iyengar, Wells en Schwartz (2006) bij maximizers die werk zochten?",
+    "o": [
+     "Hoger startloon, maar minder tevreden",
+     "Lager loon, maar gelukkiger",
+     "Geen verschil met satisficers"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Swarthmore: Iyengar e.a. 2006",
+     "u": "https://works.swarthmore.edu/fac-psychology/104/"
+    },
+    {
+     "t": "PubMed: Schwartz e.a. 2002",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/12416921/"
+    },
+    {
+     "t": "NPR: The mechanics of choice",
+     "u": "https://www.npr.org/2006/04/25/5361844/the-mechanics-of-choice-more-isnt-always-better"
+    }
+   ],
+   "date": "2026-12-03T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Je werkt waarschijnlijk minder uren dan je denkt",
+   "body": "Vraag mensen hoeveel uur ze per week werken en hun schatting ligt hoger dan wat hun tijdsdagboek toont. John Robinson en Vlaamse onderzoekers van de VUB vonden in 2011 een overschatting van zo'n 5 tot 10 procent, vooral bij wie lange werkweken opgeeft. Een dagboek dwingt je te noteren wat je werkelijk deed, niet wat je denkt.",
+   "take": "Hou één gewone week per kwartier bij wat je doet. Vergelijk het totaal daarna met je schatting vooraf.",
+   "deep": "## Hoe het werkt\n\nOp de vraag 'hoeveel uur werk je gewoonlijk per week?' geef je een ruwe schatting. Je denkt aan je drukste dagen, telt de lunch of het mailen in de trein soms mee, en vergeet de dag dat je vroeger stopte. In een tijdsdagboek noteer je daarentegen per dag wat je van uur tot uur deed. Werk wordt dan geteld als activiteit, niet als indruk. Onderzoekers vergelijken beide methodes om te zien hoe goed mensen hun eigen tijd inschatten.\n\n## Een voorbeeld\n\nEen leerkracht schat dat ze 50 uur per week werkt. Ze houdt één week een dagboek bij: lesgeven, verbeteren, oudercontacten, mails. Er komen inderdaad lange avonden voor, maar ook een woensdagnamiddag zonder werk en pauzes die ze in haar hoofd als werktijd rekende. Het totaal ligt lager dan gedacht. Het omgekeerde kan ook: wie met korte taken versnipperd werkt, ontdekt soms waar de uren écht naartoe gaan.\n\n## Wat onderzoek zegt\n\nDe Amerikaanse socioloog John Robinson onderzocht dit al decennialang. In 2011 publiceerde hij in de Monthly Labor Review van het Amerikaanse Bureau of Labor Statistics een studie met Steven Martin en de VUB-onderzoekers Ignace Glorieux en Joeri Minnen. Ze gebruikten de American Time Use Survey en een Belgische nationale enquête met weekdagboeken. Werkenden schatten hun uren ongeveer 5 tot 10 procent hoger dan wat hun dagboek toonde, en het grootste deel van die overschatting kwam van wie lange werkweken opgaf. In 2014 plaatste BLS-econoom Jay Stewart in hetzelfde blad een kanttekening. De vraag naar gewoonlijke uren overschat inderdaad, maar wie gevraagd wordt naar de werkelijk gewerkte uren van vorige week, zit volgens hem vrij dicht bij de dagboekcijfers.\n\n## Nuance of misverstand\n\nDat betekent niet dat mensen liegen of dat lange werkweken een mythe zijn. Het verschil zit in de vraag: 'gewoonlijk' nodigt uit tot een ruwe, vaak opgewaardeerde schatting, 'vorige week' of 'gisteren' dwingt tot concreet terugdenken. En een overschatting van 5 tot 10 procent is gemiddeld; bij individuen kan het meer of minder zijn, en in beide richtingen.\n\n## Wat je ermee doet\n\nHou één representatieve week bij in blokken van een kwartier, op papier of met een eenvoudige app. Noteer ook pauzes, vergaderingen en mail. Tel daarna op: hoeveel uur was echt werk, en hoeveel daarvan was geconcentreerd werk? Gebruik dat cijfer, niet je gevoel, als je een planning maakt of over werkdruk praat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\">\n<text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geschat versus bijgehouden</text>\n<text x=\"20\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">schatting</text>\n<rect x=\"100\" y=\"64\" width=\"230\" height=\"22\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"100\" y=\"64\" width=\"230\" height=\"22\" rx=\"4\" fill=\"#ff6b9d\" opacity=\"0.7\"><animate attributeName=\"width\" values=\"0;230;230\" keyTimes=\"0;0.4;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect>\n<text x=\"20\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">dagboek</text>\n<rect x=\"100\" y=\"124\" width=\"230\" height=\"22\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/>\n<rect x=\"100\" y=\"124\" width=\"0\" height=\"22\" rx=\"4\" fill=\"#06d6a0\" opacity=\"0.8\"><animate attributeName=\"width\" values=\"0;0;210;210\" keyTimes=\"0;0.4;0.8;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect>\n<line x1=\"310\" y1=\"100\" x2=\"310\" y2=\"160\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/>\n<text x=\"310\" y=\"180\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">5-10% minder</text>\n</svg>",
+   "quiz": {
+    "q": "Wie overschat volgens Robinson e.a. (2011) zijn werkuren het meest?",
+    "o": [
+     "Deeltijdse werkers",
+     "Wie lange werkweken opgeeft",
+     "Wie een tijdsdagboek bijhoudt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "BLS MLR: Overestimated workweek revisited",
+     "u": "https://www.bls.gov/opub/mlr/2011/article/overestimated-workweek-revisited.htm"
+    },
+    {
+     "t": "BLS MLR: Is the workweek really overestimated?",
+     "u": "https://www.bls.gov/opub/mlr/2014/article/is-the-workweek-really-overestimated.htm"
     }
    ],
    "date": "2026-12-03T06:00:00Z"
