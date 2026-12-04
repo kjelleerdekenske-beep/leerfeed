@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:45:26Z",
+ "updated": "2026-12-04T05:46:29Z",
  "cards": [
   {
    "cat": "geld",
@@ -620,6 +620,282 @@
     }
    ],
    "date": "2026-12-04T05:45:26Z"
+  },
+  {
+   "cat": "geld",
+   "title": "In Hongarije verdubbelden de prijzen elke vijftien uur",
+   "body": "In juli 1946 beleefde Hongarije de zwaarste inflatie ooit gemeten. Volgens econoom Steve Hanke verdubbelden de prijzen toen elke 15 uur, goed voor een maandinflatie van 4,19 × 10^16 procent. Op 1 augustus 1946 verving de forint de pengő, en voor één forint moest je 4 × 10^29 pengő inleveren.",
+   "take": "Kijk bij sparen naar je reële rente: rente min inflatie. Ook gewone inflatie van enkele procenten knabbelt jaar na jaar aan je spaarpot.",
+   "deep": "## Hoe het werkt\n\nInflatie betekent dat je met hetzelfde geld minder kunt kopen. Bij hyperinflatie loopt dat proces uit de hand. Een overheid die haar uitgaven niet meer kan betalen, laat bijvoorbeeld massaal geld bijdrukken. Er komt dan veel meer geld in omloop zonder dat er meer goederen zijn, dus stijgen de prijzen. Mensen merken dat hun geld elke dag minder waard wordt en geven het zo snel mogelijk uit. Daardoor stijgen de prijzen nog sneller, en zo ontstaat een vicieuze cirkel waarin vertrouwen in de munt volledig verdwijnt.\n\n## Een voorbeeld\n\nReken even mee met een brood van 3 euro. Bij een verdubbeling om de 15 uur kost dat brood een dag later al ruim 9 euro. Guinness World Records spreekt over een dagelijkse prijsstijging van ongeveer 207 procent op het hoogtepunt. Wie 's ochtends zijn loon kreeg, moest het dus diezelfde dag nog uitgeven, want 's avonds was het al merkbaar minder waard. Na een maand aan dat tempo is een prijs niet meer in mensentaal uit te drukken.\n\n## Wat onderzoek zegt\n\nEconoom Steve Hanke houdt samen met Krus de Hanke-Krus World Hyperinflation Table bij. Hongarije staat daar op de eerste plaats. Hanke situeert de episode van augustus 1945 tot juli 1946. Op het hoogtepunt, in juli 1946, bedroeg de maandinflatie 4,19 × 10^16 procent en verdubbelden de prijzen elke 15 uur. Guinness World Records erkent dezelfde maandelijkse score als hoogste inflatie ooit. Om de chaos te beëindigen voerde Hongarije op 1 augustus 1946 een nieuwe munt in, de forint. Volgens Hanke werd één forint ingeruild tegen 4 × 10^29 pengő, een getal met dertig cijfers.\n\n## Nuance of misverstand\n\nOver de exacte verdubbelingstijd verschillen bronnen een beetje: Hanke noemt 15,0 uur, andere berekeningen komen op ongeveer 15,6 uur. Dat hangt af van de rekenmethode, 'ongeveer 15 uur' is dus de veilige formulering. Een tweede misverstand: de Duitse hyperinflatie van 1923 is bekender, maar in Hankes ranglijst staat Hongarije duidelijk hoger. En hyperinflatie is iets heel anders dan de 2 procent inflatie die de ECB nastreeft: die mikt op een lage, stabiele prijsstijging, net om zulke spiralen te vermijden.\n\n## Wat je ermee doet\n\nJe zult in de eurozone geen Hongaarse toestanden meemaken, maar het principe geldt ook in het klein. Geld op een rekening die minder opbrengt dan de inflatie, verliest elk jaar koopkracht. Vergelijk dus altijd je rente met de inflatie. Ligt de rente lager, dan is je spaarboekje een veilige plek voor een buffer, maar geen plek om vermogen te laten groeien.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Prijs van een brood</text><line x1=\"40\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"40\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"178\" width=\"40\" height=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"130\" y=\"166\" width=\"40\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"142\" width=\"40\" height=\"48\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"270\" y=\"94\" width=\"40\" height=\"96\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;96;96\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"190;94;94\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"80\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">0 u</text><text x=\"150\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">15 u</text><text x=\"220\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">30 u</text><text x=\"290\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">45 u</text><text x=\"80\" y=\"172\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">x1</text><text x=\"150\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">x2</text><text x=\"220\" y=\"136\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">x4</text><text x=\"290\" y=\"88\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">x8</text><text x=\"120\" y=\"70\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">elke 15 uur</text><text x=\"120\" y=\"86\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">dubbel zo duur</text></svg>",
+   "quiz": {
+    "q": "Hoeveel pengő moest je in 1946 inleveren voor één nieuwe forint?",
+    "o": [
+     "4 × 10^29 pengő",
+     "1.000 pengő",
+     "1 miljoen pengő"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Steve Hanke – Hungary",
+     "u": "https://stevehanke.com/web-page-main/hungary"
+    },
+    {
+     "t": "Guinness World Records – Highest inflation rate",
+     "u": "https://www.guinnessworldrecords.com/world-records/762605-highest-inflation-rate-ever"
+    }
+   ],
+   "date": "2026-12-04T05:46:29Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Betalen 'in euro' in het buitenland kost vaak meer",
+   "body": "Een automaat in Praag of een terminal in Londen vraagt soms: euro of lokale munt? Kies je euro, dan rekent de buitenlandse partij om tegen haar eigen koers. Dat heet dynamische valutaconversie. Consumentenkoepel BEUC vond bij automaten opslagen van 2,6 tot 12 procent, terwijl je eigen bank doorgaans 0 tot 3 procent rekent.",
+   "take": "Krijg je buiten de eurozone de keuze, kies dan altijd de lokale munt (kroon, zloty, pond) en laat je eigen bank omrekenen.",
+   "deep": "## Hoe het werkt\n\nBetaal je met je kaart in een land zonder euro, dan moet iemand het bedrag omrekenen. Standaard doet je eigen bank dat, tegen de koers van Visa of Mastercard plus haar eigen kosten. Bij dynamische valutaconversie, kortweg DCC, neemt de winkel, het restaurant of de geldautomaat die omrekening over. Je ziet het bedrag dan meteen in euro, wat geruststellend voelt. Maar de koers wordt bepaald door de partij die je laat betalen, en die bouwt er een stevige marge in.\n\n## Een voorbeeld\n\nJe haalt in Kraków geld af en de automaat vraagt of je het bedrag in euro wilt zien, 'gegarandeerd'. Klik je ja, dan betaal je volgens de cijfers van BEUC al snel enkele procenten meer. Bij een afhaling ter waarde van 200 euro en een opslag van 7,6 procent, het gemiddelde dat BEUC in een Noorse test vond, is dat ruim 15 euro, voor één klik.\n\n## Wat onderzoek zegt\n\nIn een positiepaper uit 2017 bundelde de Europese consumentenkoepel BEUC metingen uit verschillende landen. Bij geldautomaten in EU-landen zonder euro kostte DCC tussen 2,6 en 12 procent meer dan een afhaling in lokale munt. In een Noorse test lag de opslag gemiddeld op 7,6 procent, met uitschieters tot 12,4 procent. Een bank rekent volgens BEUC doorgaans 0 tot 3 procent. De EU reageerde met verordening 2019/518. Sinds 19 april 2020 moeten aanbieders hun omrekenkosten vooraf tonen als procentuele opslag boven de referentiekoers van de ECB, en de overwegingen van de verordening bevestigen dat je DCC mag weigeren en in de munt van de verkoper kunt betalen.\n\n## Nuance of misverstand\n\nBetalen in lokale munt is niet gratis: je eigen bank rekent ook een wisselkoersopslag. Het punt is dat die meestal kleiner is dan wat DCC kost. De Europese transparantieregels gelden bovendien alleen binnen de EU. Buiten de Unie, bijvoorbeeld in het Verenigd Koninkrijk of de Verenigde Staten, kan de informatie op het scherm vager zijn. En let op: het woord 'gegarandeerd' slaat op de vaste koers, niet op een goede koers.\n\n## Wat je ermee doet\n\nKrijg je op een terminal of automaat de keuze, kies dan de munt van het land waar je bent. Vraagt een kelner of je 'in euro' wilt betalen, zeg dan beleefd nee. Bekijk ook vóór je reis welke wisselkoersopslag je eigen bank aanrekent, zodat je weet wat de lokale optie je kost.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"130\" y=\"20\" width=\"100\" height=\"70\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Betalen in</text><text x=\"180\" y=\"68\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">euro of lokaal?</text><line x1=\"150\" y1=\"90\" x2=\"80\" y2=\"140\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M76 143 l4 -8 l5 6 z\" fill=\"#ff6b9d\"/><line x1=\"210\" y1=\"90\" x2=\"280\" y2=\"140\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M284 143 l-9 -2 l5 -6 z\" fill=\"#06d6a0\"/><rect x=\"20\" y=\"146\" width=\"130\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"85\" y=\"166\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Euro (DCC)</text><text x=\"85\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koers van de</text><text x=\"85\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">winkel: 2,6-12%</text><rect x=\"210\" y=\"146\" width=\"130\" height=\"56\" rx=\"6\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"275\" y=\"166\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Lokale munt</text><text x=\"275\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koers van je</text><text x=\"275\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bank: 0-3%</text><circle r=\"6\" fill=\"#06d6a0\"><animateMotion path=\"M210 90 L280 140\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle r=\"6\" fill=\"#ff6b9d\" opacity=\"0.5\"><animateMotion path=\"M150 90 L80 140\" dur=\"3s\" repeatCount=\"indefinite\"/></circle></svg>",
+   "quiz": {
+    "q": "Wat kies je best als een automaat in Praag vraagt in welke munt je wilt betalen?",
+    "o": [
+     "Euro, dan ken je het bedrag precies",
+     "Maakt niet uit, de koers is wettelijk gelijk",
+     "Tsjechische kronen, de lokale munt"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "BEUC – Dynamic currency conversion (2017)",
+     "u": "https://www.beuc.eu/sites/default/files/publications/beuc-x-2017-118_dynamic_currency_conversion_position_paper.pdf"
+    },
+    {
+     "t": "EUR-Lex – Verordening (EU) 2019/518",
+     "u": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32019R0518&from=EN"
+    },
+    {
+     "t": "Europese Commissie – FAQ grensoverschrijdende betalingen",
+     "u": "https://finance.ec.europa.eu/system/files/2019-12/120314-cross-border-payments-directive-faq_en.pdf"
+    }
+   ],
+   "date": "2026-12-04T05:46:29Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Een econoom bouwde de economie na met water",
+   "body": "In 1949 bouwde de Nieuw-Zeelandse econoom Bill Phillips, verbonden aan de London School of Economics, een machine waarin gekleurd water geld voorstelt. Een pomp stuwt het water naar boven, waarna het via tanks en kleppen door de economie stroomt: sparen loopt weg, investeringen vloeien terug. Er werden er zo'n veertien gebouwd.",
+   "take": "Begrijp je een economisch nieuwsbericht niet, teken dan de geldstroom als buizen: waar loopt geld weg, waar komt het terug?",
+   "deep": "## Hoe het werkt\n\nDe Phillips-machine, ook MONIAC genoemd, is een analoge computer van glazen tanks, buizen en kleppen. Onderaan staat een grote tank met al het geld van de economie. Een pomp brengt het water naar de top, en van daaruit stroomt het naar beneden via verschillende kanalen. Een deel gaat naar consumptie, een deel wordt gespaard en loopt weg uit de uitgavenstroom. Investeringen en overheidsuitgaven pompen water terug in de stroom, belastingen halen er weer uit. Ook import en export zijn aparte in- en uitstromen. Door een klep te draaien, bijvoorbeeld een hogere belasting, zie je letterlijk hoe het waterpeil elders zakt.\n\n## Een voorbeeld\n\nStel dat Belgische gezinnen uit onzekerheid meer gaan sparen. Op de machine draai je dan de spaarklep verder open. Er loopt meer water weg uit de uitgavenstroom, dus komt er minder aan bij bedrijven en daalt het niveau van het nationaal inkomen. Draai je daarna de investeringskraan open, dan zie je hoe dat inkomen weer stijgt. Studenten zien zo met hun eigen ogen iets wat in een handboek een rij vergelijkingen is.\n\n## Wat onderzoek zegt\n\nHet Science Museum in Londen bewaart een exemplaar uit 1949 dat als lesmateriaal aan de London School of Economics werd gebruikt. Het staat tentoongesteld in de wiskundegalerij. De economiefaculteit van de universiteit van Cambridge bezit een andere machine. Volgens de faculteit is de oorspronkelijke waterpomp afkomstig uit een Lancaster-bommenwerper en brengt die nog altijd het water naar boven; andere onderdelen moesten worden vernieuwd. Engineering New Zealand schat dat er ongeveer veertien exemplaren zijn gebouwd.\n\n## Nuance of misverstand\n\nDe machine is geen kristallen bol. Ze toont hoe geldstromen met elkaar samenhangen en hoe een ingreep met vertraging doorwerkt, maar ze vereenvoudigt de economie sterk. Verwachtingen, paniek op financiële markten of veranderende technologie zitten er niet in. Bronnen zijn het ook niet eens over hoeveel machines vandaag nog werken: de Cambridge-faculteit schreef in 2022 dat haar exemplaar een paar jaar was opgeslagen en niet meer draaide. Het blijft vooral een didactisch meesterwerk.\n\n## Wat je ermee doet\n\nGebruik het beeld van stromend water als je economisch nieuws leest. Hoort je dat de spaarquote stijgt, vraag je dan af waar dat geld uit de bestedingsstroom wegloopt. Hoor je over overheidsinvesteringen, zoek dan waar het water terug in het systeem komt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"140\" y=\"20\" width=\"80\" height=\"34\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"42\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">inkomen</text><rect x=\"40\" y=\"110\" width=\"80\" height=\"34\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"80\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">sparen</text><rect x=\"240\" y=\"110\" width=\"80\" height=\"34\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"280\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">uitgaven</text><rect x=\"120\" y=\"170\" width=\"120\" height=\"36\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"122\" y=\"188\" width=\"116\" height=\"16\" fill=\"#06d6a0\" opacity=\"0.6\"><animate attributeName=\"height\" values=\"16;8;16\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"188;196;188\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tank met geld</text><path d=\"M170 54 L80 110 M190 54 L280 110 M80 144 L150 170 M280 144 L210 170 M240 188 L330 188 L330 37 L220 37\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><text x=\"344\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pomp</text></svg>",
+   "quiz": {
+    "q": "Wat stelt het water voor in de machine van Bill Phillips?",
+    "o": [
+     "Grondstoffen zoals olie",
+     "Geld dat door de economie stroomt",
+     "Arbeiders die van job veranderen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Science Museum Group – Phillips Economic Computer",
+     "u": "https://collection.sciencemuseumgroup.org.uk/objects/co64127/phillips-economic-computer-analog-computer"
+    },
+    {
+     "t": "University of Cambridge – Phillips Machine (2022)",
+     "u": "https://www.econ.cam.ac.uk/news/2022/trickle-down-economics-phillips-machine-shows-how-macroeconomy-flows"
+    },
+    {
+     "t": "Engineering New Zealand – MONIAC",
+     "u": "https://www.engineeringnz.org/programmes/heritage/heritage-records/moniac-and-bill-phillips/"
+    }
+   ],
+   "date": "2026-12-04T05:46:29Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Wie luider adverteert dan zijn marktaandeel, groeit meestal",
+   "body": "Share of voice is jouw aandeel in alle reclame van je categorie. Ligt dat hoger dan je marktaandeel, dan heb je 'excess share of voice' (ESOV). Les Binet en Peter Field vonden in de databank van het Britse IPA dat 10 punten ESOV gemiddeld 0,6 punt extra marktaandeel per jaar oplevert, en 0,7 punt in B2B.",
+   "take": "Schat je reclame-aandeel in je sector en leg het naast je marktaandeel. Zit je eronder, verwacht dan eerder krimp dan groei.",
+   "deep": "## Hoe het werkt\n\nJe meet twee getallen. Je marktaandeel is welk deel van de verkoop in je categorie naar jou gaat. Je share of voice is welk deel van alle reclame in die categorie van jou komt, vaak gemeten in mediabudget. Trek je het eerste van het tweede af, dan krijg je de excess share of voice. Is die positief, dan roep je relatief luider dan je grootte doet vermoeden, en dat blijkt op termijn groei te voorspellen. Is ze negatief, dan dreigen concurrenten je stilaan te overstemmen.\n\n## Een voorbeeld\n\nEen Vlaamse brouwerij heeft 10 procent van de markt voor speciaalbier. Ze besteedt 20 procent van alle reclamebudgetten in die categorie. Haar ESOV is dus 10 punten. Volgens de vuistregel van Binet en Field mag ze dan gemiddeld zo'n 0,6 punt marktaandeel per jaar winnen, naar ongeveer 10,6 procent. Dat lijkt weinig, maar het stapelt zich op zolang ze die voorsprong in stemvolume volhoudt.\n\n## Wat onderzoek zegt\n\nHet idee gaat terug op John Philip Jones, die in januari 1990 in Harvard Business Review het artikel 'Ad Spending: Maintaining Market Share' publiceerde. Hij onderscheidde kleine 'investerende' merken, die meer adverteren dan hun marktaandeel, van grote merken die met relatief minder reclame hun aandeel vasthouden. Later analyseerden Les Binet en Peter Field effectiviteitsdata uit de databank van het Institute of Practitioners in Advertising. In een rapport met het B2B Institute van LinkedIn vonden ze dat 10 procent ESOV leidt tot 0,7 procent marktaandeelgroei per jaar in B2B-markten, tegenover 0,6 procent bij consumentenmerken.\n\n## Nuance of misverstand\n\nHet is een gemiddelde, geen natuurwet. Een zwakke campagne levert minder op, sterke creativiteit meer, en in sommige categorieën werkt het verband anders. Extra reclame kost ook geld: meer marktaandeel is pas zinvol als de marge die investering terugbetaalt. Grote merken hebben het voordeel dat ze met een share of voice onder hun marktaandeel toch stabiel kunnen blijven. En de regel zegt niets over sociale media-likes: het gaat om betaalde aandacht in verhouding tot de concurrentie.\n\n## Wat je ermee doet\n\nZoek uit hoeveel je concurrenten ongeveer aan reclame uitgeven en bereken je eigen aandeel. Wil je groeien, plan dan een share of voice boven je marktaandeel, en hou dat meerdere jaren vol in plaats van één grote campagne te doen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"90\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Marktaandeel</text><text x=\"270\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Aandeel reclame</text><rect x=\"65\" y=\"60\" width=\"50\" height=\"130\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"65\" y=\"150\" width=\"50\" height=\"40\" fill=\"rgba(255,255,255,0.14)\"/><text x=\"90\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">10%</text><rect x=\"245\" y=\"60\" width=\"50\" height=\"130\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"245\" y=\"110\" width=\"50\" height=\"80\" fill=\"#ffd166\"/><text x=\"270\" y=\"104\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">20%</text><line x1=\"245\" y1=\"150\" x2=\"115\" y2=\"150\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"180\" y=\"128\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">+10 punten</text><text x=\"180\" y=\"143\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ESOV</text><rect x=\"65\" y=\"144\" width=\"50\" height=\"6\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;6;6\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"150;144;144\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"210\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">groei ca. 0,6 punt per jaar</text></svg>",
+   "quiz": {
+    "q": "Een merk heeft 5% marktaandeel en 15% van alle reclame in zijn categorie. Hoe groot is zijn ESOV?",
+    "o": [
+     "3 keer",
+     "20 punten",
+     "10 punten"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "LinkedIn B2B Institute – The Share of Voice Rule",
+     "u": "https://business.linkedin.com/en-uk/marketing-solutions/blog/posts/B2B-Marketing/2020/The-B2B-Marketers-Guide-To-The-Share-of-Voice-Rule"
+    },
+    {
+     "t": "Jones (1990), Harvard Business Review – Semantic Scholar",
+     "u": "https://www.semanticscholar.org/paper/Ad-spending:-maintaining-market-share.-Jones/d91a1763bd7b1de543fd821a00f2b05a5f9a822e"
+    }
+   ],
+   "date": "2026-12-04T05:46:29Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "De colafles moest je herkennen in het donker",
+   "body": "In 1915 vroeg Coca-Cola glasfabrikanten om een fles die je herkent als je ze in het donker voelt, en zelfs als ze gebroken op de grond ligt. De Root Glass Company uit Terre Haute in Indiana won. Medewerker Earl Dean liet zich inspireren door een afbeelding van een cacaovrucht. Het ontwerp werd op 16 november 1915 gepatenteerd.",
+   "take": "Test je verpakking of logo blind: herkent iemand het aan alleen de vorm, een fragment of de kleur? Dan heb je een sterk merkkenmerk.",
+   "deep": "## Hoe het werkt\n\nEen merk wil niet alleen gekozen worden, het wil ook meteen herkend worden. In 1915 vroeg Coca-Cola daarom om 'een nieuwe fles, een onderscheidende verpakking': een verpakking die zelf het merk werd. Een fles met een eigen silhouet en ribbels kun je herkennen met je ogen, je vingers en zelfs aan een scherf. Zo hoeft de klant het etiket niet te lezen om te weten wat hij vasthoudt.\n\n## Een voorbeeld\n\nDenk aan een volle koelbox op een warme dag aan de Belgische kust. Zonder te kijken graai je tussen het ijs en voel je meteen welk flesje de cola is, puur door de vorm. Dat is exact het scenario waar de opdracht van 1915 om draaide.\n\n## Wat onderzoek zegt\n\nVolgens het High Museum of Art in Atlanta luidde de opdracht: een fles die iemand zou herkennen 'zelfs als hij ze in het donker voelde', en zo gevormd dat je ook een gebroken fles meteen herkent. Bij de Root Glass Company stelde Chapman J. Root een team samen met fabrieksleider Alexander Samuelson, boekhouder Clyde Edwards en machinist Earl R. Dean. Dean zocht in de bibliotheek van Terre Haute naar informatie over de coca of de kolanoot, maar vond in een encyclopedie een afbeelding van een cacaovrucht en baseerde zijn ontwerp op die vorm. Het eerste prototype was in het midden te breed en zou wankelen op de lopende band; Dean paste de verhoudingen aan. Het patent op 16 november 1915 stond op naam van Samuelson. Coca-Cola meldt dat de fles in 1977 als merk werd geregistreerd bij het Amerikaanse octrooibureau.\n\n## Nuance of misverstand\n\nDe cacaovrucht heeft niets te maken met de ingrediënten van cola: het was een vergissing die goed uitdraaide. Wie de echte ontwerper is, blijft ook omstreden. De familie van Dean vindt dat hij te weinig erkenning kreeg, terwijl het patent op naam van Samuelson staat en historici de eer vaak over het hele team verdelen.\n\n## Wat je ermee doet\n\nKijk naar je eigen merk, zaak of vereniging. Welke vorm, kleur of klank is zo eigen dat mensen je herkennen zonder je naam te zien? Bescherm en herhaal dat element consequent, en verander het niet zomaar bij elke nieuwe campagne.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M168 20 h24 v30 q0 12 10 26 q14 22 0 44 q-10 16 0 34 q12 24 0 46 h-64 q-12 -22 0 -46 q10 -18 0 -34 q-14 -22 0 -44 q10 -14 10 -26 z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M168 20 h24 v30 q0 12 10 26 q14 22 0 44 q-10 16 0 34 q12 24 0 46 h-64 q-12 -22 0 -46 q10 -18 0 -34 q-14 -22 0 -44 q10 -14 10 -26 z\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"40 400\"><animate attributeName=\"stroke-dashoffset\" values=\"440;0\" dur=\"5s\" repeatCount=\"indefinite\"/></path><text x=\"70\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">voelbaar</text><text x=\"70\" y=\"86\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">in het donker</text><text x=\"290\" y=\"70\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">herkenbaar</text><text x=\"290\" y=\"86\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">in scherven</text><path d=\"M262 120 l12 -8 l6 14 z M286 130 l14 4 l-6 12 z M268 146 l10 -2 l2 14 z\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"180\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Root Glass Company, 1915</text></svg>",
+   "quiz": {
+    "q": "Waardoor liet ontwerper Earl Dean zich inspireren voor de contourfles?",
+    "o": [
+     "Een kolanoot",
+     "Een cacaovrucht",
+     "Een vrouwensilhouet"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "High Museum of Art – The Coca-Cola Bottle at 100",
+     "u": "https://high.org/exhibition/the-coca-cola-bottle-an-american-icon-at-100/"
+    },
+    {
+     "t": "Coca-Cola – Who designed the contour bottle?",
+     "u": "https://www.coca-cola.com/ke/en/about-us/faq/who-designed-the-coca-cola-contour-bottle"
+    },
+    {
+     "t": "Indiana Historical Bureau – Birthplace of the contour bottle",
+     "u": "https://discoverindianahistory.org/items/show/614"
+    }
+   ],
+   "date": "2026-12-04T05:46:29Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Vandaag 100 euro, maar over een jaar wacht je",
+   "body": "Een beloning die dichtbij is, weegt onevenredig zwaar. Daarom grijpen mensen vaak naar 100 euro vandaag in plaats van 110 morgen, maar kiezen ze de 110 euro als beide pas over een jaar komen. Onderzoeker George Ainslie beschreef zulke voorkeursomkeringen. Kirby en Herrnstein zagen in 1995 dat 34 van hun 36 proefpersonen zo omsloegen.",
+   "take": "Beslis over sparen of sporten op een rustig moment vooraf, en leg het vast met een automatische overschrijving of geboekte les.",
+   "deep": "## Hoe het werkt\n\nEconomen gingen lang uit van een constant ongeduld: elke extra dag wachten kost je even veel waarde, of hij nu morgen valt of over een jaar. Dat noemen ze exponentieel verdisconteren, en dan blijft een voorkeur tussen twee beloningen stabiel. Mensen werken anders. De waarde van een beloning zakt heel steil bij de eerste uren of dagen uitstel, en daarna nog nauwelijks. Die kromme heet hyperbolisch. Het gevolg: van ver lijkt een dag extra wachten niets, maar zodra de kleinere beloning binnen handbereik komt, krijgt ze plots de bovenhand. Je voorkeur keert om.\n\n## Een voorbeeld\n\nIn december beslis je dat je vanaf januari elke dinsdag gaat zwemmen in het stedelijk zwembad van Gent. Van ver is het voordeel van fit worden duidelijk groter dan een avond in de zetel. Maar op een koude dinsdagavond in januari is de zetel nú en het voordeel van zwemmen ver weg. Precies op dat moment keert je keuze om, ook al ben je niet van gedacht veranderd over wat je eigenlijk wilt.\n\n## Wat onderzoek zegt\n\nOnderzoeker George Ainslie beschreef in zijn werk rond 'picoeconomie' hoe hyperbolische curves tot voorkeursomkering leiden. Samen met Haendel vond hij in 1983 zulke omkeringen ook bij echte en hypothetische geldprijzen. Volgens het Nobelcomité leverde Richard Thaler in 1981 het eerste experimentele bewijs voor hyperbolisch verdisconteren bij mensen: op korte termijn rekenden proefpersonen veel steiler af. Kris Kirby en Richard Herrnstein publiceerden in 1995 in Psychological Science een test waarin 34 van de 36 deelnemers overschakelden van een grotere, latere beloning naar een kleinere, vroegere zodra beide dichterbij kwamen.\n\n## Nuance of misverstand\n\nDe exacte wiskundige vorm blijft omstreden: sommige studies vinden niet alle voorspellingen van het hyperbolische model terug, en het ongeduld hangt ook af van de grootte van de bedragen. Het voorbeeld van 100 tegen 110 euro is een illustratie van het patroon, geen vaste wet voor iedereen. En voorkeur voor nu is niet altijd irrationeel: wie onzeker is of de latere beloning er echt komt, doet er soms goed aan te kiezen voor zekerheid.\n\n## Wat je ermee doet\n\nGebruik je verre, rustige blik om je toekomstige zelf vast te binden. Zet een doorlopende spaaropdracht op de dag na je loon, boek je sportles op voorhand of laat je pensioensparen automatisch lopen. Zo hoef je de keuze niet opnieuw te maken op het moment dat de verleiding het grootst is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"30\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M345 190 l-7 -4 v8 z\" fill=\"#fff\"/><text x=\"335\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">tijd</text><line x1=\"250\" y1=\"190\" x2=\"250\" y2=\"60\" stroke=\"#ffd166\" stroke-width=\"3\"/><text x=\"250\" y=\"52\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">100 euro</text><line x1=\"290\" y1=\"190\" x2=\"290\" y2=\"40\" stroke=\"#06d6a0\" stroke-width=\"3\"/><text x=\"300\" y=\"32\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">110 euro</text><path d=\"M60 182 Q220 170 248 60\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path d=\"M60 178 Q260 160 288 40\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"190\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"x1\" values=\"60;240;60\" dur=\"7s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"60;240;60\" dur=\"7s\" repeatCount=\"indefinite\"/></line><text x=\"30\" y=\"80\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">jij nu</text><text x=\"130\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ver weg: wachten</text><text x=\"130\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lijkt goedkoop</text></svg>",
+   "quiz": {
+    "q": "Wat is typisch voor hyperbolisch verdisconteren?",
+    "o": [
+     "Voorkeuren keren om naarmate een beloning dichterbij komt",
+     "Je ongeduld is elke dag precies even groot",
+     "Je kiest altijd de grootste beloning"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Nobelprijs Economie 2017 – Scientific Background",
+     "u": "https://www.nobelprize.org/uploads/2018/06/advanced-economicsciences2017.pdf"
+    },
+    {
+     "t": "Kirby & Herrnstein (1995), Psychological Science",
+     "u": "https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1995.tb00311.x/"
+    },
+    {
+     "t": "Ainslie – Picoeconomics",
+     "u": "https://www.picoeconomics.org/HTarticles/HDvCF/HDvCF2.html"
+    }
+   ],
+   "date": "2026-12-04T05:46:29Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Negen op tien statineklachten kwamen ook met een nepmiddel",
+   "body": "In de SAMSON-studie van Imperial College kregen 60 mensen die met cholesterolverlagers (statines) gestopt waren twaalf maandflesjes: vier met statine, vier met placebo, vier leeg. Ze wisten niet welke. Gemiddelde klachtenscore: 8,0 zonder pil, 15,4 met placebo, 16,3 met statine. Zo'n 90 procent van de klachten kwam dus ook bij de nepmiddelen voor.",
+   "take": "Krijg je klachten na een nieuw medicijn, stop niet op eigen houtje. Bespreek met je huisarts of een gerichte test mogelijk is.",
+   "deep": "## Hoe het werkt\n\nHet placebo-effect is bekend: een pil zonder werkzame stof kan je beter doen voelen. Het nocebo-effect is de keerzijde. Wie verwacht dat een middel bijwerkingen geeft, let scherper op elk pijntje, schrijft gewone kwaaltjes toe aan de pil en voelt zich daardoor echt slechter. De klachten zijn niet ingebeeld: ze zijn voelbaar, maar ze komen niet van de werkzame stof. Bij statines, die het cholesterol verlagen, lezen veel mensen over spierpijn, en dat maakt hen extra alert.\n\n## Een voorbeeld\n\nEen zestiger uit Leuven begint met een statine, leest de bijsluiter en voelt een paar dagen later stijve benen. Hij besluit te stoppen. Volgens SAMSON is de kans groot dat hij met een placebo bijna even veel last zou hebben gehad. Stoppen kan wel een echte prijs hebben: een hoger risico op hart- en vaatziekten.\n\n## Wat onderzoek zegt\n\nOnderzoekers van Imperial College London, onder leiding van James Howard, publiceerden de resultaten in november 2020 in The New England Journal of Medicine; de British Heart Foundation financierde mee. De 60 deelnemers hadden eerder statines gestaakt door bijwerkingen. Ze kregen twaalf flesjes voor een jaar, in willekeurige volgorde, en noteerden dagelijks hun klachten op een smartphone. Van hen voltooiden 49 het volledige jaar. De gemiddelde klachtenscore bedroeg 8,0 in maanden zonder pil, 15,4 met placebo en 16,3 met atorvastatine. Het verschil tussen placebo en statine was niet significant. De verhouding van 15,4 op 16,3 komt neer op ongeveer 90 procent. Zes maanden na de studie, nadat ze hun eigen resultaten te zien kregen, was de helft, 30 van de 60, opnieuw met een statine begonnen.\n\n## Nuance of misverstand\n\nDe studie bewijst niet dat statines nooit bijwerkingen geven. Ze was klein, ging alleen over mensen bij wie klachten snel na de start optraden, en de 90 procent is een groepsverhouding, geen uitspraak over elke individuele patiënt. Een latere analyse in de Harvard Data Science Review had bovendien statistische kritiek op de gebruikte nocebo-verhouding. Wat wel overeind blijft: ook klachten op een nepmiddel zijn reëel, en verwachtingen kunnen ze flink aanwakkeren.\n\n## Wat je ermee doet\n\nMerk je klachten na een nieuw geneesmiddel, noteer dan wanneer ze optreden en bespreek ze met je huisarts voor je stopt. Soms helpt een andere dosis of een ander middel, en soms blijkt de pil niet de schuldige.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Gemiddelde klachtenscore</text><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"116\" width=\"50\" height=\"64\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"85\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">8,0</text><text x=\"85\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geen pil</text><rect x=\"155\" y=\"57\" width=\"50\" height=\"123\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"49\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">15,4</text><text x=\"180\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">placebo</text><rect x=\"250\" y=\"50\" width=\"50\" height=\"130\" fill=\"#ff6b9d\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"275\" y=\"42\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">16,3</text><text x=\"275\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">statine</text><text x=\"180\" y=\"214\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">90% van de klachten ook bij placebo</text></svg>",
+   "quiz": {
+    "q": "Wat kregen de deelnemers aan de SAMSON-studie tijdens het onderzoeksjaar?",
+    "o": [
+     "Twaalf maanden een statine",
+     "Zes maanden statine, zes maanden niets",
+     "Vier maanden statine, vier placebo, vier niets"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Imperial College London – SAMSON (2020)",
+     "u": "https://www.imperial.ac.uk/news/208436/patients-taking-statins-experience-similar-side/"
+    },
+    {
+     "t": "British Heart Foundation – Statin or dummy pill",
+     "u": "https://www.bhf.org.uk/what-we-do/news-from-the-bhf/news-archive/2020/november/no-difference-in-side-effects-with-a-statin-or-dummy-pill"
+    },
+    {
+     "t": "American College of Cardiology – SAMSON",
+     "u": "https://www.acc.org/latest-in-cardiology/articles/2020/11/12/20/28/sun-1028am-samson-aha-2020"
+    }
+   ],
+   "date": "2026-12-04T05:46:29Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Passief worden is de standaard, controle leer je",
+   "body": "In 1967 gaven Martin Seligman en Steven Maier honden schokken die ze wel of niet konden stoppen. Wie geen controle had, probeerde later vaak niet eens te ontsnappen: aangeleerde hulpeloosheid. In 2016 draaiden ze hun eigen verklaring om. Hersenonderzoek toont dat passiviteit de standaardreactie op langdurige stress is, en dat het brein juist controle moet leren opmerken.",
+   "take": "Geef jezelf of je kind bij een moeilijke taak kleine, zichtbare successen: ervaren dat je invloed hebt, beschermt tegen opgeven.",
+   "deep": "## Hoe het werkt\n\nBij een onaangename, aanhoudende situatie schakelen zoogdieren volgens Maier en Seligman eerst automatisch naar passiviteit en angst. Een hersenkern diep in de hersenstam, de dorsale raphekern, stuurt die reactie aan. Merkt het brein dat je gedrag de situatie wél beïnvloedt, dan grijpt een deel van de prefrontale schors in. Dat gebied, de prelimbische zone, detecteert controle en remt de raphekern af. Hulpeloosheid is dus niet iets wat je bijleert; wat je leert, is dat je invloed hebt.\n\n## Een voorbeeld\n\nEen student in Antwerpen zakt twee keer voor statistiek, telkens na hard studeren. Bij de derde poging begint hij nauwelijks nog. Dat lijkt luiheid, maar het past bij het patroon: hij ervaart geen verband meer tussen inspanning en resultaat. Wat helpt, is niet een preek, maar een reeks kleine oefeningen waarin hij zelf ziet dat werken wél punten oplevert.\n\n## Wat onderzoek zegt\n\nIn 1967 onderzochten Seligman en Maier aan de universiteit van Pennsylvania honden in drie groepen. Eén groep kon schokken stoppen door tegen een paneel te duwen, een tweede, gekoppelde groep kreeg precies dezelfde schokken zonder invloed, en een derde groep kreeg geen schokken. Daarna konden alle honden in een 'shuttle box' ontsnappen door over een laag schotje te springen. De meeste honden uit de groep zonder controle deden dat niet, de andere leerden het vlot. Honden die eerst hadden geleerd te ontsnappen, werden later niet hulpeloos. In 2016 publiceerden Maier en Seligman in Psychological Review 'Learned helplessness at fifty'. Op basis van neurowetenschappelijk onderzoek concludeerden ze dat de oorspronkelijke theorie het mechanisme omgekeerd had: passiviteit is de standaard, controle wordt gedetecteerd.\n\n## Nuance of misverstand\n\nDe term 'aangeleerde hulpeloosheid' blijft in gebruik, maar is dus eigenlijk misleidend. Het gaat ook niet om een vast karaktertrekje: niet elk dier en niet elke mens reageert zo, en het onderzoek gebeurde grotendeels bij dieren, met methoden die vandaag ethisch ter discussie staan. Vertalingen naar depressie bij mensen zijn een hypothese, geen één-op-één kopie.\n\n## Wat je ermee doet\n\nZoek in moeilijke periodes bewust naar dingen die je wél kunt beïnvloeden, hoe klein ook. Als ouder, leerkracht of leidinggevende kun je taken zo opdelen dat iemand snel merkt dat inspanning effect heeft. Die ervaring van controle is volgens het onderzoek precies wat de rem op passiviteit zet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"80\" width=\"120\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"90\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">stress</text><text x=\"90\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">standaard: passief</text><rect x=\"210\" y=\"30\" width=\"120\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"270\" y=\"52\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">brein ziet</text><text x=\"270\" y=\"68\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">controle</text><rect x=\"210\" y=\"130\" width=\"120\" height=\"50\" rx=\"6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"270\" y=\"152\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geen controle</text><text x=\"270\" y=\"168\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">blijft passief</text><line x1=\"150\" y1=\"95\" x2=\"205\" y2=\"60\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M209 57 l-4 8 l-5 -6 z\" fill=\"#06d6a0\"/><line x1=\"150\" y1=\"115\" x2=\"205\" y2=\"150\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M209 153 l-9 -1 l4 -7 z\" fill=\"#ff6b9d\"/><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M150 95 L205 60\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><rect x=\"210\" y=\"30\" width=\"120\" height=\"50\" rx=\"6\" fill=\"rgba(6,214,160,0.2)\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Maier en Seligman, 2016</text></svg>",
+   "quiz": {
+    "q": "Wat stelden Maier en Seligman in 2016 over hulpeloosheid?",
+    "o": [
+     "Hulpeloosheid wordt stap voor stap aangeleerd",
+     "Passiviteit is de standaard, controle wordt geleerd",
+     "Alleen honden kunnen hulpeloos worden"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Maier & Seligman (2016) – PubMed",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/27337390/"
+    },
+    {
+     "t": "Maier & Seligman (2016) – manuscript",
+     "u": "https://bpb-us-w2.wpmucdn.com/about.illinoisstate.edu/dist/6/45/files/2019/10/learned-helplessness-at-50-maier-and-seligman-2016.pdf"
+    }
+   ],
+   "date": "2026-12-04T05:46:29Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Vakje A en B zijn exact even grijs",
+   "body": "In 1995 publiceerde MIT-professor Edward Adelson een dambord waarop een voorwerp een schaduw werpt. Vakje A, buiten de schaduw, lijkt donkergrijs. Vakje B, in de schaduw, lijkt lichtgrijs. Toch zijn ze op het beeld precies even licht. Je brein houdt rekening met de schaduw en vergelijkt elk vakje met zijn buren.",
+   "take": "Vergelijk verfstalen of kleuren altijd naast elkaar, onder hetzelfde licht en tegen dezelfde achtergrond, niet los in verschillende hoeken.",
+   "deep": "## Hoe het werkt\n\nJe ogen meten hoeveel licht een oppervlak terugkaatst, de luminantie. Maar je wilt weten welke kleur iets écht heeft, en dat hangt ook af van de belichting. Een wit blad in de schaduw kaatst minder licht terug dan een grijs blad in de zon. Je visuele systeem corrigeert daarom voor licht en schaduw: lichtheidsconstantie. Het gebruikt daarvoor aanwijzingen. Een vakje dat lichter is dan zijn buren, is waarschijnlijk een licht vakje. En een zachte rand plus een zichtbaar voorwerp vertellen je brein dat het om een schaduw gaat. Vakje B is lichter dan zijn donkere buren in de schaduw, vakje A donkerder dan zijn lichte buren erbuiten.\n\n## Een voorbeeld\n\nOp een zonnige dag in Brugge staat een witgekalkte gevel half in de schaduw. Het beschaduwde deel kaatst misschien minder licht terug dan de grijze kasseien in de zon, en toch zie je de hele gevel als wit. Dat is dezelfde correctie, en ze is meestal heel nuttig: je herkent voorwerpen ook als het licht verandert.\n\n## Wat onderzoek zegt\n\nEdward Adelson, hoogleraar visuele wetenschap aan het MIT, publiceerde de dambordschaduw in 1995 als online demonstratie. Hij werkte het idee uit in het hoofdstuk 'Lightness Perception and Lightness Illusions' in The New Cognitive Neurosciences uit 2000. Volgens de Illusions Index speelt de illusie in op lichtheidsconstantie. Wetenschappelijke artikels gebruiken haar als standaardvoorbeeld van twee vlakken met gelijke luminantie maar een verschillende waargenomen lichtheid. Een preprint uit 2020 vond dat de illusie zwakker wordt bij sommige gekleurde schaduwen, vooral groen.\n\n## Nuance of misverstand\n\nVaak wordt gezegd dat de illusie toont hoe 'dom' ons brein is. Het omgekeerde klopt eerder: je brein doet precies wat het moet doen, namelijk de echte kleur van het vakje inschatten in plaats van het licht dat toevallig op je netvlies valt. In een echte scène met een schaduw zou vakje B ook echt een lichter vakje zijn. De illusie werkt alleen omdat het beeld kunstmatig zo is gemaakt dat beide vakjes exact even veel licht geven.\n\n## Wat je ermee doet\n\nWil je kleuren eerlijk vergelijken, haal dan de context weg. Leg verfstalen naast elkaar op een neutraal vel, bekijk ze in daglicht en in je eigen lamplicht, en dek desnoods de omgeving af. Twijfel je bij een foto, kijk dan door een gaatje in een blad papier naar één vlak tegelijk.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"40\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"56\" y=\"40\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"82\" y=\"40\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"108\" y=\"40\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"134\" y=\"40\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"30\" y=\"66\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"56\" y=\"66\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"82\" y=\"66\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"108\" y=\"66\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"134\" y=\"66\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"30\" y=\"92\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"56\" y=\"92\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"82\" y=\"92\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"108\" y=\"92\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"134\" y=\"92\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"30\" y=\"118\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"56\" y=\"118\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"82\" y=\"118\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"108\" y=\"118\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"134\" y=\"118\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"30\" y=\"144\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"56\" y=\"144\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"82\" y=\"144\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><rect x=\"108\" y=\"144\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.10)\"/><rect x=\"134\" y=\"144\" width=\"26\" height=\"26\" fill=\"rgba(255,255,255,0.35)\"/><circle cx=\"134\" cy=\"118\" r=\"40\" fill=\"rgba(0,0,0,0.45)\"/><rect x=\"56\" y=\"66\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"69\" y=\"84\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">A</text><rect x=\"134\" y=\"118\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"147\" y=\"136\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">B</text><rect x=\"230\" y=\"70\" width=\"40\" height=\"40\" fill=\"rgb(110,110,110)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"250\" y=\"126\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">A</text><rect x=\"290\" y=\"70\" width=\"40\" height=\"40\" fill=\"rgb(110,110,110)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"x\" values=\"290;290;250;290\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"310\" y=\"126\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">B</text><text x=\"280\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">los van de buren:</text><text x=\"280\" y=\"171\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">even grijs</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">schaduw + buren sturen je oordeel</text></svg>",
+   "quiz": {
+    "q": "Waarom lijkt vakje B in Adelsons illusie lichter dan vakje A?",
+    "o": [
+     "Je brein corrigeert voor de schaduw en vergelijkt met de buren",
+     "Vakje B is op het beeld echt lichter",
+     "Je ogen worden moe van het dambordpatroon"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "The Illusions Index – Adelson's Checker-Shadow Illusion",
+     "u": "https://www.illusionsindex.org/i/adelson-s-checker-shadow-illusion"
+    },
+    {
+     "t": "MIT Brain and Cognitive Sciences – Edward H. Adelson",
+     "u": "https://bcs.mit.edu/directory/edward-h-adelson"
+    },
+    {
+     "t": "PMC – Luminance and lightness",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666744/"
+    }
+   ],
+   "date": "2026-12-04T05:46:29Z"
   }
  ],
  "dives": [
