@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:46:29Z",
+ "updated": "2026-12-04T05:46:36Z",
  "cards": [
   {
    "cat": "geld",
@@ -896,6 +896,262 @@
     }
    ],
    "date": "2026-12-04T05:46:29Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Wie op de vlucht slaat, mist vaak zijn vaccins",
+   "body": "Een studie in Nature Communications (3 december 2026) bekeek 193 landen tussen 2000 en 2023. Telkens wanneer plots veel mensen op de vlucht sloegen, zakte de vaccinatiegraad bij kinderen met 3 tot 6 procentpunten. Dat gebeurde ook in landen zonder oorlog. Natuurrampen hadden bijna geen effect. De dip bleef twee à drie jaar hangen.",
+   "take": "Zie een plotse vluchtelingenstroom als vroeg alarm: inhaalvaccinatie plannen vóór mazelen of polio opduiken, voorkomt veel meer leed.",
+   "deep": "## Hoe het werkt\n\nKindervaccinatie is een ketting van afspraken. Een baby krijgt in de eerste levensjaren een reeks prikken op vaste momenten, vaak in een vast consultatiebureau. Daarvoor heb je een adres nodig, een dossier, een koelketen voor de vaccins en personeel dat weet wie wanneer aan de beurt is. Als een gezin plots moet vluchten, breekt die ketting op meerdere plaatsen tegelijk: het dossier blijft achter, het gezin trekt van kamp naar kamp, en de diensten in de regio die mensen opvangt, raken overbelast. Elke gemiste prik is op zich klein, maar samen zakt het aandeel beschermde kinderen. Zakt dat aandeel onder de drempel van groepsimmuniteit, dan krijgt een ziekte als mazelen weer ruimte.\n\n## Een voorbeeld\n\nStel je voor dat een kind uit Charkiv met zijn moeder vertrekt vlak voor de geplande tweede prik tegen mazelen. Onderweg verblijven ze in drie verschillende opvangplaatsen, en niemand heeft het boekje bij zich. Pas maanden later, bijvoorbeeld bij inschrijving in een school in Gent, valt op dat de prik ontbreekt. Vermenigvuldig dat met tienduizenden kinderen, en je ziet hoe een land in enkele maanden procentpunten vaccinatiegraad verliest.\n\n## Wat onderzoek zegt\n\nHeadley en collega's publiceerden op 3 december 2026 in Nature Communications een analyse van 193 landen over de periode 2000-2023. Ze koppelden de vaccinatiecijfers van WHO en UNICEF voor 14 essentiële kindervaccins aan ontheemdingscijfers van de VN-vluchtelingenorganisatie UNHCR. Plotse pieken in gedwongen ontheemding gingen samen met dalingen van ongeveer 3 tot 6 procentpunten in de vaccinatiegraad. Dat verband bleef bestaan in landen zonder gewapend conflict, terwijl natuurrampen nauwelijks effect hadden. De dekking bleef twee tot drie jaar laag voor ze herstelde. Na grote ontheemding volgden uitbraken van mazelen, polio en difterie in Oekraïne, Syrië en Venezuela.\n\n## Nuance of misverstand\n\nHet gaat om een verband in landencijfers, geen experiment. De studie toont dus niet dat elk gevlucht gezin zijn prikken mist, en ook niet precies welke schakel het vaakst breekt. Opvallend is wel dat oorlog alleen de daling niet verklaart: de ontheemding zelf lijkt het verschil te maken. Drie procentpunten klinkt weinig, maar bij een zeer besmettelijke ziekte als mazelen kan zo'n daling net genoeg zijn om een uitbraak mogelijk te maken.\n\n## Wat je ermee doet\n\nDe auteurs stellen voor om pieken in ontheemding te gebruiken als vroeg waarschuwingssignaal: mobiele vaccinatieteams sturen en inhaalcampagnes plannen voordat ziektes terugkeren. Werk je in onderwijs, opvang of zorg, vraag dan bij nieuwkomers standaard naar het vaccinatieboekje en verwijs door naar Kind en Gezin of de huisarts als er iets ontbreekt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"185\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jaren</text><text x=\"48\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">vaccinatiegraad</text><path d=\"M40 60 L120 60 L150 95 L230 95 L290 62 L330 60\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\"/><rect x=\"120\" y=\"100\" width=\"20\" height=\"70\" fill=\"rgba(255,107,157,0.5)\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"130\" y=\"145\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">!</text><text x=\"78\" y=\"118\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">golf</text><text x=\"78\" y=\"132\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ontheemding</text><text x=\"190\" y=\"88\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">-3 tot -6 punten</text><text x=\"190\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2 à 3 jaar laag</text><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M40 60 L120 60 L150 95 L230 95 L290 62 L330 60\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"50\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">herstel</text></svg>",
+   "quiz": {
+    "q": "Wat vond de studie bij natuurrampen, vergeleken met plotse ontheemding?",
+    "o": [
+     "Bijna geen effect op de vaccinatiegraad",
+     "Een nog grotere daling van 10 procentpunten",
+     "Een stijging van de vaccinatiegraad"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Nature Communications – Headley et al. (2026)",
+     "u": "https://www.nature.com/articles/s41467-026-79274-2"
+    },
+    {
+     "t": "News-Medical – 3 december 2026",
+     "u": "https://www.news-medical.net/news/20261203/Sudden-population-displacement-drives-drops-in-national-childhood-vaccination-rates.aspx"
+    }
+   ],
+   "date": "2026-12-04T05:46:36Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Klank in plaats van spelling dateert onze talenfamilie",
+   "body": "Onderzoekers lieten een computer 300 basiswoorden uitspreken in 42 Indo-Europese talen en maten hoe verschillend die klonken. Uit die akoestische afstanden bouwden ze een stamboom. Hun verkennende schatting in PLOS One (december 2026): de familie, zonder Anatolisch en Tochaars, begon zo'n 5.700 tot 5.000 jaar geleden te splitsen.",
+   "take": "Zeg 'drie', 'three', 'drei' en 'tres' hardop: wat je hoort, is precies het soort verwantschap dat deze studie meet.",
+   "deep": "## Hoe het werkt\n\nTaalkundigen bouwen stambomen meestal met verwante woorden: ze noteren of twee talen voor een begrip een woord met dezelfde oorsprong gebruiken, zoals 'vader', 'Vater' en 'pater'. Deze studie pakt het anders aan. De onderzoekers lieten 300 kernbegrippen in 42 Indo-Europese talen uitspreken door een spraaksynthesizer. Daarna berekende een algoritme hoe ver de geluidsgolven van elkaar liggen: de akoestische afstand. Talen die weinig van elkaar verschillen in klank, komen dicht bij elkaar in de boom; talen die ver uit elkaar klinken, splitsten vermoedelijk vroeger. Door de afstanden te ijken op splitsingen waarvan de datum ongeveer bekend is, kun je ook schatten hoe oud de wortel van de boom is.\n\n## Een voorbeeld\n\nNeem het woord voor 'drie'. In het Nederlands, Duits en Engels klinkt het bijna hetzelfde, in het Spaans al iets verder weg, en in het Hindi nog verder. Een computer die de klank vergelijkt, hoeft niet te weten dat die woorden een gemeenschappelijke voorouder hebben. Hij hoort gewoon dat 'drie' en 'drei' dichter bij elkaar liggen dan 'drie' en 'tres'. Doe dat voor 300 woorden en 42 talen, en er ontstaat een patroon.\n\n## Wat onderzoek zegt\n\nHet artikel 'Acoustic distances of 300 core words imply Indo-European phylogeny and chronology' verscheen begin december 2026 in PLOS One (jaargang 21, nummer 12). Het geluidsmateriaal werd gemaakt met tekst-naar-spraaksoftware en staat sinds 2024 openbaar als dataset van de Nankai-universiteit. De verkennende schatting plaatst het begin van de Indo-Europese talen, zonder de Anatolische en Tochaarse takken, rond 5.700 tot 5.000 jaar geleden. Volgens de auteurs past dat bij de Koergan- of steppehypothese en bij wat genetici vinden. Oudere studies op basis van verwante woorden kwamen soms uit op zo'n 8.400 jaar, wat beter past bij een oorsprong in Anatolië.\n\n## Nuance of misverstand\n\nDe auteurs benadrukken zelf dat ze geen definitieve uitspraak doen over de oorsprong. Synthetische stemmen klinken anders dan echte sprekers, en dialecten vallen weg. Bovendien worden de vroegste takken, Anatolisch en Tochaars, net buiten de schatting gelaten. Het is dus een nieuwe meetmethode die een bestaand debat ondersteunt, geen eindpunt.\n\n## Wat je ermee doet\n\nLees taalnieuws met twee vragen: welke gegevens zijn gebruikt (woorden, klanken of DNA) en welke talen vallen buiten de schatting? Wil je zelf spelen, vergelijk dan telwoorden van één tot tien in vijf Europese talen. Je hoort de familiebanden sneller dan je denkt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"60\" y1=\"110\" x2=\"140\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M140 110 L220 60 M140 110 L220 110 M140 110 L220 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M220 60 L290 40 M220 60 L290 75 M220 160 L290 145 M220 160 L290 180\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"60\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">oertaal</text><text x=\"60\" y=\"130\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">± 5.700-5.000 jaar</text><text x=\"300\" y=\"44\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">Nederlands</text><text x=\"300\" y=\"79\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">Duits</text><text x=\"228\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">Latijn</text><text x=\"300\" y=\"149\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">Hindi</text><text x=\"300\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">Perzisch</text><path d=\"M40 200 q8 -14 16 0 t16 0 t16 0 t16 0 t16 0\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" repeatCount=\"indefinite\"/></path><text x=\"130\" y=\"204\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">300 woorden als klank</text></svg>",
+   "quiz": {
+    "q": "Wat maten de onderzoekers om de talen te vergelijken?",
+    "o": [
+     "Hoe vaak woorden in kranten voorkomen",
+     "Hoe verschillend gesynthetiseerde woorden klinken",
+     "Hoe oud de oudste geschreven teksten zijn"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PLOS One – Acoustic distances of 300 core words",
+     "u": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364132"
+    },
+    {
+     "t": "Zenodo – audio van 300 woorden in 42 talen",
+     "u": "https://zenodo.org/records/11648660"
+    }
+   ],
+   "date": "2026-12-04T05:46:36Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Windmolenpark onthult bronstijdman met pijlpunt in zijn borst",
+   "body": "Bij opgravingen voor een windmolenpark bij Bothenheilingen in Thüringen vonden archeologen een geëgaliseerde grafheuvel met minstens vijf begravenen, vooral uit de midden-bronstijd (ca. 1600-1300 v.C.). Eén man lag op zijn buik, met een pijlpunt in zijn borstkas. Vlakbij lag een veel later graf met een zeldzaam antennezwaard. Het nieuws kwam begin december 2026 naar buiten.",
+   "take": "Zie je bij werven een archeologisch team aan het werk? Dat is verplicht vooronderzoek: zo duiken vondsten op vóór de bulldozer komt.",
+   "deep": "## Hoe het werkt\n\nIn Duitsland, net als in Vlaanderen, moet wie grote werken plant eerst laten onderzoeken of er archeologie in de grond zit. Bij een windmolenpark gaat het om funderingen, kabelsleuven en toegangswegen. Archeologen graven dan proefsleuven en volledige zones uit. Een grafheuvel die eeuwenlang door ploegen is platgemaakt, zie je bovengronds niet meer. Wat overblijft is de ringgracht: een cirkelvormige greppel rond de heuvel, die als donkere verkleuring in de bodem zichtbaar wordt. Binnen die cirkel zoeken de archeologen naar graven. Fragiele delen, zoals een ribbenkast met een pijlpunt erin, worden soms als één blok aarde opgetild om later in het labo verder uit te prepareren.\n\n## Een voorbeeld\n\nIn Vlaanderen gebeurt hetzelfde: bij de aanleg van verkavelingen of industrieterreinen vinden archeologen geregeld cirkelvormige grachten van bronstijdgrafheuvels terug, vaak pas zichtbaar als donkere ringen na het afgraven van de ploeglaag. Dat de heuvel zelf verdwenen is, betekent dus niet dat er niets meer te vinden is.\n\n## Wat onderzoek zegt\n\nHet Thüringse Landesamt für Denkmalpflege und Archäologie maakte de vondsten bekend; internationale media zoals Gizmodo en HeritageDaily berichtten er begin december 2026 over. De heuvel bij Bothenheilingen bevatte minstens vijf mensen, vooral uit de midden-bronstijd, ongeveer 1600 tot 1300 v.C. Een man lag op zijn buik begraven, met een pijlpunt in zijn borstkas. Zijn botten zijn nog niet met koolstof-14 gedateerd. In een apart graf uit de late bronstijd, net buiten de heuvel, lagen een antennezwaard, een speerpunt en een armring. Zulke zwaarden zijn zeldzaam in Thüringen, omdat de meeste graven uit die periode ooit geplunderd werden. Het zwaard lijkt op dat van een schat van zes zwaarden die in 1931 in de buurt gevonden werd. De vondsten worden in Weimar geconserveerd.\n\n## Nuance of misverstand\n\nEen pijlpunt tussen de ribben wijst op geweld, maar zegt niet automatisch wie schoot of waarom. Ook de buikligging is niet eenduidig: het kan om straf, angst of een ritueel gaan. Berichten verschillen bovendien over details, zoals de precieze datering van het zwaard en of de pijlpunt in de borst of de ribben zat. Wacht dus op de wetenschappelijke publicatie voor stevige conclusies.\n\n## Wat je ermee doet\n\nLees archeologisch nieuws met een kritische blik: wat is gedateerd, en wat is nog een interpretatie? En kijk eens op de Geopunt-kaart of de website van Onroerend Erfgoed: misschien liggen er ook in jouw gemeente sporen van bronstijdgrafheuvels.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 150 Q180 120 330 150\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"20\" y1=\"150\" x2=\"340\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"150\" width=\"14\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"286\" y=\"150\" width=\"14\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"67\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ringgracht</text><rect x=\"120\" y=\"158\" width=\"40\" height=\"12\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"180\" y=\"158\" width=\"40\" height=\"12\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"230\" y=\"168\" width=\"36\" height=\"12\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"190\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">minstens 5 graven</text><text x=\"190\" y=\"128\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ca. 1600-1300 v.C.</text><line x1=\"140\" y1=\"60\" x2=\"140\" y2=\"150\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><path d=\"M140 156 l-4 -8 h8 z\" fill=\"#ff6b9d\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 -90;0 0;0 0\" keyTimes=\"0;0.4;1\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"140\" y=\"50\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pijlpunt</text><line x1=\"310\" y1=\"60\" x2=\"345\" y2=\"60\" stroke=\"#06d6a0\" stroke-width=\"3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" repeatCount=\"indefinite\"/></line><text x=\"300\" y=\"82\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">antennezwaard</text><text x=\"300\" y=\"96\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(late bronstijd)</text></svg>",
+   "quiz": {
+    "q": "Waarom zijn zwaarden uit de late bronstijd zeldzaam in Thüringen?",
+    "o": [
+     "Men maakte toen alleen stenen wapens",
+     "De meeste graven uit die tijd werden geplunderd",
+     "Zwaarden werden altijd in rivieren gegooid"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Gizmodo – bronstijdskelet met pijlpunt",
+     "u": "https://gizmodo.com/a-wind-farm-dig-uncovered-a-prehistoric-man-with-an-arrowhead-in-his-ribs-and-a-mysterious-woman-nearby-2000848808"
+    },
+    {
+     "t": "HeritageDaily – zeldzaam bronstijdzwaard",
+     "u": "https://www.heritagedaily.com/2026/12/rare-bronze-age-sword-among-spectacular-treasures-excavated-in-thuringia/160234"
+    }
+   ],
+   "date": "2026-12-04T05:46:36Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Fabrieksprijzen stijgen 13 procent: de voorbode van je kasticket",
+   "body": "Eurostat meldde op 3 december 2026 dat de prijzen die industriële producenten in de eurozone vragen, in oktober 1,7% hoger lagen dan in september en 13,1% hoger dan een jaar eerder. Energie was de grote motor: +4,6% op één maand. Zonder energie stegen de producentenprijzen op jaarbasis 3,9%.",
+   "take": "Volg naast de inflatie ook de producentenprijzen: ze tonen welke prijsstijgingen nog in de pijplijn zitten richting winkelrek.",
+   "deep": "## Hoe het werkt\n\nDe inflatie die in het nieuws komt, meet wat consumenten betalen. De producentenprijsindex meet een stap eerder: de prijs waartegen fabrieken en energiebedrijven hun producten verkopen, nog vóór groothandel, transport en winkel er iets aan toevoegen. Stijgen die prijzen, dan gaan de kosten van een bakker, een drukkerij of een voedingsfabrikant omhoog. Een deel daarvan wordt na enkele maanden doorgerekend aan de klant. Daarom kijken economen en centrale banken naar deze index als een soort vroegwaarschuwing: wat vandaag in de fabriek duurder wordt, kan morgen op je kasticket staan. Eurostat splitst de index op in groepen, zoals energie, intermediaire goederen (grondstoffen en halffabricaten), kapitaalgoederen en consumptiegoederen.\n\n## Een voorbeeld\n\nDenk aan een Vlaamse koekjesbakker. Hij koopt gas voor zijn ovens, verpakking en bloem. Als zijn energiefactuur en verpakking duurder worden, stijgt zijn kostprijs per pak. Eerst slikt hij dat misschien zelf, maar na een paar maanden gaat de groothandelsprijs omhoog, en daarna de prijs in de supermarkt. Wie dus enkel naar de consumentenprijzen van vandaag kijkt, mist een deel van wat nog komt.\n\n## Wat onderzoek zegt\n\nVolgens de eerste raming die Eurostat op 3 december 2026 publiceerde, stegen de industriële producentenprijzen in oktober met 1,7% tegenover september, zowel in de eurozone als in de hele EU. De stijging van september werd herzien naar 2,6%. Op jaarbasis lagen de prijzen in de eurozone 13,1% hoger, in de EU 12,7%. Energie was de belangrijkste drijfveer, met +4,6% op één maand in de eurozone; intermediaire goederen stegen 0,5%. Zonder energie bedroeg de jaarstijging 3,9% in de eurozone.\n\n## Nuance of misverstand\n\nNiet elke stijging bij de producent komt volledig of meteen bij de consument terecht. Bedrijven kunnen een deel opvangen in hun marge, of contracten met vaste prijzen schuiven de impact op. Bovendien weegt energie in de producentenindex veel zwaarder dan in je persoonlijke uitgaven. Het grote verschil tussen 13,1% met energie en 3,9% zonder toont hoe sterk één post het totaalcijfer kan opblazen.\n\n## Wat je ermee doet\n\nVergelijk bij nieuws over inflatie altijd het cijfer met en zonder energie, en kijk ook naar de producentenprijzen. Stijgen die maandenlang sterk, reken dan op duurdere producten in de winkel en hou daar rekening mee in je budget.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"70\" width=\"90\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">fabriek</text><text x=\"65\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verkoopprijs</text><rect x=\"135\" y=\"70\" width=\"90\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">groothandel</text><text x=\"180\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">en winkel</text><rect x=\"250\" y=\"70\" width=\"90\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">jouw</text><text x=\"295\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kassaticket</text><line x1=\"110\" y1=\"100\" x2=\"129\" y2=\"100\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M135 100 l-7 -4 v8 z\" fill=\"#ffd166\"/><line x1=\"225\" y1=\"100\" x2=\"244\" y2=\"100\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M250 100 l-7 -4 v8 z\" fill=\"#ffd166\"/><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M65 145 L295 145\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><line x1=\"65\" y1=\"145\" x2=\"295\" y2=\"145\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 5\"/><text x=\"65\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">+13,1% op jaar</text><text x=\"65\" y=\"166\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">energie +4,6%</text><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kosten sijpelen met vertraging door</text></svg>",
+   "quiz": {
+    "q": "Wat meet de industriële producentenprijsindex?",
+    "o": [
+     "Wat consumenten aan de kassa betalen",
+     "Hoeveel loon fabrieksarbeiders verdienen",
+     "De prijzen die producenten voor hun goederen vragen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Eurostat – producentenprijzen oktober 2026",
+     "u": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-03122026-ap"
+    },
+    {
+     "t": "Cyprus Mail – 3 december 2026",
+     "u": "https://cyprus-mail.com/2026/12/03/cyprus-faces-rising-industrial-costs-as-eu-energy-prices-surge"
+    }
+   ],
+   "date": "2026-12-04T05:46:36Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Duurdere vakantie? Gezinnen besparen liever dan te annuleren",
+   "body": "Een ECB-blog van 1 december 2026 analyseerde de consumentenenquête van de centrale bank. Bijna 40% van de gezinnen met de laagste inkomens ging tussen 2023 en 2026 geen enkele keer op zomervakantie, tegenover amper 5% bij de hoogste inkomens. Bij hogere prijzen snoeien gezinnen liever in de kosten dan hun reis te schrappen.",
+   "take": "Wordt je vakantie duurder? Bepaal eerst je totaalbudget en kies dan bewust waar je snoeit: vervoer, verblijf of duur.",
+   "deep": "## Hoe het werkt\n\nEconomen noemen een vakantie een 'luxegoed' in technische zin: als het inkomen daalt of de prijzen stijgen, wordt eerder daarop bespaard dan op huur of eten. Maar gezinnen schrappen zelden alles in één keer. Ze hebben meerdere knoppen om aan te draaien: korter gaan, dichter bij huis blijven, de auto nemen in plaats van het vliegtuig, of goedkoper overnachten. Daardoor kan het aantal vakanties vrij stabiel blijven, terwijl het bedrag per vakantie zakt. Gezinnen met weinig inkomen of weinig spaargeld (economen zeggen 'liquiditeitsbeperkt') hebben die knoppen vaak al opgebruikt. Voor hen is de enige overblijvende keuze: niet gaan.\n\n## Een voorbeeld\n\nEen gezin uit Mechelen dat elk jaar naar Spanje vloog, kiest bij duurdere tickets voor een vakantiehuisje in de Ardennen of aan de kust, of gaat een week in plaats van twee. Ze gaan dus nog op reis, maar geven minder uit. Een alleenstaande ouder zonder buffer heeft die tussenstap misschien niet en blijft gewoon thuis.\n\n## Wat onderzoek zegt\n\nMaria Dimou, Georgi Kocharkov en Thaïs Sautereau du Part schreven op 1 december 2026 op de ECB-blog over de zomer van 2026, op basis van de Consumer Expectations Survey van de ECB. Op vakantie gaan is veel minder gebruikelijk bij gezinnen met lage inkomens of weinig liquide middelen: bijna 40% van de gezinnen in het laagste inkomensvijfde ging tussen 2023 en 2026 helemaal niet op zomervakantie, tegenover amper 5% in het hoogste vijfde. Minder reizigers vlogen of trokken naar het buitenland: bij gezinnen die beide periodes op vakantie gingen, daalde het aandeel buitenlandse reizen met ongeveer 4 procentpunten in Noord-Europa en 8 procentpunten in Zuid-Europa. Geconfronteerd met hogere prijzen verlagen gezinnen liever de kosten dan dat ze annuleren.\n\n## Nuance of misverstand\n\nDat gezinnen niet annuleren, betekent niet dat de totale vakantie-uitgaven gelijk blijven. Volgens de auteurs hangt dat af van hoe groot de besparingen zijn en hoeveel twijfelaars uiteindelijk toch vertrokken. En de gemiddelde cijfers verbergen een kloof: wie het minst heeft, valt het eerst helemaal uit de boot.\n\n## Wat je ermee doet\n\nMaak voor je vakantie een vast budget en een lijst van 'besparingsknoppen' in volgorde van voorkeur, zoals reisperiode, vervoer, verblijf en duur. Zo snoei je gericht als prijzen stijgen, in plaats van op het laatste moment alles te moeten schrappen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"60\" width=\"60\" height=\"120\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;120;120\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;60;60\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"220\" y=\"165\" width=\"60\" height=\"15\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;15;15\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;165;165\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"110\" y=\"52\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">± 40%</text><text x=\"250\" y=\"157\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">± 5%</text><text x=\"110\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">laagste 20%</text><text x=\"110\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">inkomens</text><text x=\"250\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hoogste 20%</text><text x=\"250\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">inkomens</text><text x=\"185\" y=\"24\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geen zomervakantie (2023-2026)</text></svg>",
+   "quiz": {
+    "q": "Hoeveel gezinnen uit het laagste inkomensvijfde gingen in 2023-2026 nooit op zomervakantie?",
+    "o": [
+     "Amper 5%",
+     "Ongeveer 20%",
+     "Bijna 40%"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "ECB Blog – Itchy feet, tighter budget? (1 dec. 2026)",
+     "u": "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html"
+    }
+   ],
+   "date": "2026-12-04T05:46:36Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Adverteren op Facebook en Instagram werd 14% duurder",
+   "body": "Het rapport 'The Price of Performance' van WARC Media (begin december 2026) toont dat Meta's prijs per advertentie in het derde kwartaal van 2026 wereldwijd 14% hoger lag dan een jaar eerder. In de VS en Canada was dat +23%, in Europa +10%, in Azië-Pacific +1%. Vooral campagnes die op klikken en verkoop mikken, betalen meer.",
+   "take": "Vergelijk je advertentiekosten niet met een wereldgemiddelde, maar met je eigen markt, doel en vorig jaar.",
+   "deep": "## Hoe het werkt\n\nAdvertenties op Facebook en Instagram worden geveild. Elke keer dat iemand zijn feed opent, bieden adverteerders automatisch op die paar plekjes. Hoe meer adverteerders dezelfde mensen willen bereiken, hoe hoger de prijs per duizend vertoningen (CPM). Het doel van je campagne speelt mee. Wie gewoon bekendheid wil, betaalt voor zoveel mogelijk ogen. Wie aankopen of klikken wil (onderaan of in het midden van de 'funnel'), laat het algoritme gericht zoeken naar mensen die waarschijnlijk kopen. Die mensen zijn schaars en gegeerd, dus de prijs voor hen stijgt sneller. AI-tools zoals Meta's Advantage+ duwen nog meer budget naar die prestatiedoelen.\n\n## Een voorbeeld\n\nEen webwinkel in Brugge die sneakers verkoopt, merkt dat zijn campagne 'aankopen' elk kwartaal duurder wordt, terwijl een merkcampagne voor bekendheid ongeveer even veel kost als vorig jaar. Dat ligt niet aan zijn creatie, maar aan de concurrentie in de veiling om dezelfde koopklare klanten.\n\n## Wat onderzoek zegt\n\nHet rapport 'Global Ad Trends: The Price of Performance' van WARC Media, dat begin december 2026 in de vakpers verscheen, gebruikt CPM-benchmarks van ECI Media Management. Meta's gemiddelde prijs per advertentie steeg in het derde kwartaal van 2026 met 14% op jaarbasis, na +12% in de eerste twee kwartalen. In de VS en Canada was dat +23%, in Europa +10% en in Azië-Pacific +1%. WARC ziet de CPM's voor lagere en middelste funneldoelen stijgen, terwijl die voor bekendheid stabiel blijven. Een analyse van Charlie Oscar toonde dat individuele Meta-accounts sterk uiteenlopen: van 26,6% goedkoper tot 98,8% duurder per bereikte persoon.\n\n## Nuance of misverstand\n\nEen hogere CPM betekent niet automatisch slechtere waarde: als de advertenties beter terechtkomen, kan de kost per verkoop gelijk blijven of zelfs dalen. WARC waarschuwt ook dat schattingen van prijsstijgingen op sociale media sterk verschillen naargelang de bron. En een wereldgemiddelde zegt weinig over jouw specifieke markt.\n\n## Wat je ermee doet\n\nMeet niet alleen de CPM, maar ook kost per aankoop en terugkerende klanten. Spreid je budget over doelen en kanalen, en test of een deel bekendheid (goedkoper) je latere prestatiecampagnes efficiënter maakt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"65\" width=\"50\" height=\"115\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;115;115\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;65;65\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"150\" y=\"130\" width=\"50\" height=\"50\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;50;50\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;130;130\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"240\" y=\"172\" width=\"50\" height=\"8\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;8;8\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;172;172\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"85\" y=\"58\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">+23%</text><text x=\"175\" y=\"122\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">+10%</text><text x=\"265\" y=\"165\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">+1%</text><text x=\"85\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">VS + Canada</text><text x=\"175\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Europa</text><text x=\"265\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Azië-Pacific</text><text x=\"185\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">prijs per advertentie bij Meta, Q3 2026</text><text x=\"185\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wereldwijd gemiddeld +14%</text></svg>",
+   "quiz": {
+    "q": "Welke campagnes voelen de prijsstijging bij Meta het sterkst, volgens WARC?",
+    "o": [
+     "Campagnes die op klikken en aankopen mikken",
+     "Campagnes voor naamsbekendheid",
+     "Campagnes op lineaire televisie"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Medianews4u – WARC Media over Meta-kosten",
+     "u": "https://www.medianews4u.com/meta-ad-costs-rise-unevenly-across-markets-as-performance-campaigns-face-greater-inflation-warc-media/"
+    },
+    {
+     "t": "Communicate Online – Why are Meta ads getting more expensive?",
+     "u": "https://communicateonline.me/insights/why-are-meta-ads-getting-more-expensive-study-reveals-widening-cost-gaps/"
+    },
+    {
+     "t": "Adgully – WARC Price of Performance",
+     "u": "https://www.adgully.com/post/24699/performance-advertisers-bear-brunt-of-fragmented-media-inflation-warc"
+    }
+   ],
+   "date": "2026-12-04T05:46:36Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Amazon splitst AI-antwoorden over twee soorten chips",
+   "body": "Op re:Invent (1 december 2026) stelde AWS Trainium3SR voor: een Trainium3-chip leest je vraag in (prefill), een nieuwe chip met snel SRAM-geheugen schrijft het antwoord (decode). Volgens AWS haalt zijn model Ergo zo tot 2.200 uitvoertokens per seconde, tegenover iets meer dan 400 op Trainium3 alleen. Het systeem is beperkt beschikbaar, zonder prijs.",
+   "take": "Lees bij AI-hardware altijd of een snelheidscijfer over inlezen of over antwoorden gaat, en wie het gemeten heeft.",
+   "deep": "## Hoe het werkt\n\nEen taalmodel beantwoordt een vraag in twee fasen. Eerst de prefill: het model leest je hele prompt in één keer. Dat is zwaar rekenwerk, maar het kan sterk parallel gebeuren, en daar zijn klassieke AI-chips goed in. Daarna volgt de decode: het model maakt het antwoord token per token, telkens één stukje tekst. Voor elk nieuw token moeten opnieuw enorme hoeveelheden modelgewichten uit het geheugen gelezen worden. Daar is niet de rekenkracht maar de geheugensnelheid de flessenhals. SRAM is geheugen dat rechtstreeks op de chip zit: veel sneller dan het externe HBM-geheugen op gewone AI-kaarten, maar duur en klein. Door de twee fasen over twee gespecialiseerde chips te verdelen, gebruikt elk stuk hardware waar het goed in is.\n\n## Een voorbeeld\n\nVergelijk het met een frituur op een drukke vrijdagavond. Eén persoon neemt alle bestellingen in één keer op en zet ze klaar: dat is de prefill. Een tweede persoon schept de bakjes één voor één uit, en moet daarvoor telkens bij de frietbak kunnen: dat is de decode. Staat die frietbak vlak naast hem in plaats van achteraan in de keuken, dan gaat het uitscheppen veel sneller.\n\n## Wat onderzoek zegt\n\nAWS stelde Trainium3SR voor op zijn conferentie re:Invent in Las Vegas op 1 december 2026, zo berichtten onder meer Forbes en Tech Times op 2 december. Volgens AWS haalt zijn model Ergo tot 2.200 uitvoertokens per seconde op het systeem, tegenover iets meer dan 400 op Trainium3 alleen. Hoofdarchitect Ron Diamant noemde 512 GB SRAM per systeem. Het staat in een beperkte preview, zonder bekendgemaakte prijs. Trainium4 volgt volgens AWS in de tweede helft van 2027, met ongeveer tien keer de rekenkracht van Trainium3.\n\n## Nuance of misverstand\n\nDe snelheidscijfers zijn claims van AWS zelf, geen onafhankelijke metingen. Volgens Tech Times is 512 GB SRAM minder dan de omvang van de gewichten van Ergo, wat vragen oproept over hoe het model precies verdeeld wordt. Opvallend: de officiële AWS-tekst gebruikt de woorden prefill, decode en SRAM zelf niet; die uitleg komt uit gesprekken met de pers.\n\n## Wat je ermee doet\n\nMerk je dat een chatbot snel begint maar traag verder typt, of omgekeerd? Dan zie je de twee fasen aan het werk. Vraag bij elke 'x keer sneller'-claim: sneller in welke fase, met welk model en gemeten door wie?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"80\" width=\"70\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"55\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jouw</text><text x=\"55\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vraag</text><rect x=\"125\" y=\"70\" width=\"90\" height=\"70\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"170\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Trainium3</text><text x=\"170\" y=\"115\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">prefill</text><text x=\"170\" y=\"129\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(rekenkracht)</text><rect x=\"250\" y=\"70\" width=\"90\" height=\"70\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"295\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">SRAM-chip</text><text x=\"295\" y=\"115\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">decode</text><text x=\"295\" y=\"129\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(geheugen)</text><line x1=\"90\" y1=\"105\" x2=\"119\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M125 105 l-7 -4 v8 z\" fill=\"#fff\"/><line x1=\"215\" y1=\"105\" x2=\"244\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M250 105 l-7 -4 v8 z\" fill=\"#fff\"/><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M295 140 L295 190 L40 190\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M295 140 L295 190 L40 190\" dur=\"2s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><text x=\"170\" y=\"210\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">antwoord: token per token</text><text x=\"180\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tot 2.200 tokens/s (AWS-claim)</text></svg>",
+   "quiz": {
+    "q": "Wat is de flessenhals tijdens de decode-fase van een taalmodel?",
+    "o": [
+     "De snelheid waarmee gewichten uit het geheugen komen",
+     "De snelheid van je internetverbinding",
+     "Het aantal woorden in je vraag"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Forbes – Amazon Trainium chips grow up (2 dec. 2026)",
+     "u": "https://www.forbes.com/sites/karlfreund/2026/12/02/amazon-trainium-chips-grow-up-big-time/"
+    },
+    {
+     "t": "Tech Times – Trainium3SR (2 dec. 2026)",
+     "u": "https://www.techtimes.com/articles/331998/20261202/amazon-unveils-trainium3sr-inference-chip-512-gb-sram-per-system-falls-short-ergo-model-weights.htm"
+    },
+    {
+     "t": "Technology.org – Trainium3SR en Trainium4",
+     "u": "https://www.technology.org/2026/12/02/aws-trainium3sr-sram-inference-trainium4-2027-reinvent/"
+    }
+   ],
+   "date": "2026-12-04T05:46:36Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Een jaar trainen halveert bijna de tijd in voorkamerfibrillatie",
+   "body": "In de Noorse NEXAF-studie (The BMJ, 2 december 2026) kregen 295 weinig actieve mensen met niet-permanente voorkamerfibrillatie gewone zorg of daarbovenop een jaar begeleide en thuistraining. In de trainingsgroep zat het hart 3,9% van de tijd in die ritmestoornis, tegenover 7,1%: 45% minder. Ze werden fitter en kwamen minder in het ziekenhuis.",
+   "take": "Heb je voorkamerfibrillatie? Vraag je cardioloog of een begeleid trainingsprogramma, bijvoorbeeld via hartrevalidatie, iets voor jou is.",
+   "deep": "## Hoe het werkt\n\nBij voorkamerfibrillatie trillen de voorkamers van het hart chaotisch in plaats van netjes samen te trekken. Je hartslag wordt onregelmatig, je kunt kortademig of moe zijn, en het risico op beroertes stijgt. Bij de niet-permanente vorm komt en gaat de stoornis in aanvallen. Artsen meten dan de 'burden': het percentage van de tijd dat het hart in fibrillatie zit, bijvoorbeeld met een ingeplante monitor. Regelmatige, matige training verbetert de conditie, verlaagt de bloeddruk, helpt bij gewicht en vermindert ontstekingsprocessen. Die factoren spelen mee bij het ontstaan van fibrillatie. Een fitter hart en lichaam bieden zo minder voedingsbodem voor nieuwe aanvallen.\n\n## Een voorbeeld\n\nEen 62-jarige uit Kortrijk met af en toe aanvallen van voorkamerfibrillatie start, in overleg met zijn cardioloog, een programma: twee keer per week begeleid trainen in het ziekenhuis en daarnaast thuis fietsen of wandelen. Na een jaar is zijn conditie beter en treden de aanvallen minder vaak op.\n\n## Wat onderzoek zegt\n\nDe Noorse NEXAF-studie verscheen op 2 december 2026 in The BMJ. Onderzoekers verdeelden 295 relatief inactieve mensen met niet-permanente voorkamerfibrillatie willekeurig over twee groepen: 147 kregen twaalf maanden begeleide en thuistraining, 148 gewone zorg. Na een jaar zat het hart in de trainingsgroep gemiddeld 3,9% van de tijd in fibrillatie, tegenover 7,1% in de controlegroep. Dat is een relatieve daling van 45%. De trainingsgroep werd fitter en had minder ziekenhuisopnames. Een bijhorend editoriaal noemt het een stap richting training als vast onderdeel van de behandeling, maar wijst ook op de moeilijkheid om zulke programma's in de zorg in te bouwen.\n\n## Nuance of misverstand\n\n45% klinkt groot, maar het is een relatief cijfer. In absolute termen ging het om ongeveer 3 procentpunten van de tijd. Bovendien merkten de deelnemers zelf geen verschil in hun levenskwaliteit, gemeten met vragenlijsten. En training vervangt geen medicatie zoals bloedverdunners; het komt erbovenop.\n\n## Wat je ermee doet\n\nBen je zelf of iemand in je omgeving gediagnosticeerd met voorkamerfibrillatie? Begin niet op eigen houtje met intensief sporten, maar vraag je arts naar een begeleid programma. Lees ook bij elk gezondheidsnieuws of een percentage relatief of absoluut is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 70 h40 l8 -20 l8 40 l8 -20 h40 l8 -20 l8 40 l8 -20 h40 l6 -14 l6 28 l6 -14 h40 l8 -20 l8 40 l8 -20 h60\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"400\" stroke-dashoffset=\"400\"><animate attributeName=\"stroke-dashoffset\" values=\"400;0\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">hartritme</text><line x1=\"40\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"90\" y=\"119\" width=\"60\" height=\"71\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;71;71\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"190;119;119\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"210\" y=\"151\" width=\"60\" height=\"39\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;39;39\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"190;151;151\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"120\" y=\"110\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">7,1%</text><text x=\"240\" y=\"143\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">3,9%</text><text x=\"120\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gewone zorg</text><text x=\"240\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+ 1 jaar training</text></svg>",
+   "quiz": {
+    "q": "Wat veranderde er niet in de NEXAF-studie bij de trainingsgroep?",
+    "o": [
+     "Hun fitheid",
+     "Het aantal ziekenhuisopnames",
+     "Hun zelf gerapporteerde levenskwaliteit"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "BMJ Group – Structured exercise and atrial fibrillation",
+     "u": "https://bmjgroup.com/structured-exercise-linked-to-lower-burden-of-common-heart-rhythm-disorder/"
+    }
+   ],
+   "date": "2026-12-04T05:46:36Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Spoedbezoek door cannabis voorspelt latere valpartijen bij vijftigplussers",
+   "body": "Een studie in The BMJ (begin december 2026) volgde 3,2 miljoen inwoners van Ontario van 50 jaar en ouder. Wie op spoed belandde door cannabis, had binnen drie jaar 13% kans op een spoedbezoek na een val, tegenover 7,6% bij een spoedbezoek om een andere reden. Na correctie bleef een 37% hoger risico over.",
+   "take": "Gebruik je als vijftigplusser cannabis, of slaap- of kalmeermiddelen? Bespreek met je huisarts je valrisico, zeker na een spoedopname.",
+   "deep": "## Hoe het werkt\n\nCannabis bevat THC, een stof die inwerkt op hersengebieden voor evenwicht, coördinatie en reactiesnelheid. Je wordt wat trager, duizeliger en je bloeddruk kan dalen als je rechtstaat. Bij jongeren leidt dat zelden tot een zware val, maar bij ouderen speelt meer mee: zwakkere spieren, minder goed zicht, andere medicatie en broze botten. Bovendien breekt een ouder lichaam stoffen trager af. Een spoedbezoek door cannabis is daarnaast een signaal: het wijst op gebruik dat ooit al uit de hand liep, en vaak op een bredere kwetsbaarheid.\n\n## Een voorbeeld\n\nEen 70-jarige neemt een cannabissnoepje tegen slaapproblemen en wordt 's nachts verward en duizelig wakker. Ze belandt op spoed, maar mag dezelfde dag naar huis. De studie suggereert dat zo'n moment een goed aanknopingspunt is om samen met de huisarts naar valpreventie te kijken: medicatie, verlichting in huis, en evenwichtstraining.\n\n## Wat onderzoek zegt\n\nCanadese onderzoekers analyseerden gezondheidsgegevens van 3,2 miljoen volwassenen tussen 50 en 105 jaar in Ontario, onder wie 8.371 mensen met een spoedbezoek door cannabis. Hun studie verscheen begin december 2026 in The BMJ. Van wie op spoed kwam door cannabis, had 13% binnen drie jaar een spoedbezoek na een val, tegenover 7,6% van wie om een andere reden kwam. Na correctie voor andere factoren bleef een 37% hoger risico over. Ook bij 65-plussers, na rekening houden met medicijnen die het valrisico verhogen, bleef dat verband bestaan. In een begeleidend opiniestuk waarschuwt Daniel Myran andere landen om voorzichtig te zijn met het Canadese commerciële cannabismodel.\n\n## Nuance of misverstand\n\nDit is een observationele studie: ze toont een verband, geen bewezen oorzaak. De onderzoekers wisten niet welke cannabisproducten gebruikt werden, en ook niet of er tegelijk alcohol in het spel was. Het gaat bovendien om mensen die al op spoed belandden, niet om alle gebruikers.\n\n## Wat je ermee doet\n\nNeem je als oudere cannabis, slaapmiddelen of kalmeermiddelen? Vertel het eerlijk aan je huisarts of apotheker, zodat ze je totale valrisico kunnen inschatten. Na een val of een spoedopname: vraag gericht naar valpreventie, zoals evenwichtsoefeningen bij de kinesitherapeut.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"90\" y=\"63\" width=\"60\" height=\"117\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;117;117\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;63;63\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"210\" y=\"112\" width=\"60\" height=\"68\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;68;68\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;112;112\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"120\" y=\"55\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">13%</text><text x=\"240\" y=\"104\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">7,6%</text><text x=\"120\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">spoed door</text><text x=\"120\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">cannabis</text><text x=\"240\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">spoed om</text><text x=\"240\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">andere reden</text><text x=\"185\" y=\"24\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">val op spoed binnen 3 jaar (50+)</text></svg>",
+   "quiz": {
+    "q": "Wat kon de BMJ-studie over cannabis en vallen niet meten?",
+    "o": [
+     "De leeftijd van de deelnemers",
+     "Welke cannabisproducten en of er alcohol meespeelde",
+     "Of deelnemers later op spoed kwamen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "BMJ Group – Cannabis related emergency visits and falls",
+     "u": "https://bmjgroup.com/cannabis-related-emergency-visits-linked-to-higher-fall-risk-in-over-50s/"
+    },
+    {
+     "t": "EurekAlert – persbericht BMJ",
+     "u": "https://www.eurekalert.org/news-releases/1153834"
+    },
+    {
+     "t": "News-Medical – 3 december 2026",
+     "u": "https://www.news-medical.net/news/20261203/Emergency-department-visits-related-to-cannabis-use-raise-subsequent-fall-risk-in-older-adults.aspx"
+    }
+   ],
+   "date": "2026-12-04T05:46:36Z"
   }
  ],
  "dives": [
