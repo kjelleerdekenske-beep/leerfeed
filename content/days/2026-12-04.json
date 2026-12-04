@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:45:20Z",
+ "updated": "2026-12-04T05:45:26Z",
  "cards": [
   {
    "cat": "geld",
@@ -320,6 +320,306 @@
     }
    ],
    "date": "2026-12-04T05:45:20Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Oud kerkglas zakt niet uit, het werd scheef gemaakt",
+   "body": "Middeleeuwse ruitjes zijn soms onderaan dikker, maar niet omdat glas traag vloeit. Glasblazers maakten ongelijke platen en glazeniers zetten de dikke kant vaak onderaan. Edgar Zanotto berekende in 1998 dat middeleeuws glas tot zo'n 414 °C verhit zou moeten worden om in 800 jaar merkbaar te vloeien. Een studie uit 2018 komt uit op hooguit 1 nanometer per miljard jaar.",
+   "take": "Hoor je 'glas is een trage vloeistof'? Vraag waarom Romeins glas en oude telescooplenzen dan niet vervormd zijn.",
+   "deep": "## Hoe het werkt\n\nGlas is een vaste stof zonder kristalrooster: de atomen zitten wanordelijk, zoals in een vloeistof, maar ze zitten wel vast. Hoe vloeibaar zoiets is, meet je met viscositeit. Bij hoge temperatuur is glas stroperig en kun je het blazen; bij kamertemperatuur is de viscositeit zo enorm dat stroming praktisch onmeetbaar wordt. De dikkere randen van oude ruitjes komen uit het productieproces. Bij kroonglas werd een bol heet glas rondgedraaid tot een schijf, die in het midden dikker was dan aan de rand. Ruitjes die uit zo'n schijf gesneden werden, waren dus nooit overal even dik, en glazeniers zetten ze vaak met de dikke kant naar beneden, waarschijnlijk omdat dat stabieler was en minder breuk gaf.\n\n## Een voorbeeld\n\nKijk je in een oude kerk of in een begijnhof naar de kleine glas-in-loodruitjes, dan zie je soms golvingen en luchtbelletjes. Dat zijn sporen van handwerk, geen bewijs van uitzakken. Als glas echt zou vloeien, zouden ook ruitjes voorkomen die netjes allemaal onderaan dikker zijn. In werkelijkheid zit de dikke kant soms ook boven of opzij, afhankelijk van hoe de glazenier het stuk plaatste.\n\n## Wat onderzoek zegt\n\nDe Braziliaanse materiaalwetenschapper Edgar Zanotto publiceerde in 1998 in het American Journal of Physics het artikel 'Do cathedral glasses flow?'. Op basis van de samenstelling van middeleeuwse glazen berekende hij dat je zulk glas tot ongeveer 414 °C zou moeten verwarmen om in 800 jaar een merkbare stroming te zien. In 2018 herberekenden Ozgur Gulbiten, John Mauro en collega's het voor glas met de samenstelling van ramen uit Westminster Abbey, in het Journal of the American Ceramic Society. Hun viscositeit lag veel lager dan eerdere schattingen, maar zelfs dan kwamen ze uit op een maximale stroming van ongeveer 1 nanometer over een miljard jaar.\n\n## Nuance of misverstand\n\nDe precieze getallen verschillen per studie en per samenstelling: Zanotto's schatting werd later bijgesteld, en de studie uit 2018 vond een veel lagere viscositeit. Maar alle berekeningen komen tot dezelfde conclusie: op menselijke tijdschalen stroomt vensterglas niet zichtbaar. Dat glas geen kristal is, maakt het nog geen vloeistof.\n\n## Wat je ermee doet\n\nGebruik dit als denkoefening: als een verklaring klopt, moet ze ook op andere plaatsen zichtbaar zijn. Oude lenzen, Romeinse glazen en ruitjes met de dikke kant bovenaan passen niet bij het verhaal van uitzakkend glas, wel bij dat van handwerk.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"80\" cy=\"95\" r=\"55\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"95\" r=\"12\" fill=\"#ffd166\"/><line x1=\"80\" y1=\"95\" x2=\"135\" y2=\"95\" stroke=\"#ffd166\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 80 95\" to=\"360 80 95\" dur=\"4s\" repeatCount=\"indefinite\"/></line><text x=\"80\" y=\"172\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">draaiende schijf</text><text x=\"80\" y=\"188\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">midden dikker</text><line x1=\"150\" y1=\"95\" x2=\"200\" y2=\"95\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M206 95 l-8 -4 v8 z\" fill=\"#fff\"/><text x=\"178\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">snijden</text><path d=\"M230 40 L280 40 L290 150 L220 150 Z\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"255\" y=\"30\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dun boven</text><text x=\"255\" y=\"168\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dik onder</text><rect x=\"215\" y=\"152\" width=\"80\" height=\"6\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"208\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vloei: ca. 1 nm per miljard jaar</text></svg>",
+   "quiz": {
+    "q": "Waarom zijn sommige middeleeuwse ruitjes onderaan dikker?",
+    "o": [
+     "Glas zakt eeuwenlang langzaam uit",
+     "Ze waren ongelijk gemaakt en zo geplaatst",
+     "Vocht en vorst duwen het glas omlaag"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Zanotto, Am. J. Phys. 1998 (kopie Univ. Pisa)",
+     "u": "https://osiris.df.unipi.it/~leporini/DFWebSite/ReviewsTg/CathedralGlasses.pdf"
+    },
+    {
+     "t": "American Ceramic Society – Ceramic Tech Today",
+     "u": "https://ceramics.org/ceramic-tech-today/glass-viscosity-calculations-definitively-debunk-the-myth-of-observable-flow-in-medieval-windows/"
+    },
+    {
+     "t": "Gulbiten e.a., J. Am. Ceram. Soc. 2018",
+     "u": "https://ceramics.onlinelibrary.wiley.com/doi/abs/10.1111/jace.15092"
+    }
+   ],
+   "date": "2026-12-04T05:45:26Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Bevriest heet water sneller? Het bewijs blijft wankel",
+   "body": "In 1969 beschreven Erasto Mpemba en Denis Osborne dat warme ijsmix sneller bevroor dan koude. Sindsdien heet het 'Mpemba-effect'. Maar in 2016 vonden Henry Burridge (Imperial College) en Paul Linden (Cambridge) geen betekenisvol bewijs: een paar millimeter verschil in de hoogte van de thermometer kon de uitkomst al omdraaien. Critici zeggen dat zij het eigenlijke bevriezen niet meten.",
+   "take": "Vul je ijsblokjesvorm gewoon met koud water: dat is niet trager en het bespaart energie.",
+   "deep": "## Hoe het werkt\n\nIn theorie lijkt het simpel: heet water moet eerst afkoelen tot de temperatuur van koud water, en daarna nog bevriezen. Dan kan het nooit sneller zijn. Toch zijn er mechanismen bedacht waardoor een warm staal een voorsprong zou kunnen krijgen: meer verdamping, waardoor er minder water overblijft; andere stroming in de beker; opgeloste gassen die eruit verdwijnen; of verschillen in onderkoeling, waarbij water onder 0 °C nog vloeibaar blijft tot er toevallig een eerste ijskristal ontstaat. Juist dat laatste is grillig en moeilijk te herhalen.\n\n## Een voorbeeld\n\nZet thuis twee bekertjes in de diepvries, een met kraantjeswater en een met water uit de waterkoker. Welk eerst bevriest, hangt af van zoveel dingen dat één proef niets bewijst: waar het bekertje staat, of er ijs onder ligt, hoe vol het is en hoe je 'bevroren' definieert. Daarom is één verhaal uit een keuken in Gent of Hasselt geen bewijs, en is ook één mislukte poging geen weerlegging.\n\n## Wat onderzoek zegt\n\nMpemba merkte het als scholier in Tanzania bij het maken van ijs. Samen met natuurkundige Denis Osborne publiceerde hij in 1969 in Physics Education. In 2016 deden Burridge en Linden in Scientific Reports zorgvuldige afkoelproeven en bekeken ze eerdere studies. Ze maten hoe lang water erover deed om 0 °C te bereiken en vonden dat de hoogte waarop je de temperatuur meet de resultaten sterk beïnvloedt. Volgens hen zag alleen de klassieke studie van Mpemba en Osborne een effect dat te groot was om aan zo'n meetfout toe te schrijven. Hun conclusie: geen bewijs voor betekenisvolle waarnemingen van het effect.\n\n## Nuance of misverstand\n\nHet debat is niet gesloten. Critici, onder wie James Brownridge, vinden dat Burridge en Linden het effect te eng definieerden, omdat ze stopten bij 0 °C en het ontstaan van ijs zelf buiten beschouwing lieten. Bovendien tonen fysici als Avinash Kumar en John Bechhoefer (Simon Fraser University) een verwant effect in eenvoudigere systemen, met deeltjes in een vloeistof. Dat bewijst nog niet dat het met water in je diepvries gebeurt.\n\n## Wat je ermee doet\n\nOnthoud het als les in meten: kleine details zoals de plaats van een thermometer kunnen een 'wet' doen verschijnen of verdwijnen. Voor je diepvries kies je best koud water: dat kost minder energie en er is geen betrouwbaar bewijs dat heet water je tijd bespaart.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"50\" y=\"60\" width=\"70\" height=\"100\" rx=\"4\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"240\" y=\"60\" width=\"70\" height=\"100\" rx=\"4\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"48\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">heet</text><text x=\"275\" y=\"48\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">koud</text><line x1=\"85\" y1=\"70\" x2=\"85\" y2=\"150\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"85\" cy=\"95\" r=\"5\" fill=\"#ffd166\"><animate attributeName=\"cy\" values=\"80;140;80\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><line x1=\"275\" y1=\"70\" x2=\"275\" y2=\"150\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"120\" r=\"5\" fill=\"#ffd166\"><animate attributeName=\"cy\" values=\"140;80;140\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">meethoogte</text><text x=\"180\" y=\"116\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">verandert</text><text x=\"180\" y=\"132\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">de winnaar</text><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2016: geen betekenisvol bewijs</text></svg>",
+   "quiz": {
+    "q": "Wat bleek in 2016 de uitkomst van afkoelproeven sterk te beïnvloeden?",
+    "o": [
+     "De kleur van het bekertje",
+     "Het merk van de diepvries",
+     "De hoogte waarop je de temperatuur meet"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Burridge & Linden, Scientific Reports 2016",
+     "u": "https://link.springer.com/article/10.1038/srep37665"
+    },
+    {
+     "t": "Chemistry World – kritiek op de studie",
+     "u": "https://www.chemistryworld.com/news/mpemba-effect-in-hot-water-after-doubt-cast-on-its-existence/2500087.article"
+    },
+    {
+     "t": "Simon Fraser University – Kumar & Bechhoefer",
+     "u": "https://www.sfu.ca/physics/news-events/news/2022/Quanta-Magazine-Feature.html"
+    }
+   ],
+   "date": "2026-12-04T05:45:26Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Deze kikker bevriest elke winter en ontdooit gewoon",
+   "body": "De Noord-Amerikaanse bosrana (Lithobates sylvaticus) laat tot ongeveer twee derde van zijn lichaamswater bevriezen. Zijn hart stopt, hij ademt niet meer. Bij het bevriezen zet de lever glycogeen om in glucose, dat tot zo'n 50 keer hoger kan oplopen en de cellen beschermt. In Alaska blijft hij zo maandenlang bevroren.",
+   "take": "Zie je 'cryonics' beloofd? Onthoud dat zelfs deze kikker het ijs buiten zijn cellen houdt, niet erin.",
+   "deep": "## Hoe het werkt\n\nIjs is gevaarlijk voor cellen omdat scherpe kristallen membranen kapotmaken en omdat water uit de cel wordt getrokken. De bosrana pakt dat aan in stappen. Eerst vormt zich ijs in de ruimtes tussen de cellen en in de lichaamsholtes, niet in de cellen zelf. Zodra het ijs zich begint te vormen, breekt de lever haar glycogeenvoorraad af en stuurt glucose het lichaam rond. Die suiker stapelt zich op in de cellen, verlaagt het vriespunt binnenin en beperkt hoeveel water eruit getrokken wordt. Daarna stoppen hartslag, ademhaling en spierbeweging. In de lente ontdooit het dier, slaat het hart opnieuw en springt de kikker weg.\n\n## Een voorbeeld\n\nStel je een Vlaamse winter voor met een week strenge vorst, maar dan maandenlang aan een stuk. Dat is wat de bosrana in Alaska doormaakt. Volgens de Amerikaanse National Park Service leeft hij daar tot boven de poolcirkel, verder noordelijk dan elk ander amfibie in Noord-Amerika. Een kikker die je in de lente uit het ijs ziet ontdooien en wegspringen, lag dus een hele winter zonder hartslag.\n\n## Wat onderzoek zegt\n\nDe Canadese biochemici Kenneth en Janet Storey bestuderen het dier al decennia. Volgens hun werk kan tot ongeveer 65 à 70 procent van het lichaamswater in ijs veranderen en kunnen de glucosewaarden in bloed en weefsels tot 50 keer stijgen. Een studie uit 2014 van onderzoekers uit Alaska toonde dat kikkers daar in de natuur veel meer glucose aanmaakten dan kikkers die in het labo bevroren werden. Alaskaanse kikkers hadden bovendien minder ijs in hun lichaam dan kikkers uit Ohio, dankzij hogere concentraties glucose en ureum.\n\n## Nuance of misverstand\n\nDe kikker is geen ijsblok dat helemaal doorvriest: ongeveer een derde van het water blijft vloeibaar, net in de cellen. En glucose is niet het hele verhaal; ook ureum en andere aanpassingen helpen. Na het ontdooien heeft het dier ook nog tijd nodig om te herstellen.\n\n## Wat je ermee doet\n\nArtsen en biologen bestuderen dit omdat het iets kan leren over het bewaren van organen voor transplantatie. Wie leest over het invriezen van mensen of organen, kan zich voortaan afvragen: hoe houdt men het ijs uit de cellen, en wat beschermt ze daarbinnen?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"40\" width=\"200\" height=\"140\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"75\" cy=\"110\" r=\"30\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><circle cx=\"165\" cy=\"110\" r=\"30\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"75\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">cel</text><text x=\"165\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">cel</text><path d=\"M120 60 l0 100 M110 75 l20 0 M110 110 l20 0 M110 145 l20 0\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"120\" y=\"32\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ijs tussen de cellen</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M300 110 C260 70 200 80 165 110\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M300 110 C260 150 120 160 75 110\" dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><rect x=\"270\" y=\"90\" width=\"70\" height=\"40\" rx=\"6\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"305\" y=\"115\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lever</text><text x=\"305\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">glucose</text><text x=\"180\" y=\"205\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">hart stil, ademhaling stil</text></svg>",
+   "quiz": {
+    "q": "Wat gebruikt de bosrana als 'antivries' in zijn cellen?",
+    "o": [
+     "Glucose uit de lever",
+     "Zout uit zijn voedsel",
+     "Vet onder de huid"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "U.S. National Park Service – Biological Miracle",
+     "u": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm"
+    },
+    {
+     "t": "Larson e.a. 2014, J. Exp. Biol. (PubMed)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/24737762/"
+    },
+    {
+     "t": "Storey & Storey – review (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8067143/"
+    }
+   ],
+   "date": "2026-12-04T05:45:26Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Het vogelbekdier jaagt met ogen dicht, op elektriciteit",
+   "body": "Het vogelbekdier legt eieren, maar zoogt zijn jongen, zonder tepels: de melk komt via de huid op de buik. Onder water sluit het ogen, oren en neus. Zijn snavel zit vol elektroreceptoren, volgens een studie in Nature uit 1986 zo'n 40.000, die de zwakke elektrische velden van bewegende prooidiertjes oppikken.",
+   "take": "Vergeet 'zoogdier = levend geboren'. Het echte kenmerk is melk; daarom horen vogelbekdier en mierenegel erbij.",
+   "deep": "## Hoe het werkt\n\nElke spier die samentrekt, wekt een minuscuul elektrisch veld op. In water geleidt dat signaal beter dan in lucht. De snavel van het vogelbekdier is geen harde vogelbek maar een zachte, gevoelige huid met duizenden elektroreceptoren, verspreid tussen nog meer tastreceptoren. Wanneer het dier duikt, sluit het ogen, oren en neusgaten. Het tast de bodem af met zijn snavel en combineert de elektrische signalen met tast. Zo vindt het zonder te kijken kleine ongewervelde prooidieren in troebel water.\n\n## Een voorbeeld\n\nDenk aan een metaaldetector op het strand van De Panne: je zwaait, en het toestel piept als het iets oppikt. Het vogelbekdier doet iets gelijkaardigs, alleen zoekt het geen metaal maar levende prooi, en combineert het het elektrische signaal met tast. Bij ons kennen alleen vissen zoals haaien en roggen dit zintuig; bij zoogdieren is het uitzonderlijk.\n\n## Wat onderzoek zegt\n\nIn 1986 publiceerden Henning Scheich en collega's in Nature dat vogelbekdieren voorwerpen kunnen opsporen en ontwijken op basis van zwakke elektrische velden. Het was de eerste melding van elektroreceptie bij een hoger gewerveld dier. Zij brachten ongeveer 40.000 elektroreceptoren in de snavel in kaart. Een jaar later leverde een team rond Gregory rechtstreekse elektrofysiologische metingen van die receptoren. Volgens het Australian Museum heeft de verwante mierenegel er maar 400 tot 2.000 op zijn snuit. Britannica beschrijft hoe het wijfje haar eieren bebroedt, opgekruld in een hol; na het uitkomen drinken de jongen melk die via speciale melkharen op de buikhuid komt.\n\n## Nuance of misverstand\n\nHet vogelbekdier is geen 'half vogel, half zoogdier'. Het is een volwaardig zoogdier, uit de oude groep van de cloacadieren of monotremen, met haar en melkklieren. Het getal 40.000 komt uit één klassieke telling; populaire bronnen noemen soms andere aantallen, vooral als ze de tastreceptoren meetellen.\n\n## Wat je ermee doet\n\nGebruik het als geheugensteun: wat een groep definieert, is wat alle leden delen, niet wat het vaakst voorkomt. Voor zoogdieren is dat melk en haar, niet levendbarend zijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 110 Q60 90 110 95 L150 95 Q160 110 150 125 L110 125 Q60 130 40 110 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"95\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">snavel</text><circle cx=\"290\" cy=\"110\" r=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"8;70;8\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0;1\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><ellipse cx=\"290\" cy=\"110\" rx=\"14\" ry=\"7\" fill=\"#06d6a0\"/><text x=\"290\" y=\"140\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">prooi</text><text x=\"290\" y=\"156\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">spierstroompjes</text><line x1=\"250\" y1=\"110\" x2=\"170\" y2=\"110\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"0\" to=\"24\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M164 110 l8 -4 v8 z\" fill=\"#ffd166\"/><text x=\"180\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ca. 40.000 elektroreceptoren</text><text x=\"180\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ogen, oren en neus dicht</text></svg>",
+   "quiz": {
+    "q": "Hoe vindt een vogelbekdier zijn prooi onder water?",
+    "o": [
+     "Met zijn scherpe zicht",
+     "Met elektrische velden en tast in zijn snavel",
+     "Met echolocatie zoals een vleermuis"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Britannica – Platypus: life cycle",
+     "u": "https://www.britannica.com/animal/platypus/Life-cycle-and-reproduction"
+    },
+    {
+     "t": "Australian Museum – What is a monotreme?",
+     "u": "https://australian.museum/learn/species-identification/ask-an-expert/what-is-a-monotreme/"
+    },
+    {
+     "t": "Gregory e.a. – Electroreceptors in the platypus (PubMed)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/3561478/"
+    }
+   ],
+   "date": "2026-12-04T05:45:26Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "In een koele neus groeit het verkoudheidsvirus makkelijker",
+   "body": "Onderzoekers van Yale, geleid door Ellen Foxman en Akiko Iwasaki, kweekten in 2015 rhinovirus in luchtwegcellen van muizen bij 37 °C en bij 33 °C, ongeveer de temperatuur in je neus. Bij 33 °C maakten de cellen minder interferon aan, een alarmstof van het afweersysteem, en vermenigvuldigde het virus zich makkelijker (PNAS 2015).",
+   "take": "Ga je in de winter naar buiten, trek je sjaal over je neus: warme lucht in je neus helpt je afweer misschien.",
+   "deep": "## Hoe het werkt\n\nAls een virus een cel binnendringt, merkt de cel dat op via sensoren die vreemd genetisch materiaal herkennen. Ze slaat dan alarm met interferonen: signaalstoffen die de cel zelf en haar buren in een verdedigingsstand zetten. Bij 37 °C, de temperatuur diep in je lichaam, werkt dat alarm krachtig. Bij 33 °C, ongeveer de temperatuur in je neusholte bij koele lucht, verloopt het trager. Het rhinovirus, de belangrijkste veroorzaker van verkoudheid, krijgt zo meer tijd om zich te vermenigvuldigen. Bovendien werkte een enzym dat viraal genetisch materiaal afbreekt, RNase L, beter bij de hogere temperatuur.\n\n## Een voorbeeld\n\nStel: je fietst op een frisse decemberochtend door Leuven of Antwerpen naar het werk. De koude lucht koelt het slijmvlies in je neus af. Als je dan al virusdeeltjes hebt opgepikt, bijvoorbeeld via een collega die snottert, heeft het virus het in die koele neus iets makkelijker dan in je warme longen. Dat verklaart mee waarom verkoudheid vooral een neusziekte is.\n\n## Wat onderzoek zegt\n\nHet team van Ellen Foxman en Akiko Iwasaki aan Yale publiceerde de studie in januari 2015 in PNAS. Ze vergeleken luchtwegcellen van muizen, besmet met een aan muizen aangepast rhinovirus, bij 33 en bij 37 °C. Bij 37 °C waren de genen voor interferon en voor antivirale eiwitten sterker actief. Werd de interferonroute uitgeschakeld, dan groeide het virus ook bij 37 °C beter. 'Het is niet alleen het virus zelf, de reactie van de gastheer speelt de hoofdrol', aldus Iwasaki. Een vervolgstudie in 2016 toonde dat warmte het virus ook via andere routes remt.\n\n## Nuance of misverstand\n\nDit waren muizencellen in een labo, geen mensen die buiten rondliepen. De studie bewijst niet dat koude lucht op zich verkoudheid veroorzaakt: zonder virus word je niet ziek. Ook dat verkoudheid in de winter vaker voorkomt, heeft meerdere oorzaken, zoals meer tijd binnen met anderen.\n\n## Wat je ermee doet\n\nHou je neus warm met een sjaal of col als je in de kou fietst of wandelt, en vooral: was je handen en hou afstand van wie snottert. Het virus moet er eerst geraken voor een koude neus een verschil kan maken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"50\" width=\"140\" height=\"110\" rx=\"8\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"50\" width=\"140\" height=\"110\" rx=\"8\" fill=\"rgba(255,107,157,0.2)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"90\" y=\"40\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">neus 33 °C</text><text x=\"270\" y=\"40\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kern 37 °C</text><circle cx=\"60\" cy=\"90\" r=\"6\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"4;10;4\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"100\" cy=\"120\" r=\"6\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"4;10;4\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><circle cx=\"125\" cy=\"85\" r=\"6\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"4;10;4\" dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"270\" cy=\"105\" r=\"5\" fill=\"#ffd166\"/><circle cx=\"270\" cy=\"105\" r=\"20\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"12;45;12\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zwak alarm: virus groeit</text><text x=\"270\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">sterk interferon</text><text x=\"180\" y=\"208\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">muizencellen in het labo</text></svg>",
+   "quiz": {
+    "q": "Waarom groeide het rhinovirus beter bij 33 °C in de Yale-studie?",
+    "o": [
+     "Het virus sterft af bij 37 °C",
+     "Koude lucht bevat meer virussen",
+     "De cellen sloegen minder sterk alarm met interferon"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Yale News – Cold virus replicates better at cooler temperatures",
+     "u": "https://news.yale.edu/2015/01/05/cold-virus-replicates-better-cooler-temperatures"
+    },
+    {
+     "t": "Foxman e.a., PNAS 2015 (PubMed)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/25561542/"
+    }
+   ],
+   "date": "2026-12-04T05:45:26Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Hoe lang je haar wordt, beslist een verborgen klok",
+   "body": "Hoofdhaar groeit ongeveer 0,3 millimeter per dag, grofweg een centimeter per maand. Hoe lang het kan worden, hangt vooral af van hoe lang een haarzakje in de groeifase (anagen) blijft: op een volwassen hoofd gemiddeld zo'n drie jaar. Daarna stopt de groei, valt de haar uit en begint het zakje opnieuw.",
+   "take": "Wil je je haar laten groeien? Reken op ongeveer een centimeter per maand, en verwacht niet dat vaker knippen dat versnelt.",
+   "deep": "## Hoe het werkt\n\nElk haar groeit uit een haarzakje of follikel in je huid. Onderaan delen cellen zich snel en duwen ze een verhoornde draad naar boven: wat je ziet, is dood materiaal. Een follikel doorloopt een cyclus. In de groeifase, anagen, wordt het haar elke dag een stukje langer. Daarna volgt een korte overgangsfase, catagen, waarin het zakje krimpt, en een rustfase, telogen. Uiteindelijk valt het oude haar uit en start een nieuw haar. Omdat elke follikel zijn eigen ritme heeft, val je niet in één keer kaal, maar verlies je elke dag wat haren.\n\n## Een voorbeeld\n\nGa je om de zes weken naar de kapper, dan is er intussen ruwweg anderhalve centimeter bijgekomen. Reken je met een groeifase van drie jaar en een centimeter per maand, dan kom je op een maximale lengte rond de 36 centimeter. Wie een langere groeifase heeft, kan haar tot ver over de rug laten groeien; bij iemand met een kortere groeifase blijft het korter, hoe geduldig die ook is.\n\n## Wat onderzoek zegt\n\nEen recent overzichtsartikel over de evolutie van lang hoofdhaar bij mensen stelt dat de lengte van een haar in de eerste plaats bepaald wordt door de tijd die de follikel in anagen doorbrengt. De groeisnelheid ligt volgens die bron tussen 272 en 427 micrometer per dag, dus ongeveer 0,8 tot 1,3 centimeter per maand. Een ander overzichtsartikel over haarzakjes geeft voor de hoofdhuid van volwassenen een anagenfase van ongeveer drie jaar.\n\n## Nuance of misverstand\n\nDe cijfers zijn gemiddelden: groeisnelheid en groeifase verschillen per persoon en hangen onder meer af van leeftijd en erfelijkheid. Knippen gebeurt aan het dode uiteinde en verandert niets aan de follikel, dus het laat je haar niet sneller groeien. Wel kan regelmatig knippen gespleten punten wegnemen, zodat haar minder afbreekt.\n\n## Wat je ermee doet\n\nWil je een bepaalde lengte halen, meet dan je haar een paar maanden en reken je eigen tempo uit. Groeit het na een paar jaar nauwelijks nog langer, dan zit je waarschijnlijk aan de grens van je groeifase, en dat is normaal.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"170\" width=\"320\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hoofdhuid</text><path d=\"M90 200 q-15 -10 0 -25 q15 10 0 25 z\" fill=\"rgba(255,209,102,0.3)\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"87\" y=\"60\" width=\"6\" height=\"110\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"10;110;110;10\" keyTimes=\"0;0.6;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;60;60;160\" keyTimes=\"0;0.6;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><text x=\"220\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">1 anagen: groeit</text><text x=\"220\" y=\"72\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">ca. 3 jaar</text><text x=\"220\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">2 catagen: stopt</text><text x=\"220\" y=\"128\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">3 telogen: rust</text><rect x=\"210\" y=\"86\" width=\"130\" height=\"20\" rx=\"4\" fill=\"rgba(6,214,160,0.25)\"><animate attributeName=\"opacity\" values=\"0;0;1;0\" keyTimes=\"0;0.6;0.8;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><text x=\"90\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ca. 1 cm/maand</text></svg>",
+   "quiz": {
+    "q": "Wat bepaalt vooral hoe lang je hoofdhaar maximaal kan worden?",
+    "o": [
+     "Hoe vaak je het knipt",
+     "De duur van de groeifase (anagen)",
+     "Hoeveel shampoo je gebruikt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Evolution of long scalp hair in humans (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11918595/"
+    },
+    {
+     "t": "Morphogenesis, Growth Cycle and Molecular Regulation of Hair Follicles (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9133560/"
+    }
+   ],
+   "date": "2026-12-04T05:45:26Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Buiten spelen beschermt kinderogen tegen bijziendheid",
+   "body": "In Guangzhou kregen zesjarigen op school elke dag 40 minuten extra buitenles. Na drie jaar was 30,4 procent bijziend, tegenover 39,5 procent op controlescholen (JAMA, 2015). Taiwan raadt sinds 2010 twee uur buiten per dag aan, waarna de stijgende lijn van slecht zicht bij schoolkinderen omkeerde. Fel daglicht lijkt de groei van de oogbol te remmen.",
+   "take": "Laat kinderen elke dag minstens een paar uur buiten zijn, ook op schooldagen: speelplaats, fiets, park.",
+   "deep": "## Hoe het werkt\n\nBij bijziendheid groeit de oogbol te lang. Het beeld valt dan voor het netvlies in plaats van erop, en verre dingen worden wazig. Kinderogen groeien nog, en die groei wordt mee bijgestuurd door wat het oog ziet. Daglicht buiten is veel feller dan binnenverlichting. Volgens de leidende hypothese zet fel licht het netvlies aan om meer dopamine vrij te maken, en die stof werkt als een rem op de lengtegroei van het oog. Dat mechanisme is vooral in dierproeven aangetoond.\n\n## Een voorbeeld\n\nEen kind dat na school meteen binnen gaat gamen en in het weekend weinig buitenkomt, krijgt weinig fel licht, ook al kijkt het niet de hele dag naar een boek. Een speeltijd op de speelplaats, met de fiets naar school of een namiddag in het park telt allemaal mee, zelfs op een grijze Belgische dag, omdat het buiten dan nog altijd veel lichter is dan in een klaslokaal.\n\n## Wat onderzoek zegt\n\nMingguang He en collega's publiceerden in 2015 in JAMA een gerandomiseerde studie bij zesjarigen in Guangzhou. Scholen in de interventiegroep voegden elke schooldag een buitenles van 40 minuten toe, en ouders werden aangemoedigd hun kinderen ook na school buiten te laten spelen. Na drie jaar was 30,4 procent bijziend geworden, tegenover 39,5 procent op de controlescholen. In Taiwan startte in 2010 het programma 'Tian-Tian 120', met twee uur buiten per dag. Een studie van Pei-Chang Wu e.a. (Ophthalmology, 2020) bij meer dan een miljoen kinderen zag het aandeel met verminderd zicht stijgen van 35 procent in 2001 naar 50 procent in 2011, en daarna dalen tot 46 procent in 2015.\n\n## Nuance of misverstand\n\nHet effect in Guangzhou was kleiner dan verwacht; 40 minuten is wellicht een te kleine dosis. De Taiwanese cijfers gaan over verminderd zicht, niet over gemeten bijziendheid, en tonen een verband in de tijd, geen sluitend bewijs. Veel van dichtbij kijken speelt mogelijk ook mee, maar buitentijd is de best onderbouwde beschermer.\n\n## Wat je ermee doet\n\nPlan bewust buitentijd in: te voet of met de fiets naar school, speeltijd buiten en elke dag een moment in het park. Een bril of lenzen corrigeren wel, maar buiten spelen helpt om het probleem uit te stellen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"60\" cy=\"55\" r=\"22\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"18;24;18\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"60\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">fel daglicht</text><ellipse cx=\"200\" cy=\"110\" rx=\"60\" ry=\"45\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"rx\" values=\"60;72;60\" dur=\"6s\" repeatCount=\"indefinite\"/></ellipse><ellipse cx=\"148\" cy=\"110\" rx=\"8\" ry=\"20\" fill=\"#06d6a0\"/><text x=\"200\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">oogbol</text><line x1=\"85\" y1=\"70\" x2=\"135\" y2=\"100\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M140 103 l-9 -1 l5 -7 z\" fill=\"#ffd166\"/><text x=\"312\" y=\"80\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">dopamine</text><text x=\"312\" y=\"96\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">remt groei</text><text x=\"200\" y=\"175\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">te lange oogbol = bijziend</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">30,4% tegenover 39,5% na 3 jaar</text></svg>",
+   "quiz": {
+    "q": "Wat voegden de scholen in de studie in Guangzhou (JAMA 2015) toe?",
+    "o": [
+     "40 minuten buitenles per schooldag",
+     "Een uur minder huiswerk",
+     "Speciale leesbrillen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "He e.a., JAMA 2015",
+     "u": "https://jamanetwork.com/journals/jama/article-abstract/2441261"
+    },
+    {
+     "t": "Wu e.a., Ophthalmology 2020 (ANU)",
+     "u": "https://researchportalplus.anu.edu.au/en/publications/increased-time-outdoors-is-followed-by-reversal-of-the-long-term-/"
+    },
+    {
+     "t": "IMI – Role of Light in Myopia (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12701611/"
+    }
+   ],
+   "date": "2026-12-04T05:45:26Z"
+  },
+  {
+   "cat": "taal",
+   "title": "'Mayday' is Frans in een Engels jasje",
+   "body": "In 1923 zocht de luchthaven van Croydon bij Londen een noodwoord dat elke piloot zou begrijpen. Radio-officier Frederick Stanley Mockford koos 'mayday', naar het Franse m'aider, uit '(venez) m'aider': kom me helpen. Veel vluchten gingen immers naar Le Bourget bij Parijs. In 1927 werd het in Washington de internationale noodroep voor spraakradio.",
+   "take": "Hoor je 'mayday' in een film? Nu weet je: het is Frans voor 'help me', in Engelse spelling.",
+   "deep": "## Hoe het werkt\n\nIn de vroege jaren 1920 gebruikten schepen en vliegtuigen met telegrafie het morsesignaal SOS. Maar piloten gingen steeds vaker over op spraakradio, en daar is 'S-O-S' via een krakende verbinding verre van ideaal: losse letters zijn makkelijk te verwarren. Er was een kort woord nodig dat goed klinkt, zelden toevallig in een gesprek opduikt en door Engels- en Franstaligen meteen begrepen wordt. Het Franse m'aider, uitgesproken als 'mèdé', klinkt voor Engelse oren als 'May Day'. Zo kreeg een Franse hulpvraag een Engelse spelling.\n\n## Een voorbeeld\n\nStel dat een piloot in 1923 tussen Croydon en Parijs in de problemen raakte, ergens boven het Kanaal of Noord-Frankrijk. Het grondpersoneel aan beide kanten moest de noodroep meteen herkennen, of ze nu Engels of Frans spraken. 'Mayday' werkt voor allebei: de Brit hoort een bekend Engels woord, de Fransman hoort 'help me'. Voor een Vlaming is het hetzelfde verhaal als bij veel Franse leenwoorden: de klank bleef, de spelling paste zich aan.\n\n## Wat onderzoek zegt\n\nVolgens Merriam-Webster en het Imperial War Museum bedacht Frederick Stanley Mockford, een senior radio-officier op de luchthaven van Croydon, het woord in 1923. De Times berichtte dat jaar dat het noodsignaal 'S.O.S.' plaats zou maken voor 'May-day', de fonetische weergave van het Franse 'm'aidez'. Op de Internationale Radiotelegrafische Conventie van 1927 in Washington werd 'mayday' aangenomen als noodroep voor spraakradio, naast SOS in morse. Merriam-Webster citeert het Amerikaanse document dat uitlegt dat mayday overeenkomt met de Franse uitspraak van m'aider.\n\n## Nuance of misverstand\n\nGrammaticaal is 'm'aider' een infinitief: 'mij helpen'. Een Franstalige zou 'Aidez-moi!' roepen. Daarom wordt vaak '(venez) m'aider', 'kom me helpen', als volledige vorm gegeven. Bronnen verschillen ook over de schrijfwijze, m'aider of m'aidez; in uitspraak klinken die twee hetzelfde. En met de 1ste mei of het lentefeest May Day heeft het woord niets te maken.\n\n## Wat je ermee doet\n\n'Mayday' is voorbehouden voor echte levensbedreigende noodsituaties. Hoor je het ooit op een marifoon of radio aan boord, dan gaat het om acuut gevaar. Gebruik het verhaal ook om leenwoorden te herkennen: wie hardop uitspreekt, hoort de oorsprong vaak meteen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"60\" width=\"110\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"75\" y=\"86\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Croydon</text><text x=\"75\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Londen</text><rect x=\"230\" y=\"60\" width=\"110\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"285\" y=\"86\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Le Bourget</text><text x=\"285\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Parijs</text><path d=\"M130 90 Q180 40 230 90\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/><path d=\"M230 90 l-9 -3 l4 -6 z\" fill=\"#fff\"/><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M130 90 Q180 40 230 90\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"110\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">m'aider</text><line x1=\"150\" y1=\"156\" x2=\"200\" y2=\"156\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M206 156 l-8 -4 v8 z\" fill=\"#ffd166\"/><text x=\"260\" y=\"160\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Mayday</text><rect x=\"215\" y=\"142\" width=\"90\" height=\"26\" rx=\"4\" fill=\"rgba(255,107,157,0.25)\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1923 bedacht, 1927 internationaal</text></svg>",
+   "quiz": {
+    "q": "Waar komt de noodroep 'mayday' vandaan?",
+    "o": [
+     "Van het Engelse lentefeest May Day",
+     "Van een afkorting uit de scheepvaart",
+     "Van het Franse m'aider, 'mij helpen'"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Merriam-Webster – Where does 'mayday' come from?",
+     "u": "https://www.merriam-webster.com/wordplay/mayday-meaning-origin"
+    },
+    {
+     "t": "Imperial War Museums – MayDay (m'aider)",
+     "u": "https://livesofthefirstworldwar.iwm.org.uk/story/88784"
+    }
+   ],
+   "date": "2026-12-04T05:45:26Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Wie 'kapot' is, verloor eigenlijk een kaartspel",
+   "body": "'Kapot' komt van het Franse 'capot', een term uit het kaartspel piket. Wie 'capot' was, haalde geen enkele slag; wie 'faire capot' deed, won ze allemaal. In het Frans is het woord sinds 1619 bekend, in de betekenis 'verslagen, geruïneerd'. Het Nederlands leende het, en 'verslagen' schoof op naar 'stuk'.",
+   "take": "Zeg je 'ik ben kapot' na een lange dag, dan zeg je eigenlijk: ik heb geen enkele slag gehaald.",
+   "deep": "## Hoe het werkt\n\nIn slagenspellen speelt elke speler om de beurt een kaart, en wie de sterkste kaart legt, wint die ronde: een slag. Bij piket, een populair Frans kaartspel voor twee, was het extra vernederend als je tegenstander alle slagen binnenhaalde. Je was dan 'capot': volledig verslagen, zonder één punt uit die slagen. Zo'n spelterm is beeldend genoeg om buiten het speelkaartentafeltje te gaan leven. 'Capot' kreeg de algemene betekenis 'verslagen, geruïneerd', en in het Nederlands schoof 'kapot' verder op naar 'stuk, vernield' en, van mensen gezegd, 'doodmoe'.\n\n## Een voorbeeld\n\nIn Vlaanderen wordt nog volop gekaart: wiezen, kingen of manillen op café. Wie in wiezen alle slagen haalt, heeft een bijzondere prestatie geleverd; wie er geen enkele haalt, is in die ronde helemaal verslagen. Precies dat gevoel zat in het oude 'capot'. Vandaag zeg je 'mijn fiets is kapot' of 'ik ben kapot' zonder aan kaarten te denken, maar de woordgeschiedenis loopt via zo'n kaarttafel.\n\n## Wat onderzoek zegt\n\nDe Etymologiebank, die de belangrijkste Nederlandse etymologische woordenboeken bundelt, verklaart 'kapot' als ontleend aan Frans 'capot', 'verslagen, geruïneerd', een term uit het kaartspel die in het Frans dateert uit 1619. In het lemma 'codille' staat dat 'être capot' betekent dat je geen enkele slag haalt, en dat het Nederlandse 'kapot' teruggaat op die term uit het piketspel. Over de verdere oorsprong van 'capot' is men minder zeker: mogelijk gaat het terug op een zeevaartuitdrukking 'faire capot', kapseizen.\n\n## Nuance of misverstand\n\nDe kaartspeloorsprong is goed onderbouwd, maar wat 'capot' daarvoor betekende, blijft onzeker. Dat het van een schip komt dat omslaat, is een hypothese, geen vaststaand feit. Hoe de betekenis precies verschoof naar 'stuk', is ook minder duidelijk dan het eerste stuk van het verhaal.\n\n## Wat je ermee doet\n\nZoek bij alledaagse woorden eens op waar ze vandaan komen: de Etymologiebank is gratis online. Veel woorden die heel Nederlands klinken, zoals 'kapot', blijken een Franse omweg te hebben gemaakt, vaak via spel, handel of leger.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"50\" width=\"50\" height=\"75\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"50\" width=\"50\" height=\"75\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"160\" y=\"50\" width=\"50\" height=\"75\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;120 0;120 0;0 0\" keyTimes=\"0;0.4;0.9;1\" dur=\"5s\" repeatCount=\"indefinite\"/><rect x=\"40\" y=\"50\" width=\"50\" height=\"75\" rx=\"6\" fill=\"rgba(255,209,102,0.35)\" stroke=\"#ffd166\" stroke-width=\"2\"/></g><text x=\"125\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">alle slagen naar de ander</text><text x=\"280\" y=\"75\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">0 slagen</text><text x=\"280\" y=\"95\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">= capot</text><line x1=\"92\" y1=\"160\" x2=\"142\" y2=\"160\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M148 160 l-8 -4 v8 z\" fill=\"#06d6a0\"/><line x1=\"225\" y1=\"160\" x2=\"265\" y2=\"160\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M271 160 l-8 -4 v8 z\" fill=\"#06d6a0\"/><text x=\"60\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">capot</text><text x=\"192\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">verslagen</text><text x=\"305\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">stuk</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Frans kaartspel, 1619</text></svg>",
+   "quiz": {
+    "q": "Wat betekende 'être capot' in het kaartspel piket?",
+    "o": [
+     "Alle slagen winnen",
+     "Geen enkele slag halen",
+     "De kaarten opnieuw schudden"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Etymologiebank – kapot",
+     "u": "https://www.etymologiebank.nl/trefwoord/kapot"
+    },
+    {
+     "t": "Etymologiebank – codille",
+     "u": "https://etymologiebank.nl/trefwoord/codille"
+    }
+   ],
+   "date": "2026-12-04T05:45:26Z"
+  },
+  {
+   "cat": "taal",
+   "title": "'Tandem' is een Latijnse grap over tijd",
+   "body": "Het Latijnse 'tandem' betekent 'eindelijk, ten langen leste': het gaat over tijd. Rond 1785 gebruikten Engelssprekenden het grappend voor een rijtuig met twee paarden achter elkaar, dus 'in de lengte' in de ruimte. Het Century Dictionary vermoedt dat de grap uit universiteitsmilieus kwam. Vanaf 1884 heette ook de fiets voor twee zo.",
+   "take": "Hoor je 'in tandem werken', denk dan aan twee paarden achter elkaar: één leidt, de ander duwt mee.",
+   "deep": "## Hoe het werkt\n\nDe grap zit in een dubbelzinnigheid van het Engelse 'at length'. Dat kan 'eindelijk, na lange tijd' betekenen, maar ook 'in de lengte'. Het Latijnse 'tandem' had alleen de eerste betekenis: het is een tijdswoord. Wie het Latijnse woord gebruikte voor paarden die in de lengte achter elkaar staan, deed alsof hij het als 'at length' in de tweede betekenis vertaalde. Zo'n woordspeling is typisch voor mensen die Latijn kennen en ermee willen pronken of lachen.\n\n## Een voorbeeld\n\nOp de Belgische kust kun je een tandemfiets huren: twee zadels achter elkaar, één stuur vooraan, de tweede fietser trapt mee. In de bedrijfswereld zeg je dat twee mensen 'in tandem' werken als ze samen één taak dragen. En in het Latijn op school leer je 'tandem' als 'eindelijk': dezelfde vorm, een heel andere betekenis.\n\n## Wat onderzoek zegt\n\nVolgens Etymonline duikt 'tandem' in het Engels op in 1785, als benaming voor een rijtuig dat getrokken wordt door paarden die achter elkaar zijn ingespannen. Het verklaart dat als schertsend gebruik van het Latijnse 'tandem', 'ten langen leste, eindelijk', en citeert het Century Dictionary, dat schrijft dat het woord waarschijnlijk eerst in universitaire kringen gebruikt werd. Tegen 1884 werd het overgedragen op fietsen met twee zitjes. Merriam-Webster geeft ook ongeveer 1785 als eerste gebruik en legt uit dat het Latijnse woord over tijd ging, terwijl het Engelse 'tandem' een positie, in de lengte, aanduidt.\n\n## Nuance of misverstand\n\nOp het internet circuleren verhalen dat de grap precies in Oxford of Cambridge ontstond, soms met namen erbij. Daar is geen degelijke bron voor: zelfs het Century Dictionary zegt alleen 'waarschijnlijk' in universitaire kringen. En een tandem betekent niet 'twee naast elkaar'; het gaat juist om achter elkaar.\n\n## Wat je ermee doet\n\nGebruik het woord bewust: 'in tandem' betekent achter of na elkaar samenwerken, niet naast elkaar. En als je een woord tegenkomt dat vreemd lijkt voor zijn betekenis, zoek dan op of er een grap achter zit; dat helpt je het ook te onthouden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"70\" width=\"60\" height=\"40\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"120\" y=\"70\" width=\"60\" height=\"40\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">paard 1</text><text x=\"150\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">paard 2</text><rect x=\"200\" y=\"60\" width=\"90\" height=\"60\" rx=\"6\" fill=\"rgba(255,209,102,0.2)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"245\" y=\"95\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">rijtuig</text><line x1=\"100\" y1=\"90\" x2=\"120\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"180\" y1=\"90\" x2=\"200\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-20 0;0 0\" dur=\"4s\" repeatCount=\"indefinite\"/><circle cx=\"220\" cy=\"128\" r=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"128\" r=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/></g><text x=\"90\" y=\"165\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Latijn: eindelijk</text><text x=\"270\" y=\"165\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Engels: in de lengte</text><line x1=\"150\" y1=\"161\" x2=\"182\" y2=\"161\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M188 161 l-8 -4 v8 z\" fill=\"#fff\"/><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1785 rijtuig, 1884 fiets</text></svg>",
+   "quiz": {
+    "q": "Wat betekent het Latijnse woord 'tandem'?",
+    "o": [
+     "Eindelijk, ten slotte",
+     "Twee samen",
+     "Achter elkaar"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Etymonline – tandem",
+     "u": "https://www.etymonline.com/word/tandem"
+    },
+    {
+     "t": "Merriam-Webster – tandem",
+     "u": "https://www.merriam-webster.com/dictionary/tandem"
+    }
+   ],
+   "date": "2026-12-04T05:45:26Z"
   }
  ],
  "dives": [
