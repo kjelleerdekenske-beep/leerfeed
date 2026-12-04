@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:47:25Z",
+ "updated": "2026-12-04T05:48:35Z",
  "cards": [
   {
    "cat": "geld",
@@ -1472,6 +1472,66 @@
     }
    ],
    "date": "2026-12-04T05:47:25Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Horen dat leeftijdsgenoten eerlijk zijn, remt groeiend liegen af",
+   "body": "In een studie in BMC Psychology (december 2026) mochten kinderen van 8 en 10 jaar twee keer een spel spelen waarin liegen beloond werd. Wie tussendoor hoorde dat de meeste leeftijdsgenoten eerlijk zijn, of vinden dat dat moet, loog de tweede keer niet meer dan de eerste. Kinderen zonder die boodschap logen de tweede keer duidelijk vaker.",
+   "take": "Zeg tegen kinderen niet 'iedereen spiekt', maar 'de meesten in je klas zijn eerlijk': zo houd je eerlijkheid de norm.",
+   "deep": "## Hoe het werkt\n\nMensen, ook kinderen, kijken naar anderen om te weten wat normaal is. Psychologen onderscheiden twee soorten sociale normen. Een beschrijvende norm zegt wat de meesten doen: 'bijna alle kinderen geven eerlijk hun score door'. Een voorschrijvende of injunctieve norm zegt wat de meesten vinden dat je moet doen: 'bijna alle kinderen vinden dat je eerlijk moet zijn'. Wie in een spel merkt dat liegen loont, is geneigd de volgende keer wat meer te liegen. Een normboodschap kan dat afremmen, omdat liegen dan voelt als afwijken van de groep.\n\n## Een voorbeeld\n\nEen juf in een Antwerpse lagere school laat de klas een quiz zelf verbeteren. Ze kan zeggen: 'Ik weet dat sommigen vals spelen.' Of: 'In deze klas verbeteren bijna alle kinderen eerlijk.' Volgens dit soort onderzoek is de tweede zin de betere keuze: hij maakt eerlijkheid zichtbaar als het gewone gedrag.\n\n## Wat onderzoek zegt\n\nHet artikel 'Social norm information and dishonest behavior among school-aged children' verscheen begin december 2026 in BMC Psychology, van een team met onder meer Jinliang Qin. Kinderen speelden een draaischijfspel waarin ze konden liegen over hun uitkomst om materiële beloningen te krijgen. Daarna kregen ze een positieve beschrijvende norm, een positieve voorschrijvende norm of geen informatie, en speelden ze opnieuw. In de eerste studie, met 8-jarigen, logen kinderen in beide normgroepen ongeveer even vaak als in de eerste ronde, terwijl de controlegroep in de tweede ronde significant meer loog. Een negatieve norm ('de meesten liegen') maakte geen verschil met de controlegroep. Bij 10-jarigen was het patroon gelijkaardig, maar niet statistisch significant. De auteurs besluiten dat de normboodschap liegen niet rechtstreeks vermindert, maar wel voorkomt dat het toeneemt.\n\n## Nuance of misverstand\n\nHet effect is bescheiden en beschermend: kinderen werden niet eerlijker dan bij de start, ze werden alleen niet oneerlijker. Ander onderzoek, bij 567 kinderen van 4 tot 11 jaar door Alempaki, Fu en Fu, vond zelfs helemaal geen invloed van informatie over hoe eerlijk andere kinderen zijn. Het is dus geen wondermiddel.\n\n## Wat je ermee doet\n\nBenoem bij kinderen vooral het goede gedrag dat al gebeurt, in plaats van te klagen over wat misloopt. Herhaal het als er een verleiding aankomt, zoals bij een spel met prijzen of een toets die ze zelf verbeteren.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"70\" cy=\"95\" r=\"45\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"70\" y1=\"50\" x2=\"70\" y2=\"140\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"25\" y1=\"95\" x2=\"115\" y2=\"95\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"70\" y1=\"95\" x2=\"70\" y2=\"58\" stroke=\"#ffd166\" stroke-width=\"3\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 70 95;360 70 95\" dur=\"3s\" repeatCount=\"indefinite\"/></line><text x=\"70\" y=\"162\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">draaischijf</text><text x=\"70\" y=\"178\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">liegen = beloning</text><line x1=\"150\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"165\" y=\"150\" width=\"40\" height=\"40\" fill=\"#06d6a0\"/><rect x=\"215\" y=\"150\" width=\"40\" height=\"40\" fill=\"#06d6a0\"/><text x=\"235\" y=\"142\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met norm</text><rect x=\"275\" y=\"150\" width=\"40\" height=\"40\" fill=\"#ff6b9d\"/><rect x=\"275\" y=\"105\" width=\"40\" height=\"45\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;45;45\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"150;105;105\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"295\" y=\"98\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zonder</text><text x=\"185\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voor</text><text x=\"235\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">na</text><text x=\"295\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">na</text><text x=\"245\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">'de meesten zijn eerlijk'</text><text x=\"245\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">houdt liegen stabiel</text></svg>",
+   "quiz": {
+    "q": "Wat deed de normboodschap bij de 8-jarigen in deze studie?",
+    "o": [
+     "Ze maakte de kinderen veel eerlijker dan bij de start",
+     "Ze voorkwam dat liegen toenam in de tweede ronde",
+     "Ze deed de kinderen net meer liegen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "BMC Psychology – Social norm information and dishonest behavior (2026)",
+     "u": "https://link.springer.com/article/10.1186/s40359-026-06018-8"
+    },
+    {
+     "t": "Research Square – preprint van dezelfde studie",
+     "u": "https://www.researchsquare.com/article/rs-9490123/v1"
+    }
+   ],
+   "date": "2026-12-04T05:48:35Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Warmere nachten maken je specialty-koffie minder lekker",
+   "body": "Een studie in Frontiers in Plant Science (2 december 2026) volgde 17 koffieboerderijen in Antigua, Guatemala. De smaakscore van hun arabica zou de komende 30 jaar zakken van gemiddeld 85,7 naar 85,0 bij 2 °C opwarming en 83,6 bij 4 °C. De marktwaarde zou dan 3,6% of 15,6% dalen. Vooral warmere nachten en droogte wegen.",
+   "take": "Koop je specialty-koffie? Let op herkomst en oogstjaar: smaak hangt sterk af van het weer tijdens het groeiseizoen.",
+   "deep": "## Hoe het werkt\n\nTopkoffie wordt beoordeeld met een 'cupping'-score op 100 punten: getrainde proevers scoren aroma, zuurgraad, body, nasmaak en meer. Koffie boven 80 punten geldt als specialty, en hoe hoger de score, hoe hoger de prijs die een boer krijgt. De smaak ontstaat in de bes terwijl die maandenlang rijpt, en hangt af van het weer in die periode. Volgens deze studie is de kwaliteit vooral gevoelig voor hogere nachttemperaturen en voor droogtestress. Belangrijk: hetzelfde weer kan helpen of schaden, afhankelijk van in welke fase de vrucht zich bevindt. Klimaatverandering bedreigt de smaak dus niet alleen door het warmer of droger te maken, maar ook door te verschuiven wanneer de stress toeslaat.\n\n## Een voorbeeld\n\nEen koffiebar in Gent koopt elk jaar dezelfde Guatemalteekse koffie van 86 punten. Als die boerderij na enkele warme jaren nog maar 84 haalt, valt de koffie in een lagere prijsklasse. De boer krijgt minder per kilo, en de branderij moet kiezen: een andere herkomst zoeken, of een iets minder uitgesproken smaak accepteren.\n\n## Wat onderzoek zegt\n\nEmily Pappo en collega's publiceerden de studie op 2 december 2026 in Frontiers in Plant Science. Ze bouwden een statistisch model met gegevens van 17 boerderijen in de regio Antigua (2015-2021) en voorspelden kwaliteit en marktprijs voor de komende drie decennia. Bij 2 °C opwarming zakt de gemiddelde score van 85,7 naar 85,0 en de prijs met 3,6%, tot 5,29 dollar per kilo. Bij 4 °C wordt het 83,6 punten en 15,6% minder, tot 4,63 dollar per kilo. Volgens een verslag kost elke graad warmere gemiddelde nacht in de koudste maand ongeveer een kwart punt.\n\n## Nuance of misverstand\n\n'Goedkoper' slaat op de premieprijs die boeren voor topkwaliteit krijgen, niet op jouw kopje in de supermarkt. De studie toont bovendien een verband tussen weer en scores, maar legt niet uit wat er precies in de plant gebeurt. De onderzoekers gebruikten een klimaatdataset omdat dagelijkse weergegevens van de boerderijen ontbraken, en twee auteurs werkten voor een lokaal koffiebedrijf.\n\n## Wat je ermee doet\n\nZie de score en het oogstjaar op een zak specialty-koffie als een momentopname van het weer van dat jaar. Wil je boeren steunen die zich aanpassen, kies dan voor branderijen die rechtstreeks met producenten werken en transparant zijn over prijs en herkomst.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"48\" y=\"34\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">cuppingscore</text><rect x=\"70\" y=\"60\" width=\"60\" height=\"120\" fill=\"#06d6a0\"/><rect x=\"160\" y=\"70\" width=\"60\" height=\"110\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;110;110\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;70;70\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"250\" y=\"90\" width=\"60\" height=\"90\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;90;90\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;90;90\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"100\" y=\"52\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">85,7</text><text x=\"190\" y=\"62\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">85,0</text><text x=\"280\" y=\"82\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">83,6</text><text x=\"100\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nu</text><text x=\"190\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+2 °C</text><text x=\"280\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+4 °C</text><text x=\"190\" y=\"214\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">prijs -3,6%</text><text x=\"280\" y=\"214\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">prijs -15,6%</text><circle cx=\"320\" cy=\"40\" r=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"8;12;8\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"270\" y=\"44\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">warme nacht</text></svg>",
+   "quiz": {
+    "q": "Wat bedoelt de studie met 'goedkoper' bij koffie?",
+    "o": [
+     "Supermarktkoffie wordt 15% goedkoper",
+     "Koffie wordt goedkoper door betere oogsten",
+     "Boeren krijgen een lagere premieprijs door lagere kwaliteit"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Frontiers – persbericht 2 december 2026",
+     "u": "https://www.frontiersin.org/news/2026/12/02/frontiers-plant-science-climate-change-coffee-cheaper"
+    },
+    {
+     "t": "Phys.org – Climate change could make your cup of coffee taste less good",
+     "u": "https://phys.org/news/2026-12-climate-cup-coffee-good.html"
+    },
+    {
+     "t": "Earth.com – Warmer nights and specialty coffee",
+     "u": "https://www.earth.com/climate/warmer-nights-could-make-specialty-coffee-taste-worse-and-cost-growers-money/"
+    }
+   ],
+   "date": "2026-12-04T05:48:35Z"
   }
  ],
  "dives": [
