@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:45:49Z",
+ "updated": "2026-12-06T05:46:48Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -949,6 +949,370 @@
     {
      "t": "Dutch Grammar Forum",
      "u": "https://www.dutchgrammar.com/forum/viewtopic.php?t=7189"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Een verdovingsprik sluit de stroompoortjes van je zenuw",
+   "body": "Lidocaïne en verwante middelen blokkeren de natriumkanalen in je zenuwvezels. Zonder die poortjes kan er geen elektrisch signaal door, dus bereikt de pijn je brein niet. Dunne pijnvezels vallen het eerst stil. Adrenaline in de prik knijpt bloedvaten dicht, zodat het middel langer ter plaatse blijft.",
+   "take": "Werkt de verdoving bij een ontstoken tand minder goed? Zeg het meteen: je tandarts kan bijspuiten of een andere aanpak kiezen.",
+   "deep": "## Hoe het werkt\n\nEen zenuw geeft een signaal door als een golfje elektriciteit. Dat golfje ontstaat doordat piepkleine poortjes in de wand van de zenuwvezel, de spanningsgevoelige natriumkanalen, even opengaan en natriumionen binnenlaten. Dat zet het volgende stukje vezel aan, en zo loopt het signaal verder naar je ruggenmerg en brein. Een lokaal verdovingsmiddel zoals lidocaïne dringt de zenuwvezel binnen en hecht zich aan de binnenkant van die kanalen. Het poortje blijft dan dicht. Geen natriumstroom betekent geen golfje, en dus komt er geen pijnboodschap aan. Het middel bindt omkeerbaar: zodra het wordt afgevoerd door je bloed, gaan de kanalen weer gewoon open.\n\n## Een voorbeeld\n\nJe zit bij de tandarts in Gent voor een vulling. Na de prik wordt je lip dik en tintelend, en na een paar minuten voel je de boor niet meer als pijn. Toch merk je soms nog dat er geduwd wordt. Dat past bij hoe de verdoving werkt: dunne vezels die pijn geleiden, raken het eerst geblokkeerd, dikkere vezels later. In het middel zit vaak ook adrenaline. Die vernauwt de bloedvaatjes rond de prik, waardoor de lidocaïne trager wordt weggevoerd en de verdoving langer houdt.\n\n## Wat onderzoek zegt\n\nHet handboek StatPearls van de Amerikaanse National Library of Medicine beschrijft het blokkeren van spanningsgevoelige natriumkanalen als het kernmechanisme. Volgens overzichtsbronnen hangt de gevoeligheid van een vezel af van haar dikte, hoe vaak ze vuurt en haar isolatielaag (myeline); pijnvezels, de dunste, worden als eerste uitgeschakeld. StatPearls legt ook uit waarom ontstoken weefsel lastig te verdoven is: het is zuurder, waardoor meer van het middel een elektrische lading krijgt en minder makkelijk de zenuw binnenraakt. Adrenaline verlengt de werkingsduur doordat het de opname in de bloedbaan vertraagt.\n\n## Nuance of misverstand\n\nHet verhaal is iets minder eenvoudig dan 'één slot op één deur'. Een studie op de zenuw in de onderarm vond dat de veranderingen maar deels door natriumblokkade te verklaren waren; lidocaïne beïnvloedt ook andere ionstromen, zoals kaliumkanalen. Ook de uitleg met de zure ontsteking is de gangbare leerstof, maar sommige onderzoekers trekken ze in twijfel. Zeker is wel: verdoving werkt in een fel ontstoken gebied vaak minder goed.\n\n## Wat je ermee doet\n\nHeb je een abces of een flinke ontsteking, vertel het je tandarts of arts vooraf en meld het als je nog pijn voelt in plaats van door te bijten. Er zijn opties: extra product, een verdoving verder weg op de zenuw, of eerst de ontsteking aanpakken. En wacht na de behandeling met warme dranken en eten tot het gevoel terug is, zodat je niet in je lip of wang bijt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"95\" width=\"320\" height=\"30\" rx=\"15\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"190\" y=\"88\" width=\"10\" height=\"44\" rx=\"3\" fill=\"#ff6b9d\"/><rect x=\"215\" y=\"88\" width=\"10\" height=\"44\" rx=\"3\" fill=\"#ff6b9d\"/><rect x=\"240\" y=\"88\" width=\"10\" height=\"44\" rx=\"3\" fill=\"#ff6b9d\"/><circle r=\"9\" cy=\"110\" fill=\"#ffd166\"><animate attributeName=\"cx\" values=\"40;180;180\" keyTimes=\"0;0.6;1\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;1;0\" keyTimes=\"0;0.6;0.75\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"70\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">pijnsignaal</text><text x=\"215\" y=\"155\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geblokkeerde</text><text x=\"215\" y=\"170\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">natriumkanalen</text><text x=\"310\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">brein?</text><path d=\"M300 110 L330 110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"180\" y=\"40\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Lidocaïne zet de poortjes dicht</text><text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen stroom = geen pijn</text></svg>",
+   "quiz": {
+    "q": "Waarom werkt verdoving vaak slechter in fel ontstoken weefsel?",
+    "o": [
+     "Ontstoken zenuwen hebben geen natriumkanalen meer",
+     "Zuurder weefsel geeft het middel een lading, waardoor het moeilijker de zenuw binnenraakt",
+     "Koorts breekt het middel meteen af"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "StatPearls: topical, local and regional anesthesia",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK430894/"
+    },
+    {
+     "t": "AMBOSS: local anesthetic agents",
+     "u": "https://www.amboss.com/us/knowledge/local-anesthetic-agents"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Je kuitspieren pompen je bloed terug omhoog",
+   "body": "Aders in je benen hebben eenrichtingskleppen. Elke keer dat je kuitspier aanspant, knijpt ze de diepe aders samen en duwt ze bloed richting hart. Zit je urenlang stil, dan valt die pomp weg en stagneert het bloed. Volgens de WHO verdubbelt het risico op een bloedklonter na een reis van vier uur of langer.",
+   "take": "Op een lange vlucht of busreis: elk halfuur je voeten op en neer bewegen, enkels draaien en, als het kan, even door het gangpad wandelen.",
+   "deep": "## Hoe het werkt\n\nJe hart duwt bloed met kracht door je slagaders, maar op de terugweg is die druk grotendeels weg. Uit je voeten moet het bloed meer dan een meter omhoog, tegen de zwaartekracht in. Daarvoor heb je een tweede pomp: je kuitspieren. De diepe aders van je onderbeen liggen tussen die spieren. Span je ze aan, bijvoorbeeld bij elke stap, dan worden de aders samengeknepen en wordt het bloed eruit geperst. Kleine kleppen in de aders laten het alleen naar boven gaan. Ontspant de spier, dan vullen de aders zich opnieuw van onderaf, en de volgende samentrekking duwt het weer een stukje verder.\n\n## Een voorbeeld\n\nJe vliegt van Zaventem naar New York, ruim acht uur. Je zit krap, je knieën zijn gebogen en je beweegt nauwelijks. De kuitpomp staat zo goed als stil, het bloed blijft in de diepe aders hangen en je enkels zwellen een beetje op. Bij de meeste mensen is dat onschuldig. Maar stilstaand bloed kan klonteren, en zo'n klonter in een diepe ader (trombose) kan losraken en naar de longen schieten. Wie onderweg geregeld de voeten strekt en buigt, zet de pomp telkens weer even aan.\n\n## Wat onderzoek zegt\n\nHet WRIGHT-project van de Wereldgezondheidsorganisatie concludeerde in 2007 dat het risico op een veneuze trombo-embolie ongeveer verdubbelt na een reis van vier uur of meer, en verder stijgt bij langere reizen en meerdere vluchten kort na elkaar. Het Britse TravelHealthPro schat het absolute risico voor gezonde mensen op een vlucht van meer dan vier uur op ongeveer 1 op 6000. De WHO benadrukte dat het niet alleen om vliegen gaat: ook lange tochten met auto, bus of trein tellen. De Britse Circulation Foundation noemt de benen strekken en bewegen de eenvoudigste en meest doeltreffende maatregel.\n\n## Nuance of misverstand\n\nDe bijnaam 'economyclasssyndroom' klinkt dramatischer dan het is: voor een gezonde reiziger blijft het risico klein. Het stijgt wel duidelijk bij wie al risicofactoren heeft, zoals een recente operatie, zwangerschap, kanker, de pil of een eerdere trombose. Steunkousen helpen, maar de American Society of Hematology raadt ze op lange vluchten vooral aan voor mensen met een hoog risico, niet voor iedereen.\n\n## Wat je ermee doet\n\nOp elke lange zittende rit: drink voldoende, laat je voeten geregeld wippen van hiel naar teen en draai je enkels. Sta af en toe op als het kan. Heb je zelf risicofactoren, vraag dan vóór de reis aan je huisarts of steunkousen of andere maatregelen zinvol zijn. En krijg je na een reis een pijnlijke, gezwollen kuit of plots kortademigheid, ga dan meteen naar een dokter.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M150 200 L150 30 M210 200 L210 30\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M150 150 L180 135 L210 150 M150 90 L180 75 L210 90\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"110\" cy=\"130\" rx=\"18\" ry=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"rx\" values=\"18;34;18\" dur=\"2s\" repeatCount=\"indefinite\"/></ellipse><ellipse cx=\"250\" cy=\"130\" rx=\"18\" ry=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"rx\" values=\"18;34;18\" dur=\"2s\" repeatCount=\"indefinite\"/></ellipse><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M180 200 L180 20\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M180 200 L180 20\" dur=\"2s\" begin=\"0.7s\" repeatCount=\"indefinite\"/></circle><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M180 200 L180 20\" dur=\"2s\" begin=\"1.4s\" repeatCount=\"indefinite\"/></circle><text x=\"110\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kuitspier</text><text x=\"250\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kuitspier</text><text x=\"290\" y=\"80\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">klep</text><path d=\"M270 80 L215 82\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"180\" y=\"14\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">naar het hart</text><path d=\"M60 40 L60 20 M54 28 L60 20 L66 28\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><text x=\"60\" y=\"55\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">omhoog</text></svg>",
+   "quiz": {
+    "q": "Hoe zorgen je benen ervoor dat bloed niet terugzakt naar je voeten?",
+    "o": [
+     "Je aders trekken zelf ritmisch samen zoals een hart",
+     "Je hart zuigt het bloed actief terug",
+     "Kuitspieren knijpen de aders samen en kleppen laten bloed alleen omhoog"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "WHO: study results on travel and blood clots (2007)",
+     "u": "https://www.who.int/news/item/29-06-2007-study-results-released-on-travel-and-blood-clots"
+    },
+    {
+     "t": "TravelHealthPro: venous thromboembolism",
+     "u": "https://travelhealthpro.org.uk/factsheet/54/venous-thromboembolism"
+    },
+    {
+     "t": "Circulation Foundation: DVT and air travel",
+     "u": "https://circulationfoundation.org.uk/help-advice/veins/venous-thrombosis-dvt-air-travel"
+    },
+    {
+     "t": "American Heart Association: compression socks on flights",
+     "u": "https://www.heart.org/en/news/2024/06/05/do-you-really-need-compression-socks-on-long-flights"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Na het tandenpoetsen: spuwen, niet spoelen",
+   "body": "Het restje tandpasta in je mond is geen afval maar een fluoridereservoir. Spoel je na met water, dan verdun je het en verlies je een deel van het effect. De Britse NHS adviseert volwassenen tandpasta met minstens 1350 ppm fluoride, en daarna alleen uitspuwen. Fluoride bouwt aangevreten glazuur weer op, in een zuurbestendiger vorm.",
+   "take": "Vanavond na het poetsen het schuim uitspuwen, het bekertje laten staan en een halfuur niets eten of drinken.",
+   "deep": "## Hoe het werkt\n\nGlazuur bestaat vooral uit hydroxyapatiet, een kristal van calcium en fosfaat. Na elke suikerrijke hap maken bacteriën in tandplak zuur, en dat lost een beetje mineraal op. Daarna herstelt speeksel de schade, door calcium en fosfaat terug in te bouwen. Is er dan fluoride aanwezig, dan ontstaat er fluorapatiet: in het kristal neemt een fluoride-ion de plaats in van een hydroxylgroep. Dat nieuwe mineraal lost minder snel op, ook in zuur. Fluoride remt bovendien enzymen van bacteriën, zodat ze minder zuur maken. Hoe langer er fluoride in je mond rondhangt, hoe meer tijd dat herstel krijgt.\n\n## Een voorbeeld\n\nVeel mensen spoelen na het poetsen hun mond met een bekertje water, omdat ze dat zo als kind leerden. Het voelt frisser, maar je spoelt daarmee net een groot deel van de fluoride weg die je net hebt aangebracht. Wie alleen het overtollige schuim uitspuwt, houdt een dun laagje tandpasta achter op tanden en tandvlees. Dat laagje werkt nog een tijd door, vooral 's nachts, wanneer je minder speeksel aanmaakt.\n\n## Wat onderzoek zegt\n\nDe NHS schrijft dat je na het poetsen niet meteen moet spoelen, omdat je zo de geconcentreerde fluoride van de resterende tandpasta wegwast, en raadt volwassenen tandpasta met minstens 1350 ppm fluoride aan. De Britse richtlijn Delivering Better Oral Health van de overheid geeft hetzelfde advies: 1350 tot 1500 ppm, twee keer per dag poetsen en uitspuwen in plaats van spoelen. Een overzicht van labstudies uit 2026 vond dat fluoride de hardheid van het glazuuroppervlak met 15 tot 25 procent verhoogde en het verlies van calcium bij zuuraanvallen met 35 tot 80 procent verminderde.\n\n## Nuance of misverstand\n\nSpuwen in plaats van spoelen is geen vervanging voor goed poetsen: twee minuten, alle vlakken, ook langs het tandvlees. Het advies gaat ook niet over mondspoelmiddel als extra: gebruik dat dan liever op een ander moment van de dag dan vlak na het poetsen. En voor kinderen gelden aparte hoeveelheden en concentraties, afhankelijk van hun leeftijd.\n\n## Wat je ermee doet\n\nPoets 's avonds als laatste ding voor het slapengaan en 's ochtends nog een keer. Spuw het schuim uit en laat het water weg. Vind je dat vies, spuw dan wat vaker, maar spoel niet. Kijk op de verpakking van je tandpasta of er 1350 tot 1500 ppm fluoride in zit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 190 L340 190 M40 190 L40 30\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"190\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tijd na het poetsen</text><text x=\"30\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">fluoride</text><path d=\"M40 50 C120 60 200 100 330 120\" stroke=\"#06d6a0\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"400\" stroke-dashoffset=\"400\"><animate attributeName=\"stroke-dashoffset\" values=\"400;0;0\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></path><path d=\"M40 50 C70 150 150 175 330 182\" stroke=\"#ff6b9d\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"400\" stroke-dashoffset=\"400\"><animate attributeName=\"stroke-dashoffset\" values=\"400;0;0\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></path><text x=\"250\" y=\"90\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">alleen spuwen</text><text x=\"250\" y=\"165\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">spoelen met water</text><text x=\"200\" y=\"25\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Hoeveel fluoride blijft er in je mond?</text></svg>",
+   "quiz": {
+    "q": "Waarom raadt de NHS aan om na het tandenpoetsen niet te spoelen?",
+    "o": [
+     "Je verdunt de fluoride die nog in je mond zit",
+     "Water maakt het glazuur zachter",
+     "Tandpasta werkt pas als ze opdroogt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "NHS: how to keep your teeth clean",
+     "u": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+    },
+    {
+     "t": "GOV.UK: Delivering Better Oral Health, chapter 9 fluoride",
+     "u": "https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-9-fluoride"
+    },
+    {
+     "t": "PubMed: fluoride, enamel stability and remineralization",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42220246/"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "De bedenker van ijs op blessures kwam erop terug",
+   "body": "Sportarts Gabe Mirkin bedacht in 1978 het ezelsbruggetje RICE: rust, ijs, compressie, hoogleggen. Rond 2014 nam hij afstand van ijs en volledige rust, omdat ontsteking net bij het herstel hoort. Een overzicht van 22 studies uit 2004 vond al nauwelijks bewijs dat ijs genezing versnelt. IJs blijft wel een goedkope pijnstiller.",
+   "take": "Verstuikte enkel? Koel gerust tegen de pijn, maar begin na een paar dagen voorzichtig weer te bewegen in plaats van wekenlang stil te zitten.",
+   "deep": "## Hoe het werkt\n\nNa een verstuiking of een verrekte spier start je lichaam een ontstekingsreactie. Bloedvaatjes zetten uit, afweercellen trekken naar de plek en ruimen beschadigd weefsel op. Daarna volgen herstelcellen die nieuw weefsel aanmaken. Zwelling, warmte en pijn horen bij die eerste fase. IJs koelt het weefsel, vernauwt de bloedvaatjes en verdooft zenuwen, waardoor de pijn afneemt. Het idee achter de kritiek op ijs is dat je zo ook die eerste opruimfase afremt, en daarmee mogelijk het hele herstel.\n\n## Een voorbeeld\n\nJe verzwikt je enkel bij een zaalvoetbalmatch in Mechelen. Jarenlang was het reflexmatig: een zak ijsblokjes erop, voet omhoog, dagenlang niet steunen. Vandaag zal een kinesist eerder zeggen: bescherm de enkel de eerste dagen, leg hem hoog, gebruik eventueel een drukverband, en begin dan stap voor stap weer te belasten zolang de pijn het toelaat. Koelen mag als het de pijn verlicht, maar het is geen genezingsmiddel.\n\n## Wat onderzoek zegt\n\nMirkin introduceerde RICE in een boek uit 1978. Rond 2014 tot 2015 schreef hij dat zowel ijs als volledige rust het herstel kunnen vertragen. Een systematisch overzicht uit 2004 van 22 studies vond bijna geen bewijs dat ijs en compressie sneller herstel geven. In 2019 publiceerden de fysiotherapeuten Blaise Dubois en Jean-Francois Esculier in het British Journal of Sports Medicine het alternatief PEACE en LOVE: bescherming, hoogleggen, ontstekingsremmers vermijden, compressie en uitleg, en daarna belasten, optimisme, doorbloeding en oefeningen. Ze waarschuwen dat ontstekingsremmers het weefselherstel op lange termijn kunnen hinderen.\n\n## Nuance of misverstand\n\n'IJs vertraagt de genezing' is evenmin hard bewezen bij mensen. De studies die erop wijzen zijn klein, en critici merken op dat het argument vooral steunt op wat we weten over ontsteking, niet op directe metingen. Sommige sportgeneeskundigen blijven ijs verdedigen omdat het veilig en goedkoop pijn verzacht. De eerlijkste samenvatting: ijs helpt tegen pijn, maar versnelt het herstel waarschijnlijk niet.\n\n## Wat je ermee doet\n\nGebruik ijs als pijnstiller, kort en met een doek ertussen, niet als verplicht ritueel. Laat het gewricht niet wekenlang rusten: begin geleidelijk te bewegen en belasten. Neem niet automatisch ontstekingsremmers zonder overleg. En bij een vermoedelijke breuk, een gewricht dat je helemaal niet kunt belasten of zwelling die niet afneemt, laat je het nakijken door een arts.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#ffd166;#fff\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"135\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#ffd166;#fff\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><rect x=\"250\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#ffd166;#fff\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"65\" y=\"103\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">blessure</text><text x=\"65\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dag 0</text><text x=\"180\" y=\"103\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ontsteking</text><text x=\"180\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">opruimen</text><text x=\"295\" y=\"103\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">herstel</text><text x=\"295\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nieuw weefsel</text><path d=\"M110 105 L132 105 M126 100 L132 105 L126 110\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><path d=\"M225 105 L247 105 M241 100 L247 105 L241 110\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><rect x=\"135\" y=\"150\" width=\"90\" height=\"28\" rx=\"6\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"180\" y=\"169\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ijs: minder pijn</text><text x=\"180\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maar sneller genezen? onbewezen</text><text x=\"180\" y=\"45\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Ontsteking hoort bij genezing</text></svg>",
+   "quiz": {
+    "q": "Wat zegt het bewijs over ijs op een verse blessure?",
+    "o": [
+     "IJs versnelt aantoonbaar de genezing",
+     "IJs verlicht pijn, maar versnelt het herstel waarschijnlijk niet",
+     "IJs is gevaarlijk en verboden in de sportgeneeskunde"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "BJSM: Soft-tissue injuries simply need PEACE and LOVE",
+     "u": "https://bjsm.bmj.com/content/54/2/72.full"
+    },
+    {
+     "t": "Maclean's: The end of the ice age",
+     "u": "https://macleans.ca/society/the-end-of-the-ice-age/"
+    },
+    {
+     "t": "Dartmouth Health: hold the ice and start moving",
+     "u": "https://www.dartmouth-health.org/articles/injured-hold-ice-and-start-moving"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Een lepel honing tegen kinderhoest is geen bakerpraatje",
+   "body": "Een Cochrane-overzicht uit 2018 bundelde zes studies met 899 kinderen van 1 tot 18 jaar. Honing verlichtte hoest en verbeterde de nachtrust waarschijnlijk beter dan niets geven, en deed het ongeveer even goed als het hoestmiddel dextromethorfan. Maar geef nooit honing aan een baby jonger dan één jaar: het risico op botulisme.",
+   "take": "Hoest je kind van drie 's nachts door een verkoudheid? Probeer voor het slapengaan een lepeltje honing, in plaats van meteen naar hoestsiroop te grijpen.",
+   "deep": "## Hoe het werkt\n\nHoe honing precies werkt, weet niemand zeker. Er zijn twee gangbare ideeën. Het eerste: de dikke, zoete stroop stimuleert speeksel en slikken en vormt een verzachtend laagje over de geïrriteerde keel, waardoor de prikkel om te hoesten afneemt. Het tweede, verdedigd door de Britse hoestonderzoeker Ron Eccles: zoete smaak zou in de hersenstam lichaamseigen pijnstillende stoffen vrijmaken die de hoestreflex dempen. Bij een gewone verkoudheid komt de hoest van een geprikkelde keel en luchtwegen, en net daar zou dat dempende effect helpen.\n\n## Een voorbeeld\n\nEen kleuter in Kortrijk heeft een verkoudheid en hoest 's nachts zo dat hij, en zijn ouders, telkens wakker worden. Bij de apotheek staan rekken vol hoestsiropen. Een lepeltje honing voor het slapengaan is goedkoper en volgens de studies minstens zo zinvol. Voor zijn broertje van negen maanden is het geen optie: bij baby's onder een jaar kan honing sporen bevatten van de bacterie die botulisme veroorzaakt, een zeldzame maar gevaarlijke verlamming.\n\n## Wat onderzoek zegt\n\nHet Cochrane-overzicht van Oduwole en collega's (2018) omvatte zes kleine gerandomiseerde studies met 899 kinderen van 12 maanden tot 18 jaar. Honing verminderde de hoest en de impact ervan op de nachtrust waarschijnlijk meer dan geen behandeling of een placebo. Ten opzichte van dextromethorfan was er weinig of geen verschil. Na drie dagen had honing waarschijnlijk geen voordeel meer op de ernst van de hoest. De auteurs noemen de bewijskracht laag tot matig: veel kinderen kregen maar één nacht honing en sommige studies waren niet geblindeerd.\n\n## Nuance of misverstand\n\nHoning geneest de verkoudheid niet: het virus moet nog altijd zelf uitdoven, en de hoest kan nog een hele tijd aanslepen. Het is ook geen middel tegen kortademigheid, fluitende ademhaling of hoge koorts; daarvoor ga je naar de huisarts. Dat honing 'natuurlijk' is, maakt het niet ongevaarlijk voor baby's. En het voordeel ligt vooral in de eerste nachten, niet in een kuur van weken.\n\n## Wat je ermee doet\n\nGeef een kind vanaf één jaar een lepeltje honing voor het slapengaan, puur of in een beetje lauw water. Poets daarna de tandjes. Duurt de hoest weken, wordt het kind benauwd of zie je het achteruitgaan, raadpleeg dan je huisarts.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60 60 L120 60 L112 130 Q90 150 68 130 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M66 100 L114 100 L112 130 Q90 150 68 130 Z\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"1;0.6;1\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"90\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1 lepel honing</text><text x=\"90\" y=\"186\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vanaf 1 jaar</text><path d=\"M140 100 L190 100 M184 94 L190 100 L184 106\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><path d=\"M215 50 L215 160 L340 160\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><rect x=\"235\" y=\"60\" width=\"35\" height=\"100\" fill=\"#ff6b9d\"/><rect x=\"290\" y=\"60\" width=\"35\" height=\"100\" fill=\"#06d6a0\"><animate attributeName=\"y\" values=\"60;105;60\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"height\" values=\"100;55;100\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"252\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">niets</text><text x=\"307\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">honing</text><text x=\"277\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">hoest &amp; slaap</text></svg>",
+   "quiz": {
+    "q": "Vanaf welke leeftijd mag een kind honing tegen hoest krijgen?",
+    "o": [
+     "Vanaf de geboorte, het is natuurlijk",
+     "Vanaf zes maanden",
+     "Vanaf één jaar"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Cochrane: honey for acute cough in children (2018)",
+     "u": "https://www.cochrane.org/evidence/CD007094/honey-acute-cough-children"
+    },
+    {
+     "t": "PubMed: Honey for acute cough in children",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29633783/"
+    },
+    {
+     "t": "Mayo Clinic: honey as a cough remedy",
+     "u": "https://www.mayoclinic.org/diseases-conditions/common-cold/expert-answers/nasal-irrigation/faq-20058031"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Geneesmiddelen worden getest waar het geld zit",
+   "body": "Een studie in Nature (2 december 2026) analyseerde 78.117 gerandomiseerde studies van 2000 tot 2024 in 180 landen. Rijke landen tellen gemiddeld 74.654 deelnemers per miljoen inwoners, lagere middeninkomenslanden 8.814. Bij ziekten van moeders en baby's ligt meer dan 98% van de ziektelast in het Globale Zuiden, maar komt 59% van de deelnemers uit rijke landen.",
+   "take": "Lees bij een nieuw medicijn of het getest is bij mensen zoals jij: leeftijd, geslacht, afkomst. Twijfel? Vraag je arts ernaar.",
+   "deep": "## Hoe het werkt\n\nVoor een nieuw geneesmiddel of een behandeling op de markt komt, wordt ze getest in klinische studies: groepen vrijwilligers krijgen willekeurig het nieuwe middel of een vergelijkingsbehandeling. Waar die studies plaatsvinden, beslissen vooral farmabedrijven en onderzoeksgroepen. Zij zoeken ziekenhuizen met ervaren onderzoekers, goede infrastructuur en de mogelijkheid om snel veel patiënten in te schrijven. Die ziekenhuizen liggen vooral in rijke landen. Het gevolg: het bewijs waarop artsen wereldwijd vertrouwen, komt grotendeels van een beperkt deel van de wereldbevolking.\n\n## Een voorbeeld\n\nNeem een nieuwe behandeling om complicaties rond de bevalling te voorkomen. Die aandoeningen eisen de meeste slachtoffers in Afrika ten zuiden van de Sahara en Zuid-Azië. Toch kan zo'n middel getest zijn bij vrouwen in Europa en Noord-Amerika, waar de zorg heel anders georganiseerd is. Een patiënt in een Vlaams universitair ziekenhuis die aan een studie meedoet, hoort bij het bevoorrechte deel: België is een rijk land met veel onderzoeksziekenhuizen. Een vrouw in Malawi met hetzelfde probleem is in het bewijs nauwelijks vertegenwoordigd.\n\n## Wat onderzoek zegt\n\nHet team rond Vincent Larivière van de Université de Montréal, met partners uit China en Spanje, publiceerde op 2 december 2026 in Nature een analyse van 78.117 gerandomiseerde studies uit 16 ziektecategorieën, met samen zo'n 185,6 miljoen deelnemers. Ze koppelden die aan de ziektelast per land. Rijke landen haalden gemiddeld 74.654 deelnemers per miljoen inwoners, tegenover 8.814 in lagere middeninkomenslanden. Bij ziekten van moeders en pasgeborenen draagt het Globale Zuiden meer dan 98 procent van de last, terwijl 59 procent van de deelnemers uit rijke landen komt. De economie en onderzoekscapaciteit van een land wogen zwaarder dan hoe vaak de ziekte er voorkomt.\n\n## Nuance of misverstand\n\nDit betekent niet dat zulke studies waardeloos zijn voor andere landen. Veel behandelingen werken overal ongeveer even goed. Maar een niet-betrokken ethicus waarschuwt dat middelen minder doeltreffend kunnen zijn of meer bijwerkingen kunnen geven bij groepen die te weinig in studies zitten, bijvoorbeeld door verschillen in genen, voeding, andere ziekten of hoe de zorg georganiseerd is. De auteurs pleiten daarom voor brede investeringen in onderzoekscapaciteit en gezondheidszorg, niet per ziekte.\n\n## Wat je ermee doet\n\nKijk bij nieuws over een 'doorbraak' wie er getest is en waar. Krijg je zelf de kans om aan een studie deel te nemen, weet dan dat je bijdraagt aan bewijs voor anderen. En als je bijwerkingen opmerkt, meld ze via je arts of apotheker: die meldingen vullen de blinde vlekken van studies aan.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"100\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ziektelast moeders/baby's</text><text x=\"260\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">deelnemers studies</text><rect x=\"60\" y=\"45\" width=\"80\" height=\"140\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"48\" width=\"80\" height=\"137\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0.4;1;0.4\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"220\" y=\"45\" width=\"80\" height=\"140\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"220\" y=\"102\" width=\"80\" height=\"83\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"100\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">98%</text><text x=\"100\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Globale Zuiden</text><text x=\"260\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">59%</text><text x=\"260\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rijke landen</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M140 120 C180 60 190 60 220 140\" dur=\"3s\" repeatCount=\"indefinite\"/></circle></svg>",
+   "quiz": {
+    "q": "Wat bepaalde volgens de Nature-studie het sterkst waar klinische studies plaatsvinden?",
+    "o": [
+     "De economie en onderzoekscapaciteit van een land",
+     "Hoe vaak de ziekte er voorkomt",
+     "Het klimaat in het land"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Nature: Global inequalities in clinical trial participation",
+     "u": "https://www.nature.com/articles/s41586-026-11334-5"
+    },
+    {
+     "t": "Medical Xpress: who participates in clinical trials?",
+     "u": "https://medicalxpress.com/news/2026-12-clinical-trials-world-wealthy-nations.html"
+    },
+    {
+     "t": "ThePrint: rich countries dominate clinical trials",
+     "u": "https://theprint.in/science/rich-countries-clinical-trials-world-sickest-populations/3117792/"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Waarom propellers op je gsm-filmpje krom lijken",
+   "body": "De meeste camerasensoren lezen een beeld niet in één keer uit, maar rij per rij van boven naar onder. Beweegt iets snel tijdens die uitlezing, dan zit elke rij op een iets ander moment vast. Een draaiende propeller lijkt dan gebogen, een trillende gitaarsnaar golvend. Dat heet het rolling-shuttereffect.",
+   "take": "Film je een draaiende ventilator of rijdende trein, beweeg je gsm dan rustig mee of film van verder weg: de vervorming wordt kleiner.",
+   "deep": "## Hoe het werkt\n\nEen camerasensor bestaat uit miljoenen lichtgevoelige pixels in rijen. Bij een rolling shutter wordt de sensor regel per regel belicht en uitgelezen: eerst de bovenste rij, dan de volgende, tot onderaan. Dat gaat snel, maar niet oneindig snel. Draait een propellerblad intussen verder, dan 'ziet' elke rij het blad op een andere plek. Zet je die rijen samen in één beeld, dan krijg je een blad dat krom of zelfs in stukken lijkt. Bij een global shutter worden alle rijen tegelijk belicht, en blijft die vervorming weg.\n\n## Een voorbeeld\n\nJe filmt vanaf de kade in Oostende een windmolen of vanuit de trein een rij palen langs het spoor. Op het filmpje helt elke paal schuin, terwijl ze in het echt kaarsrecht staan. De sensor las de bovenkant van de paal net iets eerder uit dan de onderkant, en in die fractie van een seconde was de trein al verder. Hetzelfde zie je bij een gitaarsnaar die op beeld golft of bij een gebouw dat lijkt te wiebelen als je camera trilt: het zogenaamde jello-effect.\n\n## Wat onderzoek zegt\n\nCamerafabrikant Basler beschrijft rolling shutter als een belichtingsmethode waarbij de sensor in volgorde, regel per regel, wordt belicht. Adobe noemt wiebelen en vervormen bij snelle onderwerpen als propellers en trillende snaren typische gevolgen. Global shutter-sensoren belichten alle rijen tegelijk, maar zijn duurder. In november 2023 kondigde Sony de α9 III aan, volgens het bedrijf de eerste full-frame camera met een global shutter-sensor; die maakt sluitertijden tot 1/80.000 seconde mogelijk.\n\n## Nuance of misverstand\n\nHet effect wordt soms toegeschreven aan 'goedkope CMOS-chips', maar dat klopt niet helemaal. Rolling shutter is gebruikelijk bij CMOS-sensoren, maar niet onvermijdelijk: er bestaan CMOS-sensoren met global shutter, zoals in sommige professionele filmcamera's. Omgekeerd heeft ook een dure camera met snelle uitlezing nog een rolling shutter; die vervormt alleen minder. Het effect heeft ook niets te maken met de bekende 'stilstaande wielen' in films: dat stroboscoopeffect komt door het aantal beelden per seconde.\n\n## Wat je ermee doet\n\nWil je snelle beweging zo recht mogelijk vastleggen, film dan van verder weg zodat het onderwerp minder snel door het beeld schuift, en beweeg je gsm mee in plaats van te zwaaien. Zie je toch rare kromme vormen, dan weet je nu waar ze vandaan komen. En wie een camera koopt voor sport of drones, kan in reviews letten op de uitleessnelheid of een global shutter.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"30\" width=\"130\" height=\"160\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"30\" width=\"130\" height=\"12\" fill=\"#ffd166\" opacity=\"0.8\"><animate attributeName=\"y\" values=\"30;178\" dur=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"95\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sensor leest rij per rij</text><g><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 255 110\" to=\"360 255 110\" dur=\"2s\" repeatCount=\"indefinite\"/><path d=\"M255 110 L255 50 M255 110 L255 170\" stroke=\"#06d6a0\" stroke-width=\"6\"/></g><circle cx=\"255\" cy=\"110\" r=\"6\" fill=\"#fff\"/><text x=\"255\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">echte propeller</text><path d=\"M180 110 L205 110 M199 104 L205 110 L199 116\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><path d=\"M300 200 Q320 170 315 150\" stroke=\"#ff6b9d\" stroke-width=\"5\" fill=\"none\"/><text x=\"300\" y=\"215\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">op foto: krom</text></svg>",
+   "quiz": {
+    "q": "Waarom lijkt een draaiende propeller krom op een gsm-filmpje?",
+    "o": [
+     "De lens vervormt alles wat beweegt",
+     "De sensor leest de rijen na elkaar uit, terwijl de propeller verder draait",
+     "De gsm comprimeert het filmpje te sterk"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Basler: CMOS rolling shutter cameras",
+     "u": "https://www.baslerweb.com/en/sales-support/knowledge-base/cmos-rolling-shutter-cameras"
+    },
+    {
+     "t": "Adobe: rolling shutter effect",
+     "u": "https://www.adobe.com/creativecloud/video/discover/rolling-shutter-effect.html"
+    },
+    {
+     "t": "PetaPixel: Sony a9 III first impressions",
+     "u": "https://petapixel.com/2023/11/07/sony-a9-iii-first-impressions-the-global-shutter-era-has-arrived"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Dieven verlengen het bereik van je autosleutel",
+   "body": "Sleutelloze auto's reageren alleen op een sleutel binnen zo'n twee meter. Bij een relay-aanval vangt één dief het signaal van je sleutel in huis op en stuurt het door naar een handlanger aan de auto. Die denkt dat de sleutel naast hem ligt. De Duitse autoclub ADAC deed het in 2016 voor met zo'n 225 dollar aan apparatuur.",
+   "take": "Leg je sleutel thuis niet vlak bij de voordeur en test of je afschermhoesje echt werkt: met de sleutel erin mag de auto niet opengaan.",
+   "deep": "## Hoe het werkt\n\nEen auto met sleutelloos openen en starten zendt voortdurend een kort radiosignaal uit. Komt een sleutel binnen bereik, dan antwoordt die met een versleutelde code, en de deur gaat open. Fabrikanten beperken dat bereik tot ongeveer twee meter, zodat de auto alleen opengaat als jij ernaast staat. Een relay-aanval breekt de versleuteling niet: hij verlengt gewoon de afstand. Dief één houdt een ontvanger dicht bij je huis en vangt het antwoord van je sleutel op. Hij stuurt het via een eigen radioverbinding door naar dief twee, die bij de auto staat. Voor de auto lijkt het alsof de echte sleutel vlakbij is.\n\n## Een voorbeeld\n\nJe wagen staat 's nachts op de oprit in Hasselt, je sleutels liggen in een schaaltje in de gang, een paar meter van de voordeur. Een dief loopt langs de gevel met een apparaatje, een tweede staat aan je portier. Binnen enkele seconden gaat de deur open en start de motor, zonder geforceerd slot en zonder alarm. Je merkt het pas 's ochtends. Lag de sleutel in een metalen doosje of verder in huis, dan had het signaal de ontvanger waarschijnlijk niet bereikt.\n\n## Wat onderzoek zegt\n\nOnderzoekers van de Duitse autoclub ADAC demonstreerden in 2016 een relay-aanval met ongeveer 225 dollar aan materiaal. Politie en overheden raden een afschermzakje aan, een zogenaamde Faraday-hoes, die radiogolven tegenhoudt. De oplossing aan de kant van de auto heet ultrabreedband (UWB): auto en sleutel meten de reistijd van het signaal heel precies. Elke omweg via een relais voegt vertraging toe, en dan klopt de berekende afstand niet meer. Het Car Connectivity Consortium nam UWB op in zijn Digital Key-standaard.\n\n## Nuance of misverstand\n\nEen Faraday-hoesje beschermt alleen tegen deze ene truc, niet tegen alle diefstalmethoden. Niet elk hoesje werkt goed, dus testen is nodig. Over de diepvriezer of microgolfoven als opbergplaats spreken bronnen elkaar tegen; een speciaal hoesje of metalen doos is betrouwbaarder. Ook UWB is niet onkwetsbaar: onderzoekers toonden in 2021 met de Ghost Peak-aanval dat de afstandsmeting van UWB-chips soms te misleiden valt.\n\n## Wat je ermee doet\n\nBewaar je autosleutels thuis ver van buitenmuren en deuren, het liefst in een afschermhoes of metalen doos. Vergeet de reservesleutel niet. Test het hoesje bij je auto. Kijk in de handleiding of je de sleutelloze functie kunt uitschakelen of de sleutel in slaapstand kunt zetten.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"15\" y=\"70\" width=\"70\" height=\"80\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"50\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">huis</text><rect x=\"38\" y=\"105\" width=\"22\" height=\"12\" rx=\"3\" fill=\"#ffd166\"/><text x=\"50\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sleutel</text><circle cx=\"125\" cy=\"110\" r=\"10\" fill=\"#ff6b9d\"/><text x=\"125\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dief 1</text><circle cx=\"235\" cy=\"110\" r=\"10\" fill=\"#ff6b9d\"/><text x=\"235\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dief 2</text><rect x=\"270\" y=\"90\" width=\"80\" height=\"40\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"310\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">auto</text><path d=\"M135 110 L225 110\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M60 110 L125 110 L235 110 L270 110\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"95\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">radio doorgeven</text><text x=\"180\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De auto denkt: sleutel is dichtbij</text><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oplossing: meten hoe lang het signaal reist</text></svg>",
+   "quiz": {
+    "q": "Wat doet een relay-aanval op een sleutelloze auto?",
+    "o": [
+     "Hij kraakt de versleutelde code van de sleutel",
+     "Hij blokkeert het alarm met een stoorzender",
+     "Hij stuurt het signaal van de echte sleutel door over een grotere afstand"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Motor1: how keyless car theft works",
+     "u": "https://www.motor1.com/news/813405/how-keyless-car-theft-works/"
+    },
+    {
+     "t": "Lichfield District Council: Faraday pouches and car keys",
+     "u": "https://www.lichfielddc.gov.uk/community/stop-car-theft-resources/2"
+    },
+    {
+     "t": "FiRa Consortium: why automakers are embracing UWB",
+     "u": "https://www.firaconsortium.org/resource-hub/blog/why-automakers-are-embracing-uwb"
+    },
+    {
+     "t": "arXiv: Ghost Peak attack on UWB",
+     "u": "https://arxiv.org/abs/2111.05313"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Vijf cirkeltjes verraden een bankbiljet aan je kopieerapparaat",
+   "body": "Op eurobiljetten en veel andere bankbiljetten staat een patroon van vijf cirkeltjes van ongeveer 1 millimeter, vaak in het geel, verstopt tussen de tekening. Sommige kleurenkopieerapparaten herkennen het en weigeren te kopiëren. Cambridge-onderzoeker Markus Kuhn beschreef het patroon in 2002 en noemde het de EURion-constellatie, naar het sterrenbeeld Orion.",
+   "take": "Bekijk een briefje van tien euro van dichtbij en zoek de kleine cirkeltjes: zo zie je zelf een beveiliging die software en printers lezen.",
+   "deep": "## Hoe het werkt\n\nEen kopieerapparaat of scanner zet het papier om in een digitaal beeld. Ingebouwde software zoekt in dat beeld naar een vast patroon: vijf kleine ringetjes in een welbepaalde onderlinge positie, die als een sterrenbeeld op hetzelfde biljet terugkomen. Omdat de afstanden tussen de ringen vastliggen, kan de software het patroon herkennen, ook als het biljet gedraaid ligt. Wordt het gevonden, dan weigert het toestel het beeld af te drukken of maakt het een onbruikbare kopie. De precieze technische details houden de bedenkers geheim.\n\n## Een voorbeeld\n\nNeem een biljet van tien of twintig euro en kijk met een vergrootglas naar de achtergrond. Tussen de bogen en sterren zie je kleine cirkeltjes, verspreid in een herhalend groepje. Voor jou zijn het versiersels, voor een kopieerapparaat een stopbord. Probeer je een biljet te kopiëren voor een schoolproject of een feestuitnodiging, dan kan het toestel weigeren. Daarom bieden centrale banken zelf afbeeldingen aan met regels, zoals een ander formaat en het woord 'specimen'.\n\n## Wat onderzoek zegt\n\nMarkus Kuhn van de Universiteit van Cambridge documenteerde het patroon in februari 2002 en beschreef het als vijf cirkels van 1 millimeter, meestal geel, soms groen of oranje. Een patentaanvraag uit de jaren 1990 wijst op het Japanse elektronicabedrijf Omron als ontwerper. Daarnaast bestaat er een tweede systeem: het Counterfeit Deterrence System van de Central Bank Counterfeit Deterrence Group, een samenwerking van tientallen centrale banken. Volgens de BIS sloegen centrale banken en de technologiesector in 2004 de handen in elkaar zodat beeldbewerkingssoftware en printers bankbiljetten herkennen. Fabrikanten passen dat vrijwillig toe.\n\n## Nuance of misverstand\n\nVaak wordt gezegd dat programma's als Photoshop een biljet weigeren 'door de cirkeltjes'. Experimenten van onder meer Steven Murdoch toonden echter dat de detectie in software niet op het EURion-patroon steunt, maar op een ander, onzichtbaar kenmerk. Het patroon is dus één laag in een reeks beveiligingen, geen magische blokkade. Het houdt ook geen vakkundige vervalser tegen: echtheid controleer je via voelen, kijken en kantelen.\n\n## Wat je ermee doet\n\nWil je een biljet afbeelden voor een presentatie of folder, gebruik dan de officiële afbeeldingen en regels van de Europese Centrale Bank. Twijfel je aan een biljet, controleer dan het reliëf, het watermerk en het hologram. En weet dat je toestel bewust weigert, niet kapot is, als een biljet niet wil kopiëren.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"40\" width=\"280\" height=\"130\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"80\" y=\"65\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">€10</text><circle cx=\"140\" cy=\"90\" r=\"7\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"/><circle cx=\"175\" cy=\"70\" r=\"7\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"110\" r=\"7\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"130\" r=\"7\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"/><circle cx=\"220\" cy=\"80\" r=\"7\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"/><path d=\"M140 90 L175 70 L220 80 L200 110 L160 130 Z\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"200\" stroke-dashoffset=\"200\"><animate attributeName=\"stroke-dashoffset\" values=\"200;0;0;200\" keyTimes=\"0;0.4;0.8;1\" dur=\"5s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kopieerapparaat herkent het patroon</text><text x=\"275\" y=\"150\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">STOP</text><rect x=\"250\" y=\"135\" width=\"50\" height=\"22\" rx=\"4\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.4;0.5;0.8;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect></svg>",
+   "quiz": {
+    "q": "Waarvoor dient de EURion-constellatie op bankbiljetten?",
+    "o": [
+     "Kopieerapparaten herkennen er bankbiljetten aan",
+     "Blinden voelen er de waarde van het biljet mee",
+     "Het toont in welk land het biljet gedrukt is"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Markus Kuhn (Cambridge): EURion",
+     "u": "https://www.cl.cam.ac.uk/~mgk25/eurion.pdf"
+    },
+    {
+     "t": "Wikipedia: EURion constellation",
+     "u": "https://en.wikipedia.org/wiki/EURion_constellation"
+    },
+    {
+     "t": "BIS: central banks and technology industry join",
+     "u": "https://www.bis.org/press/p040309.htm"
+    },
+    {
+     "t": "ECB: images and reproduction rules",
+     "u": "https://www.ecb.europa.eu/euro/banknotes/images/html/index.en.html"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Minichip ziet lithiumnaaldjes groeien in een batterij",
+   "body": "Onderzoekers van het Helmholtz-Zentrum Berlin volgden met een chip vol piepkleine meetspoeltjes, elk 0,2 millimeter breed, hoe lithium zich afzet tijdens het allereerste laden. Na een korte aanloop zagen ze in het signaal het begin van dendrieten: naaldvormige uitwassen die een batterij kunnen kortsluiten. Het werk verscheen in ACS Nano; het nieuws kwam op 4 december 2026.",
+   "take": "Lees je over een 'batterijdoorbraak', vraag je dan af: is dit een product, een prototype of, zoals hier, een meetmethode?",
+   "deep": "## Hoe het werkt\n\nBij het laden van een lithiumbatterij verhuizen lithiumionen naar de negatieve kant. In een 'anodeloze' batterij is daar geen grafiet om ze op te vangen: het lithium zet zich als metaal direct af op een dun koperfolie. Dat bespaart veel gewicht, maar het lithium groeit niet altijd mooi vlak. Het kan naaldjes en vertakte uitwassen vormen, dendrieten, die door de scheidingslaag kunnen prikken en kortsluiting veroorzaken. Metallisch lithium heeft vrije elektronen die reageren op een magneetveld en microgolven. Elektronenspinresonantie (EPR) meet precies dat signaal. Door de meetspoeltjes op een chip te zetten, kijken de onderzoekers alleen naar het grensvlak met het koper.\n\n## Een voorbeeld\n\nDenk aan de batterij van een elektrische auto of fiets. Fabrikanten willen meer bereik met minder kilo's, en anodeloze cellen beloven veel winst. Maar als er na tientallen laadbeurten ongemerkt een dendriet groeit, kan de cel sneller verouderen of in het ergste geval oververhitten. Een meetmethode die toont wanneer en hoe die groei begint, helpt om betere elektrolyten, coatings en laadprogramma's te testen voor ze in jouw auto terechtkomen.\n\n## Wat onderzoek zegt\n\nHet team van het Helmholtz-Zentrum Berlin, met groepsleider Pedro Groszewicz, publiceerde de studie 'Operando Monitoring of the Growth of Lithium Metal Dendrites Using EPR-on-a-Chip' in ACS Nano; vakmedia als electrive en CleanTechnica brachten het nieuws op 4 december 2026. De chip draagt twaalf EPR-spoeltjes van elk 0,2 millimeter diameter. Volgens de groepsleider is het begin van de dendrietgroei in de EPR-signalen te herkennen, na een eerste incubatiefase. Complexere, fijn vertakte dendrieten ontstaan pas later. Anodeloze cellen zouden mogelijk meer dan dubbel zoveel energie kunnen opslaan als de theoretische grens van klassieke lithiumionbatterijen met grafiet.\n\n## Nuance of misverstand\n\nDit is een meetinstrument voor het lab, geen nieuwe batterij die je volgend jaar koopt. Het lost het dendrietprobleem niet op, maar maakt het zichtbaar terwijl het gebeurt, in plaats van achteraf na het openzagen van een cel. Anodeloze batterijen zijn nog in ontwikkeling, en de resultaten gelden voor de testcellen in deze studie.\n\n## Wat je ermee doet\n\nVolg nieuws over 'doorbraakbatterijen' met deze vraag in je achterhoofd: is het een product, een prototype of een meetmethode? Hier is het antwoord duidelijk een meetmethode: nuttig voor betere batterijen later, niet iets wat je morgen in de winkel vindt. Wil je zelf iets doen, laat dan een batterij die opzwelt of ongewoon heet wordt meteen nakijken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"160\" width=\"280\" height=\"16\" fill=\"#ffd166\"/><text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koperen stroomcollector</text><path d=\"M40 60 L320 60\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"180\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">scheidingslaag</text><path d=\"M100 160 L100 155\" stroke=\"#fff\" stroke-width=\"3\"><animate attributeName=\"d\" values=\"M100 160 L100 155;M100 160 L106 110;M100 160 L100 155\" dur=\"6s\" repeatCount=\"indefinite\"/></path><path d=\"M170 160 L170 155\" stroke=\"#fff\" stroke-width=\"3\"><animate attributeName=\"d\" values=\"M170 160 L170 155;M170 160 L162 80;M170 160 L170 155\" dur=\"6s\" repeatCount=\"indefinite\"/></path><path d=\"M240 160 L240 155\" stroke=\"#fff\" stroke-width=\"3\"><animate attributeName=\"d\" values=\"M240 160 L240 155;M240 160 L245 120;M240 160 L240 155\" dur=\"6s\" repeatCount=\"indefinite\"/></path><path d=\"M290 140 a8 8 0 1 1 16 0 a8 8 0 1 1 -16 0\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"298\" cy=\"140\" r=\"12\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"10;26;10\" dur=\"2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0;1\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"298\" y=\"105\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">EPR-spoeltje</text><text x=\"130\" y=\"130\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lithiumnaald</text><text x=\"180\" y=\"25\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Lading volgen terwijl het groeit</text></svg>",
+   "quiz": {
+    "q": "Wat maakten de Berlijnse onderzoekers met hun EPR-chip zichtbaar?",
+    "o": [
+     "Hoeveel lading er nog in een gsm-batterij zit",
+     "Het begin van naaldvormige lithiumgroei tijdens het laden",
+     "De temperatuur binnenin een elektrische auto"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Helmholtz-Zentrum Berlin: catching dendrites in the act",
+     "u": "https://helmholtz-berlin.de/pubbin/news_seite?nid=36146&seitenid=&sprache=en"
+    },
+    {
+     "t": "electrive: HZB makes dendrite formation measurable",
+     "u": "https://www.electrive.com/2026/12/04/hzb-makes-dendrite-formation-in-lithium-batteries-measurable/"
+    },
+    {
+     "t": "CleanTechnica: EPR-on-a-Chip",
+     "u": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "eBay schrapte zijn merkadvertenties en verloor amper bezoekers",
+   "body": "Wie 'eBay' googelt, wil al naar eBay. Toen het bedrijf stopte met betalen voor advertenties op zijn eigen naam, kwam dat verkeer bijna volledig binnen via de gratis zoekresultaten, zo bleek uit een veldexperiment van Blake, Nosko en Tadelis (Econometrica, 2015). De betaalde klikken leken te werken, maar die bezoekers zouden er toch gekomen zijn.",
+   "take": "Zet een campagne tijdelijk uit in een deel van je markt en vergelijk de totale verkoop, niet alleen het aantal klikken.",
+   "deep": "## Hoe het werkt\n\nEen advertentie is pas iets waard als ze een aankoop veroorzaakt die er anders niet was gekomen. Bij zoekadvertenties op je eigen merknaam is dat twijfelachtig. Wie 'eBay' intypt, wil al naar eBay. Toont de zoekmachine bovenaan een betaalde link, dan klikt die persoon erop en lijkt de advertentie te werken. Maar zonder advertentie had hij gewoon op het gratis zoekresultaat eronder geklikt. Je betaalt dan voor bezoekers die je toch al had.\n\n## Een voorbeeld\n\nStel dat een Vlaamse keukenwinkel betaalt telkens iemand op zijn eigen naam zoekt en klikt. Het dashboard toont honderden klikken en mooie verkopen. Wie die campagne een paar weken in een deel van de regio's stillegt en de totale verkoop vergelijkt, ziet pas wat de advertentie echt opbrengt.\n\n## Wat onderzoek zegt\n\nThomas Blake, Chris Nosko en Steven Tadelis publiceerden in 2015 in Econometrica een grootschalig veldexperiment bij eBay. Toen eBay stopte met betaalde advertenties op zoekopdrachten met zijn eigen naam, werd dat verkeer bijna volledig opgevangen door de gratis zoekresultaten. Een meetbaar kortetermijneffect was er niet. Bij andere zoekwoorden lieten nieuwe en zeldzame klanten zich wel beïnvloeden, maar het meeste geld ging naar trouwe klanten die toch kochten, waardoor het gemiddelde rendement negatief was. Randall Lewis en Justin Rao analyseerden 25 grote experimenten bij Amerikaanse winkelketens en brokers, samen goed voor zo'n 2,8 miljoen dollar aan online reclame. Hun conclusie: het rendement meten is extreem moeilijk; het mediane betrouwbaarheidsinterval voor de return was meer dan 100 procentpunt breed.\n\n## Nuance of misverstand\n\nDit bewijst niet dat merkadvertenties altijd verspild zijn. Een vergelijkbaar experiment bij autosite Edmunds.com vond dat minder dan de helft van het verkeer via de gratis weg terugkwam; een grote, bekende naam als eBay is een uitzonderlijk geval. Ook het beroemde citaat 'de helft van mijn reclamegeld is verspild, maar ik weet niet welke helft' is minder zeker dan het lijkt. Volgens Quote Investigator verscheen in 1890 een gedeeltelijke versie in het vakblad Printers' Ink, en werd de volledige zin pas in 1919 aan warenhuisbaas John Wanamaker toegeschreven. Hij blijft de waarschijnlijkste bron, maar bewezen is het niet.\n\n## Wat je ermee doet\n\nVraag bij elke campagne: wat gebeurt er als we ze uitzetten? Test dat met een willekeurige controlegroep of een tijdelijke pauze in een deel van de markt, en kijk naar de totale verkoop, niet naar de klikken in het dashboard.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"60\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zoekt 'eBay'</text><circle cx=\"60\" cy=\"110\" r=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">klant</text><rect x=\"250\" y=\"88\" width=\"90\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">eBay</text><path d=\"M82 100 Q170 40 250 100\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"opacity\" values=\"1;1;0.15;0.15;1\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"8s\" repeatCount=\"indefinite\"/></path><text x=\"170\" y=\"50\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">betaalde advertentie</text><path d=\"M82 120 Q170 180 250 120\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"170\" y=\"182\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gratis zoekresultaat</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M82 100 Q170 40 250 100\" dur=\"2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M82 120 Q170 180 250 120\" dur=\"2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">advertentie uit: klant komt toch, via de gratis weg</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er toen eBay stopte met advertenties op zijn eigen merknaam?",
+    "o": [
+     "De verkoop halveerde",
+     "Concurrenten namen het verkeer over",
+     "Het verkeer kwam bijna volledig via gratis zoekresultaten"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "NBER (Blake, Nosko & Tadelis)",
+     "u": "https://www.nber.org/papers/w20171"
+    },
+    {
+     "t": "CEPR/VoxEU",
+     "u": "https://cepr.org/article/effectiveness-branded-search-ads"
+    },
+    {
+     "t": "IDEAS/RePEc (Lewis & Rao, QJE 2015)",
+     "u": "https://ideas.repec.org/a/oup/qjecon/v130y2015i4p1941-1973.html"
+    },
+    {
+     "t": "Quote Investigator",
+     "u": "https://quoteinvestigator.com/2022/04/11/advertising/"
     }
    ],
    "date": "2026-12-06T06:00:00Z"
