@@ -1,6 +1,291 @@
 {
- "updated": "2026-12-06T05:38:51Z",
- "cards": [],
+ "updated": "2026-12-06T05:43:38Z",
+ "cards": [
+  {
+   "cat": "wetenschap",
+   "title": "Laat AI's eindeloos kletsen en hun betekenissen verschrompelen",
+   "body": "Op 1 december verscheen in Nature Machine Intelligence een studie van Weiyi Kong, Shiyang Lai, Jinghua Piao en James Evans. Ze lieten taalmodellen zonder opdracht of nieuwe input honderden rondes met elkaar praten. Hun woordenschat groeide, maar het aantal betekenissen kromp. Geen van dertien geteste ingrepen draaide die 'semantische ineenstorting' betrouwbaar terug.",
+   "take": "Laat je AI-agenten samenwerken? Voed ze regelmatig met nieuwe bronnen of menselijke input, anders gaan ze rond hetzelfde idee cirkelen.",
+   "deep": "## Hoe het werkt\n\nDe onderzoekers bouwden een gesloten zandbak. Meerdere grote taalmodellen kregen geen taak en geen informatie van buitenaf; ze reageerden alleen op elkaars berichten. Elk nieuw antwoord werd dus de input voor het volgende model. Die kringloop liep 200 tot 1.000 rondes, zonder dat de modellen ondertussen bijgetraind werden. Na elke ronde maten de onderzoekers twee dingen apart: hoeveel verschillende woorden er gebruikt werden, en hoe breed het spectrum aan betekenissen nog was. De woorden bleven vermenigvuldigen, maar de inhoud schoof steeds dichter naar elkaar toe.\n\n## Een voorbeeld\n\nDenk aan een groepsgesprek waarin iedereen alleen nog reageert op de vorige berichten, zonder ooit naar buiten te kijken. Na een tijd klinken de berichten misschien wel gevarieerd, met andere woorden en zinsbouw, maar ze draaien rond dezelfde paar ideeën. Dat is wat de modellen deden: nieuwe verpakking, steeds smallere inhoud.\n\n## Wat onderzoek zegt\n\nHet artikel 'Multi-large language model systems exhibit robust semantic collapse' verscheen op 1 december 2026. De auteurs probeerden dertien ingrepen, gaande van andere instellingen bij het genereren van tekst tot versterkend leren. Sommige hielpen bij één model of voor één maatstaf, maar geen enkele gaf consequent verbetering over alle modellen en metingen heen. Als mogelijke oorzaak wijzen ze op een patroon waarbij zeldzame woorden steeds minder kans krijgen en de modellen allemaal in dezelfde semantische richting afdrijven. Volgens hen is het niet zomaar een gevolg van beleefdheidstraining of kuddegedrag.\n\n## Nuance of misverstand\n\nDe opstelling is bewust kunstmatig. Echte AI-systemen hebben meestal een taak, zoeken informatie op of krijgen input van mensen, en zulke externe input is net een bron van nieuwigheid. Commentatoren waarschuwen daarom om de resultaten niet zomaar door te trekken naar elke toepassing. De studie toont vooral wat er gebeurt als je die bron van buitenaf helemaal weghaalt.\n\n## Wat je ermee doet\n\nWie werkt met ketens van AI-agenten, bijvoorbeeld een model dat schrijft en een ander dat nakijkt, doet er goed aan om regelmatig verse informatie toe te voegen: documenten, data of een mens die bijstuurt. Let ook op signalen dat teksten wel anders klinken maar inhoudelijk niets nieuws meer zeggen. Variatie in woorden is geen bewijs van variatie in ideeën.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"70\" cy=\"110\" r=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">AI 1</text><circle cx=\"290\" cy=\"110\" r=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"290\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">AI 2</text><path d=\"M96 96 Q180 40 264 96\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M258 90 L266 97 L256 100 Z\" fill=\"#fff\"/><path d=\"M264 124 Q180 180 96 124\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M102 130 L94 123 L104 120 Z\" fill=\"#fff\"/><circle cx=\"180\" cy=\"110\" r=\"34\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"34;8;34\" keyTimes=\"0;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"30\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">woordenschat groeit</text><rect x=\"130\" y=\"38\" height=\"6\" width=\"20\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"20;100;20\" keyTimes=\"0;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">betekenissen krimpen</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er met taalmodellen die eindeloos met elkaar praatten?",
+    "o": [
+     "Hun woordenschat groeide, maar hun betekenissen werden smaller",
+     "Ze verzonnen samen een volledig nieuwe taal",
+     "Ze stopten na enkele rondes met antwoorden"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Nature Machine Intelligence",
+     "u": "https://www.nature.com/articles/s42256-026-01345-2"
+    },
+    {
+     "t": "AI Weekly",
+     "u": "https://aiweekly.co/alerts/multi-llm-loops-suffer-semantic-collapse-nature-paper-finds"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een scheef spinnenweb voelt beter waar je drukt",
+   "body": "Onderzoekers van het CREATE Lab van EPFL 3D-printten tastsensoren in de vorm van een wielwebspin-web. De onregelmatige webben vonden de plek van een aanraking in meer dan 92% van de gevallen: 10% vaker dan een regelmatig stralenpatroon en 22% vaker dan een raster. De studie verscheen begin december in Advanced Science.",
+   "take": "Ontwerp je een sensor of netwerk? Een beetje onregelmatigheid kan signalen uit elkaar houden in plaats van ze te verwarren.",
+   "deep": "## Hoe het werkt\n\nDe sensor is een web van flexibel, geleidend polymeer met elektroden aan de rand. Wie ergens op het web drukt, vervormt een deel van de draden. Daardoor verandert de elektrische weerstand tussen de elektroden. Een neuraal netwerk leert uit die metingen waar de druk vandaan kwam. In een perfect regelmatig patroon lijken veel drukplekken op elkaar, omdat ze symmetrisch liggen. In een onregelmatig web levert bijna elke plek een eigen, herkenbare 'vingerafdruk' op. De slimheid zit dus deels in de vorm zelf, niet alleen in de software.\n\n## Een voorbeeld\n\nKijk 's ochtends in een Vlaamse haag naar een bedauwd wielweb: de draden lijken netjes, maar de afstanden en hoeken zijn nooit helemaal gelijk. Een spin voelt via die draden waar een prooi spartelt. De onderzoekers kopieerden precies die onregelmatigheid, en lieten de nette, symmetrische versie zoals we die tekenen links liggen.\n\n## Wat onderzoek zegt\n\nEerste auteur Sudong Lee, doctoraatsstudent aan EPFL, testte samen met partners vier ontwerpen: twee gebaseerd op echte wielwebben, een klassiek stralenpatroon en een eenvoudig raster. De web-ontwerpen scoorden meer dan 92% juist bij het aanduiden van de drukplek, terwijl het stralenpatroon 10% en het raster 22% minder vaak juist zat. Het voordeel bleef bestaan toen sommige verbindingen in het web werden doorgeknipt. Het team maakte prototypes op verschillende schaal: een grijpvlak, een robotvingertop en een huid voor een robotarm. Met het Max Planck Institute for Intelligent Systems werd ook een versie in geleidende hydrogel gebouwd.\n\n## Nuance of misverstand\n\nEen spinnenweb is hier inspiratie, geen kopie: de echte zijde wordt niet gebruikt en de sensor 'begrijpt' niets zonder het neurale netwerk. Het gaat ook om laboratoriumtests; of zo'n robothuid jarenlang slijtage verdraagt, moet nog blijken. En meer dan 92% betekent nog altijd dat ongeveer één op twaalf aanrakingen verkeerd gelokaliseerd wordt.\n\n## Wat je ermee doet\n\nHet principe is breed bruikbaar: als je met weinig meetpunten veel posities wil onderscheiden, helpt asymmetrie. Wie een eenvoudige drukmat, game-controller of slimme vloer ontwerpt, kan testen of een onregelmatige bedrading betere signalen geeft dan een strak raster. En de volgende keer dat je een spinnenweb ziet: de 'slordigheid' is functioneel.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"120\" y1=\"110\" x2=\"200\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"120\" y1=\"110\" x2=\"181\" y2=\"161\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"120\" y1=\"110\" x2=\"113\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"120\" y1=\"110\" x2=\"69\" y2=\"171\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"120\" y1=\"110\" x2=\"41\" y2=\"96\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"120\" y1=\"110\" x2=\"69\" y2=\"49\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"120\" y1=\"110\" x2=\"134\" y2=\"31\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"120\" y1=\"110\" x2=\"181\" y2=\"59\" stroke=\"#fff\" stroke-width=\"2\"/><polygon points=\"150,110 149,134 118,138 93,142 88,104 103,90 127,71 144,90\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><polygon points=\"178,110 171,152 115,162 75,164 61,100 85,68 133,39 167,70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"150\" r=\"6\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"4;10;4\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"160\" y=\"182\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">druk</text><path d=\"M215 110 L250 110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M250 104 L260 110 L250 116 Z\" fill=\"#fff\"/><rect x=\"265\" y=\"85\" width=\"80\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"305\" y=\"105\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">neuraal</text><text x=\"305\" y=\"121\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">netwerk</text><text x=\"305\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">plek: 92%+ juist</text><text x=\"120\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">onregelmatig web = uniek signaal</text></svg>",
+   "quiz": {
+    "q": "Welk sensorontwerp vond de drukplek het vaakst juist?",
+    "o": [
+     "Een strak raster",
+     "Een onregelmatig, spinnenweb-achtig patroon",
+     "Een perfect symmetrisch stralenpatroon"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "TechXplore",
+     "u": "https://techxplore.com/news/2026-12-irregular-spiderweb-highly-sensitive-robotic.html"
+    },
+    {
+     "t": "Mirage News (EPFL)",
+     "u": "https://www.miragenews.com/spider-webs-inspire-smarter-sensors-1788785/"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Schud je muesli en de grootste stukken komen boven",
+   "body": "Schud een pot gemengde noten of muesli en de grote stukken eindigen bovenaan, ook als ze zwaarder zijn. Fysici noemen dat het paranoot-effect. In 1987 verklaarde Anthony Rosato het met computersimulaties in Physical Review Letters onder de titel 'Why the Brazil nuts are on top'. Het volledige mechanisme is nog altijd onderwerp van onderzoek.",
+   "take": "Wil je een gelijkmatig mengsel, zoals zaaigoed of granola? Roer na transport opnieuw door in plaats van alleen te schudden.",
+   "deep": "## Hoe het werkt\n\nKorrelige stoffen gedragen zich niet als vloeistoffen. Bij elke schok komen de korrels even los en ontstaan kleine gaatjes. Een klein korreltje past makkelijk in een gaatje onder een grote noot, een grote noot past nooit in de gaatjes tussen kleine korrels. Elke schok schuift de grote noot dus een tikje omhoog en vullen kleine deeltjes de ruimte eronder op. Dat heet percolatie. Daarnaast kan schudden in een bak met wanden een trage kringloop veroorzaken, granulaire convectie, waarbij korrels op de ene plek opstijgen en elders terugzakken. Grote stukken worden mee naar boven gevoerd, maar raken moeilijk mee terug naar beneden.\n\n## Een voorbeeld\n\nOpen een zak studentenhaver die van de winkel naar huis werd gereden: de rozijnen en kleine stukjes zitten onderaan, de grote paranoten bovenop. Hetzelfde zie je bij een pak cornflakes, waar het gruis onderaan ligt, of bij een emmer kiezels na een ritje in de aanhangwagen.\n\n## Wat onderzoek zegt\n\nRosato en collega's publiceerden hun Monte-Carlosimulaties in 1987 in Physical Review Letters (jaargang 58, p. 1038-1040). Dat werk wordt vaak gezien als startpunt van het moderne onderzoek naar segregatie in korrels. Latere studies verschillen over wat het belangrijkste mechanisme is: in sommige simulaties overheerst convectie, in andere het opvullen van gaten onder het grote deeltje. Planetologen gebruiken het effect zelfs om te verklaren waarom grote rotsblokken aan het oppervlak liggen van asteroïden die uit losse puinhopen bestaan, zoals een studie in Monthly Notices of the Royal Astronomical Society uitwerkte.\n\n## Nuance of misverstand\n\nHet is geen kwestie van 'lichte dingen drijven'. Grote stukken stijgen ook als ze zwaarder zijn dan de kleine korrels. Er bestaat bovendien een omgekeerd paranoot-effect, waarbij een groot, zwaar deeltje net zinkt, afhankelijk van dichtheid, schudsnelheid en de vorm van de bak. Dat omgekeerde gedrag is nog niet volledig verklaard.\n\n## Wat je ermee doet\n\nIn industrie en landbouw is dit een echt probleem: medicijnpoeders, beton, veevoer en zaadmengsels ontmengen tijdens transport. Daarom wordt vaak vlak voor gebruik gemengd. Thuis werkt het ook: schep muesli eerst om voor je opschept, dan krijg je geen kom met alleen gruis. En wil je net de grote stukken eruit? Schud kort en neem de bovenste laag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0,0;0,-4;0,0;0,4;0,0\" dur=\"0.6s\" repeatCount=\"indefinite\"/><path d=\"M115 50 L115 198 L245 198 L245 50\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"><circle cx=\"136\" cy=\"80\" r=\"5\"/><circle cx=\"152\" cy=\"80\" r=\"5\"/><circle cx=\"168\" cy=\"80\" r=\"5\"/><circle cx=\"184\" cy=\"80\" r=\"5\"/><circle cx=\"200\" cy=\"80\" r=\"5\"/><circle cx=\"216\" cy=\"80\" r=\"5\"/><circle cx=\"232\" cy=\"80\" r=\"5\"/><circle cx=\"128\" cy=\"96\" r=\"5\"/><circle cx=\"144\" cy=\"96\" r=\"5\"/><circle cx=\"160\" cy=\"96\" r=\"5\"/><circle cx=\"176\" cy=\"96\" r=\"5\"/><circle cx=\"192\" cy=\"96\" r=\"5\"/><circle cx=\"208\" cy=\"96\" r=\"5\"/><circle cx=\"224\" cy=\"96\" r=\"5\"/><circle cx=\"136\" cy=\"112\" r=\"5\"/><circle cx=\"152\" cy=\"112\" r=\"5\"/><circle cx=\"168\" cy=\"112\" r=\"5\"/><circle cx=\"184\" cy=\"112\" r=\"5\"/><circle cx=\"200\" cy=\"112\" r=\"5\"/><circle cx=\"216\" cy=\"112\" r=\"5\"/><circle cx=\"232\" cy=\"112\" r=\"5\"/><circle cx=\"128\" cy=\"128\" r=\"5\"/><circle cx=\"144\" cy=\"128\" r=\"5\"/><circle cx=\"160\" cy=\"128\" r=\"5\"/><circle cx=\"176\" cy=\"128\" r=\"5\"/><circle cx=\"192\" cy=\"128\" r=\"5\"/><circle cx=\"208\" cy=\"128\" r=\"5\"/><circle cx=\"224\" cy=\"128\" r=\"5\"/><circle cx=\"136\" cy=\"144\" r=\"5\"/><circle cx=\"152\" cy=\"144\" r=\"5\"/><circle cx=\"168\" cy=\"144\" r=\"5\"/><circle cx=\"184\" cy=\"144\" r=\"5\"/><circle cx=\"200\" cy=\"144\" r=\"5\"/><circle cx=\"216\" cy=\"144\" r=\"5\"/><circle cx=\"232\" cy=\"144\" r=\"5\"/><circle cx=\"128\" cy=\"160\" r=\"5\"/><circle cx=\"144\" cy=\"160\" r=\"5\"/><circle cx=\"160\" cy=\"160\" r=\"5\"/><circle cx=\"176\" cy=\"160\" r=\"5\"/><circle cx=\"192\" cy=\"160\" r=\"5\"/><circle cx=\"208\" cy=\"160\" r=\"5\"/><circle cx=\"224\" cy=\"160\" r=\"5\"/><circle cx=\"136\" cy=\"176\" r=\"5\"/><circle cx=\"152\" cy=\"176\" r=\"5\"/><circle cx=\"168\" cy=\"176\" r=\"5\"/><circle cx=\"184\" cy=\"176\" r=\"5\"/><circle cx=\"200\" cy=\"176\" r=\"5\"/><circle cx=\"216\" cy=\"176\" r=\"5\"/><circle cx=\"232\" cy=\"176\" r=\"5\"/><circle cx=\"128\" cy=\"192\" r=\"5\"/><circle cx=\"144\" cy=\"192\" r=\"5\"/><circle cx=\"160\" cy=\"192\" r=\"5\"/><circle cx=\"176\" cy=\"192\" r=\"5\"/><circle cx=\"192\" cy=\"192\" r=\"5\"/><circle cx=\"208\" cy=\"192\" r=\"5\"/><circle cx=\"224\" cy=\"192\" r=\"5\"/></g><circle cx=\"180\" r=\"16\" fill=\"#ffd166\"><animate attributeName=\"cy\" values=\"180;70;70\" keyTimes=\"0;0.8;1\" dur=\"7s\" repeatCount=\"indefinite\"/></circle></g><text x=\"60\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">schudden</text><path d=\"M60 90 L60 150\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M54 92 L60 82 L66 92 Z M54 148 L60 158 L66 148 Z\" fill=\"#fff\"/><text x=\"300\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">grote noot</text><text x=\"300\" y=\"96\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">stijgt</text><text x=\"300\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kleine korrels</text><text x=\"300\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vallen in gaten</text></svg>",
+   "quiz": {
+    "q": "Waarom komt een grote noot boven als je een pot muesli schudt?",
+    "o": [
+     "Omdat grote noten altijd lichter zijn",
+     "Omdat de lucht in de pot hem omhoog blaast",
+     "Omdat kleine korrels in de gaatjes eronder vallen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Rosato e.a., PRL 1987",
+     "u": "https://www.researchgate.net/publication/13255980_Why_the_Brazil_nuts_are_on_top_Size_segregation_of_particulate_matter_by_shaking"
+    },
+    {
+     "t": "MNRAS: Brazil nut effect en asteroïden",
+     "u": "https://academic.oup.com/mnras/article/443/4/3368/1017653"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Wijntranen ontstaan doordat alcohol sneller verdampt dan water",
+   "body": "De druppels die langs je wijnglas zakken heten wijntranen. De oorzaak: alcohol verdampt sneller dan water uit het dunne laagje op het glas. Daar stijgt de oppervlaktespanning en die trekt nieuwe wijn omhoog. James Thomson, broer van Lord Kelvin, legde het al in 1855 uit; het heet nu het Marangoni-effect.",
+   "take": "Leg een onderleggertje op je glas: zonder verdamping stoppen de tranen. Zo test je de uitleg zelf.",
+   "deep": "## Hoe het werkt\n\nWijn is vooral water met alcohol, en alcohol heeft een lagere oppervlaktespanning dan water. Eerst kruipt een dun laagje wijn tegen de glaswand op. In dat dunne laagje verdampt de alcohol sneller dan in het glas eronder. Het laagje wordt daardoor 'waterrijker' en krijgt een hogere oppervlaktespanning. Vloeistof stroomt van plekken met lage naar plekken met hoge oppervlaktespanning, dus wordt er nog meer wijn omhoog getrokken. Bovenaan hoopt die zich op tot een randje. Wordt dat randje te zwaar, dan valt het in druppels terug: de tranen.\n\n## Een voorbeeld\n\nSchenk op een feestje een glas rode wijn en draai even. Na enkele seconden zie je een boog van druppels die traag naar beneden glijden. Bij een glas gewoon water gebeurt dat niet.\n\n## Wat onderzoek zegt\n\nJames Thomson beschreef het verschijnsel in 1855 in Philosophical Magazine, in een stuk over 'merkwaardige bewegingen' op het oppervlak van wijn en andere alcoholische dranken. De Italiaanse fysicus Carlo Marangoni werkte het idee in 1865 uit in zijn proefschrift, en zo kreeg het effect zijn naam. Recent onderzoek, onder meer in arXiv-publicaties over vloeistofmechanica in de keuken, bevestigt dat ongelijke verdamping, een sterke Marangoni-stroming en een vrij bewegende vloeistofrand samen nodig zijn. Ook temperatuur speelt mee: oppervlaktespanning stijgt als het kouder wordt.\n\n## Nuance of misverstand\n\nWijntranen worden vaak gezien als teken van kwaliteit, maar het zijn vooral een fysisch gevolg van alcohol en verdamping. Ook de naam is wat onrechtvaardig: Thomson legde het eerst uit, Marangoni kreeg de eer. Daarnaast: het is niet de zwaartekracht alleen die alles bepaalt, de opwaartse stroming is de motor, de zwaartekracht zorgt pas voor de val.\n\n## Wat je ermee doet\n\nHetzelfde principe verklaart waarom een druppel afwasmiddel peperkorrels op water opzij jaagt en waarom verf soms vreemde patronen vormt bij het drogen. Thuis kun je experimenteren: dek een glas wijn af en kijk hoe de tranen verdwijnen, haal het deksel weg en zie ze terugkomen. Een leuk tafelweetje dat je echt kunt aantonen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M110 30 Q110 150 180 150 Q250 150 250 30\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M180 150 L180 195 M150 200 L210 200\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M117 100 Q180 120 243 100 Q240 145 180 145 Q120 145 117 100 Z\" fill=\"rgba(255,107,157,0.45)\"/><path d=\"M118 98 L114 50\" stroke=\"#ff6b9d\" stroke-width=\"3\" stroke-dasharray=\"4 4\"><animate attributeName=\"stroke-dashoffset\" from=\"0\" to=\"16\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M108 58 L114 48 L119 58 Z\" fill=\"#ff6b9d\"/><circle cx=\"240\" r=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"50;98\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><path d=\"M235 45 Q245 25 255 35\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"285\" y=\"30\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alcohol</text><text x=\"285\" y=\"44\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verdampt</text><text x=\"55\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">film kruipt</text><text x=\"55\" y=\"84\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">omhoog</text><text x=\"300\" y=\"90\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">traan</text><text x=\"300\" y=\"104\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">valt terug</text><text x=\"180\" y=\"215\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hogere oppervlaktespanning trekt</text></svg>",
+   "quiz": {
+    "q": "Wat drijft wijntranen omhoog langs het glas?",
+    "o": [
+     "Een verschil in oppervlaktespanning door verdampende alcohol",
+     "De suiker die aan het glas blijft kleven",
+     "Statische elektriciteit van het glas"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Tears of wine",
+     "u": "https://en.wikipedia.org/wiki/Tears_of_wine"
+    },
+    {
+     "t": "arXiv: Marangoni-druppelinstabiliteit",
+     "u": "https://arxiv.org/pdf/2109.10305"
+    },
+    {
+     "t": "arXiv: Einstein en de familie Marangoni",
+     "u": "https://arxiv.org/pdf/1803.09282"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Bliksem tekent soms een varen op je huid",
+   "body": "Wie door de bliksem geraakt wordt, krijgt soms rode, vertakte patronen op de huid: Lichtenbergfiguren. Ze verschijnen ongeveer een uur na de inslag en verdwijnen meestal binnen enkele uren tot 48 uur. Ze heten naar Georg Christoph Lichtenberg, die zulke vertakte vormen in 1777 met stof vastlegde op een geladen isolator.",
+   "take": "Zie je zo'n vertakte rode tekening bij iemand na onweer? Laat die persoon meteen medisch nakijken, ook als die zich goed voelt.",
+   "deep": "## Hoe het werkt\n\nEen elektrische ontlading kiest niet één rechte baan. Lading zoekt telkens de makkelijkste weg, splitst zich, en elke tak splitst opnieuw. Zo ontstaat een zelfgelijkend, fractaal patroon: een kleine tak lijkt op de hele boom. Lichtenberg zag dat op een isolerende plaat: waar de ontlading passeerde, bleef poeder anders liggen. Op de huid ontstaat een gelijkaardig patroon langs de bloedvaatjes, maar hoe precies is nog onduidelijk.\n\n## Een voorbeeld\n\nEen golfer of fietser in de Kempen wordt bij een zomeronweer getroffen. Op schouder en rug verschijnt een roze tekening die op een varen of boomtakken lijkt. Op de spoeddienst is die na een dag al flink vervaagd. Datzelfde vertakkingspatroon kennen kunstenaars ook in hout of acryl, waar het met hoogspanning bewust wordt ingebrand.\n\n## Wat onderzoek zegt\n\nLichtenberg beschreef zijn figuren in 1777 in een verhandeling voor de wetenschappelijke vereniging van Göttingen. Hij kon de stofpatronen op papier overdrukken, een principe dat later aan de basis lag van xerografie, de techniek achter het fotokopiëren. Over de huidpatronen zijn bronnen het oneens. Een klinische bijdrage in het Canadese medische tijdschrift CMAJ (2019) stelt dat ze binnen een uur verschijnen en tot 48 uur blijven. Een forensisch artikel uit 2023 in Forensic Science, Medicine and Pathology vond bij microscopisch onderzoek alleen licht verwijde haarvaatjes, zonder bloeding of ontsteking.\n\n## Nuance of misverstand\n\nVaak lees je dat de patronen ontstaan doordat haarvaatjes openscheuren. Het forensische onderzoek uit 2023 ondersteunt dat niet: het snelle verdwijnen past beter bij een tijdelijke verwijding van vaatjes. De oorzaak blijft dus onzeker. Ze zijn ook geen brandwonden en komen niet uitsluitend van bliksem: ze werden ook gezien na contact met industriële hoogspanning.\n\n## Wat je ermee doet\n\nEen Lichtenbergfiguur is een sterk teken dat iemand een ontlading kreeg, ook als die zich niets herinnert. Omdat ze snel verdwijnen, is een foto nuttig voor artsen. Wie zelf buiten is bij onweer, zoekt beter een gebouw of auto op dan te wachten tot de eerste klap valt. En wie het patroon mooi vindt: zoek eens naar 'Lichtenberg-hout'.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M180 30 L180 80 L150 110 L130 150 L110 190 M150 110 L165 150 L160 190 M180 80 L210 115 L200 155 L215 195 M210 115 L245 140 L270 180 M130 150 L95 165 M245 140 L280 135\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2.5\" stroke-dasharray=\"400\" stroke-dashoffset=\"400\"><animate attributeName=\"stroke-dashoffset\" values=\"400;0;0;400\" keyTimes=\"0;0.3;0.8;1\" dur=\"5s\" repeatCount=\"indefinite\"/></path><path d=\"M172 10 L186 10 L178 22 L190 22 L174 40 L178 26 L168 26 Z\" fill=\"#fff\"/><text x=\"60\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vertakking</text><text x=\"60\" y=\"76\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">op vertakking</text><text x=\"300\" y=\"60\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">op huid:</text><text x=\"300\" y=\"76\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">weg na uren</text><text x=\"300\" y=\"92\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tot 2 dagen</text></svg>",
+   "quiz": {
+    "q": "Hoe lang blijft een Lichtenbergfiguur meestal zichtbaar op de huid?",
+    "o": [
+     "Een leven lang, zoals een litteken",
+     "Enkele uren tot ongeveer twee dagen",
+     "Precies één week"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Lichtenberg figure",
+     "u": "https://en.wikipedia.org/wiki/Lichtenberg_figure"
+    },
+    {
+     "t": "CMAJ",
+     "u": "https://www.cmaj.ca/content/191/9/E260"
+    },
+    {
+     "t": "Forensic Sci Med Pathol 2023",
+     "u": "https://link.springer.com/content/pdf/10.1007/s12024-023-00612-7.pdf"
+    },
+    {
+     "t": "Britannica: Lichtenberg",
+     "u": "https://www.britannica.com/biography/Georg-Christoph-Lichtenberg"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "De 'hoorn' van de narwal is een tand",
+   "body": "De spiraalvormige hoorn van de narwal is een tand: meestal de linker hoektand in de bovenkaak, vooral bij mannetjes. Volgens NOAA kan hij tot ongeveer 3 meter lang worden. Een studie uit 2014 van Martin Nweeia en collega's vond dat de tand geen glazuur heeft en dat de hartslag van narwallen veranderde bij zoet of zout water.",
+   "take": "Gevoelige tanden bij een ijsje? Hetzelfde mechanisme wordt voor de narwal voorgesteld: vocht dat door kanaaltjes in het tandbeen naar zenuwen beweegt.",
+   "deep": "## Hoe het werkt\n\nEen normale tand heeft een harde buitenlaag van glazuur. De narwaltand mist die en is aan de buitenkant poreus. Zeewater kan zo via kleine kanaaltjes het tandbeen in. Volgens de hydrodynamische theorie van Brännström, die ook tandgevoeligheid bij mensen verklaart, zetten veranderingen in die vloeistof zenuwcellen binnenin de tand aan het werk. Het signaal gaat via een tak van de nervus trigeminus naar de hersenen.\n\n## Een voorbeeld\n\nKen je het scherpe gevoel als je met een gevoelige tand in een ijsje bijt of koude cola drinkt? Dat komt doordat vocht in blootliggende tandbeenkanaaltjes beweegt en zenuwen prikkelt. De narwal zou datzelfde soort signaal voortdurend krijgen, alleen niet als pijn maar als informatie over het water rondom.\n\n## Wat onderzoek zegt\n\nMartin Nweeia, verbonden aan Harvard School of Dental Medicine, publiceerde in 2014 met collega's 'Sensory ability in the narwhal tooth organ system' in The Anatomical Record. Ze spoelden de tand van gevangen narwallen afwisselend met zoet en zout water en zagen de hartslag veranderen. In het weefsel binnenin vonden ze zenuwstructuren. Volgens Britannica en NOAA groeit de tand meestal links in de bovenkaak en kan hij ongeveer 3 meter halen; de rechter tand blijft bij mannetjes onontwikkeld. Dronebeelden uit Nunavut toonden narwallen die met hun tand op poolkabeljauw tikten voor ze die opslokten.\n\n## Nuance of misverstand\n\nOp het internet circuleert vaak het getal van '10 miljoen zenuwuiteinden', maar dat staat niet in de samenvatting van de oorspronkelijke studie. Waarvoor de tand echt dient, is ook niet beslist: Nweeia suggereerde dat mannetjes er misschien hun conditie mee tonen, maar dat blijft speculatie.\n\n## Wat je ermee doet\n\nHet verhaal toont hoe biologie verrast: wat eeuwenlang als 'eenhoornhoorn' verkocht werd, blijkt een zintuig met een tandartsverklaring. Volgende keer dat je tandarts het over 'gevoelige tandhalzen' heeft, weet je dat een narwal in de Noordelijke IJszee met hetzelfde principe zijn omgeving aftast. Ga zorgvuldig om met indrukwekkende getallen online: zoek de oorspronkelijke studie.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><ellipse cx=\"110\" cy=\"130\" rx=\"70\" ry=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"122\" r=\"3\" fill=\"#fff\"/><path d=\"M178 122 L340 70\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M195 117 L340 70\" stroke=\"#ffd166\" stroke-width=\"1\" stroke-dasharray=\"3 6\"/><circle r=\"4\" fill=\"#06d6a0\"><animateMotion dur=\"3s\" repeatCount=\"indefinite\" path=\"M330 73 L178 122 L120 128\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\" path=\"M330 73 L178 122 L120 128\"/></circle><text x=\"290\" y=\"50\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zout water dringt</text><text x=\"290\" y=\"64\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">in poreuze tand</text><text x=\"110\" y=\"185\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zenuw naar brein</text><text x=\"250\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geen glazuur</text></svg>",
+   "quiz": {
+    "q": "Wat is de 'hoorn' van een narwal eigenlijk?",
+    "o": [
+     "Een vergroeide neusbeen",
+     "Een stuk hoornweefsel zoals bij een neushoorn",
+     "Een tand, meestal de linker hoektand"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Nweeia e.a., Anatomical Record 2014",
+     "u": "https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.22886"
+    },
+    {
+     "t": "Harvard Gazette",
+     "u": "https://news.harvard.edu/gazette/story/2014/03/secrets-of-the-narwhal-tusk/"
+    },
+    {
+     "t": "NOAA Fisheries",
+     "u": "https://www.fisheries.noaa.gov/species/narwhal"
+    },
+    {
+     "t": "Britannica",
+     "u": "https://www.britannica.com/animal/narwhal"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Sommige zinnen sturen je brein de verkeerde kant op",
+   "body": "'The horse raced past the barn fell' is grammaticaal juist, maar bijna iedereen loopt vast. Zo'n tuinpadzin leidt je eerst naar een verkeerde lezing. Psycholoog Thomas Bever maakte het voorbeeld bekend in 1970. Oogbewegingsonderzoek van Lyn Frazier en Keith Rayner (1982) toonde dat lezers op het ontknopingswoord langer blijven hangen en terugspringen.",
+   "take": "Schrijf je een mail of krantenkop? Lees hem hardop: struikel je, zet dan een komma of herschik zodat de juiste lezing meteen klopt.",
+   "deep": "## Hoe het werkt\n\nJe brein wacht niet tot een zin af is. Woord per woord bouwt het meteen een structuur en kiest het de meest waarschijnlijke lezing. In 'The horse raced past the barn' is 'raced' bijna altijd het hoofdwerkwoord. Dan komt 'fell', en past er niets meer. Je moet terug en ontdekken dat 'raced past the barn' een ingekort bijzinnetje is: het paard dat langs de schuur werd gejaagd, viel.\n\n## Een voorbeeld\n\nIn het Nederlands bestaan er ook. Lees: 'Dit zijn de leerlingen die de leraar heeft geholpen.' Veel lezers denken eerst dat de leerlingen de leraar hielpen, tot 'heeft' (enkelvoud) duidelijk maakt dat de leraar de helper was. Met 'hebben' had het de andere kant op gekund. Ook in krantenkoppen, waar lidwoorden en komma's wegvallen, ontstaan zulke valkuilen.\n\n## Wat onderzoek zegt\n\nThomas Bever introduceerde de paardenzin in 1970 in een hoofdstuk over taalbegrip. In 1982 lieten Frazier en Rayner proefpersonen zulke zinnen lezen terwijl een oogvolger hun blik registreerde. Op het woord dat de verkeerde lezing ontmaskert, stegen de leestijden en sprongen de ogen vaker terug naar eerdere woorden. Latere studies, zoals een in 2002 van Meseguer, Carreiras en Clifton, zagen ook bij mildere tuinpadzinnen extra oogbewegingen tijdens het herstel. Onderzoek naar visuele context toonde dat wat je ziet, bijvoorbeeld een afbeelding, de eerste keuze kan bijsturen.\n\n## Nuance of misverstand\n\nEen tuinpadzin is niet hetzelfde als een dubbelzinnige zin. Bij 'Ik zag de man met de verrekijker' blijven twee lezingen mogelijk. Een tuinpadzin heeft uiteindelijk maar één juiste lezing; het probleem is dat je eerst de verkeerde kiest. Het zegt ook niets over intelligentie: het toont net hoe efficiënt je brein voorspelt.\n\n## Wat je ermee doet\n\nGoede schrijvers vermijden tuinpaden waar ze verwarring kosten: in handleidingen, contracten, e-mails en ondertitels. Zet een komma waar die helpt, gebruik een volledig bijzinnetje ('dat werd gejaagd') of verplaats woorden. Komieken en reclamemakers doen soms net het omgekeerde en zetten bewust een val, omdat de verrassing blijft hangen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 120 L160 120 L230 60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M160 120 L330 120\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M322 114 L332 120 L322 126 Z\" fill=\"#06d6a0\"/><circle r=\"6\" fill=\"#ffd166\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" keyPoints=\"0;0.45;0.45;0;0;1\" keyTimes=\"0;0.3;0.4;0.6;0.65;1\" calcMode=\"linear\" path=\"M30 120 L160 120 L230 60\"/></circle><text x=\"240\" y=\"50\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">doodlopend</text><text x=\"95\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lezen</text><text x=\"270\" y=\"145\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">herlezen</text><text x=\"180\" y=\"190\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">blik springt terug naar het begin</text></svg>",
+   "quiz": {
+    "q": "Wat maakt een tuinpadzin anders dan een gewone dubbelzinnige zin?",
+    "o": [
+     "Ze is altijd grammaticaal fout",
+     "Ze bevat altijd een woordgrap",
+     "Ze heeft één juiste lezing, maar je kiest eerst de verkeerde"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Garden-path sentence",
+     "u": "https://en.wikipedia.org/wiki/Garden-path_sentence"
+    },
+    {
+     "t": "PMC: Gradiency and Visual Context in Garden-Paths",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2084067/"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Speculaas heette in 1747 nog 'speculatie'",
+   "body": "Vandaag is het Sinterklaas, tijd voor speculaas of, in Vlaanderen, speculoos. De oudste vorm van het woord is 'speculatie', in 1747 vermeld voor plat gekruid gebak. Waar die naam vandaan komt, is omstreden: van speculum (spiegel), van speculator (een bijnaam voor de bisschop) of van speculatie als 'fantasie' of 'welbehagen'.",
+   "take": "Krijg je vandaag de vraag waarom het speculaas heet? Antwoord eerlijk: niemand weet het zeker, en vertel de drie verklaringen.",
+   "deep": "## Hoe het werkt\n\nWoorden veranderen van vorm als sprekers ze anders gaan horen. In de achttiende eeuw heette het gebak speculatie, met nevenvormen als speculacie en speculasie. Volgens het tijdschrift Onze Taal ontstond 'speculaas' vermoedelijk doordat men zulke nevenvormen als verkleinwoord ging opvatten en de uitgang aanpaste. In het zuiden werd het speculoos. De vorm is dus duidelijk, de oorspronkelijke betekenis veel minder.\n\n## Een voorbeeld\n\nBij de bakker of in de supermarkt zie je nu overal speculoospoppen en -figuren. Ze worden gemaakt door deeg in een uitgesneden houten plank te drukken. Het koekje is dan het spiegelbeeld van de vorm in de plank: precies daarom vinden velen de verklaring via het Latijnse speculum, spiegel, aantrekkelijk.\n\n## Wat onderzoek zegt\n\nHet etymologisch woordenboek van Van Dale geeft speculatie (1747) 'plat gebak' als oudere vorm; een citaat uit 1749 wordt ook genoemd. Het Woordenboek der Nederlandsche Taal vermeldt speculatie als 'plat gekruid gebak'. Een Amsterdams kookboek uit het midden van de achttiende eeuw noemt suikerwerk in figuurvorm 'speculatie'. Taalkundige F. de Tollenaere wijdde in 1985 een artikel in het Tijdschrift voor Nederlandse Taal- en Letterkunde aan de vraag hoe het woord ontstaan is. Etymologiebank, die de woordenboeken samenbrengt, noemt de herkomst omstreden.\n\n## Nuance of misverstand\n\nDe spiegel-uitleg klinkt het logischst en wordt het vaakst herhaald, maar is niet bewezen. De link met Sinterklaas via speculator ('wie alles ziet', een bijnaam voor een bisschop) is zwak onderbouwd. Een andere theorie verbindt het met speculatie in de oude betekenis van 'verbeelding' of het gezegde 'ergens zijn speculatie in hebben', dus er plezier aan beleven. Ook de koppeling met specerijen wordt soms gemaakt, maar dat is volkse uitleg.\n\n## Wat je ermee doet\n\nLeuk om vandaag aan tafel te vertellen, en een goede les: een mooi verhaal over een woord is niet automatisch het juiste verhaal. Kijk bij twijfel op etymologiebank.nl, waar je per woord ziet wat verschillende woordenboeken zeggen en hoe zeker ze zijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"50\" width=\"90\" height=\"110\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M85 70 L70 100 L100 100 Z M75 100 L75 140 M95 100 L95 140\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">plank (vorm)</text><g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0,0;100,0;100,0;0,0\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/><rect x=\"140\" y=\"50\" width=\"90\" height=\"110\" rx=\"6\" fill=\"rgba(255,209,102,0.4)\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M185 70 L170 100 L200 100 Z M175 100 L175 140 M195 100 L195 140\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/></g><text x=\"285\" y=\"180\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koek = spiegelbeeld?</text><text x=\"180\" y=\"30\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1747: speculatie → speculaas</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">herkomst blijft omstreden</text></svg>",
+   "quiz": {
+    "q": "Wat is de oudste bekende vorm van het woord speculaas?",
+    "o": [
+     "Speculatie",
+     "Specerijkoek",
+     "Spiegelkoek"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Etymologiebank: speculaas",
+     "u": "https://etymologiebank.nl/trefwoord/speculaas"
+    },
+    {
+     "t": "Onze Taal 2014 (DBNL)",
+     "u": "https://www.dbnl.org/tekst/_taa014201401_01/_taa014201401_01_0280.php"
+    },
+    {
+     "t": "Ensie: Etymologisch Woordenboek",
+     "u": "https://www.ensie.nl/etymologisch-woordenboek/speculaas"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "'Yankee' was misschien een Nederlandse bijnaam",
+   "body": "Waar 'Yankee' vandaan komt, is officieel onbekend, maar de populairste theorie is Nederlands. Het zou komen van Janke, verkleinwoord van Jan, of van Jan Kees. Nederlanders in het koloniale New York zouden zo de Engelse kolonisten in Connecticut genoemd hebben. Het woord duikt op eind zeventiende eeuw; het Oxford English Dictionary noemt de Janke-theorie 'misschien het meest plausibel'.",
+   "take": "Lees je een stellige woordherkomst online? Check of woordenboeken 'onzeker' vermelden: bij Yankee doen ze dat allemaal.",
+   "deep": "## Hoe het werkt\n\nBijnamen voor groepen ontstaan vaak uit een veelvoorkomende voornaam. Jan was een van de meest gewone Nederlandse namen. Janke, een verkleinvorm, of Jan Kees zou in het Engelse oor als 'Yankee' geklonken hebben. Zo'n naam kan eerst spottend bedoeld zijn en later door de groep zelf trots overgenomen worden.\n\n## Een voorbeeld\n\nVergelijk het met hoe 'Jan Modaal' in Nederland voor de gewone burger staat of hoe Engelstaligen 'John Bull' voor Engeland gebruiken. Een voornaam wordt zo een etiket voor een hele groep. Het honkbalteam uit New York, de stad die ooit Nieuw-Amsterdam heette, draagt die mogelijke Nederlandse bijnaam vandaag nog.\n\n## Wat onderzoek zegt\n\nHet American Heritage Dictionary noemt de afleiding van Janke 'misschien de populairste theorie'. Volgens Wikipedia beschrijft het Oxford English Dictionary die als 'perhaps the most plausible'. Dictionary.com noemt Yankee een Amerikanisme van onzekere herkomst, mogelijk afgeleid van Jan Kees, en vermeldt het gebruik door Nederlanders in koloniaal New York voor Engelse kolonisten in Connecticut. Merriam-Webster geeft eveneens 'origin uncertain', met vermeldingen vanaf het einde van de zeventiende eeuw. In 1909 onderzocht Oscar Sonneck een reeks verklaringen en verwierp er veel als geromantiseerde verzinsels.\n\n## Nuance of misverstand\n\nEr circuleren ook verhalen dat het woord uit een inheemse Amerikaanse taal komt, maar volgens de bronnen werd in geen enkele inheemse taal een vorm gevonden die op Yankee lijkt. Ook de Nederlandse theorie is niet bewezen: er is geen document dat de overgang van Janke naar Yankee rechtstreeks toont. Wie het stellig 'Nederlands' noemt, gaat dus te snel.\n\n## Wat je ermee doet\n\nHet is een mooi voorbeeld voor iedereen die van taal houdt: ook bij heel bekende woorden kan de herkomst open blijven. Vermeld bij een spreekbeurt of artikel de status: 'waarschijnlijk' of 'onzeker'. En wie in Amerika op reis gaat, kan bij een Yankees-pet vertellen dat er mogelijk een Nederlandse Jan in verstopt zit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"80\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">Jan</text><text x=\"80\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(Nederlands)</text><path d=\"M80 92 L80 120\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M74 118 L80 128 L86 118 Z\" fill=\"#fff\"/><text x=\"80\" y=\"148\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Janke / Jan Kees?</text><path d=\"M140 145 L230 145\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M228 139 L238 145 L228 151 Z\" fill=\"#fff\"/><text x=\"290\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"16\" text-anchor=\"middle\">Yankee</text><text x=\"180\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" opacity=\"0\">niet bewezen<animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.4;0.5;0.9;1\" dur=\"5s\" repeatCount=\"indefinite\"/></text><text x=\"290\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">New York, 17de eeuw</text></svg>",
+   "quiz": {
+    "q": "Wat zeggen woordenboeken over de herkomst van 'Yankee'?",
+    "o": [
+     "Het komt zeker uit een inheemse Amerikaanse taal",
+     "De herkomst is onzeker; een Nederlandse afleiding is de populairste theorie",
+     "Het is een afkorting van 'Yorkshire Englishman'"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "American Heritage Dictionary",
+     "u": "https://ahdictionary.com/word/search.html?q=yankee"
+    },
+    {
+     "t": "Dictionary.com",
+     "u": "https://www.dictionary.com/browse/yankee"
+    },
+    {
+     "t": "Wikipedia: Yankee",
+     "u": "https://en.wikipedia.org/wiki/Yankee"
+    },
+    {
+     "t": "Britannica: Yankee",
+     "u": "https://www.britannica.com/topic/Yankee-nickname"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  }
+ ],
  "dives": [
   {
    "id": "2026-12-06",
