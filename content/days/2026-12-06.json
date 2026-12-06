@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:44:29Z",
+ "updated": "2026-12-06T05:45:49Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -589,6 +589,366 @@
     {
      "t": "W3C Internationalization",
      "u": "https://w3.org/International/questions/qa-who-uses-unicode"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Elke boeking twee keer: de methode van Venetië",
+   "body": "In 1494 drukte Paganino Paganini in Venetië de 'Summa de arithmetica' van de franciscaan Luca Pacioli. Eén hoofdstuk, 'Particularis de computis et scripturis', beschreef als eerste gedrukte tekst het dubbel boekhouden van Noord-Italiaanse kooplui. Pacioli vond het niet uit: hij noemde het zelf 'de methode van Venetië'. Tot ver in de 16e eeuw diende het als handboek.",
+   "take": "Noteer bij elke uitgave waar het geld vandaan komt én waar het naartoe gaat; zo klopt je huishoudbudget altijd.",
+   "deep": "## Hoe het werkt\n\nBij dubbel boekhouden raakt elke verrichting minstens twee rekeningen. Verkoop je stof voor 100 dukaten, dan neemt je kas toe (links, debet) en je omzet ook (rechts, credit). Pacioli beschreef drie boeken. Eerst noteerde de koopman alles ruw in een memoriale, een kladboek. Daarna zette hij elke verrichting in debet- en creditvorm in het journaal. Ten slotte boekte hij ze over naar het grootboek, waar elke rekening een eigen pagina had. Elke regel in het journaal leverde twee boekingen in het grootboek op. Een alfabetische zoeklijst, de 'trovorello', gaf aan op welke pagina welke klant of leverancier stond. Omdat elke boeking aan beide kanten even groot is, moeten de totalen links en rechts gelijk zijn. Kloppen ze niet, dan zit er ergens een fout.\n\n## Een voorbeeld\n\nEen bakker in Mechelen koopt voor 500 euro bloem op krediet. In haar boekhouding stijgt de voorraad met 500 euro, en tegelijk stijgt haar schuld aan de molenaar met 500 euro. Betaalt ze een maand later, dan daalt de schuld en daalt haar bankrekening. Op geen enkel moment verdwijnt er geld zonder spoor. Dat is precies waarom je boekhouder en de belastingdienst nog altijd met debet en credit werken.\n\n## Wat onderzoek zegt\n\nDe Schotse Nationale Bibliotheek en het Britse accountantsinstituut ICAEW bewaren exemplaren van de Summa en noemen het boekhoudhoofdstuk het eerste gedrukte verslag van dubbel boekhouden. Volgens historici werd de methode in Venetië al zo'n tweehonderd jaar gebruikt vóór 1494. Een identieke tweede druk verscheen in 1523 in Toscolano. Onderzoek naar bewaarde koopmansboeken, zoals de journalen van de Venetiaanse familie Barbarigo, toont dat kooplieden de regels in de praktijk minder strikt volgden: ze schreven niet altijd in chronologische volgorde.\n\n## Nuance of misverstand\n\nPacioli wordt vaak de 'vader van de boekhouding' genoemd, maar dat is te veel eer. Hij bracht bestaande praktijk samen en verspreidde ze dankzij de nieuwe drukpers. Ook was veel van de rest van zijn boek niet origineel: delen leunen sterk op het werk van anderen, zoals de schilder-wiskundige Piero della Francesca. Zijn verdienste is vooral dat hij een geheime vakkennis van kooplui omzette in een leerboek.\n\n## Wat je ermee doet\n\nGebruik het principe thuis. Wie een lening afsluit, wordt niet rijker: er komt geld op je rekening, maar er staat een even grote schuld tegenover. Wie een auto koopt, wordt niet armer in één klap: je ruilt geld voor een bezit dat wel elk jaar minder waard wordt. Denk bij elke grote beslissing in twee kolommen: wat komt erbij, en wat gaat eraf?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eén verkoop van 100 dukaten</text><rect x=\"130\" y=\"36\" width=\"100\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"56\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">boeking</text><path d=\"M160 66 L90 104\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M90 104 L92 96 L98 100 Z\" fill=\"#fff\"/><path d=\"M200 66 L270 104\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M270 104 L262 100 L268 96 Z\" fill=\"#fff\"/><rect x=\"30\" y=\"108\" width=\"120\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"90\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Debet (links)</text><text x=\"90\" y=\"147\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Kas +100</text><rect x=\"210\" y=\"108\" width=\"120\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"270\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Credit (rechts)</text><text x=\"270\" y=\"147\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Verkoop +100</text><g><line x1=\"120\" y1=\"190\" x2=\"240\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M180 190 L172 204 L188 204 Z\" fill=\"#fff\"/><rect x=\"112\" y=\"176\" width=\"20\" height=\"12\" fill=\"#ffd166\"/><rect x=\"228\" y=\"176\" width=\"20\" height=\"12\" fill=\"#06d6a0\"/><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-6 180 190;6 180 190;0 180 190;0 180 190\" dur=\"5s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"216\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Links = rechts: de boeken kloppen</text></svg>",
+   "quiz": {
+    "q": "Wat deed Luca Pacioli in 1494 precies?",
+    "o": [
+     "Hij beschreef als eerste in druk het dubbel boekhouden",
+     "Hij vond het dubbel boekhouden zelf uit",
+     "Hij richtte de eerste bank van Venetië op"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "ICAEW Library",
+     "u": "https://www.icaew.com/library/library-collection/historical-accounting-literature/highlights-of-the-collection/summa-di-arithmetica"
+    },
+    {
+     "t": "National Library of Scotland",
+     "u": "https://www.nls.uk/collections/rare-books/collections/icas/pacioli"
+    },
+    {
+     "t": "University of Kansas Libraries",
+     "u": "https://exhibits.lib.ku.edu/exhibits/show/keeping-the-books--the-rubinst/under-the-tuscan-sum---the-ita"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Twee pizza's voor 10.000 bitcoin, en dat was redelijk",
+   "body": "Op 22 mei 2010 betaalde programmeur Laszlo Hanyecz 10.000 bitcoin aan iemand die voor hem twee pizza's van Papa John's bestelde. Volgens Guinness World Records was dat de eerste commerciële bitcointransactie: de besteller betaalde zo'n 25 dollar, de bitcoins waren toen ongeveer 41 dollar waard. Hanyecz gaf die zomer nog tienduizenden bitcoin uit aan pizza.",
+   "take": "Beoordeel een aankoop met de prijs en informatie van dat moment, niet met wat je achteraf weet.",
+   "deep": "## Hoe het werkt\n\nGeld heeft pas een prijs als mensen er iets voor willen ruilen. In 2010 bestond bitcoin anderhalf jaar en bijna niemand aanvaardde het. Hanyecz plaatste daarom een oproep op het forum Bitcointalk: wie twee grote pizza's laat leveren, krijgt 10.000 bitcoin. Iemand bestelde ze met een gewone betaling, Hanyecz stuurde de munten. Zo ontstond voor het eerst een concrete ruilverhouding tussen bitcoin en een echt product. Zo'n eerste prijs is belangrijk: zonder handel weet niemand wat iets waard is.\n\n## Een voorbeeld\n\nStel dat bitcoin 100.000 dollar per stuk kost. Dan zijn die 10.000 bitcoin één miljard dollar waard. Het is verleidelijk om te zeggen dat Hanyecz de duurste pizza's ooit at. Maar vergelijk het met een Gentse student die in 2010 zijn oude gsm verkocht om een treinticket te betalen. Hij ruilde iets dat hij toen weinig waard vond voor iets dat hij meteen nodig had. Niemand noemt dat dom, omdat de gsm achteraf niet de wereld veroverde.\n\n## Wat onderzoek zegt\n\nGuinness World Records erkent de aankoop als 'eerste commerciële bitcointransactie' en dateert ze op 22 mei 2010. Cryptomedia zoals CoinDesk noemen de besteller Jeremy Sturdivant, toen 19 jaar, met als gebruikersnaam 'jercos'. Volgens Bitcoin Magazine besteedde Hanyecz die zomer in totaal meer dan 79.000 bitcoin aan pizza's. Sinds 2010 vieren bitcoinfans 22 mei als 'Bitcoin Pizza Day'.\n\n## Nuance of misverstand\n\nBronnen verschillen over details: sommige zeggen dat de pizza's 30 dollar kostten, anderen 25, en ook de datum van de oorspronkelijke forumoproep varieert van 17 tot 21 mei. Belangrijker is het misverstand dat Hanyecz 'een miljard verloor'. Zonder mensen zoals hij die bitcoin echt gebruikten, was de munt misschien nooit iets waard geworden. Bovendien hadden weinigen die vroeg bitcoin bezaten de zenuwen om ze door alle crashes heen te houden.\n\n## Wat je ermee doet\n\nAchteraf is elke beslissing makkelijk te beoordelen. Psychologen noemen dat hindsight bias. Kijk dus naar de informatie die je had op het moment zelf. Wil je toch leren van zulke verhalen, onthoud dan dit: koop of verkoop geen belegging omdat je spijt vreest, en spreid je risico, want niemand weet vooraf welke munt de pizza van morgen wordt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">22 mei 2010</text><rect x=\"30\" y=\"70\" width=\"100\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"80\" y=\"96\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">10.000</text><text x=\"80\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">bitcoin</text><rect x=\"230\" y=\"70\" width=\"100\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"280\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2 pizza's</text><text x=\"280\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">± 41 dollar</text><path d=\"M130 100 L230 100\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M230 100 L222 96 L222 104 Z\" fill=\"#fff\"/><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M135 100 L225 100\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Dezelfde 10.000 bitcoin aan 100.000 dollar per stuk:</text><text x=\"180\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1 miljard dollar<animate attributeName=\"font-size\" values=\"11;15;11\" dur=\"4s\" repeatCount=\"indefinite\"/></text></svg>",
+   "quiz": {
+    "q": "Wat was ongeveer de waarde van de 10.000 bitcoin op het moment van de pizza-aankoop?",
+    "o": [
+     "Zo'n 4.100 dollar",
+     "Zo'n 41 dollar",
+     "Zo'n 410.000 dollar"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Guinness World Records",
+     "u": "https://guinnessworldrecords.com/world-records/696240-first-commercial-bitcoin-transaction"
+    },
+    {
+     "t": "CoinDesk",
+     "u": "https://www.coindesk.com/learn/what-is-bitcoin-pizza-day/"
+    },
+    {
+     "t": "Bitcoin Magazine via Nasdaq",
+     "u": "https://www.nasdaq.com/articles/bitcoin-pizza-day-15-years-10000-btc-bought-two-pizzas-and-changed-everything"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Aandelen met een makkelijke naam stegen eerst sneller",
+   "body": "Psychologen Adam Alter en Daniel Oppenheimer (Princeton) bekeken 89 aandelen op de beurs van New York tussen 1990 en 2004. Vlot uitspreekbare namen stegen kort na de beursgang meer dan tongbrekers. Ook beurscodes telden: een uitspreekbare code als KAR deed het in de eerste dagen beter dan RDO. Na verloop van tijd vervaagde het effect.",
+   "take": "Merk je dat je een belegging 'goed voelt' omdat de naam vertrouwd klinkt? Zoek eerst de cijfers op.",
+   "deep": "## Hoe het werkt\n\nJe brein verkiest wat makkelijk te verwerken is. Psychologen noemen dat verwerkingsvloeiendheid. Een naam die vlot over de tong rolt, voelt vertrouwder, en wat vertrouwd voelt, lijkt veiliger. Bij een nieuw beursgenoteerd bedrijf weten beleggers nog weinig. Dan krijgen zulke onbewuste signalen meer gewicht. Hoe meer informatie later binnenkomt over omzet en winst, hoe minder de naam nog doet.\n\n## Een voorbeeld\n\nStel dat twee nieuwe biotechbedrijven naar Euronext Brussel trekken. Het ene heet 'Velora', het andere 'Xqtrynx Therapeutics'. Beide hebben vergelijkbare cijfers. Volgens dit onderzoek zou het eerste in de eerste dagen gemiddeld iets meer kopers trekken, gewoon omdat je het in gesprekken makkelijker noemt en het minder vreemd aanvoelt.\n\n## Wat onderzoek zegt\n\nAlter en Oppenheimer publiceerden hun studie in 2006 in het tijdschrift PNAS. Studenten beoordeelden eerst hoe vlot namen uit te spreken waren. Daarna koppelden de onderzoekers die scores aan echte koersen op de beurzen NYSE en AMEX, met correcties voor bedrijfsgrootte, land en sector. Volgens het Britse psychologenblad Research Digest leverde 1.000 dollar in aandelen met uitspreekbare beurscodes na één handelsdag gemiddeld 85,35 dollar meer winst op dan in aandelen met onuitspreekbare codes. Nature meldde dat het effect afnam naarmate de tijd verstreek.\n\n## Nuance of misverstand\n\nDit is geen beleggingstip. Oppenheimer zei zelf: 'Je moet je portefeuille niet aanpassen op basis van onze bevindingen.' Het effect is klein, gemiddeld over veel aandelen, en vooral zichtbaar in de eerste periode na de beursgang. Bovendien betaal je bij elke aankoop en verkoop kosten. De studie zegt vooral iets over beleggers, namelijk dat ook zij niet altijd rationeel zijn.\n\n## Wat je ermee doet\n\nGebruik dit inzicht als waarschuwing. Merk je dat je een aandeel of fonds aantrekkelijk vindt omdat de naam bekend of mooi klinkt, stel dan drie vragen: wat verdient dit bedrijf, hoeveel kost het fonds per jaar, en past het in mijn spreiding? Een mooie naam is gratis voor het bedrijf, maar kan jou geld kosten.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Koers na beursgang</text><line x1=\"40\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"40\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"206\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dag 1</text><text x=\"310\" y=\"206\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1 jaar</text><path d=\"M40 150 L80 110 L140 100 L220 104 L320 100\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"320\" stroke-dashoffset=\"320\"><animate attributeName=\"stroke-dashoffset\" values=\"320;0;0\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><path d=\"M40 150 L80 136 L140 120 L220 110 L320 104\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" stroke-dasharray=\"320\" stroke-dashoffset=\"320\"><animate attributeName=\"stroke-dashoffset\" values=\"320;0;0\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"150\" y=\"62\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">KAR (vlot uit te spreken)</text><text x=\"160\" y=\"160\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">RDO (moeilijk)</text><text x=\"260\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verschil vervaagt</text></svg>",
+   "quiz": {
+    "q": "Wanneer was het effect van een makkelijke bedrijfsnaam het sterkst?",
+    "o": [
+     "Na tien jaar notering",
+     "Alleen tijdens beurscrashes",
+     "Kort na de beursgang"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Princeton University",
+     "u": "https://www.princeton.edu/news/2006/05/29/study-stock-performance-tied-ease-pronouncing-companys-name"
+    },
+    {
+     "t": "BPS Research Digest",
+     "u": "https://www.bps.org.uk/research-digest/why-you-should-invest-shares-simple-names"
+    },
+    {
+     "t": "Nature News",
+     "u": "https://www.nature.com/news/2006/060529/full/news060529-2.html"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Fondsranglijsten tonen enkel de fondsen die overleefden",
+   "body": "Van de Europese aandelenfondsen die in juni 2016 bestonden, bleef volgens S&P's SPIVA-rapport maar ongeveer 59 procent tien jaar overeind. De rest werd opgedoekt of samengevoegd, vaak na slechte resultaten. Wie alleen naar de fondsen van vandaag kijkt, ziet een te rooskleurig beeld. Dat heet survivorship bias: de verliezers verdwijnen stilletjes uit de statistiek.",
+   "take": "Vraag bij een fonds hoeveel fondsen van dezelfde beheerder intussen verdwenen zijn, niet alleen hoe dit fonds presteerde.",
+   "deep": "## Hoe het werkt\n\nEen fondsbeheerder lanceert gerust tien fondsen. Na een paar jaar doen er vier het slecht. Die worden gesloten of opgeslorpt door een ander fonds. In de brochures en ranglijsten blijven alleen de zes overlevers staan, en hun gemiddelde ziet er dus beter uit dan het gemiddelde van alle tien. Het rendement dat de beleggers in de vier verdwenen fondsen hebben gemist, telt niet meer mee.\n\n## Een voorbeeld\n\nJe bank toont je een overzicht: 'Onze Europese aandelenfondsen haalden gemiddeld 7 procent per jaar over tien jaar.' Klinkt goed. Maar als de bank tien jaar geleden vijftien fondsen had en er nu nog negen over zijn, gaat het gemiddelde enkel over de winnaars. De klant uit Leuven die toen in een van de zes geschrapte fondsen stapte, komt in die statistiek niet voor.\n\n## Wat onderzoek zegt\n\nS&P Dow Jones Indices publiceert twee keer per jaar het SPIVA Europe-rapport. In de editie over de periode tot juni 2026 overleefde ongeveer 59 procent van de aandelenfondsen en 54 procent van de obligatiefondsen de volle tien jaar. SPIVA corrigeert expliciet voor fondsen die onderweg verdwijnen. Morningstar doet iets gelijkaardigs in zijn European Active/Passive Barometer: een gesloten fonds telt daar als mislukt. In de categorie grote eurozone-aandelen haalde volgens die editie maar 4,3 procent van de actieve fondsen over tien jaar het rendement van passieve alternatieven.\n\n## Nuance of misverstand\n\nSurvivorship bias betekent niet dat elk actief fonds slecht is, of dat elke sluiting een ramp was. Sommige fondsen sluiten om administratieve redenen, en beleggers worden dan overgezet naar een ander fonds. Het probleem zit in de vergelijking: wie alleen naar de overlevers kijkt, overschat de kans dat een gekozen fonds tien jaar lang goed blijft presteren. Het fenomeen geldt overigens ook buiten de beurs, bij succesverhalen van start-ups of 'geheimen' van honderdjarigen.\n\n## Wat je ermee doet\n\nVraag bij elk rendementscijfer: over welke fondsen gaat dit, en hoeveel vielen er onderweg af? Vergelijk een actief fonds altijd met een goedkope indextracker in dezelfde markt, over minstens tien jaar. En wantrouw ranglijsten 'beste fondsen van het decennium': ze zijn per definitie samengesteld uit overlevers.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">10 fondsen bij de start</text><rect x=\"40\" y=\"110\" width=\"18\" height=\"60\" fill=\"#06d6a0\"></rect><rect x=\"68\" y=\"130\" width=\"18\" height=\"40\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"1;1;0.1;0.1;1\" keyTimes=\"0;0.3;0.45;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"96\" y=\"90\" width=\"18\" height=\"80\" fill=\"#06d6a0\"></rect><rect x=\"124\" y=\"140\" width=\"18\" height=\"30\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"1;1;0.1;0.1;1\" keyTimes=\"0;0.3;0.45;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"152\" y=\"100\" width=\"18\" height=\"70\" fill=\"#06d6a0\"></rect><rect x=\"180\" y=\"120\" width=\"18\" height=\"50\" fill=\"#06d6a0\"></rect><rect x=\"208\" y=\"80\" width=\"18\" height=\"90\" fill=\"#06d6a0\"></rect><rect x=\"236\" y=\"135\" width=\"18\" height=\"35\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"1;1;0.1;0.1;1\" keyTimes=\"0;0.3;0.45;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"264\" y=\"105\" width=\"18\" height=\"65\" fill=\"#06d6a0\"></rect><rect x=\"292\" y=\"125\" width=\"18\" height=\"45\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"1;1;0.1;0.1;1\" keyTimes=\"0;0.3;0.45;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><line x1=\"30\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Na 10 jaar is ruim 4 op 10 verdwenen</text><text x=\"180\" y=\"210\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">De ranglijst toont enkel de groene</text></svg>",
+   "quiz": {
+    "q": "Waarom ogen gemiddelde fondsrendementen vaak te mooi?",
+    "o": [
+     "Omdat slecht presterende fondsen verdwijnen uit de cijfers",
+     "Omdat fondsen hun kosten niet mogen aanrekenen",
+     "Omdat inflatie er dubbel in wordt meegeteld"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "S&P Dow Jones Indices, SPIVA Europe Mid-Year 2026",
+     "u": "https://www.spglobal.com/spdji/en/documents/spiva/spiva-europe-mid-year-2026.pdf"
+    },
+    {
+     "t": "Morningstar European Active/Passive Barometer",
+     "u": "https://www.morningstar.com/en-gb/business/insights/research/european-active-passive-barometer-2026"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "John Law drukte geld om zijn aandeel te redden",
+   "body": "In 1719 steeg het aandeel van de Mississippi-compagnie van de Schot John Law van ongeveer 500 naar bijna 10.000 livres. Zijn staatsbank, de Banque Royale, drukte biljetten om de koers te ondersteunen. Vanaf maart 1720 ruilde ze aandelen tegen 9.000 livres in biljetten. Het gevolg was inflatie, en in december 1720 stond het aandeel nog op zo'n 1.000 livres.",
+   "take": "Stijgen prijzen vooral omdat er meer geld bijkomt, kijk dan naar wat je er echt voor kunt kopen.",
+   "deep": "## Hoe het werkt\n\nLaw wilde de enorme Franse staatsschuld oplossen. Hij liet beleggers staatsobligaties ruilen voor aandelen in zijn compagnie, die het monopolie kreeg op handel met Louisiana en andere kolonies. Tegelijk werd zijn bank in 1718 de staatsbank. Zo ontstond een lus: hoe hoger het aandeel, hoe meer biljetten de bank uitgaf, en met die biljetten werden weer aandelen gekocht. Toen de koers begon te wankelen, beloofde de bank vanaf maart 1720 aandelen in te ruilen tegen 9.000 livres aan biljetten. Daardoor kwamen er nog meer biljetten in omloop.\n\n## Een voorbeeld\n\nVergelijk het met een gemeente in de Kempen die haar eigen waardebonnen uitgeeft om aandelen van haar eigen bouwbedrijf te kopen. De koers van dat bedrijf lijkt dan mooi te stijgen. Maar de bakker en de slager merken vooral dat er veel meer bonnen circuleren, en ze vragen er meer van voor een brood. Op papier is iedereen rijker, in de winkel niet.\n\n## Wat onderzoek zegt\n\nEconoom François Velde van de Federal Reserve Bank of Chicago analyseerde het systeem in een werkdocument uit 2003. Hij benadrukt dat een flink deel van de stijging van de nominale koers aan inflatie moet worden toegeschreven. Het beleggingshuis Winton reconstrueerde de koers: rond 500 livres in mei 1719 en bijna 10.000 in februari 1720. In de loop van 1720 werden aandelen en biljetten stapsgewijs gedevalueerd, biljetten tot de helft van hun nominale waarde. In september 1720 stond het aandeel op 2.000 livres, in december op 1.000. Law verliet Frankrijk eind 1720.\n\n## Nuance of misverstand\n\nDe Mississippi-zeepbel wordt vaak voorgesteld als pure gekte van hebzuchtige beleggers. Sommige economen vinden dat te simpel: het was evengoed een mislukt experiment met staatsfinanciën en papiergeld. Law had ook goede ideeën, zoals de schuldenlast verlagen en betalen met papier in plaats van zware munten. Het probleem was dat één persoon tegelijk bank, staatsschuld en aandelen controleerde.\n\n## Wat je ermee doet\n\nLet bij een koersrally op de bron van het geld. Stijgen prijzen omdat bedrijven meer verdienen, of omdat er gewoon veel geld en krediet bijkomt? Reken rendementen altijd ook uit na inflatie. En wees voorzichtig met beleggingen waarbij dezelfde partij de prijs bepaalt, het geld leent en de koers 'garandeert'.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De lus van John Law (1719-1720)</text><rect x=\"30\" y=\"50\" width=\"140\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"100\" y=\"77\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Aandeel duurder</text><rect x=\"190\" y=\"50\" width=\"140\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"260\" y=\"77\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Bank drukt biljetten</text><rect x=\"105\" y=\"140\" width=\"150\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"180\" y=\"167\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Biljetten kopen aandelen</text><path d=\"M170 72 L190 72\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M190 72 L182 68 L182 76 Z\" fill=\"#fff\"/><path d=\"M260 94 L220 140\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M220 140 L222 132 L228 137 Z\" fill=\"#fff\"/><path d=\"M140 140 L100 94\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M100 94 L107 98 L101 103 Z\" fill=\"#fff\"/><circle r=\"6\" fill=\"#fff\"><animateMotion path=\"M100 72 L260 72 L180 162 Z\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"210\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Resultaat: inflatie, en in 1720 de crash</text></svg>",
+   "quiz": {
+    "q": "Hoe probeerde de Banque Royale in 1720 de koers van het Mississippi-aandeel te steunen?",
+    "o": [
+     "Door de rente op spaarboekjes te verhogen",
+     "Door goud uit Louisiana te verkopen",
+     "Door aandelen te kopen met nieuw gedrukte biljetten"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Federal Reserve Bank of Chicago (Velde, 2003)",
+     "u": "https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf"
+    },
+    {
+     "t": "Winton",
+     "u": "https://www.winton.com/longer-view/the-mississippi-bubble"
+    },
+    {
+     "t": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/history/financial-collapse-john-law-system"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Banen weg, toch minder werklozen: twee tellingen",
+   "body": "Het Amerikaanse banenrapport van 4 december toonde 6.000 jobs minder in november, terwijl economen op zo'n 80.000 tot 90.000 extra rekenden. Toch zakte de werkloosheid van 4,1 naar 4,0 procent. Dat klinkt tegenstrijdig, maar beide cijfers komen uit verschillende enquêtes: één bij ongeveer 119.000 bedrijven en overheden, één bij ongeveer 60.000 gezinnen.",
+   "take": "Lees bij een opvallend economisch cijfer altijd de foutmarge en de herzieningen van vorige maanden.",
+   "deep": "## Hoe het werkt\n\nHet Amerikaanse statistiekbureau BLS publiceert elke maand twee tellingen in één rapport. De bedrijvenenquête kijkt naar loonlijsten: hoeveel banen staan er bij werkgevers? Iemand met twee jobs telt er dus twee keer. De gezinsenquête vraagt aan mensen of ze werk hebben of zoeken. Daaruit komt het werkloosheidspercentage. Zelfstandigen en landbouwers zitten wel in de gezinsenquête, maar niet in de loonlijsten. Daalt het aantal mensen dat werk zoekt, bijvoorbeeld omdat ze stoppen met zoeken, dan kan de werkloosheid zakken zonder dat er banen bijkomen.\n\n## Een voorbeeld\n\nIn november verloren koeriers en pakjesbezorgers volgens het BLS zo'n 22.000 banen, terwijl de industrie er 13.000 bijkreeg. Ook de cijfers van vorige maanden werden neerwaarts herzien: oktober ging volgens Morningstar van 165.000 naar 144.000 extra banen. Beurzen reageerden scherp, omdat zo'n cijfer meeweegt in de beslissing van de Amerikaanse centrale bank op 8 en 9 december.\n\n## Wat onderzoek zegt\n\nHet BLS zegt zelf dat zowel het banencijfer als de werkloosheid in november 'weinig veranderden'. In de bedrijvenenquête is een maandelijkse verandering pas statistisch betekenisvol vanaf ongeveer 100.000 banen, in de kleinere gezinsenquête zelfs pas vanaf ongeveer 500.000 werkenden. Min 6.000 valt dus ruim binnen de ruis. Het aantal werklozen lag rond 6,9 miljoen, en de participatiegraad op 61,8 procent.\n\n## Nuance of misverstand\n\nKrantenkoppen spreken over 'banenverlies', maar statistisch is het verschil met nul niet aantoonbaar. Tegelijk is het wel een signaal, omdat het ver onder de verwachting lag en eerdere maanden ook lager uitvielen. Eén maand zegt weinig, een reeks van maanden met herzieningen in dezelfde richting zegt meer. Ook in België verschillen cijfers van de RVA, de VDAB en de enquête van Statbel om gelijkaardige redenen.\n\n## Wat je ermee doet\n\nKijk bij economisch nieuws naar het gemiddelde van drie maanden, naar herzieningen en naar de foutmarge. Laat je beleggingen niet afhangen van één rapport. En als twee cijfers elkaar lijken tegen te spreken, vraag dan eerst: meten ze wel hetzelfde, bij dezelfde mensen?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eén banenrapport, twee tellingen</text><rect x=\"20\" y=\"40\" width=\"150\" height=\"90\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"95\" y=\"62\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Bedrijven</text><text x=\"95\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">± 119.000</text><text x=\"95\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">loonlijsten</text><text x=\"95\" y=\"120\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">−6.000 banen</text><rect x=\"190\" y=\"40\" width=\"150\" height=\"90\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"265\" y=\"62\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Gezinnen</text><text x=\"265\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">± 60.000</text><text x=\"265\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">enquête</text><text x=\"265\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">werkloos 4,0%</text><g><rect x=\"40\" y=\"150\" width=\"280\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"180\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Ruisgrens: ±100.000 banen per maand</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">−6.000 valt binnen de ruis</text></svg>",
+   "quiz": {
+    "q": "Waaruit komt het Amerikaanse werkloosheidspercentage?",
+    "o": [
+     "Uit de loonlijsten van bedrijven",
+     "Uit een enquête bij gezinnen",
+     "Uit belastingaangiften van vorig jaar"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "BLS Employment Situation November 2026",
+     "u": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+     "t": "BLS: verschil tussen beide enquêtes",
+     "u": "https://www.bls.gov/news.release/empsit.tn.htm"
+    },
+    {
+     "t": "Morningstar",
+     "u": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Red Bull is een Thais drankje in Oostenrijks jasje",
+   "body": "Red Bull begon als Krating Daeng, een energiedrank van de Thaise ondernemer Chaleo Yoovidhya. Marketeer Dietrich Mateschitz ontdekte hem op reis, tegen zijn jetlag. In 1984 richtten de twee Red Bull GmbH op, elk met 49 procent, en 2 procent voor Chaleo's zoon. Na drie jaar sleutelen kwam Red Bull op 1 april 1987 in Oostenrijk op de markt.",
+   "take": "Wil je een bestaand product ergens anders verkopen, pas dan smaak, verpakking en verhaal aan het nieuwe publiek aan.",
+   "deep": "## Hoe het werkt\n\nMateschitz werkte begin jaren tachtig voor een Duits tandpastabedrijf en reisde vaak naar Azië. In Thailand merkte hij dat de zoete energiedrankjes daar zijn jetlag verlichtten. Hij vertaalde de naam letterlijk: 'daeng' betekent rood, een 'krating' is een gaur, een groot wild rund. Daarna paste hij het product aan voor westerse smaken, onder meer door er koolzuur aan toe te voegen. Ook verpakking en marketing werden volledig opnieuw ontworpen. Zo werd een bestaand Thais drankje een nieuw merk voor Europa.\n\n## Een voorbeeld\n\nWie in Vlaanderen een blikje Red Bull koopt, drinkt dus een aangepaste versie van een Thais product. Krating Daeng bestaat nog altijd en wordt apart verkocht, vooral in Azië, terwijl Red Bull zich op westerse consumenten richt. Hetzelfde basisidee draagt zo twee verschillende merken voor twee markten, elk met een eigen verhaal en publiek.\n\n## Wat onderzoek zegt\n\nVolgens Red Bulls eigen geschiedenispagina besteedde Mateschitz de jaren 1984 tot 1987 aan formule, verpakking en marketingconcept. De Thaise familie Yoovidhya bezit vandaag 51 procent van Red Bull GmbH, dat in Fuschl am See bij Salzburg zit. De businessschool Wharton analyseerde het merk als voorbeeld van marketing die sterk leunt op evenementen en sport in plaats van alleen klassieke reclame.\n\n## Nuance of misverstand\n\nOver het ontstaan van Krating Daeng bestaan verschillende jaartallen: sommige bronnen noemen 1967, andere 1976. Ook het populaire verhaal dat een marktonderzoek de smaak 'walgelijk' vond en het product ten dode opschreef, wordt vaak herhaald. Het oorspronkelijke onderzoeksrapport is echter nooit opgedoken, dus wees voorzichtig met dat detail. Vast staat dat Red Bull geen nieuwe uitvinding was, maar een vertaling van een bestaand product.\n\n## Wat je ermee doet\n\nKijk bij een succesvol merk niet alleen naar het product, maar naar wat eromheen veranderde: de naam, de verpakking, de prijs en het publiek. Heb je zelf een product, vraag dan wat er in een andere context anders zou moeten. Soms is je beste idee al ergens anders een gewoon dagelijks product.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van Thailand naar Oostenrijk</text><rect x=\"20\" y=\"70\" width=\"100\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"70\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Krating Daeng</text><text x=\"70\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Thailand</text><rect x=\"240\" y=\"70\" width=\"100\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"290\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Red Bull</text><text x=\"290\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1 april 1987</text><path d=\"M120 100 L240 100\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M240 100 L232 96 L232 104 Z\" fill=\"#fff\"/><g opacity=\"0.25\"><text x=\"180\" y=\"60\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">+ prik</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><text x=\"180\" y=\"150\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">+ nieuw blikje</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><text x=\"180\" y=\"175\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">+ westers imago</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Rode krating = gaur, een wild rund</text></svg>",
+   "quiz": {
+    "q": "Wat betekent de Thaise naam Krating Daeng?",
+    "o": [
+     "Rode gaur, een wild rund",
+     "Snelle tijger",
+     "Nachtelijke energie"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Red Bull",
+     "u": "https://www.redbull.com/ca-en/energydrink/company-profile"
+    },
+    {
+     "t": "South China Morning Post",
+     "u": "https://amp.scmp.com/lifestyle/food-drink/article/2156996/red-bull-story-how-worlds-top-energy-drink-began-thailand-it"
+    },
+    {
+     "t": "Knowledge at Wharton",
+     "u": "https://knowledge.wharton.upenn.edu/article/how-far-can-red-bull-fly/"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een eenvoudige sinaasappelgeur deed klanten meer uitgeven",
+   "body": "Onderzoekers verspreidden 18 weekdagen lang geuren in een woonwinkel in het Zwitserse Sankt Gallen en volgden meer dan 400 klanten. Bij een eenvoudige sinaasappelgeur gaven kopers ongeveer 20 procent meer uit. Een complexe mix van sinaasappel, basilicum en groene thee had geen effect. De studie verscheen in 2013 in de Journal of Retailing.",
+   "take": "Wil je sfeer creëren met geur, kies dan één eenvoudige, herkenbare geur in plaats van een ingewikkelde mix.",
+   "deep": "## Hoe het werkt\n\nEen winkelgeur werkt niet omdat klanten erover nadenken, maar omdat hij op de achtergrond meespeelt. Een eenvoudige geur kost je brein weinig moeite om te herkennen. Die vlotte verwerking laat ruimte over voor andere dingen, zoals producten bekijken en kiezen. Een complexe geur vraagt meer verwerking, ook al merk je dat niet bewust. Het idee heet verwerkingsvloeiendheid: wat makkelijk binnenkomt, voelt aangenamer en houdt je aandacht minder bezig.\n\n## Een voorbeeld\n\nDenk aan een kerstmarkt in Brugge. Een kraam met warme chocolademelk ruikt naar één ding: chocolade. Dat herken je meteen en trekt je aan. Een kraam waar tegelijk wierook, glühwein en gebakken vis ruiken, maakt het lastiger. Voor een winkel geldt hetzelfde: een sterke merkgeur werkt beter als hij simpel is.\n\n## Wat onderzoek zegt\n\nAndreas Herrmann, Manja Zidansek, David Sprott en Eric Spangenberg publiceerden de studie in de Journal of Retailing, jaargang 89. Ze vergeleken drie situaties in dezelfde winkel: een eenvoudige sinaasappelgeur, een complexe mix van sinaasappel, basilicum en groene thee, en geen geur. Volgens Washington State University gaven klanten in de eenvoudige geur gemiddeld zo'n 20 procent meer uit en kochten ze meer artikelen. Volgens de samenvatting van het artikel verhoogde de eenvoudige geur het verwerkingsgemak én de echte uitgaven. De complexe geur had geen effect op de verkoop.\n\n## Nuance of misverstand\n\nEén winkel in Zwitserland is geen wereldwijde wet. Het effect hangt af van de geur, het soort winkel en het publiek. Eerder onderzoek van dezelfde groep over kerstgeuren en kerstmuziek gaf gemengde resultaten: een geur die niet bij de rest van de sfeer past, kan zelfs averechts werken. Geurmarketing is dus geen toverknop, maar een element dat moet passen bij muziek, licht en product.\n\n## Wat je ermee doet\n\nHeb je een winkel, praktijk of stand op een beurs? Test één eenvoudige geur, en meet de verkoop tijdens weken met en zonder. Ben je klant, besef dan dat je stemming in een winkel deels ontworpen is. Maak vooraf een lijstje, zodat een aangename geur niet beslist hoeveel je uitgeeft.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Winkel in Sankt Gallen</text><rect x=\"30\" y=\"50\" width=\"130\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"95\" y=\"75\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Sinaasappel</text><text x=\"95\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eenvoudig</text><rect x=\"200\" y=\"50\" width=\"130\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"265\" y=\"75\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Sinaasappel+basilicum</text><text x=\"265\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+ groene thee</text><rect x=\"70\" y=\"190\" width=\"50\" height=\"0\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;60;60;0\" keyTimes=\"0;0.4;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"190;130;130;190\" keyTimes=\"0;0.4;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"240\" y=\"190\" width=\"50\" height=\"0\" fill=\"rgba(255,255,255,0.4)\"><animate attributeName=\"height\" values=\"0;50;50;0\" keyTimes=\"0;0.4;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"190;140;140;190\" keyTimes=\"0;0.4;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><line x1=\"30\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"95\" y=\"206\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">± 20% meer uitgegeven</text><text x=\"265\" y=\"206\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen effect</text></svg>",
+   "quiz": {
+    "q": "Welke geur verhoogde in de Zwitserse studie de uitgaven?",
+    "o": [
+     "Een mix van sinaasappel, basilicum en groene thee",
+     "Een eenvoudige sinaasappelgeur",
+     "Een geur van vers brood"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Washington State University via Phys.org",
+     "u": "https://phys.org/news/2012-11-christmas-spirit-simple-scent-retail.pdf"
+    },
+    {
+     "t": "IDEAS/RePEc: Journal of Retailing 2013",
+     "u": "https://ideas.repec.org/a/eee/jouret/v89y2013i1p30-43.html"
+    },
+    {
+     "t": "Université de Lausanne (Serval)",
+     "u": "https://serval.unil.ch/notice/serval:BIB_10BAA0DD5AE9"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Spotify Wrapped: reclame die je zelf verspreidt",
+   "body": "Op 2 december lanceerde Spotify Wrapped 2026. Bad Bunny werd voor een recordvijfde keer de meest gestreamde artiest ter wereld, met meer dan 19,5 miljard streams. 'End of Beginning' van Djo was het topnummer. Nieuw zijn onder meer 'Audio Twin', dat je koppelt aan een onbekende met dezelfde smaak. Miljoenen gebruikers delen hun overzicht spontaan op sociale media.",
+   "take": "Geef klanten iets persoonlijks dat ze graag tonen; gedeelde ervaringen werken vaak beter dan betaalde advertenties.",
+   "deep": "## Hoe het werkt\n\nWrapped zet je eigen luistergegevens om in een kort, kleurrijk verhaal in het formaat van Instagram- en TikTok-stories. Het gaat over jou: je toptracks, je favoriete artiest, je 'luisterleeftijd'. Omdat het iets zegt over je smaak en identiteit, deel je het graag. Elke gedeelde story toont het Spotify-logo aan je vrienden. Zo krijgt Spotify bereik zonder ervoor te betalen: marketeers noemen dat earned media. En wie geen Spotify heeft, mist het gesprek.\n\n## Een voorbeeld\n\nBegin december stromen de tijdlijnen van Vlaamse studenten vol met groene en roze schermen: 'mijn topartiest is...', 'ik zit in de top 0,5 procent van luisteraars van...'. Ook artiesten delen hun eigen Wrapped om fans te bedanken. Omdat Wrapped al begin december verschijnt, gaat het gesprek over 'het muziekjaar' meteen grotendeels over Spotify-gegevens.\n\n## Wat onderzoek zegt\n\nHet idee groeide stap voor stap. Volgens Spotify's eigen nieuwskanaal trok de voorloper 'Year in Music' in 2015 al meer dan 5 miljoen unieke gebruikers. De naam Wrapped volgde kort daarna. De editie van 2026 voegt functies toe als 'Sound Status', die zegt of je trouw blijft aan een paar artiesten of graag ontdekt, en 'Listening Age 2.0'. Wrapped is beschikbaar voor gratis en betalende gebruikers. Achter Bad Bunny staan in de wereldwijde top Drake, Taylor Swift, The Weeknd en BTS. KATSEYE werd de eerste 'Global Breakthrough Artist'.\n\n## Nuance of misverstand\n\nWrapped lijkt een cadeau, maar het is ook een herinnering aan hoeveel Spotify over je weet. Elke stream, elk tijdstip en elke skip wordt bijgehouden. Daarnaast zijn de lijsten geen objectieve 'beste muziek van het jaar': ze tonen wat het meest gestreamd werd, en dat bevoordeelt artiesten met grote, jonge en wereldwijde fanbases.\n\n## Wat je ermee doet\n\nWil je dit principe gebruiken voor je club, school of zaak? Geef mensen op het einde van het jaar een persoonlijk overzicht: hoeveel kilometer gelopen, hoeveel boeken ontleend, hoeveel koffies gedronken. Maak het makkelijk deelbaar en leuk om te tonen. Wees wel transparant over welke gegevens je gebruikt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Waarom Wrapped zichzelf verspreidt</text><rect x=\"20\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"65\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Jouw data</text><rect x=\"135\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"103\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Jouw verhaal</text><text x=\"180\" y=\"119\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(story)</text><rect x=\"250\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"295\" y=\"103\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Vrienden</text><text x=\"295\" y=\"119\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zien en delen</text><line x1=\"110\" y1=\"105\" x2=\"135\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M135 105 L129 101 L129 109 Z\" fill=\"#fff\"/><line x1=\"225\" y1=\"105\" x2=\"250\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M250 105 L244 101 L244 109 Z\" fill=\"#fff\"/><path d=\"M295 130 Q180 200 65 130\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M65 130 L68 140 L74 134 Z\" fill=\"#fff\"/><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M295 130 Q180 200 65 130\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gratis bereik</text></svg>",
+   "quiz": {
+    "q": "Waarom is Spotify Wrapped zo'n sterke marketing?",
+    "o": [
+     "Omdat Spotify er veel tv-reclame voor koopt",
+     "Omdat het alleen voor betalende abonnees is",
+     "Omdat gebruikers hun persoonlijke overzicht zelf delen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Axios",
+     "u": "https://www.axios.com/2026/12/02/spotify-wrapped-2026-bad-bunny"
+    },
+    {
+     "t": "Music Business Worldwide",
+     "u": "https://www.musicbusinessworldwide.com/spotify-wrapped-2026-bad-bunny-is-the-platforms-most-streamed-artist-globally-for-a-record-fifth-time-with-over-19-5bn-streams/"
+    },
+    {
+     "t": "Billboard",
+     "u": "https://www.billboard.com/music/music-news/spotify-wrapped-2026-how-to-find-it-1236392922/"
+    },
+    {
+     "t": "Spotify Newsroom",
+     "u": "https://newsroom.spotify.com/?p=32167"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "De bedenker van Moederdag vocht tegen de bloemisten",
+   "body": "Anna Jarvis organiseerde in 1908 in West Virginia de eerste Moederdag, ter ere van haar overleden moeder. In 1914 werd het een nationale feestdag in de VS. Daarna keerde ze zich tegen bloemisten, snoepmakers en kaartjesfabrikanten. In 1922 riep ze op tot een boycot van bloemisten die elke mei de prijs van witte anjers optrokken.",
+   "take": "Wil je iemand echt eren op Moederdag, schrijf dan zelf een paar zinnen in plaats van alleen een kant-en-klare kaart te kopen.",
+   "deep": "## Hoe het werkt\n\nJarvis wilde een persoonlijke dag: je bezoekt je moeder of schrijft haar een brief. Als symbool koos ze de witte anjer, de lievelingsbloem van haar moeder. Juist die twee elementen bleken commercieel goud. De oproep om te schrijven gaf de wenskaartenindustrie een nieuwe piekdag, en de anjer gaf bloemisten een vast product. Zodra een feestdag met een vaste datum en een vast cadeau verbonden is, kunnen winkels erop plannen, adverteren en de prijs verhogen.\n\n## Een voorbeeld\n\nIn het grootste deel van België valt Moederdag op de tweede zondag van mei, maar in de provincie Antwerpen op 15 augustus. Kijk in de weken ervoor naar folders van supermarkten en bloemisten: pralines, bloemen en parfum krijgen eigen campagnes. Dat patroon begon precies in de tijd van Anna Jarvis.\n\n## Wat onderzoek zegt\n\nDe Amerikaanse National Park Service beschrijft hoe Jarvis tekeerging tegen bloemisten die voor Moederdag de prijs van anjers opdreven, en hoe ze standaardkaartjes in strijd vond met de geest van de dag. Volgens History.com stormde ze in 1923 een congres van snoepfabrikanten binnen om te protesteren. Ze weigerde ook een commissie op de verkoop van Moederdag-anjers van de bloemenkoerier FTD. Smithsonian Magazine merkt op dat de dag nooit bedoeld was als het dure cadeautjesfeest dat andere feestdagen toen al waren geworden.\n\n## Nuance of misverstand\n\nJarvis bedacht het idee van een moederdag niet als eerste: eerder pleitten onder meer haar eigen moeder en activiste Julia Ward Howe voor gelijkaardige dagen. Ook is het te simpel om te zeggen dat handel de dag 'kaapte'. Zonder bloemisten en kaartjesmakers, die het idee mee promootten, was Moederdag misschien nooit zo snel zo groot geworden. Citaten van Jarvis over 'luie' kaartjes circuleren in verschillende versies, dus de precieze woorden zijn onzeker.\n\n## Wat je ermee doet\n\nMerk op hoe marketing werkt rond vaste momenten: Moederdag, Valentijn, Black Friday. Plan je cadeau zelf, vergelijk prijzen enkele weken vooraf, en vraag je af wat de ontvanger echt waardeert. Vaak is dat tijd en aandacht, iets wat je nergens in een folder vindt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van eerbetoon naar koopdag</text><line x1=\"40\" y1=\"110\" x2=\"320\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><g opacity=\"0.3\"><circle cx=\"60\" cy=\"110\" r=\"10\" fill=\"#06d6a0\"/><text x=\"60\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1908</text><text x=\"60\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eerste viering</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><circle cx=\"140\" cy=\"110\" r=\"10\" fill=\"#ffd166\"/><text x=\"140\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1914</text><text x=\"140\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nationale feestdag</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><circle cx=\"220\" cy=\"110\" r=\"10\" fill=\"#ff6b9d\"/><text x=\"220\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1922</text><text x=\"220\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">boycot bloemisten</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"3.0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><circle cx=\"300\" cy=\"110\" r=\"10\" fill=\"#ff6b9d\"/><text x=\"300\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1923</text><text x=\"300\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">protest snoepbeurs</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"4.5s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"190\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Anna Jarvis: schrijf een brief, koop geen kaart</text></svg>",
+   "quiz": {
+    "q": "Waarom riep Anna Jarvis in 1922 op tot een boycot?",
+    "o": [
+     "Omdat Moederdag naar augustus werd verplaatst",
+     "Omdat bloemisten de prijs van witte anjers optrokken",
+     "Omdat de overheid de feestdag wilde afschaffen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "National Park Service",
+     "u": "https://home.nps.gov/people/anna-maria-jarvis.htm"
+    },
+    {
+     "t": "History.com",
+     "u": "https://www.history.com/articles/why-the-founder-of-mothers-day-turned-against-it"
+    },
+    {
+     "t": "Smithsonian Magazine",
+     "u": "https://www.smithsonianmag.com/arts-culture/tenacious-woman-who-helped-keep-mothers-day-alive-180955205/"
+    },
+    {
+     "t": "National Geographic",
+     "u": "https://www.nationalgeographic.com/culture/article/mothers-day-history-holidays-anna-jarvis"
+    }
+   ],
+   "date": "2026-12-06T06:00:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Eén zin, alle letters: de vos is van 1885",
+   "body": "'The quick brown fox jumps over the lazy dog' bevat alle 26 letters: een pangram. De zin stond al op 9 februari 1885 in de Boston Journal, toen als oefenzin voor schoonschrift. Later werd hij een test voor schrijfmachines en telexen. Het Nederlandse equivalent dat je in lettertypeweergaven ziet: 'Pa's wijze lynx bezag vroom het fikse aquaduct'.",
+   "take": "Kies je een lettertype? Typ een Nederlands pangram om in één keer te zien hoe q, x, y en ij eruitzien.",
+   "deep": "## Hoe het werkt\n\nEen pangram is een zin waarin elke letter van het alfabet minstens één keer voorkomt. De moeilijkheid zit in de zeldzame letters: q, x, z, j en y. Wie een pangram maakt, zoekt eerst korte woorden die meteen een lastige letter afvinken, zoals fox (x), lazy (z en y) en quick (q). Daarna vult men de rest aan met woorden die zoveel mogelijk nieuwe letters toevoegen en zo weinig mogelijk herhalen. Hoe korter de zin, hoe knapper. Een perfect pangram gebruikt elke letter precies één keer, maar dan wordt de zin bijna altijd onleesbaar.\n\n## Een voorbeeld\n\nOpen op je computer een lettertype in de lettertypeweergave van Windows of in een font viewer op Linux, en je ziet een voorbeeldzin. In het Nederlands is dat vaak 'Pa's wijze lynx bezag vroom het fikse aquaduct': 38 letters, met de q in aquaduct, de x en y in lynx en de z in wijze en bezag. Tel ze gerust zelf na: alle 26 letters zitten erin.\n\n## Wat onderzoek zegt\n\nDe Engelse zin heeft een verrassend lange geschiedenis. De oudste bekende vermelding staat in de Boston Journal van 9 februari 1885, toen nog als 'A quick brown fox jumps over the lazy dog'. De krant noemde het een geliefde oefenzin van schrijfleraren, omdat alle letters erin zitten: het ging dus om handschrift, niet om typen. De versie met 'The', 35 letters, duikt op vanaf 1888, onder meer in een stenografieboek van Linda Bronson. Toen de schrijfmachine zich verspreidde, belandde de zin in typecursussen, en technici gebruikten hem om schrijfmachines en telexen te testen. Ook op de hotline tussen Moskou en Washington, in 1963 in gebruik genomen, werd een variant als testbericht gebruikt.\n\n## Nuance of misverstand\n\nVaak wordt gedacht dat de zin voor typisten werd uitgevonden. De vroegste bron wijst op schoonschrift. Over het Nederlandse pangram circuleren ook verschillende tellingen: 36 of 38 letters, afhankelijk van of je 'pa's' meetelt en hoe je de ij behandelt. Onze Taal gebruikte de zin in 1983 zelfs in een heel ander verband, als voorbeeld van een te lange zin. En een pangram is niet hetzelfde als lorem ipsum: dat is opvultekst, geen alfabettest.\n\n## Wat je ermee doet\n\nKies je een lettertype voor een flyer of website? Typ een pangram in je eigen taal, zodat je meteen ziet hoe zeldzame letters als q, x en ij eruitzien. Test je een toetsenbord of printer, dan vang je met één zin alle letters. En als woordspel: probeer met vrienden het kortste zinvolle Nederlandse pangram te maken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">The quick brown fox jumps over the lazy dog</text><path d=\"M30 60 L330 60\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"300\" stroke-dashoffset=\"300\"><animate attributeName=\"stroke-dashoffset\" values=\"300;0;0\" keyTimes=\"0;0.66;1\" dur=\"8s\" repeatCount=\"indefinite\"/></path><g fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"><rect x=\"20\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"44\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"68\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"92\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"116\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"140\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"164\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"188\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"212\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"236\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"260\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"284\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"308\" y=\"94\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"20\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"44\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"68\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"92\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"116\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"140\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"164\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"188\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"212\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"236\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"260\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"284\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/><rect x=\"308\" y=\"128\" width=\"20\" height=\"24\" rx=\"4\"/></g><g fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\"><text x=\"30\" y=\"110\">a</text><text x=\"54\" y=\"110\">b</text><text x=\"78\" y=\"110\">c</text><text x=\"102\" y=\"110\">d</text><text x=\"126\" y=\"110\">e</text><text x=\"150\" y=\"110\">f</text><text x=\"174\" y=\"110\">g</text><text x=\"198\" y=\"110\">h</text><text x=\"222\" y=\"110\">i</text><text x=\"246\" y=\"110\">j</text><text x=\"270\" y=\"110\">k</text><text x=\"294\" y=\"110\">l</text><text x=\"318\" y=\"110\">m</text><text x=\"30\" y=\"144\">n</text><text x=\"54\" y=\"144\">o</text><text x=\"78\" y=\"144\">p</text><text x=\"102\" y=\"144\">q</text><text x=\"126\" y=\"144\">r</text><text x=\"150\" y=\"144\">s</text><text x=\"174\" y=\"144\">t</text><text x=\"198\" y=\"144\">u</text><text x=\"222\" y=\"144\">v</text><text x=\"246\" y=\"144\">w</text><text x=\"270\" y=\"144\">x</text><text x=\"294\" y=\"144\">y</text><text x=\"318\" y=\"144\">z</text></g><rect x=\"18\" y=\"92\" height=\"62\" width=\"0\" fill=\"rgba(6,214,160,0.35)\"><animate attributeName=\"width\" values=\"0;314;314;0\" keyTimes=\"0;0.66;0.9;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">35 letters, alle 26 aangevinkt</text></svg>",
+   "quiz": {
+    "q": "Waarvoor werd 'A quick brown fox...' in 1885 volgens de Boston Journal gebruikt?",
+    "o": [
+     "Als testbericht op telexlijnen",
+     "Als codewoord in het leger",
+     "Als oefenzin voor schoonschrift"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Wikipedia: The quick brown fox",
+     "u": "https://en.wikipedia.org/wiki/The_quick_brown_fox_jumps_over_the_lazy_dog"
+    },
+    {
+     "t": "Wikipedia: Pangram",
+     "u": "https://en.wikipedia.org/wiki/Pangram"
+    },
+    {
+     "t": "Onze Taal 1983 (DBNL)",
+     "u": "https://www.dbnl.org/tekst/_taa014198301_01/_taa014198301_01_0015.php"
+    },
+    {
+     "t": "Dutch Grammar Forum",
+     "u": "https://www.dutchgrammar.com/forum/viewtopic.php?t=7189"
     }
    ],
    "date": "2026-12-06T06:00:00Z"
