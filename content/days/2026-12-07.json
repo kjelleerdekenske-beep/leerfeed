@@ -1,6 +1,375 @@
 {
- "updated": "2026-12-07T05:39:59Z",
- "cards": [],
+ "updated": "2026-12-07T05:45:08Z",
+ "cards": [
+  {
+   "cat": "gezondheid",
+   "title": "AI vond alle 13 nierkankers in een Britse screeningsproef",
+   "body": "Een AI-model van de University of Cambridge, RADAR, bekeek CT-scans van bijna 4.000 deelnemers aan de Yorkshire Kidney Screening Trial. Het vond alle 13 bevestigde nierkankers, ook een massa van 2,3 cm die bij de oorspronkelijke lezing gemist was. De studie verscheen op 4 december 2026 in Nature Health. Vals alarm blijft het grote werkpunt.",
+   "take": "Krijg je een CT-scan voor iets anders? Vraag of de radioloog ook naar toevallige bevindingen kijkt, zoals de nieren.",
+   "deep": "## Hoe het werkt\n\nNierkanker geeft lang weinig klachten. Op een CT-scan met contrastvloeistof zijn tumoren goed te zien, maar bij screening wil je liefst geen contrast inspuiten. Zonder contrast lijkt een kleine tumor sterk op gezond nierweefsel. RADAR is getraind op 1.300 gepaarde scans: telkens dezelfde nier, één keer met en één keer zonder contrast. Zo leerde het model de subtiele verschillen herkennen die op een gewone, contrastloze scan overblijven. Een verdachte nier wordt gemarkeerd, waarna een radioloog het beeld beoordeelt.\n\n## Een voorbeeld\n\nIn het Britse onderzoek kregen mensen die al uitgenodigd waren voor longkankerscreening er een extra scan van de buik bij. Dat is een groep met een hoger dan gemiddeld risico op nierkanker, onder meer door roken. Stel je een Vlaamse rookster van zestig voor die een longscan krijgt: met hetzelfde bezoek kunnen haar nieren mee bekeken worden, zonder extra prik.\n\n## Wat onderzoek zegt\n\nDe resultaten verschenen op 4 december 2026 in Nature Health. De Yorkshire Kidney Screening Trial, met Grant Stewart (University of Cambridge) als hoofdonderzoeker, telde 4.019 deelnemers zonder klachten. RADAR herkende alle 13 bevestigde nierkankers. Eén ervan was een massa van 2,3 centimeter die bij de oorspronkelijke beoordeling in de studie gemist was; die patiënt werd later alsnog opgevolgd. Volgens het artikel zelf geeft het model ook positief bij goedaardige massa's, zoals een oncocytoom, omdat die zonder contrast niet van kanker te onderscheiden zijn.\n\n## Nuance of misverstand\n\n'Honderd procent' klinkt indrukwekkend, maar het gaat om slechts 13 kankers. Eén gemiste tumor zou de score al flink doen zakken. Bovendien zegt dit cijfer niets over vals alarm: wie onterecht een verdachte uitslag krijgt, moet verder onderzocht worden, met ongerustheid en kosten. De onderzoekers en commentatoren benadrukken dat bredere validatie nodig is vóór routinegebruik. Het model vervangt de radioloog niet; het is een extra paar ogen.\n\n## Wat je ermee doet\n\nLees koppen over 'AI vindt alle kankers' altijd met twee vragen: hoeveel gevallen waren er, en hoeveel vals alarm kwam erbij? En als je toch een scan krijgt, mag je gerust vragen of bijkomende organen mee beoordeeld worden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">RADAR leest CT-scans zonder contrastvloeistof</text><rect x=\"20\" y=\"50\" width=\"90\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">CT-scan</text><text x=\"65\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">± 4.000 mensen</text><line x1=\"112\" y1=\"85\" x2=\"142\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M140 80 L148 85 L140 90 Z\" fill=\"#fff\"/><rect x=\"150\" y=\"50\" width=\"70\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"185\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">AI</text><circle cx=\"185\" cy=\"85\" r=\"28\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 185 85\" to=\"360 185 85\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><line x1=\"222\" y1=\"85\" x2=\"252\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M250 80 L258 85 L250 90 Z\" fill=\"#fff\"/><rect x=\"260\" y=\"50\" width=\"85\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"302\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verdacht?</text><text x=\"302\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">radioloog</text><circle cx=\"40\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"0.00s\" repeatCount=\"indefinite\"/></circle><circle cx=\"62\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"0.35s\" repeatCount=\"indefinite\"/></circle><circle cx=\"84\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"0.70s\" repeatCount=\"indefinite\"/></circle><circle cx=\"106\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"1.05s\" repeatCount=\"indefinite\"/></circle><circle cx=\"128\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"1.40s\" repeatCount=\"indefinite\"/></circle><circle cx=\"150\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"1.75s\" repeatCount=\"indefinite\"/></circle><circle cx=\"172\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"2.10s\" repeatCount=\"indefinite\"/></circle><circle cx=\"194\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"2.45s\" repeatCount=\"indefinite\"/></circle><circle cx=\"216\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"2.80s\" repeatCount=\"indefinite\"/></circle><circle cx=\"238\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"3.15s\" repeatCount=\"indefinite\"/></circle><circle cx=\"260\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"3.50s\" repeatCount=\"indefinite\"/></circle><circle cx=\"282\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"3.85s\" repeatCount=\"indefinite\"/></circle><circle cx=\"304\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.15;1;1;0.15\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"4.20s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"195\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">alle 13 bevestigde nierkankers gevonden</text></svg>",
+   "quiz": {
+    "q": "Waarom is nierkanker moeilijker te zien op deze screeningsscans?",
+    "o": [
+     "De scans worden zonder contrastvloeistof gemaakt",
+     "De nieren liggen buiten het beeld",
+     "De scans zijn zwart-wit"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "News-Medical",
+     "u": "https://www.news-medical.net/news/20261204/AI-tool-detects-every-case-of-kidney-cancer-from-CT-scans.aspx"
+    },
+    {
+     "t": "Nature Health",
+     "u": "https://www.nature.com/articles/s44360-026-00223-w"
+    },
+    {
+     "t": "ClinicalTrials.gov (YKST)",
+     "u": "https://clinicaltrials.gov/study/NCT05005195"
+    }
+   ],
+   "date": "2026-12-07T05:45:08Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Ketamine tijdens een operatie voorkomt chronische pijn toch niet",
+   "body": "De ROCKet-studie volgde 4.884 patiënten in 36 ziekenhuizen in Australië, Nieuw-Zeeland en Hongkong. Tot 72 uur ketamine rond een zware operatie verlaagde chronische pijn na drie maanden niet significant: 22,6 procent tegenover 24,6 procent met placebo. The Lancet publiceerde het resultaat begin december 2026.",
+   "take": "Bereid je een zware operatie voor? Vraag je anesthesist welk pijnplan bewezen werkt, in plaats van naar één wondermiddel.",
+   "deep": "## Hoe het werkt\n\nNa een operatie verdwijnt pijn meestal met de wonde. Bij een deel van de patiënten blijft ze maanden hangen: chronische postoperatieve pijn. Eén verklaring is dat het zenuwstelsel tijdens en na de ingreep 'gevoeliger wordt afgesteld'. Daarbij spelen NMDA-receptoren in het ruggenmerg een rol. Ketamine blokkeert die receptoren. Het idee was dus: geef ketamine rond de operatie, dan krijgt die overgevoeligheid geen kans om zich vast te zetten.\n\n## Een voorbeeld\n\nDenk aan iemand die een nieuwe heup krijgt of een buikoperatie ondergaat in een Vlaams ziekenhuis. Drie maanden later is het litteken genezen, maar zitten of wandelen doet nog altijd pijn. Precies voor zo'n patiënten, na buik-, borstkas- of zware orthopedische chirurgie, werd ROCKet opgezet.\n\n## Wat onderzoek zegt\n\nROCKet was een dubbelblinde, placebogecontroleerde studie onder leiding van Philip Peyton (University of Melbourne en Austin Health). Patiënten kregen tot 72 uur intraveneus ketamine of een placebo. Na drie maanden had 22,6 procent in de ketaminegroep chronische pijn of was overleden, tegenover 24,6 procent in de placebogroep. De relatieve risicoverhouding was 0,91 (95%-betrouwbaarheidsinterval 0,83 tot 1,01; p = 0,074). Matige of ernstige pijn kwam voor bij 14,9 tegenover 16,4 procent. De onderzoekers hadden vooraf gesteld dat een daling van 25 procent nodig was om klinisch zinvol te zijn; dat werd niet gehaald. Een samenvatting dateert de publicatie in The Lancet op 3 december 2026. Een eerdere Cochrane-review had nog een mogelijk voordeel van intraveneus ketamine gezien, op basis van kleinere studies.\n\n## Nuance of misverstand\n\nEen 'negatief' resultaat is geen mislukking. Kleine studies wezen eerder voorzichtig op winst; pas een grote studie toont of dat effect echt is. Ketamine blijft wel een middel dat anesthesisten gebruiken voor acute pijn tijdens en vlak na een operatie. Deze studie zegt alleen dat het niet beschermt tegen pijn die maanden aanhoudt.\n\n## Wat je ermee doet\n\nOnthoud de les: één kleine studie met een mooi effect is een hypothese, geen bewijs. En als je een operatie voor de boeg hebt, bespreek dan vooraf met je arts hoe je pijn opgevolgd wordt, ook na je ontslag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Chronische pijn of overlijden na 3 maanden</text><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"67\" width=\"60\" height=\"113\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;113;113\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;67;67\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"110\" y=\"59\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">22,6%</text><text x=\"110\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ketamine</text><rect x=\"210\" y=\"57\" width=\"60\" height=\"123\" fill=\"rgba(255,255,255,0.14)\"><animate attributeName=\"height\" values=\"0;123;123\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;57;57\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"240\" y=\"49\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">24,6%</text><text x=\"240\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">placebo</text><rect x=\"210\" y=\"57\" width=\"60\" height=\"123\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"215\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verschil te klein: niet significant</text></svg>",
+   "quiz": {
+    "q": "Wat toonde de ROCKet-studie over ketamine rond een operatie?",
+    "o": [
+     "Het halveerde chronische pijn",
+     "Het verlaagde chronische pijn na drie maanden niet significant",
+     "Het werkte alleen bij heupoperaties"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PubMed (The Lancet)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43132082/"
+    },
+    {
+     "t": "CASRAI",
+     "u": "https://casrai.org/news/lancet-rocket-trial-perioperative-ketamine-chronic-post-surgical-pain-2026"
+    },
+    {
+     "t": "ANZCA",
+     "u": "https://www.anzca.edu.au/research/anzca-clinical-trials-network/our-clinical-trials/clinical-trials-pending-publication-and-announcement-of-results/rocket-reduction-of-chronic-post-surgical-pain-with-ketamine"
+    },
+    {
+     "t": "Trials (studieopzet)",
+     "u": "https://trialsjournal.biomedcentral.com/articles/10.1186/s13063-024-08672-y"
+    }
+   ],
+   "date": "2026-12-07T05:45:08Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Koolmonoxide kleeft 200 keer sterker aan je bloed",
+   "body": "Koolmonoxide (CO) bindt zich ongeveer 200 tot 250 keer sterker aan hemoglobine dan zuurstof. Je ruikt het niet en ziet het niet. Het Belgische Antigifcentrum telde in 2019 zo'n 820 slachtoffers en 29 doden. In gewone lucht duurt het uren voor je bloed de helft van het CO kwijt is; met zuivere zuurstof gaat dat veel sneller.",
+   "take": "Hang een CO-melder met de norm NBN EN 50291 in elke ruimte met een verbrandingstoestel en op elke verdieping.",
+   "deep": "## Hoe het werkt\n\nRode bloedcellen zitten vol hemoglobine, een eiwit met vier plaatsjes waar zuurstof zich aan hecht. In de longen laadt het bloed zuurstof op, in je weefsels laat het die weer los. Koolmonoxide past op dezelfde plaatsjes, maar kleeft er ongeveer 200 tot 250 keer steviger aan. Zelfs weinig CO in de lucht bezet zo een groot deel van je hemoglobine. Daarbovenop houdt de rest van de hemoglobine zijn zuurstof krampachtiger vast, waardoor je weefsels nog minder krijgen. Hart en hersenen, die veel zuurstof verbruiken, voelen dat eerst.\n\n## Een voorbeeld\n\nEen badkamer met een gasgeiser, een slecht trekkende schouw of een kachel in een dichtgemaakte kamer: in de winter stijgt het risico. Hoofdpijn, misselijkheid en sufheid lijken op griep. Een aanwijzing: meerdere huisgenoten krijgen tegelijk dezelfde klachten, die beteren zodra ze buitenkomen.\n\n## Wat onderzoek zegt\n\nVolgens het overzicht van StatPearls (NCBI) is de affiniteit van CO voor hemoglobine zo'n 200 tot 250 keer groter dan die van zuurstof; andere bronnen noemen getallen tussen 210 en 270. De MSD Manual geeft een halfwaardetijd van ongeveer 4,5 uur bij gewone lucht, rond 1,5 uur bij 100 procent zuurstof en ongeveer 20 minuten met zuurstof onder verhoogde druk. Het Belgische Antigifcentrum registreerde in 2019 zo'n 820 slachtoffers van CO-intoxicatie, van wie 29 overleden.\n\n## Nuance of misverstand\n\nCO heeft geen geur. Wie denkt 'ik ruik wel als er iets mis is', vergist zich: wat je ruikt bij een slecht brandende kachel, zijn andere stoffen. Ook een saturatiemeter aan je vinger kan misleiden, omdat die hemoglobine met CO niet goed onderscheidt van hemoglobine met zuurstof. Een normale meting sluit een vergiftiging dus niet uit. En een melder is geen vrijbrief: laat toestellen en schouwen ook onderhouden en vegen.\n\n## Wat je ermee doet\n\nVermoed je CO? Open ramen, ga naar buiten, bel 112 en laat niemand terug naar binnen gaan. Plaats melders, test ze geregeld, vervang ze op tijd, en laat je verwarmingstoestel jaarlijks nakijken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Hemoglobine heeft 4 plaatsjes voor zuurstof</text><circle cx=\"180\" cy=\"110\" r=\"55\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Hb</text><circle cx=\"140\" cy=\"70\" r=\"11\" fill=\"#06d6a0\"/><text x=\"140\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">O₂</text><circle cx=\"220\" cy=\"70\" r=\"11\" fill=\"#06d6a0\"/><text x=\"220\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">O₂</text><circle cx=\"140\" cy=\"150\" r=\"11\" fill=\"#06d6a0\"/><text x=\"140\" y=\"154\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">O₂</text><circle cx=\"220\" cy=\"150\" r=\"11\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.25;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle r=\"11\" fill=\"#ff6b9d\"><animateMotion path=\"M330 200 L220 150\" dur=\"6s\" keyPoints=\"0;1;1\" keyTimes=\"0;0.25;1\" calcMode=\"linear\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;1;0;0\" keyTimes=\"0;0.24;0.25;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"190\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">CO</text><text x=\"60\" y=\"190\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">CO kleeft</text><text x=\"60\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">200-250× sterker</text></svg>",
+   "quiz": {
+    "q": "Waarom is een normale saturatiemeting geen garantie bij CO-vergiftiging?",
+    "o": [
+     "Omdat CO de vinger verdooft",
+     "Omdat CO pas na dagen in het bloed komt",
+     "Omdat de meter hemoglobine met CO verwart met hemoglobine met zuurstof"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "StatPearls (NCBI)",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK430740/"
+    },
+    {
+     "t": "MSD Manual",
+     "u": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/carbon-monoxide-poisoning"
+    },
+    {
+     "t": "Antigifcentrum",
+     "u": "https://www.centreantipoisons.be/sites/default/files/imce/Laat%20je%20niet%20%28be%29vangen%20door%20CO%21_0.pdf"
+    },
+    {
+     "t": "Gezondheid en Wetenschap",
+     "u": "https://www.gezondheidenwetenschap.be/richtlijnen/koolstofmonoxidevergiftiging"
+    }
+   ],
+   "date": "2026-12-07T05:45:08Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Bij een lichtbak telt de lux op je ogen",
+   "body": "Tegen een winterdepressie raden richtlijnen vaak 10.000 lux aan, minstens 30 minuten per ochtend. Een woonkamer haalt 's avonds meestal maar 300 tot 500 lux. Sommige lampen die '10.000 lux' beloven, halen dat alleen als je er onredelijk dicht bij zit. Het licht moet je netvlies bereiken: naar de lamp staren hoeft niet, wel ernaartoe gekeerd zitten.",
+   "take": "Lees bij een lichtbak op welke afstand de 10.000 lux gemeten is, en ga elke ochtend op die afstand zitten.",
+   "deep": "## Hoe het werkt\n\nEen seizoensgebonden depressie, of winterdepressie, keert bij sommige mensen elk najaar terug. Het precieze mechanisme is nog onbekend. Wel weten we dat licht via het netvlies de biologische klok beïnvloedt: fel licht remt de aanmaak van melatonine, het hormoon dat 's nachts stijgt en de lengte van de nacht doorgeeft. Blauwachtig licht (rond 446 tot 477 nanometer) remt melatonine het sterkst. Een lichtbak geeft 's ochtends een krachtig 'het is dag'-signaal, net wanneer de winter dat signaal zwak houdt.\n\n## Een voorbeeld\n\nStel: je fietst in december in het donker naar school of werk en komt ook in het donker thuis. Binnen brandt een lamp, maar 300 tot 500 lux is een fractie van wat een lichtbak geeft. Een halfuur bij een lichtbak tijdens je ontbijt, met de lamp schuin voor je, is dan een haalbare gewoonte.\n\n## Wat onderzoek zegt\n\nVolgens een review in American Family Physician (2020) is lichttherapie effectief bij winterdepressie, met doorgaans 2.500 tot 10.000 lux gedurende 30 tot 60 minuten, elke dag op hetzelfde tijdstip. Richtlijnen noemen vaak 10.000 lux voor minstens 30 minuten 's ochtends, of 2.500 lux gedurende één tot twee uur. Een studie naar toestellen vond dat sommige '10.000-luxlampen' die sterkte alleen halen op onrealistisch korte afstand. Winterdepressie maakt volgens een overzicht ongeveer 10 tot 20 procent uit van de ambulante patiënten met terugkerende depressie.\n\n## Nuance of misverstand\n\nEen gewone 'winterdip' is niet hetzelfde als een depressie. Lichttherapie is bovendien geen onschuldig gadget voor iedereen: het Amerikaanse NCCIH waarschuwt dat het bij een onopgemerkte bipolaire stoornis een manie kan uitlokken. Over preventie, dus beginnen vóór de klachten, is het bewijs nog mager: een Cochrane-review vond daar maar één kleine studie over.\n\n## Wat je ermee doet\n\nHeb je elk najaar wekenlang weinig energie, slaap je veel meer en verlies je interesse? Praat erover met je huisarts. Kies je samen voor een lichtbak, gebruik hem dan dagelijks, 's ochtends en op de juiste afstand.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Lichtsterkte op je ogen (lux)</text><rect x=\"30\" y=\"60\" width=\"50\" height=\"80\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"55\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lamp</text><path d=\"M85 100 L250 100\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"8 8\" fill=\"none\"><animate attributeName=\"stroke-dashoffset\" values=\"16;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><circle cx=\"280\" cy=\"100\" r=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"100\" r=\"7\" fill=\"#06d6a0\"/><text x=\"280\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oog</text><rect x=\"60\" y=\"165\" width=\"12\" height=\"10\" fill=\"#fff\"/><text x=\"66\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">300-500</text><text x=\"66\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">woonkamer</text><rect x=\"160\" y=\"165\" width=\"200\" height=\"10\" fill=\"none\"/><rect x=\"160\" y=\"165\" width=\"160\" height=\"10\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"12;160;160\" keyTimes=\"0;0.5;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"240\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">10.000 lichtbak</text><text x=\"240\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(op korte afstand)</text></svg>",
+   "quiz": {
+    "q": "Hoeveel lux geeft een gewone woonkamer 's avonds ongeveer?",
+    "o": [
+     "10.000 lux",
+     "300 tot 500 lux",
+     "50.000 lux"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "American Family Physician",
+     "u": "https://aafp.org/pubs/afp/issues/2020/1201/p668.pdf"
+    },
+    {
+     "t": "NCCIH (NIH)",
+     "u": "https://www.nccih.nih.gov/health/providers/digest/seasonal-affective-disorder-and-complementary-health-approaches-science"
+    },
+    {
+     "t": "PMC-review lichttherapie",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5138072"
+    },
+    {
+     "t": "PMC-review richtlijnen",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9175704"
+    }
+   ],
+   "date": "2026-12-07T05:45:08Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Een mRNA-vaccin is een recept dat je cel opruimt",
+   "body": "Een mRNA-vaccin bevat een stukje genetisch 'recept', verpakt in vetbolletjes. Je cel leest het in het cytoplasma en maakt er een virus-eiwit mee, waarop je afweer leert reageren. Daarna breekt de cel het mRNA af. Het komt niet in de celkern, waar je DNA zit. Karikó en Weissman kregen in 2023 de Nobelprijs voor de truc die het bruikbaar maakte.",
+   "take": "Hoor je 'mRNA verandert je DNA'? Leg uit dat het de celkern niet binnengaat en snel afgebroken wordt.",
+   "deep": "## Hoe het werkt\n\nJe DNA zit veilig in de celkern. Wil een cel een eiwit maken, dan maakt ze een tijdelijke kopie van het recept: boodschapper-RNA of mRNA. Ribosomen buiten de kern lezen die kopie en bouwen het eiwit. Een mRNA-vaccin levert zo'n kopie van buitenaf aan, bijvoorbeeld voor het spike-eiwit van het coronavirus. Vetnanodeeltjes beschermen het fragiele mRNA en helpen het door het celmembraan. De cel maakt het eiwit, je immuunsysteem herkent het als vreemd en bouwt een afweer op. Het mRNA zelf wordt na gebruik afgebroken.\n\n## Een voorbeeld\n\nVergelijk het met een kok die een recept op een briefje krijgt. Hij kookt het gerecht, de gasten (je afweercellen) proeven het en onthouden de smaak. Daarna gaat het briefje bij het papierafval. Het kookboek in de kluis, je DNA, wordt niet aangeraakt.\n\n## Wat onderzoek zegt\n\nHet Nobelcomité beschrijft hoe Katalin Karikó en Drew Weissman merkten dat in het labo gemaakt mRNA ontstekingsreacties uitlokte: afweercellen zagen het als indringer. In een studie uit 2008 vervingen ze bouwstenen door chemisch aangepaste varianten, waarna die ontstekingsreactie bijna verdween. Bovendien maakten cellen er meer eiwit mee. Daarvoor kregen ze in 2023 de Nobelprijs Fysiologie of Geneeskunde. Het Amerikaanse CDC schrijft dat mRNA uit het vaccin de celkern niet binnengaat en geen interactie heeft met je DNA, en dat cellen het mRNA na gebruik afbreken.\n\n## Nuance of misverstand\n\nHet misverstand 'het verandert je DNA' houdt geen stand: mRNA blijft buiten de kern en is RNA, geen DNA. Volgens kinderziekenhuis CHOP mist het ook de enzymen die nodig zouden zijn om in DNA te worden ingebouwd. Een mRNA-vaccin bevat ook geen levend virus, alleen het recept voor één eiwit. Dat betekent niet dat een vaccin nooit bijwerkingen geeft; een pijnlijke arm of koorts komt voor, als teken dat je afweer aan het werk is.\n\n## Wat je ermee doet\n\nGebruik het receptbeeld als iemand twijfelt. En onthoud dat de techniek breder is dan corona: hetzelfde principe kan voor andere eiwitten ingezet worden, telkens met een nieuw 'briefje'.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Lichaamscel</text><rect x=\"15\" y=\"30\" width=\"330\" height=\"175\" rx=\"30\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"120\" r=\"38\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"290\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kern</text><text x=\"290\" y=\"133\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(DNA)</text><circle cx=\"60\" cy=\"70\" r=\"16\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"60\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">vet</text><text x=\"60\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nanodeeltje</text><path d=\"M80 75 Q120 60 150 110\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M80 75 Q120 60 150 110\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><rect x=\"140\" y=\"110\" width=\"80\" height=\"34\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ribosoom</text><line x1=\"180\" y1=\"146\" x2=\"180\" y2=\"164\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M175 162 L180 170 L185 162 Z\" fill=\"#06d6a0\"/><text x=\"180\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">spike-eiwit</text><text x=\"90\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mRNA wordt</text><text x=\"90\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">afgebroken</text></svg>",
+   "quiz": {
+    "q": "Waar in de cel wordt het mRNA uit het vaccin gelezen?",
+    "o": [
+     "In de celkern, bij het DNA",
+     "In het cytoplasma, door ribosomen",
+     "In het celmembraan"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "CDC",
+     "u": "https://www2.cdc.gov/vaccines/ed/covid/2_3.asp"
+    },
+    {
+     "t": "CDC Genomics blog",
+     "u": "https://blogs.cdc.gov/genomics/2021/03/05/mrna-covid-19-vaccines/"
+    },
+    {
+     "t": "Nobelprijs 2023",
+     "u": "https://www.nobelprize.org/prizes/medicine/2023/press-release/"
+    },
+    {
+     "t": "CHOP Vaccine Education Center",
+     "u": "https://www.chop.edu/vaccine-update-healthcare-professionals/newsletter/news-views-3-questions-you-will-get-about-new-mrna-vaccines"
+    }
+   ],
+   "date": "2026-12-07T05:45:08Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "IJskoude vingers krijgen na enkele minuten een warmtestoot",
+   "body": "Bij kou knijpt je lichaam de bloedvaten in handen en voeten dicht om warmte in de romp te houden. Maar na 5 tot 10 minuten koude stroomt er in je vingertoppen plots weer meer bloed: koude-geïnduceerde vaatverwijding. Sleutelrol: kortsluitvaatjes tussen slagader en ader, talrijk in de huid van handpalmen en voetzolen.",
+   "take": "Hou je romp warm met een extra laag: dan hoeft je lichaam minder bloed weg te houden uit je handen.",
+   "deep": "## Hoe het werkt\n\nJe huid is een radiator. Hoe meer warm bloed erdoorheen stroomt, hoe meer warmte je verliest. Wordt het koud, dan geeft je sympathisch zenuwstelsel het signaal om bloedvaten in handen en voeten te vernauwen. Het bloed blijft meer in de romp, waar hart en organen warm moeten blijven. In de onbehaarde huid van handen en voeten zitten veel arterioveneuze anastomosen: korte, dikwandige vaatjes die een slagadertje rechtstreeks met een adertje verbinden. Open stuwen ze veel warm bloed door de huid; dicht houden ze dat bloed weg.\n\n## Een voorbeeld\n\nJe staat op een koude decemberochtend op de kerstmarkt, handschoenen vergeten. Eerst worden je vingers wit en pijnlijk koud. Wie blijft staan, merkt soms dat ze na een tijdje weer wat tintelen en roder worden: dat is de warmtestoot, die daarna weer kan wegzakken en terugkomen.\n\n## Wat onderzoek zegt\n\nEen review in het European Journal of Applied Physiology (2003) beschrijft dat die koude-geïnduceerde vaatverwijding in de vingertoppen meestal 5 tot 10 minuten na het begin van lokale kou optreedt. Een mogelijke verklaring is dat lokale kou de zenuwuiteinden minder signaalstoffen doet afgeven naar de spierwand van de anastomosen, maar het exacte mechanisme staat nog ter discussie. Een studie in het American Journal of Physiology (1999) toonde dat bij sterke afkoeling niet alleen de anastomosen, maar ook de twee hoofdslagaders van de vinger vernauwen. Onderzoekers denken dat de warmtestoot het risico op lokale vriesletsels verkleint.\n\n## Nuance of misverstand\n\nKoude handen betekenen niet automatisch een 'slechte doorbloeding'; vaak is het je lichaam dat zijn kern beschermt, precies zoals het moet. Wel verschilt de reactie sterk tussen mensen, en resultaten bij vingers zijn niet zomaar over te zetten naar tenen. Worden je vingers bij lichte kou snel lijkbleek en daarna blauw, of blijven ze lang gevoelloos, laat dat dan nakijken door je huisarts.\n\n## Wat je ermee doet\n\nDraag wanten in plaats van vingerhandschoenen, dan houden je vingers elkaar warm. En denk aan je hele lichaam: een warme muts en jas helpen je handen ook.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Vingertop in de kou: bloedtoevoer</text><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"45\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M40 70 L90 70 L120 160 L170 165 L200 95 L230 160 L260 105 L290 160 L330 150\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"420\" stroke-dashoffset=\"420\"><animate attributeName=\"stroke-dashoffset\" values=\"420;0;0\" keyTimes=\"0;0.7;1\" dur=\"7s\" repeatCount=\"indefinite\"/></path><text x=\"100\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vernauwing</text><text x=\"200\" y=\"80\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">warmtestoot</text><text x=\"200\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">na 5-10 min</text><text x=\"300\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tijd</text><text x=\"66\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">veel bloed</text></svg>",
+   "quiz": {
+    "q": "Wat zijn arterioveneuze anastomosen?",
+    "o": [
+     "Zenuwen die kou voelen",
+     "Vetlaagjes onder de huid",
+     "Kortsluitvaatjes tussen slagader en ader"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Eur J Appl Physiol (PubMed)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/12712346/"
+    },
+    {
+     "t": "Am J Physiol (PubMed)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/10070133/"
+    },
+    {
+     "t": "Walløe, Temperature (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4861183"
+    },
+    {
+     "t": "Cheung, review (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4843861"
+    }
+   ],
+   "date": "2026-12-07T05:45:08Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Amazon bestelt 120 raketlanceringen voor zijn internetsatellieten",
+   "body": "Amazon en Blue Origin tekenden op 3 december 2026 een contract voor 120 lanceringen met New Glenn-raketten: 50 met de 7x2-versie en 70 met de grotere 9x4. Vanaf 2029 moeten ze meer dan 5.000 Amazon Leo-satellieten van de tweede generatie in een baan brengen. Het bedrag werd niet bekendgemaakt.",
+   "take": "Volg bij satellietinternet vooral de lanceercapaciteit: zonder genoeg raketten blijft een netwerk op papier.",
+   "deep": "## Hoe het werkt\n\nAmazon Leo is een netwerk van internetsatellieten in een lage baan om de aarde, vergelijkbaar met Starlink. Omdat zo'n satelliet laag vliegt, ziet ze maar een klein stuk aarde en schuift ze snel voorbij. Wil je overal en altijd verbinding, dan heb je er dus duizenden nodig, die elkaar aflossen. Elke satelliet moet ook nog met een raket omhoog. Hoe meer satellieten een raket per vlucht meeneemt, hoe minder lanceringen je nodig hebt; daarom kiest Amazon voor zware raketten.\n\n## Een voorbeeld\n\nEen landbouwbedrijf in de Westhoek of een vakantiehuis in de Ardennen met trage vaste lijn: satellietinternet kan daar een alternatief zijn. Maar zo'n dienst werkt pas goed als er boven je hoofd altijd genoeg satellieten voorbijkomen, en dat hangt rechtstreeks af van hoeveel er gelanceerd raken.\n\n## Wat onderzoek zegt\n\nVolgens de aankondiging van Amazon van 3 december 2026 omvat de deal 120 lanceringen: 50 met de New Glenn 7x2 en 70 met de New Glenn 9x4. De vluchten starten in 2029 en moeten meer dan 5.000 satellieten van de tweede generatie lanceren; daarmee zou het netwerk volgens Amazon voorbij de 7.000 satellieten groeien. Het pakket omvat ook een nieuw lanceerplatform op Cape Canaveral in Florida, meer productiecapaciteit voor New Glenn en extra schepen voor transport en landing. Amazon is de eerste klant van de 9x4-versie, die nog niet gevlogen heeft. Amazon had al lanceercontracten met onder meer Blue Origin, United Launch Alliance, Arianespace en SpaceX.\n\n## Nuance of misverstand\n\nEen contract is geen lancering. De 9x4 moet nog bewijzen dat hij werkt, en ruimtevaartplanningen schuiven vaak op. Ook opvallend: Blue Origin is opgericht door Jeff Bezos, ook de oprichter van Amazon. Het bedrag van de deal bleef geheim, dus over de kostprijs per satelliet valt weinig te zeggen.\n\n## Wat je ermee doet\n\nVergelijk je satellietinternet met vaste lijn of 5G, kijk dan naar beschikbaarheid in jouw regio, prijs en vertraging. En lees ruimtevaartnieuws met een kalender in de hand: 'vanaf 2029' is nog ver weg.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">120 lanceringen vanaf 2029</text><circle cx=\"180\" cy=\"250\" r=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Aarde</text><circle cx=\"180\" cy=\"250\" r=\"175\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"4 6\"/><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M10 228 A175 175 0 0 1 350 228\" dur=\"8s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M10 228 A175 175 0 0 1 350 228\" dur=\"8s\" begin=\"-1.6s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M10 228 A175 175 0 0 1 350 228\" dur=\"8s\" begin=\"-3.2s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M10 228 A175 175 0 0 1 350 228\" dur=\"8s\" begin=\"-4.800000000000001s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M10 228 A175 175 0 0 1 350 228\" dur=\"8s\" begin=\"-6.4s\" repeatCount=\"indefinite\"/></circle><rect x=\"20\" y=\"40\" width=\"110\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"75\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">50× New Glenn</text><text x=\"75\" y=\"73\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">7x2</text><rect x=\"230\" y=\"40\" width=\"110\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"285\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">70× New Glenn</text><text x=\"285\" y=\"73\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">9x4</text><text x=\"180\" y=\"125\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">5.000+ satellieten Gen 2</text></svg>",
+   "quiz": {
+    "q": "Waarom heeft een internetnetwerk in lage baan duizenden satellieten nodig?",
+    "o": [
+     "Omdat elke satelliet maar een klein stuk aarde ziet en snel voorbijschuift",
+     "Omdat satellieten na een week opbranden",
+     "Omdat elke satelliet maar één klant bedient"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "About Amazon",
+     "u": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal"
+    },
+    {
+     "t": "Space.com",
+     "u": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
+    },
+    {
+     "t": "Light Reading",
+     "u": "https://www.lightreading.com/satellite/amazon-leo-snares-120-launch-contract-with-jeff-bezos-blue-origin"
+    },
+    {
+     "t": "Quartz",
+     "u": "https://qz.com/amazon-blue-origin-120-new-glenn-launches-satellites-120326"
+    }
+   ],
+   "date": "2026-12-07T05:45:08Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een vliesje nanobuisjes kan koper in batterijen vervangen",
+   "body": "Onderzoekers van Rice University en het Spaanse IMDEA Materials vervingen de koperfolie aan de anodekant van een lithium-ioncel door een vlies van koolstofnanobuisjes. Dat is ongeveer 60 keer lichter per oppervlak en werkte in het labo even goed. Volgens hun modellen kan een volledige cel zo tot ongeveer 25 procent meer energie per kilo opslaan. Gerapporteerd begin december 2026.",
+   "take": "Zie je '25 procent meer energie' in batterijnieuws? Check of het om een meting of een modelberekening gaat.",
+   "deep": "## Hoe het werkt\n\nEen lithium-ioncel bestaat uit lagen. Aan de anodekant ligt het actieve materiaal, hier silicium, op een dun koperfolie: de stroomcollector. Dat folie slaat zelf geen energie op; het voert alleen elektronen af naar de aansluiting. Toch weegt het mee. In deze studie brachten de onderzoekers siliciumdeeltjes, gemengd met een geleidend polymeer, aan op een niet-geweven vlies van koolstofnanobuisjes. Het polymeer vangt op dat silicium uitzet en krimpt bij laden en ontladen. Minder dood gewicht betekent meer energie per kilo cel.\n\n## Een voorbeeld\n\nDenk aan een elektrische fiets waarmee je naar Leuven pendelt. Een lichtere batterij met dezelfde capaciteit, of meer kilometers met hetzelfde gewicht: dat is wat elke gram winst in een cel uiteindelijk kan opleveren. Ook in een gsm of laptop telt elke gram: hoe groter het aandeel van de batterij dat echt energie opslaat, hoe beter.\n\n## Wat onderzoek zegt\n\nHet werk van Rice University en IMDEA Materials Institute verscheen volgens de berichtgeving in ACS Applied Energy Materials; vakmedia meldden het rond 4 december 2026. De nanobuiscollector is ongeveer 60 keer lichter per oppervlakte-eenheid dan koper, en de elektrode presteerde elektrochemisch vergelijkbaar. Modelberekeningen suggereren dat een volledige cel daardoor ongeveer 25 procent meer energiedichtheid kan halen, afhankelijk van de gebruikte materialen. Alleen de collector aan de anodekant werd vervangen. Een volgende stap is kijken naar de metalen onderdelen aan beide kanten van de batterij.\n\n## Nuance of misverstand\n\nDie 25 procent is een modelresultaat, geen gemeten cijfer van een echte batterij in een auto of gsm. Het gaat om labowerk; opschalen naar fabrieksproductie is een aparte uitdaging. De onderzoekers zeggen ook dat een eventueel milieuvoordeel deels afhangt van hoe de nanobuisjes gemaakt worden. Een lichtere batterij is dus niet automatisch een groenere.\n\n## Wat je ermee doet\n\nLees batterijnieuws met drie vragen: is het gemeten of berekend, op laboschaal of in productie, en welk onderdeel verandert er precies? Dan herken je echte vooruitgang zonder in de hype te trappen. Zo'n vondst duikt, als ze slaagt, meestal pas jaren later op in producten die je kan kopen. Tot dan is het een veelbelovende stap, geen aankoopargument.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Anodekant van een batterijcel</text><rect x=\"30\" y=\"50\" width=\"130\" height=\"110\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"95\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nu</text><rect x=\"40\" y=\"60\" width=\"16\" height=\"90\" fill=\"#ff6b9d\"/><text x=\"48\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koper</text><rect x=\"60\" y=\"60\" width=\"90\" height=\"90\" fill=\"rgba(255,255,255,0.14)\"/><text x=\"105\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">anode</text><rect x=\"200\" y=\"50\" width=\"130\" height=\"110\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"265\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nieuw</text><rect x=\"210\" y=\"60\" width=\"16\" height=\"90\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text x=\"218\" y=\"178\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nanobuisvlies</text><rect x=\"230\" y=\"60\" width=\"90\" height=\"90\" fill=\"rgba(255,255,255,0.14)\"/><text x=\"275\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">anode</text><rect x=\"230\" y=\"150\" width=\"90\" height=\"0\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;0;20;20\" keyTimes=\"0;0.3;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"150;150;130;130\" keyTimes=\"0;0.3;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"275\" y=\"125\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">ruimte/gewicht</text><text x=\"180\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tot ±60× lichter per oppervlak</text></svg>",
+   "quiz": {
+    "q": "Wat doet de stroomcollector in een batterijcel?",
+    "o": [
+     "Hij slaat de meeste energie op",
+     "Hij koelt de cel af",
+     "Hij voert elektronen af, zonder zelf energie op te slaan"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Charged EVs",
+     "u": "https://chargedevs.com/newswire/rice-and-imdea-test-carbon-nanotube-fabric-in-place-of-copper-anode-current-collectors/"
+    },
+    {
+     "t": "TechXplore",
+     "u": "https://techxplore.com/news/2026-12-swapping-copper-carbon-powerful-lithium.html"
+    },
+    {
+     "t": "Best Magazine",
+     "u": "https://www.bestmag.co.uk/nanotube-fabric-could-lighten-lithium-ion-cells/"
+    },
+    {
+     "t": "EV Bytes",
+     "u": "https://evbytes.net/news/2026-12-04-rice-and-imdea-test-carbon-nanotube-fabric-in-place-of-coppe/"
+    }
+   ],
+   "date": "2026-12-07T05:45:08Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je digitale meter onthoudt je zwaarste kwartier per maand",
+   "body": "De digitale meter van Fluvius meet stroom en spanning, rekent dat om naar verbruik en registreert het per kwartier. Je hoogste gemiddelde kwartiervermogen van de maand is je maandpiek. Het capaciteitstarief rekent met het gemiddelde van de voorbije 12 maandpieken, met minimaal 2,5 kW per maand. Via de P1-poort lees je het zelf uit.",
+   "take": "Laat wasmachine, oven en laadpaal niet in hetzelfde kwartier tegelijk draaien; spreid ze om je maandpiek te drukken.",
+   "deep": "## Hoe het werkt\n\nBinnenin meet een elektronische meter voortdurend de spanning en de stroom. Een meetchip neemt daar duizenden keren per seconde een staal van, vermenigvuldigt telkens spanning met stroom en krijgt zo het ogenblikkelijke vermogen. Door die waarden op te tellen over de tijd ontstaat je verbruik in kilowattuur. De meter bewaart dat verbruik in blokjes van 15 minuten. Deel je het verbruik van een kwartier door een kwart uur, dan krijg je het gemiddelde vermogen van dat kwartier. Het hoogste kwartier van de maand wordt je maandpiek.\n\n## Een voorbeeld\n\nEen Fluvius-presentatie geeft dit voorbeeld: verbruik je in één kwartier 0,604 kWh, dan is je kwartiervermogen 0,604 × 4 = 2,4 kW. Kook je op zondagmiddag met oven en kookplaat terwijl de droogkast draait en de auto laadt, dan kan één kwartier makkelijk veel hoger uitvallen, en dat ene kwartier bepaalt je maandpiek.\n\n## Wat onderzoek zegt\n\nVolgens uitleg van de VREG en Fluvius kijkt men elke maand naar de hoogste kwartierpiek die de digitale meter registreerde; je kan die volgen in Mijn Fluvius. Voor de factuur telt het gemiddelde van de voorbije 12 maandpieken, waarbij elke maand minstens als 2,5 kW meetelt. Een VREG-campagne rekende met ongeveer 40 euro per kW per jaar, exclusief btw, gemiddeld over Vlaanderen. De meter stuurt je gegevens automatisch door naar Fluvius; je blijft eigenaar van je verbruiksgegevens. De P1-poort staat standaard dicht en open je via Mijn Fluvius; daarna kan een toestel lokaal je verbruik in kWh en vermogen in kW uitlezen.\n\n## Nuance of misverstand\n\nHet capaciteitstarief draait niet om je totale verbruik maar om pieken, en het is maar één deel van je factuur. Zuinig zijn met je pieken levert dus iets op, maar onder 2,5 kW zakken helpt niet: lager telt toch als 2,5 kW. Tarieven veranderen bovendien van jaar tot jaar.\n\n## Wat je ermee doet\n\nOpen je P1-poort, koppel een energiemonitor of app en kijk wanneer je pieken ontstaan. Vaak volstaat het om één groot toestel een halfuur later te starten.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Gemiddeld vermogen per kwartier (kW)</text><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"55\" y=\"150\" width=\"30\" height=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1\" keyTimes=\"0;0.15;1\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></rect><rect x=\"100\" y=\"135\" width=\"30\" height=\"35\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1\" keyTimes=\"0;0.15;1\" dur=\"6s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></rect><rect x=\"145\" y=\"100\" width=\"30\" height=\"70\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1\" keyTimes=\"0;0.15;1\" dur=\"6s\" begin=\"1.0s\" repeatCount=\"indefinite\"/></rect><rect x=\"190\" y=\"130\" width=\"30\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1\" keyTimes=\"0;0.15;1\" dur=\"6s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></rect><rect x=\"235\" y=\"145\" width=\"30\" height=\"25\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1\" keyTimes=\"0;0.15;1\" dur=\"6s\" begin=\"2.0s\" repeatCount=\"indefinite\"/></rect><rect x=\"280\" y=\"115\" width=\"30\" height=\"55\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1\" keyTimes=\"0;0.15;1\" dur=\"6s\" begin=\"2.5s\" repeatCount=\"indefinite\"/></rect><text x=\"160\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maandpiek</text><line x1=\"40\" y1=\"130\" x2=\"330\" y2=\"130\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"330\" y=\"124\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">min. 2,5 kW</text><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">elk blokje = 15 minuten</text></svg>",
+   "quiz": {
+    "q": "Wat is je maandpiek bij een digitale meter?",
+    "o": [
+     "Het hoogste gemiddelde vermogen in één kwartier van de maand",
+     "Je totale verbruik van de maand",
+     "Het vermogen om middernacht"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Stad Gent",
+     "u": "https://stad.gent/nl/huisplus/renoveren/het-capaciteitstarief-hoe-zit-dat"
+    },
+    {
+     "t": "VREG (infosessie nettarieven)",
+     "u": "https://vlaamsenutsregulator.be/sites/default/files/infosessie_nieuwe_nettarieven.pdf"
+    },
+    {
+     "t": "VREG (campagne)",
+     "u": "https://www.vlaamsenutsregulator.be/sites/default/files/toolkit/6812_y22_vreg_campagne_nettarieven_infofiches_210x297_02_0.pdf"
+    },
+    {
+     "t": "Vlaanderen.be",
+     "u": "https://www.vlaanderen.be/digitale-meter"
+    },
+    {
+     "t": "Fluvius (handleiding meter)",
+     "u": "https://www.fluvius.be/sites/fluvius/files/2023-10/handleiding-dm-elek-sagemcom-xs212-xt211.pdf"
+    },
+    {
+     "t": "NXP (meetprincipe)",
+     "u": "https://investors.freescale.com/docs/en/application-note/AN13259.pdf"
+    }
+   ],
+   "date": "2026-12-07T05:45:08Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je gsm weet waar je bent dankzij andermans wifi",
+   "body": "Elke wifi-router zendt zijn MAC-adres (BSSID) uit. Je gsm vangt die op, ook zonder verbinding, en meet hoe sterk elk signaal is. Apple en Google houden databanken bij met de ligging van miljoenen routers, verzameld via gsm's. Apples server stuurt tot 400 bekende netwerken in de buurt terug. Zo vind je je plaats ook binnen, waar gps hapert.",
+   "take": "Wil je je router uit Apples databank? Zet '_nomap' achter de netwerknaam.",
+   "deep": "## Hoe het werkt\n\nEen wifi-router roept voortdurend 'hier ben ik', met zijn unieke hardware-adres, de BSSID. Je gsm hoeft daarvoor niet verbonden te zijn: hij hoort alle routers in de buurt en meet van elk de signaalsterkte. Die lijst stuurt hij naar een locatiedienst. Die zoekt op waar die routers staan en schat, op basis van welke signalen sterk en welke zwak zijn, waar jij je bevindt. Een verfijndere aanpak is 'fingerprinting': een databank koppelt combinaties van signaalsterktes aan gekende posities, en je meting wordt met de best passende vingerafdruk vergeleken.\n\n## Een voorbeeld\n\nJe staat in een winkelcentrum in Antwerpen en opent een kaart-app. Binnen geraken de zwakke gps-signalen nauwelijks door het dak, maar rondom jou hangen tientallen routers van winkels en cafés. Precies die maken dat je blauwe bolletje toch op de juiste plaats verschijnt.\n\n## Wat onderzoek zegt\n\nOnderzoekers die het systeem doorlichtten, schrijven dat zowel Apple als Google het MAC-adres verzamelen van access points die binnen bereik komen van hun toestellen. Apples server stuurt tot 400 bekende netwerken in de buurt terug, waarmee het toestel zijn positie berekent. Wetenschappelijke literatuur over positiebepaling binnen legt uit dat gps-signalen binnen verzwakt en verstrooid worden, en dat wisselende signaalsterkte de grootste foutbron is. Sinds maart 2024 kan je je router bij Apple uitsluiten door '_nomap' achter de netwerknaam te zetten. HERE en Microsoft werken met een blokkeerlijst op basis van het MAC-adres; dat kan tot 5 dagen duren.\n\n## Nuance of misverstand\n\nHet systeem is niet onfeilbaar. Verhuist een router, dan klopt zijn plaats in de databank niet meer, en zelfs verschoven meubels of veel mensen in een ruimte veranderen signaalsterktes. Er is ook een privacykant: onderzoekers toonden dat zulke databanken opvraagbaar zijn zonder te bewijzen dat je die router echt ziet, waardoor routers soms te volgen zijn.\n\n## Wat je ermee doet\n\nLaat wifi aan staan voor een snellere en nauwkeurigere locatie binnen, ook als je niet verbonden bent. En wil je je eigen router liever niet in zo'n databank, gebruik dan de opt-outmogelijkheden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Je gsm hoort routers, ook zonder verbinding</text><rect x=\"46\" y=\"60\" width=\"28\" height=\"20\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"70\" r=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"10;45\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><rect x=\"96\" y=\"160\" width=\"28\" height=\"20\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"170\" r=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"10;45\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><rect x=\"26\" y=\"140\" width=\"28\" height=\"20\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"150\" r=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"10;45\" dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><rect x=\"150\" y=\"90\" width=\"26\" height=\"44\" rx=\"5\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"163\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gsm</text><line x1=\"182\" y1=\"112\" x2=\"226\" y2=\"112\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M224 107 L232 112 L224 117 Z\" fill=\"#fff\"/><rect x=\"235\" y=\"80\" width=\"110\" height=\"64\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"290\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">database</text><text x=\"290\" y=\"116\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">MAC-adres →</text><text x=\"290\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">plaats</text><text x=\"250\" y=\"190\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">signaalsterktes → jouw positie</text></svg>",
+   "quiz": {
+    "q": "Moet je gsm verbonden zijn met een wifi-netwerk om er zijn locatie mee te bepalen?",
+    "o": [
+     "Ja, anders ziet hij het netwerk niet",
+     "Nee, hij hoort de routers en hun signaalsterkte ook zonder verbinding",
+     "Alleen als het netwerk geen wachtwoord heeft"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Krebs on Security",
+     "u": "https://krebsonsecurity.com/2024/05/why-your-wi-fi-router-doubles-as-an-apple-airtag/comment-page-1"
+    },
+    {
+     "t": "Macworld",
+     "u": "https://www.macworld.com/article/2343297/apple-wi-fi-network-wps-vulnerability-location-services-leak.html"
+    },
+    {
+     "t": "HERE Wi-Fi opt-out",
+     "u": "https://www.here.com/en-gb/privacy/here-wi-fi-opt-out"
+    },
+    {
+     "t": "Sensors (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3812643"
+    },
+    {
+     "t": "UC San Diego",
+     "u": "https://cseweb.ucsd.edu/~snoeren/papers/wifi-lcn11.pdf"
+    }
+   ],
+   "date": "2026-12-07T05:45:08Z"
+  }
+ ],
  "dives": [
   {
    "id": "2026-12-07",
