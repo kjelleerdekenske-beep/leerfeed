@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:45:24Z",
+ "updated": "2026-12-07T05:46:45Z",
  "cards": [
   {
    "cat": "gezondheid",
@@ -1012,6 +1012,42 @@
     }
    ],
    "date": "2026-12-07T05:45:24Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een perfecte vijf sterren verkoopt slechter dan 4,5",
+   "body": "Onderzoekers van het Spiegel Research Center (Northwestern University) zagen in 2017 dat de kans op aankoop piekt bij een gemiddelde score van 4,0 tot 4,7 sterren en daarna weer daalt richting 5,0. Een perfecte score lijkt al snel te mooi om waar te zijn. Vijf reviews maakten een aankoop 270% waarschijnlijker dan geen enkele.",
+   "take": "Toon als verkoper ook je kritische reviews en antwoord erop; kijk als koper vooral naar wat de negatieve reviews zeggen.",
+   "deep": "## Hoe het werkt\n\nEen online review vervangt het advies van een vriend of verkoper: je ziet wat andere kopers ervaren hebben. Hoe meer reviews, hoe minder onzeker je bent. Maar kopers lezen ook signalen in de score zelf. Een product met enkel lovende stemmen roept vragen op: zijn die reviews echt, of verwijdert de winkel kritiek? Een paar kritische reviews maken het geheel geloofwaardiger, zeker als ze gaan over iets wat jou niet stoort. Zo ontstaat een omgekeerd effect: een bijna perfecte score kan beter verkopen dan een perfecte.\n\n## Een voorbeeld\n\nJe zoekt een nieuwe koptelefoon in een webshop. Het ene model heeft 5,0 sterren uit twaalf beoordelingen, allemaal korte jubelzinnen. Het andere heeft 4,5 sterren uit vierhonderd beoordelingen, waarvan enkele klagen dat de hoofdband na een jaar kraakt. Veel kopers vertrouwen het tweede meer: ze weten nu wat het zwakke punt is en beslissen of dat voor hen zwaar weegt.\n\n## Wat onderzoek zegt\n\nHet Spiegel Research Center van Northwestern University analyseerde voor zijn rapport van 2017 gegevens van 22 productcategorieën en 111.460 producten op verschillende webshops. De kans op aankoop lag bij een product met vijf reviews 270% hoger dan bij een product zonder reviews. De kans piekte doorgaans bij een gemiddelde van 4,0 tot 4,7 sterren en nam af naarmate de score 5,0 naderde. Een eerdere studie met PowerReviews uit 2015, over verpakte consumptiegoederen, vond een piek tussen 4,2 en 4,5 sterren en verklaarde dat doordat kopers bijna perfecte scores als te mooi om waar te zijn zien. Bij een verkoper van dure cadeauartikelen steeg de conversie 380% wanneer reviews getoond werden, tegenover 190% bij een goedkoper product: hoe meer er op het spel staat, hoe zwaarder reviews wegen.\n\n## Nuance of misverstand\n\nDit betekent niet dat een lage score goed is: onder de vier sterren daalt de koopkans. Het gaat om geloofwaardigheid, niet om slecht scoren. De cijfers komen uit samenwerkingen met een reviewbedrijf en uit Amerikaanse webshops, dus de exacte percentages zijn niet zomaar overdraagbaar. En nepreviews zijn geen oplossing: ze zijn in de EU verboden. Volgens Unizo moet een Belgische webshop met productbeoordelingen bovendien een reviewbeleid publiceren, zichtbaar bij de reviews, volgens de richtlijnen van de FOD Economie.\n\n## Wat je ermee doet\n\nVerkoop je zelf iets, vraag dan actief alle klanten om een review, niet alleen de tevreden, en reageer rustig op kritiek. Verwijder geen negatieve reviews omdat ze je niet bevallen. Als koper: lees eerst de reviews van twee en drie sterren, die zijn vaak het meest informatief, en wantrouw een perfecte score op basis van weinig stemmen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Kans op aankoop volgens gemiddelde score</text><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"40\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"125\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2</text><text x=\"190\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3</text><text x=\"255\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4</text><text x=\"315\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">5</text><text x=\"185\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sterren</text><rect x=\"255\" y=\"40\" width=\"45\" height=\"140\" fill=\"rgba(6,214,160,0.18)\"/><text x=\"278\" y=\"56\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4,0-4,7</text><path d=\"M60 170 Q200 160 270 75 Q295 60 315 100\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle r=\"6\" fill=\"#ffd166\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M60 170 Q200 160 270 75 Q295 60 315 100\"/></circle><text x=\"318\" y=\"120\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">te mooi?</text></svg>",
+   "quiz": {
+    "q": "Bij welke gemiddelde score was de kans op aankoop volgens het Spiegel Research Center doorgaans het hoogst?",
+    "o": [
+     "Precies 5,0 sterren",
+     "Tussen 4,0 en 4,7 sterren",
+     "Tussen 3,0 en 3,5 sterren"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Spiegel Research Center: How Online Reviews Influence Sales",
+     "u": "https://spiegel.medill.northwestern.edu/How-Online-Reviews-Influence-Sales"
+    },
+    {
+     "t": "Spiegel Research Center: whitepaper",
+     "u": "https://spiegel.medill.northwestern.edu/wp-content/uploads/sites/2/2021/04/Online-Reviews-Whitepaper.pdf"
+    },
+    {
+     "t": "PowerReviews en Northwestern (2015)",
+     "u": "https://www.powerreviews.com/powerreviews-partners-with-northwestern/"
+    },
+    {
+     "t": "Unizo: reviewbeleid",
+     "u": "https://www.unizo.be/ondernemersgids/bedrijfsvoering/marketing-en-verkoop/sociale-media"
+    }
+   ],
+   "date": "2026-12-07T05:46:45Z"
   }
  ],
  "dives": [
