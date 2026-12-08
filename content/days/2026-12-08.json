@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:45:58Z",
+ "updated": "2026-12-08T05:46:06Z",
  "cards": [
   {
    "cat": "gezondheid",
@@ -897,6 +897,298 @@
     {
      "t": "Guichet du Savoir (BM Lyon)",
      "u": "https://www.guichetdusavoir.org/question/voir/131904"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je inlogcode van 30 seconden werkt zelfs zonder internet",
+   "body": "De zescijferige code in je authenticator-app komt niet van de server. Bij het instellen scan je een QR-code met een geheime sleutel. Daarna rekenen app en server elk apart: die sleutel plus de klok, opgedeeld in blokken van 30 seconden, gaan door een HMAC-functie. Zo staat het in de internetstandaard RFC 6238 uit 2011.",
+   "take": "Weigert een code? Zet de klok van je gsm op automatisch, en bewaar de herstelcodes van je accounts op papier.",
+   "deep": "## Hoe het werkt\n\nEen eenmalige code op basis van tijd (TOTP) draait om twee dingen die app en server allebei kennen: een gedeeld geheim en de huidige tijd. Het geheim krijgt je app één keer, meestal via een QR-code die je scant wanneer je tweestapsverificatie aanzet. Vanaf dan is er geen verbinding meer nodig. Elke keer telt de app hoeveel blokken van 30 seconden er verstreken zijn sinds 1 januari 1970 om middernacht (de Unix-tijd). Dat getal gaat samen met het geheim door een HMAC, een cryptografische functie die er een lang, onvoorspelbaar getal van maakt. Van die uitkomst houdt de app zes cijfers over. De server doet exact dezelfde berekening en vergelijkt.\n\n## Een voorbeeld\n\nJe logt in op een webshop of op je werkaccount en de site vraagt een code. Je gsm staat in vliegtuigmodus, maar je authenticator-app toont toch 482 913. Een halve minuut later is het een ander getal. De server heeft intussen hetzelfde berekend, zonder ooit iets naar je gsm te sturen. Dat is het verschil met een sms-code: die wordt wél verzonden en kan dus onderschept of omgeleid worden.\n\n## Wat onderzoek zegt\n\nHet algoritme is vastgelegd door de Internet Engineering Task Force in RFC 6238 (mei 2011), opgesteld door David M'Raihi en collega's. Het bouwt voort op HOTP, waarin een teller in plaats van de klok gebruikt wordt. De standaard noemt 30 seconden als gebruikelijke tijdstap en HMAC-SHA-1 als basis, met SHA-256 en SHA-512 als toegestane alternatieven. Omdat klokken altijd een beetje verschillen en berichten onderweg tijd kosten, laten servers vaak ook de code van het vorige tijdsblok toe.\n\n## Nuance of misverstand\n\nEen TOTP-code is sterk, maar niet onkwetsbaar. Wie het gedeelde geheim steelt, bijvoorbeeld via een gelekte serverdatabase of een screenshot van de QR-code, kan zelf geldige codes maken. En typ je een code in op een nagemaakte inlogpagina, dan kan een oplichter die meteen doorspelen zolang de 30 seconden lopen. De code bewijst dus dat je het toestel hebt, niet dat de website echt is.\n\n## Wat je ermee doet\n\nGebruik een authenticator-app in plaats van sms waar het kan. Laat de klok van je gsm automatisch instellen, want een minuut afwijking volstaat om codes te laten mislukken. Deel nooit een screenshot van de QR-code en bewaar de herstelcodes die je bij het instellen krijgt op een veilige plek buiten je gsm. Typ een code alleen in op een site die je zelf hebt geopend, niet via een link in een mail.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Zelfde sleutel + zelfde klok = zelfde code</text><rect x=\"20\" y=\"60\" width=\"90\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Sleutel</text><text x=\"65\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(via QR)</text><circle cx=\"180\" cy=\"95\" r=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"180\" y1=\"95\" x2=\"180\" y2=\"66\" stroke=\"#ffd166\" stroke-width=\"3\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 180 95\" to=\"360 180 95\" dur=\"6s\" repeatCount=\"indefinite\"/></line><text x=\"180\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">blokjes van 30 s</text><rect x=\"250\" y=\"40\" width=\"90\" height=\"50\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">App</text><rect x=\"250\" y=\"110\" width=\"90\" height=\"50\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Server</text><line x1=\"110\" y1=\"85\" x2=\"247\" y2=\"65\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M247,65 L241.2,68.9 L240.3,62.9 Z\" fill=\"#06d6a0\"/><line x1=\"110\" y1=\"105\" x2=\"247\" y2=\"130\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M247,130 L240.3,131.9 L241.3,125.9 Z\" fill=\"#06d6a0\"/><line x1=\"214\" y1=\"85\" x2=\"247\" y2=\"72\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M247,72 L242.3,77.1 L240.0,71.5 Z\" fill=\"#ffd166\"/><line x1=\"214\" y1=\"105\" x2=\"247\" y2=\"125\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M247,125 L240.0,124.3 L243.2,119.1 Z\" fill=\"#ffd166\"/><text x=\"295\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">482 913</text><text x=\"295\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">482 913</text><rect x=\"20\" y=\"180\" width=\"320\" height=\"22\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\"/><rect x=\"20\" y=\"180\" width=\"0\" height=\"22\" rx=\"6\" fill=\"#06d6a0\"><animate attributeName=\"width\" from=\"0\" to=\"320\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tijd loopt: nieuw blok = nieuwe code</text></svg>",
+   "quiz": {
+    "q": "Waarom werkt je authenticator-app ook in vliegtuigmodus?",
+    "o": [
+     "App en server berekenen de code elk zelf uit een gedeeld geheim en de klok",
+     "De server stuurt vooraf een lijst met codes naar je gsm",
+     "De app gebruikt gps-signalen om de code te ontvangen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "IETF RFC 6238 (TOTP)",
+     "u": "https://datatracker.ietf.org/doc/html/rfc6238/"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je bankkaart heeft geen batterij, toch praat ze terug",
+   "body": "Tik je met je bankkaart op een betaalterminal, dan wekt de terminal een wisselend magneetveld op van 13,56 megahertz. De spoel in je kaart vangt daar via inductie net genoeg energie uit op om de chip te laten werken en te antwoorden. Omdat dat veld met de afstand snel zwakker wordt, werkt het alleen van heel dichtbij.",
+   "take": "Reageert de terminal niet? Leg je kaart plat en even stil op het contactloos-symbool in plaats van ermee te zwaaien.",
+   "deep": "## Hoe het werkt\n\nContactloos betalen gebruikt NFC (near field communication), een techniek op 13,56 megahertz. In de betaalterminal zit een spoel waar wisselstroom door loopt. Die maakt rond het toestel een magneetveld dat miljoenen keren per seconde van richting wisselt. In je bankkaart zit een tweede, platte spoel die langs de rand van de kaart loopt. Komt die kaart in het veld, dan wekt het wisselende veld in de kaartspoel een kleine stroom op: hetzelfde principe als in een transformator of een draadloze lader. Een schakeling in de kaart zet die stroom om in een bruikbare spanning, en daarmee start de chip op. Die wisselt dan gegevens uit met de terminal en stuurt zijn antwoord terug.\n\n## Een voorbeeld\n\nJe staat bij de bakker en houdt je kaart boven de terminal. Binnen een fractie van een seconde piept het toestel. Je kaart was al die tijd volledig 'dood': geen batterij, geen schakelaar. Pas toen ze een paar centimeter van de terminal kwam, kreeg de chip stroom. Datzelfde gebeurt met een bus- of tramticket met chip, een toegangsbadge op het werk of een gsm die je tegen een terminal houdt.\n\n## Wat onderzoek zegt\n\nHet NFC Forum, de organisatie achter de standaard, beschrijft NFC als technologie voor zeer korte afstanden. Een rapport van het Amerikaanse NIST over zulke 'proximity'-kaarten op 13,56 MHz legt uit waarom: de afstand wordt beperkt door hoeveel energie de lezer naar een passieve kaart kan overbrengen, en die werkafstand blijft onder de 20 centimeter. In de praktijk gaat het om enkele centimeters, omdat de koppeling tussen de twee spoelen snel afneemt naarmate ze verder uit elkaar liggen.\n\n## Nuance of misverstand\n\nDat korte bereik is geen gebrek maar een bewuste keuze: de terminal reageert alleen op de kaart die je er echt tegen houdt, niet op de portefeuilles van mensen achter je in de rij. Het betekent ook dat 'stiekem uitlezen' van op afstand fysiek moeilijk is. Wel kan metaal in de buurt, of twee kaarten tegelijk boven de lezer, de koppeling verstoren.\n\n## Wat je ermee doet\n\nHoud bij het betalen één kaart plat boven het symbool en beweeg ze niet. Haal ze niet in een stapel met andere chipkaarten uit je portefeuille, want twee kaarten in hetzelfde veld kunnen de terminal in de war brengen. En als een badge of ticket niet reageert: probeer het dichter en rustiger, niet harder.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Energie en data via één magneetveld</text><rect x=\"20\" y=\"60\" width=\"90\" height=\"110\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Terminal</text><circle cx=\"65\" cy=\"115\" r=\"18\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"115\" r=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"r\" from=\"10\" to=\"110\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.9;0\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"110\" cy=\"115\" r=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"r\" from=\"10\" to=\"110\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.9;0\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><circle cx=\"110\" cy=\"115\" r=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"r\" from=\"10\" to=\"110\" dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.9;0\" dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><rect x=\"210\" y=\"80\" width=\"120\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"270\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Bankkaart</text><rect x=\"228\" y=\"98\" width=\"22\" height=\"16\" rx=\"3\" fill=\"#ffd166\"/><text x=\"239\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">chip</text><rect x=\"262\" y=\"92\" width=\"56\" height=\"44\" rx=\"6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"290\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">spoel</text><text x=\"160\" y=\"50\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">13,56 MHz</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">slechts enkele centimeters bereik</text></svg>",
+   "quiz": {
+    "q": "Waar haalt een contactloze bankkaart haar stroom vandaan?",
+    "o": [
+     "Uit een piepkleine batterij in de chip",
+     "Uit het magneetveld van de terminal, via inductie",
+     "Uit de warmte van je hand"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "NFC Forum",
+     "u": "https://nfc-forum.org/learn/nfc-technology/"
+    },
+    {
+     "t": "NIST: HF proximity RFID",
+     "u": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=33143"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je bewegingsmelder ziet geen beweging, maar warmteverschuiving",
+   "body": "Een PIR-sensor in een buitenlamp zendt zelf niets uit: hij vangt het infrarood op dat je lichaam uitstraalt. Het sensorelement bestaat uit twee helften die elkaar opheffen. Pas als een warm lichaam van de ene zone naar de andere schuift, ontstaat een spanningspiekje. Panasonic garandeert detectie bij minstens 4 °C verschil tussen lichaam en omgeving.",
+   "take": "Dooft het licht terwijl je stilzit? Zwaai even of stel een langere nalooptijd in. Hang de melder zo dat je er dwars langs loopt.",
+   "deep": "## Hoe het werkt\n\nPIR staat voor passive infrared: de sensor straalt niets uit, hij luistert alleen. Alles wat warm is, ook jij, straalt infrarood licht uit. Achter het bolle, melkwitte kapje van de melder zit een pyro-elektrisch kristal. Zo'n materiaal maakt een kleine spanning wanneer zijn temperatuur verandert, niet wanneer het gewoon warm is. Het element is in twee helften verdeeld die tegengesteld geschakeld zijn, zodat de constante warmte van de omgeving wegvalt. Het kapje is een Fresnel-lens met veel facetten: elk facet projecteert een andere zone van de ruimte op het kristal. Loop je van zone naar zone, dan valt jouw warmte eerst op de ene helft en dan op de andere. Dat geeft een plus-min-signaal dat versterkt, gefilterd en met een drempel vergeleken wordt. Gaat het erover, dan springt het licht aan.\n\n## Een voorbeeld\n\nJe komt 's avonds thuis en het licht boven de voordeur floept aan zodra je over de oprit loopt. Zit je daarna op het terras, dan dooft het na een tijdje, ook al ben je er nog. Je bent niet onzichtbaar geworden: je beweegt gewoon niet meer van zone naar zone, dus het signaal valt weg.\n\n## Wat onderzoek zegt\n\nPanasonic, een grote fabrikant van PIR-sensoren, legt uit dat de sensor reageert op verandering in infrarood en garandeert detectie zolang je lichaam minstens 4 °C warmer of kouder is dan de achtergrond. Een filter laat alleen golflengten boven ongeveer 5 micrometer door, het gebied waarin het menselijk lichaam warmte uitstraalt. Het Amerikaanse ministerie van Energie (DOE) onderzocht in 2022 de betrouwbaarheid van PIR-aanwezigheidssensoren voor verlichting thuis en wijst erop dat iemand die stil blijft zitten een steeds zwakker signaal geeft, met onterecht uitgaand licht als gevolg.\n\n## Nuance of misverstand\n\nEen PIR-melder is dus geen camera en 'ziet' je niet. Hij werkt minder goed op een zomeravond wanneer muur en tuin bijna lichaamstemperatuur hebben, en hij kan reageren op een warme auto of een rondlopende kat. Recht op de sensor aflopen geeft ook minder signaal dan er dwars voorbij wandelen, omdat je dan minder zones kruist.\n\n## Wat je ermee doet\n\nPlaats een melder zo dat mensen er dwars langs lopen, niet recht naartoe. Richt hem niet op een verwarming, ventilatierooster of zonnige muur. Stel een ruimere nalooptijd in op plekken waar je stilzit, zoals een bureau of toilet. En weet dat een melder in de zomerzon minder gevoelig kan zijn dan in de winter.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">PIR reageert op verandering, niet op warmte</text><rect x=\"140\" y=\"150\" width=\"80\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"150\" y=\"160\" width=\"28\" height=\"20\" fill=\"#06d6a0\"/><rect x=\"182\" y=\"160\" width=\"28\" height=\"20\" fill=\"#ff6b9d\"/><text x=\"164\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">+</text><text x=\"196\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">−</text><line x1=\"180\" y1=\"150\" x2=\"40\" y2=\"45\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><line x1=\"180\" y1=\"150\" x2=\"110\" y2=\"45\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><line x1=\"180\" y1=\"150\" x2=\"180\" y2=\"45\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><line x1=\"180\" y1=\"150\" x2=\"250\" y2=\"45\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><line x1=\"180\" y1=\"150\" x2=\"320\" y2=\"45\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"75\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zone</text><text x=\"145\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zone</text><text x=\"215\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zone</text><text x=\"285\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zone</text><circle r=\"9\" fill=\"#ffd166\"><animateMotion path=\"M40,85 L320,85\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"40\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">warm lichaam</text><polyline points=\"240,130 260,130 270,112 280,148 290,130 340,130\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"120\" stroke-dashoffset=\"120\"><animate attributeName=\"stroke-dashoffset\" from=\"120\" to=\"0\" dur=\"3s\" repeatCount=\"indefinite\"/></polyline><text x=\"300\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">piekje</text></svg>",
+   "quiz": {
+    "q": "Waarom dooft een PIR-lamp soms terwijl je er gewoon zit?",
+    "o": [
+     "Je lichaam koelt in de buitenlucht af tot onder 4 °C",
+     "De sensor meet bewegende warmte tussen zones, en stilzitten geeft geen verandering",
+     "De lamp kan maar een vast aantal keer per avond aan"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Panasonic: PIR motion sensors",
+     "u": "https://industrial.panasonic.com/cdbs/www-data/pdf/EWA0000/ast-ind-250615.pdf"
+    },
+    {
+     "t": "US DOE: betrouwbaarheid PIR-sensoren",
+     "u": "https://www.energy.gov/cmei/ssl/articles/evaluation-reliability-passive-infrared-pir-occupancy-sensors-residential-indoor"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Robotarm onthoudt alleen wat ertoe doet en scoort beter",
+   "body": "Onderzoekers van MIT CSAIL en Carnegie Mellon stelden op 1 december 'Workspace Models' voor. Een groot beeld-taalmodel leert tijdens de training een klein model welke details uit het verleden het moet bijhouden. Tijdens het werk volstaat dat kleine geheugen. Een robotarm ruimde zo blokjes op in ongeveer 92 procent van de pogingen, zo'n 25 procentpunt beter dan het beste alternatief.",
+   "take": "Geef bij een overdracht aan een collega geen volledig logboek, maar een korte lijst met wat nodig is om verder te werken.",
+   "deep": "## Hoe het werkt\n\nEen robot die een taak in meerdere stappen uitvoert, moet zich dingen herinneren die hij niet meer ziet: waar een voorwerp lag voor het afgedekt werd, wat al gedaan is. Alle camerabeelden bijhouden is te veel, en een groot taalmodel dat tijdens het werk telkens door die geschiedenis zoekt, is traag. De MIT-aanpak verschuift dat denkwerk naar de trainingsfase. Grote vision-language models (VLM's, modellen die beelden en tekst begrijpen) bepalen dan welke details belangrijk zijn. Daarmee wordt een klein 'Workspace Model' getraind dat een reeks waarnemingen samenperst tot een paar 'latente vectoren': een compacte, getallenmatige samenvatting. Een apart, klein beleidsmodel kiest op basis van die vectoren de volgende beweging. Tijdens het echte werk komt het grote model er niet meer aan te pas.\n\n## Een voorbeeld\n\nStel je een robot voor die blokjes in een bak moet leggen terwijl er dingen verschoven of afgedekt worden. Een mens onthoudt niet elk beeld, maar wel 'het rode blokje ligt onder die doek'. Dat is precies wat het kleine geheugen moet leren: de paar feiten die ertoe doen, niet de hele film.\n\n## Wat onderzoek zegt\n\nHet werk werd op 1 december 2026 voorgesteld door MIT News, met eerste auteur Nitish Dashora. In tests in simulatie en met een echte robotarm pakte het systeem blokjes op en ruimde ze op in ongeveer 92 procent van de gevallen. Dat is ongeveer 25 procentpunt hoger dan de best presterende andere aanpak in hun vergelijking. Volgens Dashora is het systeem ook merkbaar sneller dan aanpakken waarbij een groot model tijdens het werk blijft redeneren.\n\n## Nuance of misverstand\n\nDit zijn de resultaten die de onderzoekers zelf rapporteren, in een beperkte opdracht met blokjes. Dat zegt nog niets over robots die een volledig huishouden doen. Een samengeperst geheugen heeft ook een keerzijde: wat het grote model tijdens de training als onbelangrijk bestempelde, wordt later niet onthouden, ook als het in een nieuwe situatie wel belangrijk blijkt.\n\n## Wat je ermee doet\n\nHet idee werkt ook buiten robots: bepaal vooraf wat het onthouden waard is, en houd tijdens het werk alleen dat bij. Maak bij lange projecten een korte 'werkgeheugen'-notitie met de stand van zaken in plaats van alles te herlezen. En lees cijfers uit zulke studies altijd als 'in deze test', niet als 'in het echte leven'.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Groot model leert klein geheugen kiezen</text><rect x=\"18\" y=\"50\" width=\"28\" height=\"22\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"52\" y=\"50\" width=\"28\" height=\"22\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"86\" y=\"50\" width=\"28\" height=\"22\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"120\" y=\"50\" width=\"28\" height=\"22\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"154\" y=\"50\" width=\"28\" height=\"22\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alle camerabeelden</text><path d=\"M30,100 L170,100 L120,140 L80,140 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"124\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">filter</text><rect x=\"70\" y=\"160\" width=\"60\" height=\"34\" rx=\"8\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"100\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geheugen</text><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M60,72 L100,140 L100,165\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ff6b9d\" opacity=\"0.8\"><animateMotion path=\"M150,72 L135,100\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.8;0\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><line x1=\"132\" y1=\"177\" x2=\"215\" y2=\"177\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M215,177 L208.7,180.0 L208.7,174.0 Z\" fill=\"#fff\"/><rect x=\"220\" y=\"160\" width=\"60\" height=\"34\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"250\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">beleid</text><line x1=\"282\" y1=\"177\" x2=\"300\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M300,150 L299.0,156.9 L294.0,153.6 Z\" fill=\"#fff\"/><g><line x1=\"300\" y1=\"150\" x2=\"320\" y2=\"110\" stroke=\"#06d6a0\" stroke-width=\"4\"/><line x1=\"320\" y1=\"110\" x2=\"340\" y2=\"125\" stroke=\"#06d6a0\" stroke-width=\"4\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 320 110;25 320 110;0 320 110\" dur=\"3s\" repeatCount=\"indefinite\"/></line></g><text x=\"290\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">robotarm</text><rect x=\"200\" y=\"40\" width=\"140\" height=\"26\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"270\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">VLM: enkel bij training</text></svg>",
+   "quiz": {
+    "q": "Wat doet het grote beeld-taalmodel in de MIT-aanpak 'Workspace Models'?",
+    "o": [
+     "Het stuurt de robotarm rechtstreeks tijdens elke beweging",
+     "Het vervangt de camera's van de robot",
+     "Het leert tijdens de training een klein model welke details het moet onthouden"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "MIT News (1 december 2026)",
+     "u": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Twee afgeschreven goedkope zouten blijken toch batterijmateriaal",
+   "body": "Chemici van Oregon State University tonen in Nature Materials (aangekondigd op 7 december) dat lithiumcarbonaat en lithiumsulfaat samen lading kunnen opslaan in een batterijkathode. Beide zouten werden lang afgeschreven: het eerste valt bij het laden uiteen en geeft gas, het tweede is te stabiel om mee te reageren. Beweeglijke koperionen brengen het mengsel toch aan het werk.",
+   "take": "Lees bij batterijnieuws ook wat ontbreekt: hier nog geen capaciteit of levensduur. Een labovondst is nog geen product in de winkel.",
+   "deep": "## Hoe het werkt\n\nEen oplaadbare batterij heeft twee elektroden. Bij het laden trekken lithiumionen van de kathode naar de anode, bij het ontladen keren ze terug en leveren zo stroom. Hoeveel energie een batterij bevat, hangt sterk af van het kathodemateriaal. Lithiumcarbonaat (Li₂CO₃) en lithiumsulfaat (Li₂SO₄) zijn goedkope industriële chemicaliën vol lithium, maar ze werden niet geschikt geacht. Lithiumcarbonaat valt tijdens het laden uiteen en geeft gas vrij; lithiumsulfaat is chemisch zo stabiel dat het nauwelijks meedoet. Het team van Xiulei 'David' Ji voegde beweeglijke koperionen toe aan een mengsel van beide zouten. Die koperionen activeren de zoutstructuren, zodat het composiet lading omkeerbaar kan opnemen en afgeven.\n\n## Een voorbeeld\n\nDenk aan de batterij van een elektrische wagen of een thuisbatterij naast je zonnepanelen. Vandaag zit daar vaak ofwel een kathode met nikkel en kobalt (veel energie, maar duur en met gevoelige toeleveringsketens), ofwel lithium-ijzerfosfaat (goedkoper, maar minder energie per kilo). Ji wil met deze zouten precies die kloof dichten: veel energie, lage kost.\n\n## Wat onderzoek zegt\n\nOregon State University maakte het onderzoek bekend op 7 december 2026; het verscheen in Nature Materials, met postdoctoraal onderzoeker Mingliang Yu als eerste auteur en medewerkers van andere Amerikaanse universiteiten en nationale labs. Ji richtte samen met anderen het spin-offbedrijf A-Next Batteries op, dat betaalbare kathodematerialen voor lithium-ion- en natrium-ionbatterijen wil ontwikkelen.\n\n## Nuance of misverstand\n\nIn het persbericht staan geen cijfers over capaciteit, energiedichtheid, aantal laadcycli of kostprijs per kilowattuur. Het is dus een principieel resultaat: het toont dat iets kan wat lang onmogelijk leek, niet dat het al beter is dan bestaande kathodes. Tussen een labocel en een batterij in een auto liggen doorgaans jaren van opschalen en testen. En de onderzoeker heeft via zijn spin-off ook een zakelijk belang bij het succes.\n\n## Wat je ermee doet\n\nGebruik dit als leesbril voor elk batterijbericht: welk onderdeel verandert er (kathode, anode, elektrolyt)? Worden er cijfers gegeven over energie en levensduur? Gaat het om een labocel of een product? Wie op die drie vragen let, laat zich niet meeslepen door koppen als 'doorbraak' en ziet beter wat er echt nieuw is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Koperionen activeren twee 'nutteloze' zouten</text><rect x=\"20\" y=\"50\" width=\"130\" height=\"130\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kathode</text><rect x=\"32\" y=\"62\" width=\"50\" height=\"50\" rx=\"4\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"57\" y=\"92\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Li₂CO₃</text><rect x=\"88\" y=\"118\" width=\"50\" height=\"50\" rx=\"4\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"113\" y=\"148\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Li₂SO₄</text><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M60,120 C75,150 95,110 110,90 C120,75 70,100 60,120\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"85\" y=\"48\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Cu</text><rect x=\"250\" y=\"50\" width=\"90\" height=\"130\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">anode</text><line x1=\"155\" y1=\"115\" x2=\"245\" y2=\"115\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M245,115 L237,110 L237,120 Z\" fill=\"#fff\"/><text x=\"200\" y=\"105\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Li⁺ bij laden</text></svg>",
+   "quiz": {
+    "q": "Wat maakt lithiumcarbonaat en lithiumsulfaat in deze studie toch bruikbaar?",
+    "o": [
+     "Het toevoegen van beweeglijke koperionen",
+     "Ze sterk afkoelen tot onder het vriespunt",
+     "Ze mengen met kobalt en nikkel"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Oregon State University (7 december 2026)",
+     "u": "https://news.oregonstate.edu/news/battery-scientists-unlock-hidden-energy-storage-potential-inexpensive-industrial-chemicals"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "De eerste zelfbedieningswinkel had een draaihek en één route",
+   "body": "In september 1916 opende Clarence Saunders in Memphis de eerste Piggly Wiggly. Klanten namen zelf een mandje, gingen door een draaihek en volgden één vaste route langs alle rekken tot aan de kassa. Saunders kreeg er in 1917 een patent op: de klant moest 'het hele assortiment bekijken'. Snoep zette hij aan de kassa.",
+   "take": "Merk je dat de route in een winkel vastligt? Ga met een boodschappenlijst en neem eerst alleen wat erop staat.",
+   "deep": "## Hoe het werkt\n\nVóór 1916 ging je in een Amerikaanse kruidenierszaak naar de toonbank en gaf je je bestelling af. Een bediende haalde alles uit de rekken achter hem, woog af en pakte in. Clarence Saunders draaide dat om. In zijn Piggly Wiggly kwam je binnen via een draaihek, nam je een mandje en volgde je één pad door de winkel, langs rekken waaruit je zelf koos. Pas aan het einde rekende een bediende af. Saunders zag twee voordelen: hij had minder personeel nodig, en klanten die meer zagen, kochten meer. In zijn patent voor een 'Self-Serving Store' (Amerikaans patent 1.242.872, 1917) staat letterlijk dat de klant het volledige assortiment moest overzien.\n\n## Een voorbeeld\n\nDe vaste looproute bestaat nog altijd. Denk aan een woonwinkel waar pijlen op de vloer je langs elke afdeling leiden, of aan de poortjes bij de ingang van veel supermarkten waardoor je maar in één richting kan. En de snoeprekken en kauwgom aan de kassa: ook Saunders zette volgens het Smithsonian snoep bij de kassa om impulsaankopen uit te lokken.\n\n## Wat onderzoek zegt\n\nVolgens de Tennessee Encyclopedia opende de eerste winkel in september 1916 in Memphis; het bedrijf zelf noemt 6 september en het adres 79 Jefferson Street. Het Smithsonian beschrijft de eerste winkel als een ruimte met één ingang, één uitgang en één eenrichtingspad. Het concept sloeg aan: Smithsonian Magazine meldt dat de keten volgens zijn eigen website later meer dan 530 winkels in 17 staten telde. Een foto uit 1917-1918 in de Library of Congress toont het interieur met twee draaihekken.\n\n## Nuance of misverstand\n\nPiggly Wiggly noemt zich 'de eerste echte zelfbedieningswinkel', maar historici zijn voorzichtiger. De Tennessee Encyclopedia schrijft dat Saunders niet de allereerste zelfbedieningszaak opende, maar wel het idee verkocht aan een publiek dat gewend was bediend te worden. Zijn grootste uitvinding was dus niet de zelfbediening zelf, maar het systeem eromheen: vaste route, zelf kiezen uit de rekken, en afrekenen aan het eind.\n\n## Wat je ermee doet\n\nWees je bewust dat de indeling van een winkel geen toeval is: wat je eerst ziet en wat aan de kassa ligt, is gekozen. Maak vooraf een lijstje, kijk bij een vaste route of je de kortere weg mag nemen, en vraag je bij elk extraatje in je mandje af of je het ook gekocht had als je er niet langs was gelopen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Eén vaste route langs het hele assortiment</text><rect x=\"20\" y=\"40\" width=\"320\" height=\"160\" rx=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"60\" width=\"14\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"150\" y=\"60\" width=\"14\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"220\" y=\"60\" width=\"14\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><path d=\"M40,185 L40,55 L115,55 L115,185 L185,185 L185,55 L255,55 L255,185 L310,185\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"5 6\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M40,185 L40,55 L115,55 L115,185 L185,185 L185,55 L255,55 L255,185 L310,185\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><text x=\"52\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">draaihek</text><rect x=\"290\" y=\"120\" width=\"40\" height=\"40\" rx=\"4\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"310\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kassa</text><text x=\"310\" y=\"144\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">snoep</text></svg>",
+   "quiz": {
+    "q": "Wat stond er volgens het Smithsonian in Saunders' patent uit 1917?",
+    "o": [
+     "Dat elke klant persoonlijk bediend moest worden",
+     "Dat klanten het volledige assortiment moesten overzien",
+     "Dat prijzen pas aan de kassa bekendgemaakt werden"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Smithsonian: One-Way Supermarket Aisles",
+     "u": "https://invention.si.edu/invention-stories/one-way-supermarket-aisles"
+    },
+    {
+     "t": "Tennessee Encyclopedia: Piggly Wiggly",
+     "u": "https://tennesseeencyclopedia.net/entries/piggly-wiggly-supermarkets/"
+    },
+    {
+     "t": "Smithsonian Magazine",
+     "u": "https://www.smithsonianmag.com/smart-news/bizarre-story-piggly-wiggly-first-self-service-grocery-store-180964708/"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Tetra Pak begon met een viervlak uit een buis",
+   "body": "In 1944 bedacht Erik Wallenberg, laborant bij verpakkingsbedrijf Åkerlund & Rausing in het Zweedse Lund, een verpakking in de vorm van een tetraëder, gemaakt van een papieren buis. Ruben Rausing vroeg er dat jaar patent op aan. In 1952 kreeg de zuivelcoöperatie van Lund de eerste vulmachine: room in pakjes van 1 deciliter. De vorm gaf het bedrijf zijn naam.",
+   "take": "Bekijk de naden van je melkpak: ze tonen hoe de machine vouwde, vulde en dichtkneep. Verpakking is vooral een productieproces.",
+   "deep": "## Hoe het werkt\n\nEen tetraëder of viervlak heeft vier driehoekige zijden. Je kan hem maken uit een buis: knijp de buis onderaan plat en verzegel, vul, en knijp een stuk hoger opnieuw plat, maar nu dwars op de eerste naad. Het stuk tussen twee haaks op elkaar staande naden vormt vanzelf een viervlak. Het grote voordeel is dat zo'n buis continu gevuld en gesloten kan worden, zonder eerst losse dozen te vouwen. Het verhaal gaat dat het idee om de pakjes door de melk heen te verzegelen terwijl de buis gevuld werd, 'zoals worsten vullen', van Elisabeth Rausing kwam, de vrouw van de oprichter.\n\n## Een voorbeeld\n\nIn elke supermarkt staan rekken vol drankkartons: melk, fruitsap, soep, passata. Bijna allemaal zijn ze balkvormig, niet piramidevormig. Dat blok, de Tetra Brik, kwam later. Het viervlak bestaat nog wel: Tetra Pak verkoopt de Tetra Classic Aseptic nog altijd, in kleine formaten van 20 tot 200 milliliter.\n\n## Wat onderzoek zegt\n\nVolgens Tetra Pak werd AB Tetra Pak in 1951 in Lund opgericht. In september 1952 ontving de zuivelcoöperatie Lundaortens Mejeriförening de eerste machine, en in november van dat jaar verkocht ze room in tetraëders van één deciliter. Het bedrijf zegt dat het viervlakkige pak een lichter alternatief moest zijn voor zware glazen melkflessen. De balkvormige verpakking ontstond in 1959 en kreeg in 1963 de naam Tetra Brik; in 1969 volgde de Tetra Brik Aseptic, die zonder koeling lang houdbaar is.\n\n## Nuance of misverstand\n\nDe bronnen zijn het niet over elk detail eens. Tetra Pak noemt op één pagina 1946 als jaar van het eerste viervlakkige pak, op een andere 1951 of 1952. Wie de uitvinder precies was, is ook al eens betwist. En het tetraëder was geen succes zonder grenzen: de grote commerciële doorbraak kwam pas met de balkvorm, die veel beter stapelt in vrachtwagens en winkelrekken.\n\n## Wat je ermee doet\n\nKijk bij een verpakking niet alleen naar het etiket, maar ook naar de vorm: die is vaak bepaald door de machine, het transport en het rek. Een merk dat opvalt met een rare vorm, betaalt vaak met minder efficiënt stapelen. En de naam van een merk kan, zoals bij Tetra Pak, gewoon verwijzen naar een stuk meetkunde.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Buis vullen, afwisselend dwars dichtknijpen</text><rect x=\"40\" y=\"40\" width=\"40\" height=\"150\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">papieren buis</text><rect x=\"44\" y=\"70\" width=\"32\" height=\"116\" fill=\"#06d6a0\" opacity=\"0.5\"><animate attributeName=\"y\" values=\"186;70;186\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"height\" values=\"0;116;0\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"60\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">melk</text><line x1=\"30\" y1=\"110\" x2=\"90\" y2=\"110\" stroke=\"#ffd166\" stroke-width=\"3\"/><line x1=\"60\" y1=\"140\" x2=\"60\" y2=\"170\" stroke=\"#ff6b9d\" stroke-width=\"3\"/><text x=\"100\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">naad 1</text><text x=\"70\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">naad 2</text><line x1=\"140\" y1=\"115\" x2=\"190\" y2=\"115\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M190,115 L183.7,118.0 L183.7,112.0 Z\" fill=\"#fff\"/><g><path d=\"M270,50 L220,170 L320,170 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M270,50 L285,170\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-8 270 120;8 270 120;-8 270 120\" dur=\"5s\" repeatCount=\"indefinite\"/></g><text x=\"270\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">viervlak (tetraëder)</text></svg>",
+   "quiz": {
+    "q": "Wat werd in november 1952 als eerste in een Tetra Pak-viervlak verkocht?",
+    "o": [
+     "Melk in liter-pakken",
+     "Sinaasappelsap",
+     "Room in pakjes van één deciliter"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Tetra Pak: heritage",
+     "u": "https://www.tetrapak.com/about-tetra-pak/the-company/history"
+    },
+    {
+     "t": "Tetra Pak: Ruben Rausing",
+     "u": "https://www.tetrapak.com/en-us/about-tetra-pak/who-we-are/heritage/ruben-rausing"
+    },
+    {
+     "t": "PRV (Zweeds octrooibureau)",
+     "u": "https://prv.se/en/patents/the-advanced-patent-guide/examples-of-what-patents-cost/examples-of-patents/packaging-success"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Het eerste computerprogramma draaide nooit op een computer",
+   "body": "In augustus 1843 verscheen Ada Lovelaces vertaling van een artikel over Charles Babbages Analytical Engine, aangevuld met haar eigen notities en ondertekend met 'A.A.L.'. In Note G beschreef ze stap voor stap hoe de machine Bernoulligetallen zou berekenen. Britannica schrijft dat computerhistorici dat als het eerste computerprogramma beschouwen. De machine zelf werd nooit gebouwd.",
+   "take": "Schrijf een stappenplan volledig uit voor je iets bouwt of automatiseert: fouten op papier vinden is veel goedkoper dan achteraf.",
+   "deep": "## Hoe het werkt\n\nCharles Babbage ontwierp in de jaren 1830 de Analytical Engine: een mechanische rekenmachine met een 'mill' om te rekenen en een 'store' om getallen te bewaren, bestuurd met ponskaarten. De Italiaanse ingenieur Luigi Menabrea schreef er een artikel over in het Frans. Op vraag van Charles Wheatstone vertaalde Ada Lovelace dat naar het Engels, en Babbage stelde voor dat ze er toelichtingen bij schreef. Haar laatste notitie, Note G, bevat een tabel die per stap toont welke bewerking de machine doet, waar ze tussenresultaten opslaat en hoe ze een reeks bewerkingen herhaalt. Het doel was een Bernoulligetal berekenen, een reeks die zich goed leent voor een machine omdat elk getal uit de vorige volgt.\n\n## Een voorbeeld\n\nElke keer dat je in Excel een formule naar beneden sleept of een routine in je slimme thermostaat instelt, doe je wat Lovelace beschreef: een machine een vaste volgorde van stappen laten uitvoeren, met tussenresultaten en herhalingen. Zij deed dat zonder computer, met pen en papier, voor een machine die alleen op tekentafels bestond.\n\n## Wat onderzoek zegt\n\nHet artikel verscheen in augustus 1843 in Taylor's Scientific Memoirs. Volgens het Londense Science Museum waren haar notities ongeveer drie keer zo lang als de tekst van Menabrea. De Bodleian Library in Oxford wijst erop dat ze verder keek dan rekenen: als de verhoudingen tussen tonen in symbolen te vatten waren, schreef ze, 'zou de machine uitgebreide en wetenschappelijke muziekstukken kunnen componeren'. Lovelace werd geboren op 10 december 1815 als Augusta Ada Byron, dochter van de dichter Lord Byron.\n\n## Nuance of misverstand\n\nOf Note G echt 'het eerste programma' is, blijft discussie. Het Computer History Museum merkt op dat Lovelace haar tabel zelf niet als programma in moderne zin voorstelde. Oxford-onderzoekers die haar tabel nabootsten, vonden er bovendien fouten in, waarvan twee ernstig. Dat maakt haar werk niet minder: ook vandaag bevat bijna elk eerste programma bugs.\n\n## Wat je ermee doet\n\nGebruik het voorbeeld van Lovelace bij je eigen werk: schrijf een proces uit in kleine, controleerbare stappen voor je het automatiseert. Laat iemand anders je stappen nalopen, zoals de Oxford-onderzoekers haar tabel naliepen. En denk, net als zij, verder dan het voor de hand liggende gebruik van een nieuw hulpmiddel.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Note G: stap voor stap naar een Bernoulligetal</text><rect x=\"20\" y=\"80\" width=\"70\" height=\"56\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14)\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"105\" y=\"80\" width=\"70\" height=\"56\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14)\" dur=\"8s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><rect x=\"190\" y=\"80\" width=\"70\" height=\"56\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14)\" dur=\"8s\" begin=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"275\" y=\"80\" width=\"70\" height=\"56\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14)\" dur=\"8s\" begin=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"55\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">invoer</text><text x=\"55\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">getallen</text><text x=\"140\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rekenen</text><text x=\"140\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(mill)</text><text x=\"225\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">opslaan</text><text x=\"225\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(store)</text><text x=\"310\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">uitkomst</text><text x=\"310\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">B7</text><line x1=\"90\" y1=\"108\" x2=\"103\" y2=\"108\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M103,108 L96.7,111.0 L96.7,105.0 Z\" fill=\"#fff\"/><line x1=\"175\" y1=\"108\" x2=\"188\" y2=\"108\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M188,108 L181.7,111.0 L181.7,105.0 Z\" fill=\"#fff\"/><line x1=\"260\" y1=\"108\" x2=\"273\" y2=\"108\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M273,108 L266.7,111.0 L266.7,105.0 Z\" fill=\"#fff\"/><path d=\"M225,140 C225,175 140,175 140,142\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M140,140 L135,149 L145,149 Z\" fill=\"#06d6a0\"/><text x=\"182\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">herhalen (lus)</text><text x=\"180\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1843 – op papier, de machine bestond nooit</text></svg>",
+   "quiz": {
+    "q": "Wat moest het rekenvoorbeeld in Ada Lovelaces Note G berekenen?",
+    "o": [
+     "De baan van de maan",
+     "Een Bernoulligetal",
+     "De wisselkoers van het Britse pond"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Britannica: Ada Lovelace",
+     "u": "https://www.britannica.com/story/ada-lovelace-the-first-computer-programmer"
+    },
+    {
+     "t": "Bodleian Libraries, Oxford",
+     "u": "https://blogs.bodleian.ox.ac.uk/adalovelace/2018/07/26/ada-lovelace-and-the-analytical-engine/"
+    },
+    {
+     "t": "Computer History Museum",
+     "u": "https://www.computerhistory.org/babbage/adalovelace/"
+    },
+    {
+     "t": "Science Museum: Women in Computing",
+     "u": "https://www.sciencemuseum.org.uk/objects-and-stories/women-computing"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Wiki is Hawaïaans voor 'snel', dankzij een luchthavenbus",
+   "body": "Programmeur Ward Cunningham wilde zijn bewerkbare website eerst QuickWeb noemen. Maar op de luchthaven van Honolulu had men hem ooit naar de 'Wiki Wiki'-bus verwezen. Wiki betekent in het Hawaïaans 'snel'; verdubbeld wordt het 'heel snel'. Op 25 maart 1995 ging zo het WikiWikiWeb online, de eerste wiki. Wikipedia leende het woord later.",
+   "take": "Struikel je over een techwoord, zoek dan de herkomst op: je onthoudt het beter en snapt meteen waarvoor het bedacht werd.",
+   "deep": "## Hoe het werkt\n\nEen wiki is een website die bezoekers zelf kunnen aanpassen. Cunningham, programmeur bij Tektronix in Oregon, speelde eerst met HyperCard, een Apple-programma waarin je kaartjes aan elkaar kon linken. Hij merkte dat je ook kon linken naar een pagina die nog niet bestond: wie op de link klikte, schreef die pagina dan zelf. Dat idee bracht hij in 1995 naar het web, als aanvulling op zijn Portland Pattern Repository over softwareontwerp. De naam moest kort zijn en 'snel' uitdrukken, want bewerken moest snel gaan. Zo werd 'wiki wiki', een Hawaïaanse verdubbeling, het WikiWikiWeb. Het korte 'wiki' paste bovendien in de gewoonte om software korte namen te geven.\n\n## Een voorbeeld\n\nOp je werk heet de interne handleiding misschien 'de wiki', en in het Nederlands zeggen we gewoon 'een wiki' of 'iets op Wikipedia opzoeken'. Je spreekt daarbij zonder het te weten een Hawaïaans woord uit, dat via een busje op een luchthaven in Honolulu in het Engels en daarna in het Nederlands terechtkwam.\n\n## Wat onderzoek zegt\n\nVolgens Britannica creëerde Cunningham in 1995 de eerste wiki en komt de naam van het Hawaïaanse woord voor 'snel'. Time beschrijft hoe hij de site bijna QuickWeb noemde, tot hij zich de 'Wiki Wiki'-bus op de luchthaven herinnerde. Merriam-Webster omschrijft 'wiki' als een verdubbeling van het Hawaïaanse wiki, 'snel'. De site ging op 25 maart 1995 online. Wikipedia, gestart in 2001, nam het woord over en maakte het wereldwijd bekend.\n\n## Nuance of misverstand\n\nBronnen verschillen in details. Sommige plaatsen de busrit in 1994, andere in 1995. De naam van de pendelbus wordt vertaald als 'snel-snel' of 'heel snel': beide vertalingen komen voor. Wiki is ook geen afkorting, hoewel het geschreven wordt als een gewoon woord en daardoor soms zo opgevat wordt.\n\n## Wat je ermee doet\n\nHerkomst van jargon helpt om het te onthouden en juist te gebruiken. Zie je een techwoord, vraag je af: is het een afkorting, een leenwoord of een merknaam? Zoek de bron op bij een woordenboek als Van Dale of Merriam-Webster. Zo ontdek je ook dat veel techjargon begon als een grap, een toevallige ontmoeting of een werktitel.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Van luchthavenbus naar websitenaam</text><rect x=\"20\" y=\"60\" width=\"110\" height=\"50\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"75\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Wiki Wiki</text><text x=\"75\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bus, Honolulu</text><circle cx=\"45\" cy=\"115\" r=\"6\" fill=\"#ffd166\"/><circle cx=\"105\" cy=\"115\" r=\"6\" fill=\"#ffd166\"/><line x1=\"135\" y1=\"85\" x2=\"195\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M195,85 L188.7,88.0 L188.7,82.0 Z\" fill=\"#fff\"/><rect x=\"200\" y=\"60\" width=\"140\" height=\"50\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"270\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">WikiWikiWeb</text><text x=\"270\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1995</text><line x1=\"270\" y1=\"113\" x2=\"270\" y2=\"148\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M270,148 L267.0,141.7 L273.0,141.7 Z\" fill=\"#fff\"/><rect x=\"200\" y=\"152\" width=\"140\" height=\"40\" rx=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"270\" y=\"177\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wiki, Wikipedia</text><text x=\"75\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wiki = snel</text><text x=\"75\" y=\"172\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wiki wiki = heel snel</text><rect x=\"20\" y=\"140\" width=\"0\" height=\"40\" fill=\"none\"/><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M75,110 L75,125 L195,125 L270,125 L270,150\" dur=\"4s\" repeatCount=\"indefinite\"/></circle></svg>",
+   "quiz": {
+    "q": "Welke naam wilde Ward Cunningham zijn wiki eerst geven?",
+    "o": [
+     "QuickWeb",
+     "FastPage",
+     "HawaiiNet"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Britannica: Wiki",
+     "u": "https://www.britannica.com/topic/wiki"
+    },
+    {
+     "t": "Time: Wikipedia at 15",
+     "u": "https://time.com/4177280/wiki-history-wikipedia/"
+    },
+    {
+     "t": "Merriam-Webster: wiki",
+     "u": "https://www.merriam-webster.com/dictionary/wiki"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Twee dagen thuiswerken: evenveel werk, een derde minder vertrek",
+   "body": "Nicholas Bloom (Stanford) en collega's lieten bij Trip.com 1.612 werknemers loten: twee dagen per week thuiswerken of elke dag naar kantoor. In Nature (2024) rapporteerden ze een derde minder vrijwillig vertrek (4,8 tegenover 7,2 procent) en geen verschil in beoordelingen of promoties over twee jaar. Vooral vrouwen, niet-leidinggevenden en lange pendelaars bleven langer.",
+   "take": "Bespreek je thuiswerkdagen? Neem pendeltijd mee: wie lang onderweg is, haalde in deze studie het meeste voordeel uit hybride werk.",
+   "deep": "## Hoe het werkt\n\nEen loting is de sterkste manier om oorzaak en gevolg te meten. Bij het Chinese reisbedrijf Trip.com werden werknemers willekeurig in twee groepen verdeeld. De ene groep mocht zes maanden lang twee dagen per week thuiswerken, terwijl de andere groep elke dag naar kantoor kwam. Omdat het lot besliste wie thuiswerkte, kunnen verschillen tussen de groepen niet verklaard worden door wie er zelf voor kiest. De onderzoekers volgden daarna wie vertrok, welke prestatiebeoordelingen mensen kregen en wie promotie maakte, tot twee jaar later.\n\n## Een voorbeeld\n\nDenk aan een kantoormedewerker die dagelijks van Hasselt naar Brussel pendelt. Twee dagen thuis betekent twee keer minder files of treinen per week. Volgens deze studie maakt net zo iemand het verschil: het voordeel zat vooral bij mensen met een lange pendel, bij vrouwen en bij medewerkers zonder leidinggevende rol.\n\n## Wat onderzoek zegt\n\nDe studie liep in 2021-2022 met 1.612 werknemers in kantoorjobs. In Nature (juni 2024) rapporteren Bloom, Ruobing Han en James Liang dat het vrijwillig vertrek met een derde daalde: 4,8 procent in de hybride groep tegenover 7,2 procent op kantoor. Bij beoordelingen en promoties over de twee jaar daarna vonden ze geen verschil. Leidinggevenden verwachtten vooraf een productiviteitsdaling, maar werden tijdens de proef positiever. In een eerdere studie, in 2015 gepubliceerd in de Quarterly Journal of Economics, liet Bloom callcentermedewerkers van hetzelfde bedrijf (toen Ctrip) volledig thuiswerken: hun prestaties stegen met 13 procent, vooral omdat ze per shift meer minuten werkten.\n\n## Nuance of misverstand\n\nHet gaat om één bedrijf in China, met hoogopgeleide kantoorjobs, en om hybride werk, niet volledig thuiswerken. Uit dezelfde Ctrip-studie van 2015 bleek ook dat volledig thuiswerkers, bij gelijke prestaties, minder vaak promotie kregen. De resultaten gelden dus niet automatisch voor elk team of elk beroep.\n\n## Wat je ermee doet\n\nBekijk thuiswerk niet als gunst of als risico, maar als iets wat je kan meten. Spreek in je team af wat je opvolgt (vertrek, kwaliteit, deadlines) en bekijk na enkele maanden de cijfers in plaats van indrukken. Zorg dat wie thuiswerkt even zichtbaar blijft voor wie over promoties beslist, zodat thuiswerken geen loopbaanrem wordt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Trip.com-proef: 1.612 werknemers, 6 maanden</text><text x=\"95\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vrijwillig vertrek</text><line x1=\"40\" y1=\"180\" x2=\"160\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"55\" y=\"180\" width=\"35\" height=\"0\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;101;101;0\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;79;79;180\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"105\" y=\"180\" width=\"35\" height=\"0\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;67;67;0\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;113;113;180\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"72\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kantoor</text><text x=\"122\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hybride</text><text x=\"72\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">7,2%</text><text x=\"122\" y=\"106\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4,8%</text><rect x=\"200\" y=\"60\" width=\"140\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"270\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">beoordelingen: =</text><rect x=\"200\" y=\"115\" width=\"140\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"270\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">promoties: =</text><text x=\"270\" y=\"180\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2 dagen thuis per week</text></svg>",
+   "quiz": {
+    "q": "Wat vond de grote Trip.com-studie over hybride werken (Nature, 2024)?",
+    "o": [
+     "Prestaties daalden met 13 procent",
+     "Thuiswerkers kregen vaker promotie",
+     "Minder vrijwillig vertrek, zonder verschil in beoordelingen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Nature (2024): Bloom, Han & Liang",
+     "u": "https://www.nature.com/articles/s41586-024-07500-2"
+    },
+    {
+     "t": "Stanford Report",
+     "u": "https://news.stanford.edu/stories/2024/06/hybrid-work-is-a-win-win-win-for-companies-workers"
+    },
+    {
+     "t": "Stanford GSB: Does Working from Home Work?",
+     "u": "https://www.gsb.stanford.edu/faculty-research/publications/does-working-home-work-evidence-chinese-experiment"
     }
    ],
    "date": "2026-12-08T06:00:00Z"
