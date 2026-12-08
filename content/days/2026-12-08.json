@@ -1,6 +1,307 @@
 {
- "updated": "2026-12-08T05:39:51Z",
- "cards": [],
+ "updated": "2026-12-08T05:42:21Z",
+ "cards": [
+  {
+   "cat": "gezondheid",
+   "title": "Een wondje dicht zich in drie stappen",
+   "body": "Snij je in je vinger, dan knijpt het bloedvat eerst samen. Daarna kleven bloedplaatjes aan het blootgelegde collageen en vormen een prop. Ten slotte zet het enzym trombine het opgeloste fibrinogeen om in fibrinedraden: een net dat de prop verstevigt. Pas dan zit het echt dicht.",
+   "take": "Bloedt een snee? Druk tien minuten stevig en ononderbroken, in plaats van telkens te kijken of het al gestopt is.",
+   "deep": "## Hoe het werkt\n\nBloedstelping, in vakjargon hemostase, verloopt in drie stappen die elkaar overlappen. Eerst trekt de gladde spier in de wand van het beschadigde bloedvat samen. Dat vaatspasme vernauwt het vat en remt de bloeding af. Het duurt doorgaans tot een halfuur, soms uren.\n\nTegelijk komen bloedplaatjes in actie. Normaal glijden ze ongemerkt voorbij, maar waar de vaatwand openligt, raken ze collageen. Ze worden kleverig, krijgen uitsteeksels en klonteren samen tot een tijdelijke prop. Ze geven ook stoffen af die nog meer plaatjes lokken.\n\nDe derde stap is de eigenlijke stolling: een kettingreactie van stollingsfactoren die elkaar om beurten activeren. Aan het eind zet trombine het opgeloste eiwit fibrinogeen om in draden fibrine. Factor XIII knoopt die draden aan elkaar tot een stevig net dat de plaatjesprop vastzet.\n\n## Een voorbeeld\n\nJe snijdt in je vinger bij het snijden van een ajuin. De eerste seconden bloedt het flink, daarna minder. Dat is het vaatspasme en de plaatjesprop. Na een paar minuten zie je een glanzend, geleiachtig klonter: dat is het fibrinenet met ingevangen rode bloedcellen. Later droogt het op tot een korstje.\n\n## Wat onderzoek zegt\n\nHet klassieke model met drie stappen staat in standaard handboeken anatomie en fysiologie, zoals het open handboek van OpenStax. Daar lees je ook dat de stollingscascade twee startroutes kent. De externe route start door weefselschade en verloopt binnen seconden, de interne route start in het bloedvat zelf en duurt enkele minuten. Beide komen samen bij factor X, waarna trombine ontstaat.\n\n## Nuance of misverstand\n\nStolling is geen pure winst: een klonter op de verkeerde plek kan een bloedvat afsluiten, zoals bij een trombose. Daarom heeft je lichaam ook remmers en een systeem om klonters later weer af te breken. Wie bloedverdunners neemt, remt bewust een deel van deze cascade. Kleine sneetjes bloeden dan langer, maar dat is meestal geen reden tot paniek.\n\n## Wat je ermee doet\n\nDruk op een wonde helpt alle drie de stappen: het vat wordt dichtgedrukt en de prop krijgt rust om te vormen. Blijf dus ononderbroken drukken met een propere doek. Stopt een bloeding na een kwartier stevige druk niet, of spuit het bloed, bel dan 112.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een wondje dichten in 3 stappen</text><g opacity=\"0.25\"><rect x=\"10\" y=\"70\" width=\"100\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1. Knijpen</text><text x=\"60\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vat trekt samen</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><rect x=\"130\" y=\"70\" width=\"100\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2. Prop</text><text x=\"180\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">plaatjes kleven</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><rect x=\"250\" y=\"70\" width=\"100\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"300\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">3. Net</text><text x=\"300\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">fibrine-draden</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></g><line x1=\"112\" y1=\"105\" x2=\"126\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M126 105 L118 100 L118 110 Z\" fill=\"#fff\"/><line x1=\"232\" y1=\"105\" x2=\"246\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M246 105 L238 100 L238 110 Z\" fill=\"#fff\"/><g stroke=\"#ff6b9d\" stroke-width=\"2\"><line x1=\"260\" y1=\"160\" x2=\"276\" y2=\"195\"/><line x1=\"276\" y1=\"160\" x2=\"260\" y2=\"195\"/><line x1=\"276\" y1=\"160\" x2=\"292\" y2=\"195\"/><line x1=\"292\" y1=\"160\" x2=\"276\" y2=\"195\"/><line x1=\"292\" y1=\"160\" x2=\"308\" y2=\"195\"/><line x1=\"308\" y1=\"160\" x2=\"292\" y2=\"195\"/><line x1=\"308\" y1=\"160\" x2=\"324\" y2=\"195\"/><line x1=\"324\" y1=\"160\" x2=\"308\" y2=\"195\"/><line x1=\"324\" y1=\"160\" x2=\"340\" y2=\"195\"/><line x1=\"340\" y1=\"160\" x2=\"324\" y2=\"195\"/><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.6;0.7;0.95;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"130\" y=\"185\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">trombine maakt fibrine</text></svg>",
+   "quiz": {
+    "q": "Welk eiwit vormt het net dat een bloedprop verstevigt?",
+    "o": [
+     "Fibrine",
+     "Collageen",
+     "Hemoglobine"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "OpenStax Anatomy & Physiology: Hemostasis",
+     "u": "https://openstax.org/books/anatomy-and-physiology/pages/18-5-hemostasis"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Bij reanimatie ben jij het hart",
+   "body": "Stopt iemands hart, dan pompt niemand nog bloed naar de hersenen, behalve jij. De Europese reanimatierichtlijnen vragen 100 tot 120 borstcompressies per minuut, 5 à 6 centimeter diep, met zo weinig mogelijk pauzes. Een AED mag iedereen gebruiken, zonder opleiding: het toestel zegt wat je moet doen.",
+   "take": "Oefen het tempo eens op een kussen met een metronoom-app op 110 slagen per minuut: zo zit het ritme in je armen.",
+   "deep": "## Hoe het werkt\n\nBij een hartstilstand stopt de bloedsomloop. Zonder bloed krijgen de hersenen geen zuurstof meer. Borstcompressies nemen tijdelijk de pompfunctie over: door het borstbeen in te duwen pers je bloed uit het hart en de grote vaten naar buiten. Laat je de borst daarna volledig terugveren, dan stroomt het hart opnieuw vol.\n\nDaarom telt elke pauze. Bij elke onderbreking zakt de druk die je opbouwde, en het duurt enkele compressies voor die weer op peil is. Wie opgeleid is, wisselt 30 compressies af met 2 beademingen.\n\n## Een voorbeeld\n\nOp een sportclub in je gemeente zakt een supporter in elkaar. Hij reageert niet en ademt niet normaal. Iemand belt 112 en zet de telefoon op luidspreker, iemand anders haalt de AED aan de kantine. Jij begint meteen te duwen, midden op de borst, met gestrekte armen. Zodra de AED er is, zet je hem aan en volg je de gesproken instructies. Na een schok begin je meteen weer met 30 compressies.\n\n## Wat onderzoek zegt\n\nDe European Resuscitation Council publiceert om de paar jaar richtlijnen, de recentste in 2025. Die houden vast aan een diepte van minstens 5 maar niet meer dan 6 centimeter, een tempo van 100 tot 120 per minuut en zo weinig mogelijk onderbrekingen. De richtlijnen raden aan om op AED-borden te vermelden dat er geen opleiding nodig is, en meldkamers sturen omstanders actief naar een AED.\n\n## Nuance of misverstand\n\nEen AED is geen wondermiddel: het toestel geeft enkel een schok bij een hartritme dat met een schok te herstellen is. Bij andere stilstanden blijft het enkel aanraden om te duwen. Je compressies blijven dus de basis. Ook schrik om iets te breken is begrijpelijk, maar een gebroken rib geneest, een brein zonder zuurstof niet.\n\n## Wat je ermee doet\n\nVolg een korte cursus reanimatie bij een erkende organisatie en kijk waar de dichtstbijzijnde AED hangt op je werk, je sportclub en in je straat. Onthoud de volgorde: veiligheid, bellen naar 112, duwen, AED.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Jij bent de pomp: 100-120 keer per minuut</text><rect x=\"40\" y=\"150\" width=\"120\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">borstbeen</text><rect x=\"80\" y=\"60\" width=\"40\" height=\"60\" rx=\"6\" fill=\"#ffd166\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 30;0 0\" dur=\"0.55s\" repeatCount=\"indefinite\"/></rect><text x=\"100\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">duwen</text><text x=\"255\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">5-6 cm diep</text><text x=\"255\" y=\"105\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">30 x duwen</text><text x=\"255\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2 x beademen</text><text x=\"255\" y=\"155\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">AED: volg de stem</text></svg>",
+   "quiz": {
+    "q": "Hoe snel duw je volgens de Europese richtlijnen bij reanimatie?",
+    "o": [
+     "60 tot 80 keer per minuut",
+     "100 tot 120 keer per minuut",
+     "150 tot 170 keer per minuut"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Resuscitation Council UK: ERC 2025 Adult BLS",
+     "u": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+    },
+    {
+     "t": "ERC Guidelines 2021 BLS",
+     "u": "https://www.cprguidelines.eu/assets/guidelines/European-Resuscitation-Council-Guidelines-2021-Ba.pdf"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Je maag knort omdat hij aan het poetsen is",
+   "body": "Is je maag een tijdje leeg, dan start het migrerend motorisch complex: een golf van samentrekkingen die van je maag door je dunne darm trekt en voedselresten en bacteriën verder duwt. Die golf perst ook lucht en vocht voort, en dat hoor je. Eten onderbreekt het poetsritme meteen.",
+   "take": "Knort je buik in een stille vergadering? Een paar slokken water of een klein hapje onderbreekt de poetsgolf vaak.",
+   "deep": "## Hoe het werkt\n\nOok als je niet eet, ligt je spijsvertering niet stil. Ongeveer twee uur nadat je maag leeg is, start een vast patroon: het migrerend motorisch complex, kortweg MMC. Het bestaat uit drie fasen. Eerst is het rustig, dan volgen onregelmatige samentrekkingen en in fase drie komt een krachtige golf die van de maag of het begin van de dunne darm naar beneden wandelt.\n\nDie golf werkt als een huishoudster: hij veegt onverteerde resten, slijm en bacteriën richting dikke darm. Omdat er in een lege maag en darm vooral gas en wat vocht zitten, borrelt en gorgelt dat hoorbaar mee. Het hormoon motiline speelt een rol bij het op gang trekken van de golf.\n\n## Een voorbeeld\n\nJe hebt om 7 uur ontbeten en zit om half elf in een stille les of vergadering. Je maag is al een tijd leeg en de poetsgolf start: een luid gerommel dat iedereen hoort. Neem je een appel, dan stopt het MMC en schakelt je darm over op verteren.\n\n## Wat onderzoek zegt\n\nOnderzoekers maten al in 1999 met microfoons op de buik bij nuchtere mensen dat het geluid van maag en darm meeschommelt met de fasen van het migrerend motorisch complex. Fysiologiehandboeken van onder meer Colorado State University beschrijven het MMC als een schoonmaakproces dat door eten meteen wordt onderbroken. Onderzoekers linken het ook aan hongersignalen.\n\n## Nuance of misverstand\n\nKnorren betekent niet automatisch honger. Je buik maakt ook geluid tijdens het verteren na een maaltijd, maar met een volle maag dempt de inhoud het geluid. Een stille buik is ook geen teken van ziekte. Wie wel last heeft van veel opgeblazenheid, pijn of veranderende stoelgang, laat dat best nakijken.\n\n## Wat je ermee doet\n\nGun je darmen pauzes tussen maaltijden: constant knabbelen onderbreekt telkens het poetsritme. Wil je in een stil moment geen geknor, eet dan op tijd iets kleins.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Lege maag: een poetsgolf trekt voorbij</text><path d=\"M30 120 C70 60 110 180 150 120 S230 60 270 120 S330 170 340 120\" fill=\"none\" stroke=\"#fff\" stroke-width=\"14\" stroke-opacity=\"0.3\" stroke-linecap=\"round\"/><path d=\"M30 120 C70 60 110 180 150 120 S230 60 270 120 S330 170 340 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-dasharray=\"40 400\"><animate attributeName=\"stroke-dashoffset\" values=\"40;-400\" dur=\"5s\" repeatCount=\"indefinite\"/></path><circle r=\"5\" fill=\"#06d6a0\"><animateMotion dur=\"5s\" repeatCount=\"indefinite\" path=\"M30 120 C70 60 110 180 150 120 S230 60 270 120 S330 170 340 120\"/></circle><text x=\"40\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">maag</text><text x=\"320\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">dunne darm</text><text x=\"180\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">knijpen duwt lucht en vocht: grrr</text></svg>",
+   "quiz": {
+    "q": "Wat stopt het migrerend motorisch complex meteen?",
+    "o": [
+     "Slapen",
+     "Diep ademen",
+     "Iets eten"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Scientific American: Why does your stomach growl?",
+     "u": "https://www.scientificamerican.com/article/why-does-your-stomach-gro/"
+    },
+    {
+     "t": "Colorado State: Migrating motor complex",
+     "u": "https://vivo.colostate.edu/hbooks/pathphys/digestion/stomach/mmcomplex.html"
+    },
+    {
+     "t": "PubMed: GI sounds and MMC (1999)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/10022632/"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Coeliakie is geen allergie maar een aanval op jezelf",
+   "body": "Bij coeliakie zet gluten je afweer aan om je eigen dunne darm aan te vallen. De darmvlokken vlakken af, waardoor je minder voedingsstoffen opneemt. Ongeveer 1 procent van de mensen heeft het, vaak zonder het te weten. Een bloedtest op antistoffen werkt alleen betrouwbaar zolang je nog gluten eet.",
+   "take": "Vermoed je coeliakie? Stop nog niet met gluten voor je getest bent, anders kan de bloedtest vals geruststellend zijn.",
+   "deep": "## Hoe het werkt\n\nGluten is een eiwit uit tarwe, rogge en gerst. Bij mensen met coeliakie, die er een erfelijke aanleg voor hebben, zet een stukje van dat eiwit het afweersysteem op scherp. Dat valt dan niet alleen de gluten aan, maar ook het slijmvlies van de dunne darm. Het lichaam maakt antistoffen tegen een eigen enzym, tissue-transglutaminase, of kortweg tTG.\n\nDe ontsteking beschadigt de darmvlokken, de duizenden vingertjes die het oppervlak van je darm vergroten. Ze worden korter en vlakker, en je neemt minder ijzer, vitamines en andere voedingsstoffen op.\n\n## Een voorbeeld\n\nEen jonge vrouw uit Gent heeft al jaren bloedarmoede en is vaak moe. IJzerpillen helpen maar half. Uiteindelijk vraagt haar huisarts een bloedtest op tTG-antistoffen aan: hoog. Een kijkonderzoek met biopsie bevestigt de diagnose. Na enkele maanden strikt glutenvrij eten herstelt haar darm en stijgt haar ijzer.\n\n## Wat onderzoek zegt\n\nVolgens een overzicht in de Amerikaanse StatPearls-reeks van de NIH treft coeliakie ongeveer 1 procent van de wereldbevolking: bloedtesten wijzen op 1,4 procent, biopsiestudies op 0,7 procent. Harvard Health benadrukt dat het een auto-immuunziekte is en geen allergie. Wie strikt glutenvrij eet, ziet klachten vaak binnen enkele weken verbeteren, en de darmvlokken herstellen meestal binnen enkele maanden.\n\n## Nuance of misverstand\n\nCoeliakie is niet hetzelfde als een tarweallergie, waarbij antistoffen van een ander type een snelle reactie geven, en ook niet hetzelfde als glutengevoeligheid zonder darmschade. Bovendien geeft coeliakie lang niet altijd buikklachten: vermoeidheid, bloedarmoede of een trage groei bij kinderen kunnen de enige signalen zijn. Een glutenvrij dieet 'om te proberen' maakt de diagnose achteraf net moeilijker.\n\n## Wat je ermee doet\n\nHeb je aanhoudende klachten of coeliakie in de familie, vraag je huisarts dan naar een bloedtest, terwijl je nog normaal eet. Krijg je de diagnose, dan is een levenslang strikt glutenvrij dieet de enige behandeling. Een diëtist helpt je om verborgen gluten in sauzen, soepen en bewerkte producten te herkennen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Darmvlokken bij coeliakie</text><rect x=\"60\" y=\"70\" width=\"18\" height=\"90\" rx=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"90;20;20;90\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"70;140;140;70\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"90\" y=\"70\" width=\"18\" height=\"90\" rx=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"90;20;20;90\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"70;140;140;70\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"120\" y=\"70\" width=\"18\" height=\"90\" rx=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"90;20;20;90\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"70;140;140;70\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"150\" y=\"70\" width=\"18\" height=\"90\" rx=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"90;20;20;90\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"70;140;140;70\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"180\" y=\"70\" width=\"18\" height=\"90\" rx=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"90;20;20;90\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"70;140;140;70\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"210\" y=\"70\" width=\"18\" height=\"90\" rx=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"90;20;20;90\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"70;140;140;70\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"240\" y=\"70\" width=\"18\" height=\"90\" rx=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"90;20;20;90\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"70;140;140;70\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"270\" y=\"70\" width=\"18\" height=\"90\" rx=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"90;20;20;90\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"70;140;140;70\" keyTimes=\"0;0.35;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><line x1=\"40\" y1=\"162\" x2=\"320\" y2=\"162\" stroke=\"#fff\" stroke-width=\"2\"/><g><text x=\"180\" y=\"190\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">gluten: afweer valt aan, vlokken vlakken af</text><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.5;0.55;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g><g opacity=\"0\"><text x=\"180\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">glutenvrij: vlokken groeien terug</text><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.6;0.65;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g></svg>",
+   "quiz": {
+    "q": "Waarom eet je best nog gluten vóór een coeliakietest?",
+    "o": [
+     "Omdat gluten de darm beschermt",
+     "Omdat de antistoffen anders kunnen dalen en de test misleidt",
+     "Omdat de test gluten in je bloed meet"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Harvard Health: Celiac disease",
+     "u": "https://www.health.harvard.edu/a-to-z/celiac-disease-non-tropical-sprue-a-to-z"
+    },
+    {
+     "t": "NCBI StatPearls: Celiac disease",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK441900/"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Je lymfevaten pompen zelf, kamertje per kamertje",
+   "body": "Elke dag lekt er vocht uit je haarvaten. Het meeste gaat terug, maar enkele liters moeten via je lymfevaten terug naar je bloed. Die vaten zijn niet passief: ze bestaan uit korte segmenten met eigen spiertjes en kleppen, die als mini-hartjes knijpen. Je spieren en ademhaling helpen een handje.",
+   "take": "Lange vlucht of autorit? Beweeg je voeten en kuiten regelmatig: dat helpt lymfe en bloed terugstromen en voorkomt dikke enkels.",
+   "deep": "## Hoe het werkt\n\nJe bloed duwt voortdurend wat vocht door de wanden van de haarvaten naar het weefsel. Handboeken rekenen met ongeveer 20 liter per dag, waarvan zo'n 17 liter terug in de bloedvaten gaat. De rest moet via het lymfestelsel afgevoerd worden.\n\nKleine lymfevaatjes nemen dat weefselvocht op. Het stroomt door grotere verzamelvaten, langs lymfeklieren waar afweercellen het controleren, en komt uiteindelijk onderaan je hals in grote aders terecht. De verzamelvaten zijn opgedeeld in korte kamertjes, lymfangionen, met een klep aan elke kant. De spiercellen in de wand knijpen ritmisch samen, en de kleppen zorgen dat het vocht maar één kant op kan.\n\n## Een voorbeeld\n\nNa een busreis van tien uur naar Zuid-Frankrijk zijn je enkels opgezwollen. Uren stilzitten betekent dat je kuitspieren weinig meeknijpen en dat de zwaartekracht vocht naar je voeten trekt. Een avond wandelen of met je benen omhoog liggen, en het vocht is grotendeels weg.\n\n## Wat onderzoek zegt\n\nHet bekende verhaal is dat het lymfestelsel geen pomp heeft. Overzichtsartikels van fysiologen, onder meer in Physiology News, leggen uit dat dat te simpel is: verzamelvaten pompen zelf, vergelijkbaar met de kamers van een hart, en dat zelfs tegen een drukverschil in. Spieren, ademhaling en het kloppen van naburige slagaders helpen mee. Over hoeveel lymfe er dagelijks terugvloeit, verschillen de schattingen: handboeken noemen 3 liter, onderzoeksartikels 4 tot 8 liter.\n\n## Nuance of misverstand\n\nEr wordt veel beloofd rond lymfedrainage en 'ontgiften'. Manuele lymfedrainage heeft een plaats bij echt lymfoedeem, bijvoorbeeld na een borstkankeroperatie, maar een gezond lymfestelsel hoeft niet 'leeggemasseerd' te worden. Gezwollen lymfeklieren bij een verkoudheid zijn dan weer een teken dat je afweer aan het werk is.\n\n## Wat je ermee doet\n\nBeweeg regelmatig, zeker bij lang zitten of staan. Merk je dat een arm of been blijvend dikker is dan het andere, laat dat dan door je huisarts bekijken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Lymfevat: kamertjes die zelf knijpen</text><rect x=\"30\" y=\"95\" width=\"70\" height=\"30\" rx=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"30;18;30\" dur=\"3s\" begin=\"0.0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"95;101;95\" dur=\"3s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></rect><rect x=\"105\" y=\"95\" width=\"70\" height=\"30\" rx=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"30;18;30\" dur=\"3s\" begin=\"0.75s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"95;101;95\" dur=\"3s\" begin=\"0.75s\" repeatCount=\"indefinite\"/></rect><rect x=\"180\" y=\"95\" width=\"70\" height=\"30\" rx=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"30;18;30\" dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"95;101;95\" dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></rect><rect x=\"255\" y=\"95\" width=\"70\" height=\"30\" rx=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"30;18;30\" dur=\"3s\" begin=\"2.25s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"95;101;95\" dur=\"3s\" begin=\"2.25s\" repeatCount=\"indefinite\"/></rect><path d=\"M100 98 L106 110 L100 122\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M175 98 L181 110 L175 122\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M250 98 L256 110 L250 122\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M325 98 L331 110 L325 122\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle r=\"5\" fill=\"#06d6a0\"><animateMotion dur=\"3s\" repeatCount=\"indefinite\" path=\"M35 110 L330 110\"/></circle><text x=\"60\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">weefselvocht</text><text x=\"300\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">naar ader</text><line x1=\"150\" y1=\"175\" x2=\"230\" y2=\"175\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M230 175 L222 170 L222 180 Z\" fill=\"#06d6a0\"/><text x=\"180\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kleppen laten maar één kant op</text></svg>",
+   "quiz": {
+    "q": "Wat zorgt ervoor dat lymfe maar in één richting stroomt?",
+    "o": [
+     "Het hart",
+     "Een vaste druk in je buik",
+     "Kleppen tussen de kamertjes"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "PMC: Lymphatic pumping (review)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6459625/"
+    },
+    {
+     "t": "Physiology News: myogenic response lymphatics",
+     "u": "https://www.physoc.org/magazine-articles/the-unique-and-important-role-of-the-myogenic-response-in-the-lymphatic-system/"
+    },
+    {
+     "t": "Anatomy & Physiology: The Lymphatic System",
+     "u": "https://uen.pressbooks.pub/anatomyphysiology/chapter/the-lymphatic-system/"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Rook van bosbranden gelinkt aan iets meer borstkanker",
+   "body": "Het Amerikaanse NIH volgde 48.351 vrouwen uit de Sister Study zo'n twaalf jaar. Wie per jaar 21 rookdagen van bosbranden meer kreeg, had ongeveer 8 procent meer kans op borstkanker. Het verband was het sterkst bij vrouwen die nooit rookten. Het gaat om een observationele studie, gepubliceerd begin december 2026 in JNCI.",
+   "take": "Bij zware rookpluimen van een brand: blijf binnen, ramen dicht. Dat beschermt je longen nu al, los van dit kankeronderzoek.",
+   "deep": "## Hoe het werkt\n\nBosbrandrook bevat veel fijnstof van minder dan 2,5 micrometer, PM2,5. Die deeltjes dringen diep in je longen en kunnen in je bloed terechtkomen. Ze dragen stoffen mee die ontstekingen en schade aan DNA kunnen veroorzaken. Of en hoe dat precies tot borstkanker leidt, is nog niet bewezen.\n\nDe onderzoekers schatten voor elke deelneemster hoeveel bosbrandfijnstof er rond haar woonadres hing, op een raster van 10 bij 10 kilometer. Daarna keken ze wie in de jaren nadien borstkanker kreeg.\n\n## Een voorbeeld\n\nDe Sister Study volgt vrouwen in de Verenigde Staten van wie een zus borstkanker had. Ze werden ingeschreven tussen 2003 en 2009. In de opvolgperiode kregen 4.015 van hen borstkanker. Vrouwen die meer dagen met bosbrandrook kenden, kregen iets vaker de diagnose.\n\n## Wat onderzoek zegt\n\nHet team van Ish en collega's van het NIEHS, onderdeel van het NIH, publiceerde de resultaten in het Journal of the National Cancer Institute; het NIH verspreidde de studie op 4 december 2026. Per 21 extra rookdagen lag het risico ongeveer 8 procent hoger (hazard ratio 1,08). Bij vrouwen die nooit gerookt hadden was dat 17 procent. De onderzoekers denken dat het effect van tabaksrook dat van bosbrandrook bij rooksters kan maskeren.\n\n## Nuance of misverstand\n\nDit is een verband, geen bewijs van oorzaak. Blootstelling werd geschat op basis van het woonadres, niet gemeten bij elke vrouw, en mensen brengen ook tijd binnen of elders door. De groep bestaat bovendien uit vrouwen met een hoger familiaal risico. Het absolute extra risico is klein. De onderzoekers zeggen zelf dat verder onderzoek nodig is. Voor België, met weinig grote bosbranden, is de directe vertaalslag beperkt.\n\n## Wat je ermee doet\n\nNeem luchtkwaliteitswaarschuwingen ernstig, ook bij branden in de buurt. Ga voor borstkankerscreening in op de uitnodiging van het bevolkingsonderzoek en bespreek een familiaal risico met je huisarts.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">48.351 vrouwen, ~12 jaar gevolgd</text><path d=\"M40 190 L60 150 L80 190 Z\" fill=\"#ff6b9d\"/><path d=\"M70 190 L88 160 L106 190 Z\" fill=\"#ffd166\"/><circle cx=\"80\" cy=\"140\" r=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animateMotion dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\" path=\"M0 0 C40 -40 120 -60 200 -50\"/><animate attributeName=\"r\" values=\"6;16\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"80\" cy=\"140\" r=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animateMotion dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\" path=\"M0 0 C40 -40 120 -60 200 -50\"/><animate attributeName=\"r\" values=\"6;16\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"80\" cy=\"140\" r=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animateMotion dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\" path=\"M0 0 C40 -40 120 -60 200 -50\"/><animate attributeName=\"r\" values=\"6;16\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></circle><rect x=\"220\" y=\"130\" width=\"120\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"280\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">+21 rookdagen</text><text x=\"280\" y=\"177\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">≈ 8% meer risico</text><text x=\"110\" y=\"210\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verband, geen bewijs van oorzaak</text></svg>",
+   "quiz": {
+    "q": "Bij welke groep was het verband tussen bosbrandrook en borstkanker het sterkst?",
+    "o": [
+     "Vrouwen die nooit rookten",
+     "Vrouwen die veel rookten",
+     "Vrouwen jonger dan 20"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "NIH news release (dec 2026)",
+     "u": "https://www.nih.gov/news-events/news-releases/nih-study-finds-exposure-fine-particulate-matter-wildfires-may-be-associated-breast-cancer-risk"
+    },
+    {
+     "t": "PubMed: Ish et al., JNCI 2026",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43132104/"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Göbekli Tepe: monumenten van vóór de landbouw",
+   "body": "In Zuidoost-Turkije staan T-vormige stenen pijlers van meerdere meters hoog, versierd met vossen, slangen en everzwijnen. Ze werden gebouwd tussen ongeveer 9600 en 8200 v.C., door mensen die nog geen landbouw kenden: alle dierenbotten op de site zijn van wilde dieren. Dat is ruim zesduizend jaar vóór Stonehenge.",
+   "take": "Bezoek je Turkije? Göbekli Tepe ligt bij Şanlıurfa en staat sinds 2018 op de UNESCO-werelderfgoedlijst.",
+   "deep": "## Hoe het werkt\n\nGöbekli Tepe is een heuvel in de buurt van Şanlıurfa, in het zuidoosten van Turkije. Vanaf 1995 groef de Duitse archeoloog Klaus Schmidt er ronde en ovale bouwwerken op. In die omheiningen staan grote kalkstenen pijlers in een T-vorm. Sommige hebben armen en handen in reliëf: Schmidt zag er gestileerde mensen in. Andere zijn versierd met dieren zoals vossen, slangen, gazellen en leeuwen.\n\nDe bouwers moesten tonnen zware blokken uit de rots hakken en verplaatsen, zonder metaal, zonder wiel en zonder trekdieren.\n\n## Een voorbeeld\n\nVergelijk het met de bekendste prehistorische bouwwerken die je kent. Stonehenge werd ruwweg rond 3000 v.C. begonnen, de piramides van Gizeh rond 2500 v.C. Göbekli Tepe is duizenden jaren ouder dan beide, en dateert uit een tijd waarin men in onze streken nog jaagde, viste en verzamelde.\n\n## Wat onderzoek zegt\n\nUNESCO zette de site in 2018 op de werelderfgoedlijst en dateert de bouwwerken tussen ongeveer 9600 en 8200 v.C., in het pre-keramische neolithicum. UNESCO noemt het een van de eerste uitingen van monumentale architectuur door mensen. Alle dierenbotten die gevonden werden, zijn van wilde soorten. Schmidt opperde daarom dat jager-verzamelaars de monumenten bouwden voor ze landbouw hadden, en dat zulke grote samenkomsten de stap naar landbouw misschien zelfs hielpen.\n\n## Nuance of misverstand\n\nSchmidt zag Göbekli Tepe als een heiligdom zonder vaste bewoners. Latere opgravingen vonden sporen van woningen, en de huidige onderzoekers zien het eerder als een nederzetting waar ook rituelen plaatsvonden. 'De oudste tempel ter wereld' is dus een populaire, maar betwiste titel. Ook de datering steunt vooral op materiaal uit de opvulling, niet op de stenen zelf.\n\n## Wat je ermee doet\n\nOnthoud vooral het idee: grote bouwprojecten en gedeelde rituelen kwamen misschien niet na de landbouw, maar ervoor. Wie dat boeiend vindt, kan de opgravingen volgen via het Duits Archeologisch Instituut.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eerst de tempel, dan de akker?</text><line x1=\"20\" y1=\"120\" x2=\"340\" y2=\"120\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"110\" x2=\"40\" y2=\"130\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"40\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Göbekli Tepe</text><text x=\"40\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">9500 v.C.</text><line x1=\"260\" y1=\"110\" x2=\"260\" y2=\"130\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"260\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Stonehenge</text><text x=\"260\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3000 v.C.</text><line x1=\"320\" y1=\"110\" x2=\"320\" y2=\"130\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"320\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nu</text><text x=\"320\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2026</text><circle cx=\"40\" cy=\"120\" r=\"6\" fill=\"#ff6b9d\"><animate attributeName=\"cx\" values=\"40;260\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"150\" y=\"185\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ruim 6000 jaar verschil</text><rect x=\"30\" y=\"160\" width=\"14\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"22\" y=\"160\" width=\"30\" height=\"8\" fill=\"#ffd166\"/></svg>",
+   "quiz": {
+    "q": "Wat wijst erop dat de bouwers van Göbekli Tepe nog geen landbouw kenden?",
+    "o": [
+     "Er staan geen huizen",
+     "De pijlers zijn van hout",
+     "Alle dierenbotten zijn van wilde dieren"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Google Arts & Culture / UNESCO: Göbekli Tepe",
+     "u": "https://artsandculture.google.com/story/g%C3%B6bekli-tepe-turkey-unesco/3wXxoXJ7tDcpLA?hl=en"
+    },
+    {
+     "t": "World History Encyclopedia: Göbekli Tepe",
+     "u": "https://www.worldhistory.org/Gobekli_Tepe/"
+    },
+    {
+     "t": "National Geographic: Göbekli Tepe",
+     "u": "https://www.nationalgeographic.com/history/article/gobekli-tepe"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Het schrift begon als boekhouding, niet als poëzie",
+   "body": "De oudste kleitabletten uit Uruk, in het huidige Irak, dateren van rond 3300 v.C. Ze bevatten geen verhalen maar rekeningen: aantallen schapen, graan, arbeiders. Van de ongeveer 5.600 tabletten uit de vroegste lagen is het overgrote deel administratie. Pas eeuwen later schreven Mesopotamiërs er ook wetten en verhalen mee.",
+   "take": "Begin een nieuw systeem, zoals een huishoudboekje, klein: eerst gewoon tellen wat binnen en buiten gaat, de rest volgt.",
+   "deep": "## Hoe het werkt\n\nIn de steden van Mesopotamië, met Uruk als grootste, moesten tempels en paleizen bijhouden wie wat leverde en ontving. Schrijvers drukten met een rietstengel tekens in natte klei. De vroegste vorm noemen onderzoekers proto-spijkerschrift: tekens voor getallen, gecombineerd met tekens voor zaken als graan, vee en personen.\n\nLater werden de tekens abstracter en kregen ze de typische wigvorm die het spijkerschrift zijn naam gaf. Toen konden schrijvers ook klanken en woorden van gesproken taal noteren, en zo ook brieven, wetten en verhalen.\n\n## Een voorbeeld\n\nStel je een tempelmagazijn in Uruk voor. Een herder brengt vijf schapen binnen. De schrijver drukt vijf keer het getalteken in de klei, zet er het teken voor schaap naast en eventueel de naam of het zegel van de herder. Zo'n tablet werkt als een ontvangstbewijs, net zoals je kasticket vandaag.\n\n## Wat onderzoek zegt\n\nVolgens het Cuneiform Digital Library Initiative van UCLA zijn er uit de vroegste lagen van Uruk, de periodes Uruk IV en III, ongeveer 2.000 en 3.600 tabletten bekend. Het grootste deel zijn administratieve rekeningen over mensen, vee en graan. De Amerikaanse archeologe Denise Schmandt-Besserat (Universiteit van Texas) stelde dat het schrift groeide uit kleine kleifiches waarmee goederen werden geteld, en die in kleibollen werden verzegeld met hun afdruk aan de buitenkant.\n\n## Nuance of misverstand\n\nDie fiches-theorie is populair maar betwist. Andere onderzoekers zien meer invloed van tekens op cilinderzegels, en veel fiches werden gevonden buiten een administratieve context, zelfs in kindergraven. Dat boekhouding centraal stond bij het ontstaan van het spijkerschrift, wordt wel breed aanvaard. Ook de datering schuift: sommigen vinden 3200 v.C. te laat.\n\n## Wat je ermee doet\n\nDenk eraan als je volgende keer een factuur invult: je doet wat de eerste schrijvers deden. Wie zelf zo'n oude tablet wil zien, kan terecht in de collectie van het Louvre of het British Museum.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van tellen naar schrijven</text><g opacity=\"0.25\"><rect x=\"15\" y=\"80\" width=\"95\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"62\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kleifiches</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><rect x=\"132\" y=\"80\" width=\"95\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"179\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tekens in klei</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><rect x=\"250\" y=\"80\" width=\"95\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"297\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">spijkerschrift</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.5;1\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></g><line x1=\"112\" y1=\"110\" x2=\"128\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M128 110 L120 105 L120 115 Z\" fill=\"#fff\"/><line x1=\"229\" y1=\"110\" x2=\"246\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M246 110 L238 105 L238 115 Z\" fill=\"#fff\"/><text x=\"62\" y=\"165\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">5 schapen</text><text x=\"180\" y=\"165\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">druk = getal</text><text x=\"297\" y=\"165\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wie gaf wat</text><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Uruk, rond 3300 v.C.</text></svg>",
+   "quiz": {
+    "q": "Wat stond er vooral op de oudste kleitabletten uit Uruk?",
+    "o": [
+     "Gedichten over goden",
+     "Rekeningen van goederen",
+     "Wetten van de koning"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "CDLI / UCLA: Englund over proto-spijkerschrift",
+     "u": "https://cdli.ucla.edu/staff/englund/publications/englund2011a.pdf"
+    },
+    {
+     "t": "UT Austin: From Accounting to Writing",
+     "u": "https://sites.utexas.edu/dsb/tokens/from-accounting-to-writing/"
+    },
+    {
+     "t": "Language Log: Mesopotamian seals and writing",
+     "u": "https://languagelog.ldc.upenn.edu/nll/?p=66964"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Begijnen woonden samen, zonder eeuwige gelofte",
+   "body": "Begijnen waren vrome vrouwen die samenleefden in een begijnhof, maar geen kloosterzusters. Ze legden geen eeuwige geloften af, mochten vertrekken om te trouwen en verdienden hun eigen brood, vaak in de textielnijverheid. Dertien Vlaamse begijnhoven staan sinds 1998 op de UNESCO-lijst. De laatste begijn, Marcella Pattyn, stierf in 2013 in Kortrijk.",
+   "take": "Zoek het dichtstbijzijnde begijnhof op, bijvoorbeeld in Lier, Diest of Kortrijk, en wandel er eens bewust doorheen.",
+   "deep": "## Hoe het werkt\n\nEen begijnhof is een ommuurde wijk met huisjes rond een hof en een kerk. Begijnen beloofden kuisheid en gehoorzaamheid zolang ze in het hof woonden, maar dat waren eenvoudige beloften, geen plechtige kloostergeloften. Ze konden dus vertrekken, bijvoorbeeld om te trouwen.\n\nBegijnen onderhielden zichzelf met handenarbeid. In de Lage Landen werkten veel van hen in de lucratieve wolnijverheid van de steden, of verzorgden zieken. Zo boden begijnhoven alleenstaande vrouwen en weduwen in de middeleeuwen een zeldzame combinatie van veiligheid, gemeenschap en eigen inkomen.\n\n## Een voorbeeld\n\nWandel door het Groot Begijnhof van Leuven of het begijnhof van Brugge en je ziet de typische opbouw: een poort die 's avonds dichtging, rijtjes huizen, een groen plein en de begijnhofkerk. Vandaag zijn de huisjes meestal gewone woningen, maar de rust en de structuur van toen zijn nog altijd voelbaar zodra je door de poort stapt.\n\n## Wat onderzoek zegt\n\nVolgens Britannica verschenen de eerste groepen van zulke 'heilige vrouwen' tegen het einde van de twaalfde eeuw in Luik. UNESCO zette in 1998 dertien Vlaamse begijnhoven op de werelderfgoedlijst, onder meer in Brugge, Dendermonde, Diest, Gent, Hoogstraten, Kortrijk, Leuven, Lier, Mechelen, Sint-Truiden, Tongeren en Turnhout. Marcella Pattyn, geboren in 1920 in Belgisch-Congo, overleed op 14 april 2013 in Kortrijk op 92-jarige leeftijd; ze geldt als de laatste traditionele begijn.\n\n## Nuance of misverstand\n\nDe naam begijn komt niet zeker van de Luikse priester Lambert le Bègue, zoals vaak verteld wordt: die verklaring wordt door onderzoekers niet meer aanvaard. Begijnen waren ook niet overal welkom. De Kerk wantrouwde soms vrouwen die vroom leefden buiten een erkende kloosterorde, en in de veertiende eeuw kregen ze het hard te verduren.\n\n## Wat je ermee doet\n\nBegijnhoven tonen dat 'samenhuizen' met gedeelde voorzieningen geen modern idee is: vrouwen deelden er al eeuwen geleden een kerk, een hof en soms een ziekenzaal. Ben je benieuwd, kies dan een rustige ochtend en neem de tijd voor een bezoek.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een stad in de stad</text><path d=\"M60 70 L75 55 L90 70 L90 95 L60 95 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M110 70 L125 55 L140 70 L140 95 L110 95 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M160 70 L175 55 L190 70 L190 95 L160 95 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M210 70 L225 55 L240 70 L240 95 L210 95 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M260 70 L275 55 L290 70 L290 95 L260 95 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"70\" y=\"110\" width=\"220\" height=\"60\" rx=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"180\" y=\"145\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">hof met kerk</text><circle r=\"6\" fill=\"#ffd166\"><animateMotion dur=\"8s\" repeatCount=\"indefinite\" path=\"M70 110 L290 110 L290 170 L70 170 Z\"/></circle><text x=\"180\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geen eeuwige gelofte: vrij om te vertrekken</text></svg>",
+   "quiz": {
+    "q": "Wat mocht een begijn, in tegenstelling tot een kloosterzuster?",
+    "o": [
+     "Het begijnhof verlaten om te trouwen",
+     "Priester worden",
+     "Belastingen innen voor de stad"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "UNESCO: Flemish Béguinages",
+     "u": "https://whc.unesco.org/en/list/855/"
+    },
+    {
+     "t": "Britannica: Beguines",
+     "u": "https://www.britannica.com/topic/Beguines"
+    },
+    {
+     "t": "Wikipedia: Marcella Pattyn",
+     "u": "https://en.wikipedia.org/wiki/Marcella_Pattyn"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "190 jaar lang keek men naar de verkeerde grafkamer",
+   "body": "Sinds 1837 dacht men dat de centrale ruimte in de piramide van farao Sahura in Aboesir zijn grafkamer was. Een Egyptisch-Duits team onder Mohamed Ismail Khaled toont nu aan dat het een voorkamer is. De echte grafkamer, 8,85 bij 3,65 meter, ligt erachter, met brokstukken van een basalten sarcofaag. Gemeld begin december 2026.",
+   "take": "Lees een 'vaststaand feit' in een oud boek kritisch: één vroege vergissing kan eeuwen meegaan als niemand opnieuw kijkt.",
+   "deep": "## Hoe het werkt\n\nSahura was een koning van de vijfde dynastie, zo'n 4.500 jaar geleden. Zijn piramide in Aboesir, ten zuiden van Caïro, is zwaar beschadigd. Binnenin lagen ingestorte blokken en puin, waardoor ontdekkingsreizigers niet overal geraakten.\n\nSinds 2019 werkt een Egyptisch-Duits team onder leiding van Mohamed Ismail Khaled, verbonden aan de Universiteit van Würzburg, aan het stutten en opmeten van de gangen. In 2023 vonden ze al acht onbekende opslagkamers. Nu blijkt dat achter de westmuur van de zogenaamde grafkamer een doorgang zat naar de echte grafkamer.\n\n## Een voorbeeld\n\nIn 1837 kroop de Britse ingenieur John Perring de piramide binnen. Gevallen stenen versperrden zijn weg, en hij nam de centrale ruimte die hij bereikte voor de grafkamer. Latere onderzoekers namen die interpretatie over. Pas toen het team het puin wegwerkte en alles opnieuw opmat, viel op dat de kamer eigenlijk een voorkamer was.\n\n## Wat onderzoek zegt\n\nVolgens de verslagen in onder meer HeritageDaily en La Brújula Verde, op basis van een artikel in het Journal of Egyptian Archaeology, meet de echte kamer ongeveer 8,85 bij 3,65 meter. De onderzoekers noemen het de grootste met zekerheid gedocumenteerde koninklijke grafkamer van de piramides uit de vijfde en zesde dynastie. Een kalkstenen balk van ongeveer negen meter lang en zo'n 80 ton zwaar ligt als plafond. Ze vonden ook grote stukken van Sahura's basalten sarcofaag.\n\n## Nuance of misverstand\n\nEr ligt geen ongeschonden schat: de kamer werd in de oudheid al geplunderd, en de brokstukken zijn daar een spoor van. Sommige details, zoals de exacte positie van de doorgang, worden in de verslagen verschillend beschreven. Het nieuws gaat vooral over een correctie van onze kennis, niet over goud.\n\n## Wat je ermee doet\n\nGebruik dit verhaal als reminder dat wetenschap zichzelf bijstuurt. Ook bekende monumenten verdienen een frisse blik met nieuwe meettechnieken, zoals 3D-laserscans.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Piramide van Sahura, Aboesir</text><path d=\"M40 200 L180 60 L320 200 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"150\" y=\"150\" width=\"50\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"175\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voorkamer</text><rect x=\"212\" y=\"150\" width=\"50\" height=\"30\" rx=\"6\" fill=\"#ffd166\" opacity=\"0.2\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"300\" y=\"140\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">echte grafkamer</text><text x=\"300\" y=\"125\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">8,85 x 3,65 m</text><line x1=\"200\" y1=\"165\" x2=\"208\" y2=\"165\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M208 165 L200 160 L200 170 Z\" fill=\"#ffd166\"/><text x=\"80\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1837: Perring</text><text x=\"80\" y=\"106\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zag het mis</text></svg>",
+   "quiz": {
+    "q": "Wat bleek de ruimte die Perring in 1837 als grafkamer zag?",
+    "o": [
+     "Een schatkamer vol goud",
+     "Een voorkamer",
+     "Een tempel voor de koningin"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "HeritageDaily (dec 2026)",
+     "u": "https://www.heritagedaily.com/2026/12/archaeologists-identify-royal-burial-chamber-inside-pharaoh-sahuras-pyramid/160268"
+    },
+    {
+     "t": "La Brújula Verde (dec 2026)",
+     "u": "https://www.labrujulaverde.com/en/2026/12/burial-chamber-and-broken-basalt-sarcophagus-of-pharaoh-sahura-discovered-in-abusir-pyramid-beneath-80-tonnes-of-stone/"
+    },
+    {
+     "t": "Universiteit Würzburg: nieuwe kamers (2023)",
+     "u": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/neue-raeume-in-der-pyramide-von-sahura-entdeckt"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  }
+ ],
  "dives": [
   {
    "id": "2026-12-08",
