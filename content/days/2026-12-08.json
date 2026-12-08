@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:46:06Z",
+ "updated": "2026-12-08T05:46:54Z",
  "cards": [
   {
    "cat": "gezondheid",
@@ -1189,6 +1189,318 @@
     {
      "t": "Stanford GSB: Does Working from Home Work?",
      "u": "https://www.gsb.stanford.edu/faculty-research/publications/does-working-home-work-evidence-chinese-experiment"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Planbureau: spilindex in december, uitkeringen pas maart hoger",
+   "body": "Het Federaal Planbureau verwacht sinds 1 december dat de spilindex (102,29) nog in december 2026 wordt overschreden, en opnieuw in maart 2027. Uitkeringen, pensioenen en ambtenarenlonen stijgen dan met 2%, maar pas drie maanden later. De inflatie zou in december oplopen tot 5,6%, met gemiddeld 3,7% voor 2026 en 4,0% voor 2027.",
+   "take": "Krijg je een uitkering of pensioen? Reken de 2% pas vanaf maart in je budget, niet al in januari.",
+   "deep": "## Hoe het werkt\n\nDe spilindex is geen prijs, maar een drempel. Statbel berekent elke maand de gezondheidsindex: de consumptieprijsindex zonder alcohol, tabak en motorbrandstoffen. Daarvan neemt men het gemiddelde van de laatste vier maanden, de afgevlakte gezondheidsindex. Raakt dat gemiddelde de drempel, dan is de spilindex 'overschreden'.\n\nDan gebeuren er twee dingen. Sociale uitkeringen, pensioenen en de lonen in de openbare sector stijgen met 2%. En er wordt een nieuwe drempel gelegd, telkens 2% hoger: na 102,29 komt 104,34. Volgens VRT NWS volgt de verhoging drie maanden na de overschrijding.\n\n## Een voorbeeld\n\nStel dat je een pensioen van 1.800 euro per maand hebt. Wordt de spilindex in december 2026 overschreden, dan krijg je volgens de raming vanaf maart 2027 2% meer: 36 euro per maand. Als het Planbureau gelijk krijgt en de volgende drempel in maart 2027 al wordt geraakt, volgt een paar maanden later een tweede stap van 2%.\n\n## Wat onderzoek zegt\n\nHet Federaal Planbureau publiceert elke maand een inflatievooruitzicht. In de raming van 1 december 2026 gaat het uit van 5,6% inflatie in december, gemiddeld 3,7% voor heel 2026 en 4,0% voor 2027. Vorige maand dacht het nog aan 4,4% voor 2027. Het rekent met een olieprijs van gemiddeld 96 dollar per vat Brent in 2026 en 83 dollar in 2027. Een maand eerder verwachtte het de overschrijdingen nog in november en februari: de datums schuiven dus geregeld op.\n\n## Nuance of misverstand\n\nDe spilindex geldt niet voor iedereen. De meeste lonen in de privésector volgen de regels van hun paritair comité, vaak met een vaste indexering op een vast moment in het jaar. Een overschrijding van de spilindex betekent dus niet dat elk loon meteen mee stijgt. Bovendien loop je met een uitkering altijd wat achter: de prijzen stegen al maanden voor de verhoging komt.\n\nOok is het een raming. Een kleine prijsdaling van energie kan de overschrijding een maand opschuiven, zoals november al toonde.\n\n## Wat je ermee doet\n\nKijk op je loonfiche of bij je vakbond welk paritair comité je hebt en wanneer je loon geïndexeerd wordt. Leef je van een uitkering, hou dan voor de wintermaanden rekening met hogere energiefacturen vóór de 2% erbij komt. En volg de maandelijkse update van het Planbureau: de volgende verschijnt op 2 februari 2027.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Afgevlakte gezondheidsindex</text><line x1=\"40\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"95\" x2=\"330\" y2=\"95\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><text x=\"44\" y=\"88\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">spilindex 102,29</text><path id=\"p1\" d=\"M50 170 L100 160 L150 140 L200 118 L250 92 L300 70\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\"/><circle r=\"6\" fill=\"#06d6a0\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M50 170 L100 160 L150 140 L200 118 L250 92 L300 70\"/></circle><text x=\"60\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sep</text><text x=\"110\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">okt</text><text x=\"160\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nov</text><text x=\"210\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dec</text><text x=\"300\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maart</text><g opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.6;0.7;0.95;1\" dur=\"6s\" repeatCount=\"indefinite\"/><rect x=\"232\" y=\"120\" width=\"96\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"280\" y=\"138\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">uitkeringen</text><text x=\"280\" y=\"155\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">+2% in maart</text></g></svg>",
+   "quiz": {
+    "q": "Wanneer stijgen uitkeringen na een spilindexoverschrijding in december 2026?",
+    "o": [
+     "In maart 2027",
+     "Meteen in december",
+     "Pas in januari 2028"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "VRT NWS",
+     "u": "https://www.vrt.be/vrtnws/nl/2026/12/01/spilindex/"
+    },
+    {
+     "t": "Federaal Planbureau",
+     "u": "https://www.plan.be/en/data/consumer-price-index-inflation-forecasts"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Beurswinst in België: de eerste 10.000 euro blijft vrij",
+   "body": "Sinds 1 januari 2026 betaal je in België 10% belasting op winst bij de verkoop van aandelen, fondsen en ETF's. De eerste 10.000 euro meerwaarde per persoon per jaar is vrijgesteld. Winst van vóór 2026 telt niet: de waarde op 31 december 2025 geldt als startpunt. De wet verscheen op 21 april 2026 in het Belgisch Staatsblad.",
+   "take": "Noteer per belegging de waarde op 31 december 2025: die bepaalt welk deel van je winst ooit belastbaar wordt.",
+   "deep": "## Hoe het werkt\n\nDe meerwaardebelasting kijkt alleen naar gerealiseerde winst: je betaalt pas als je verkoopt. De winst is het verschil tussen verkoopprijs en aankoopprijs. Voor wat je al vóór 2026 bezat, vervangt de waarde op 31 december 2025 de aankoopprijs. Dat 'fotomoment' zorgt ervoor dat oude winsten buiten schot blijven.\n\nVan de winst van een jaar gaat eerst een vrijstelling af: 10.000 euro per belastingplichtige, geïndexeerd. Op het deel daarboven betaal je 10%. Gebruik je de vrijstelling niet, dan kun je volgens adviesbureaus beperkt sparen: 1.000 euro per jaar, tot een vrijstelling van maximaal 15.000 euro.\n\n## Een voorbeeld\n\nAnn bezit een wereldwijde ETF die op 31 december 2025 20.000 euro waard was. Ze verkoopt alles in december 2026 voor 35.000 euro. Haar meerwaarde is 15.000 euro. Daarvan is 10.000 euro vrijgesteld, op de overige 5.000 euro betaalt ze 10%: 500 euro. Had ze over twee jaren gespreid verkocht, met telkens minder dan 10.000 euro winst, dan betaalde ze niets.\n\n## Wat onderzoek zegt\n\nDe wet werd op 2 april 2026 goedgekeurd in de Kamer en op 21 april gepubliceerd. De FOD Financiën beschrijft het standaardtarief van 10% en de overdraagbare vrijstelling. Een circulaire (2026/C/74) gaf daarna uitleg over de praktische toepassing, onder meer de indexering van het vrijgestelde bedrag in latere jaren. Adviesbureau Deknudt Nelis wijst erop dat Belgische banken de belasting meteen kunnen inhouden, maar zonder rekening te houden met jouw vrijstelling.\n\n## Nuance of misverstand\n\nHet is geen vermogensbelasting: wie niets verkoopt, betaalt niets, hoe groot de koerswinst op papier ook is. En de vrijstelling is persoonlijk: een koppel heeft er twee. Laat een bank de 10% al inhouden, dan is dat niet altijd je eindafrekening; het vrijgestelde deel recupereer je via je belastingaangifte.\n\nDe regels zijn nieuw en worden nog verfijnd. Voor bijzondere gevallen, zoals aandelen in je eigen vennootschap, gelden andere tarieven.\n\n## Wat je ermee doet\n\nVraag bij je bank of broker de waarde van je posities op 31 december 2025 op en bewaar die. Plan grote verkopen zo dat je jaarlijks de vrijstelling benut in plaats van alles in één jaar te verkopen. En controleer bij je aangifte of er te veel is ingehouden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Meerwaarde sinds 31/12/2025</text><rect x=\"50\" y=\"110\" width=\"70\" height=\"80\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">20.000</text><text x=\"85\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">waarde 31/12/25</text><rect x=\"190\" y=\"110\" width=\"70\" height=\"80\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"225\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">basis</text><rect x=\"190\" y=\"70\" width=\"70\" height=\"40\" fill=\"#06d6a0\" opacity=\"0.8\"><animate attributeName=\"height\" values=\"0;40;40\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"110;70;70\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"190\" y=\"50\" width=\"70\" height=\"20\" fill=\"#ff6b9d\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.45;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"225\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verkoop 35.000</text><text x=\"268\" y=\"94\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">10.000 vrij</text><text x=\"268\" y=\"64\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">5.000 aan 10%</text><line x1=\"140\" y1=\"150\" x2=\"182\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M182 150 L176 153 L176 147 Z\" fill=\"#fff\"/></svg>",
+   "quiz": {
+    "q": "Welke waarde geldt als startpunt voor aandelen die je al vóór 2026 had?",
+    "o": [
+     "Je oorspronkelijke aankoopprijs",
+     "De waarde op 31 december 2025",
+     "De hoogste koers ooit"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "FOD Financiën",
+     "u": "https://fin.belgium.be/nl/particulieren/belastingaangifte/inkomsten/meerwaardebelasting"
+    },
+    {
+     "t": "RSM Belgium",
+     "u": "https://www.rsm.global/belgium/nl/insights/wet-tot-invoering-van-een-meerwaardebelasting-op-financiele-activa-belangrijkste-kenmerken-en-praktische-aandachtspunten"
+    },
+    {
+     "t": "Deknudt Nelis",
+     "u": "https://deknudtnelis.be/meerwaardebelasting-op-financiele-activa-eindelijk-een-definitief-kader/"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Je variabele woonlening mag hoogstens verdubbelen",
+   "body": "Een Belgische hypotheek met variabele rente kan niet eindeloos duurder worden. De wet zegt: de rente mag nooit meer dan het dubbele van de startrente worden. Bij een jaarlijks herzienbare lening mag ze bovendien in het tweede jaar hoogstens 1 procentpunt en in het derde jaar hoogstens 2 procentpunten boven de start uitkomen.",
+   "take": "Vergelijk bij een variabele lening ook het slechtste scenario: bereken je maandlast aan het dubbele van de startrente.",
+   "deep": "## Hoe het werkt\n\nBij een variabele rente ligt de rente niet voor de hele looptijd vast. Op afgesproken momenten wordt ze herzien, aan de hand van een officiële referentie-index die mee beweegt met de rente op de markt. Klimt die index, dan stijgt je rente; daalt ze, dan zakt je rente mee.\n\nDe Belgische wet op het hypothecair krediet, nu opgenomen in het Wetboek van economisch recht, legt daar grenzen op. Eén: de rente mag nooit meer dan verdubbelen ten opzichte van de beginrente. Twee: bij leningen die elk jaar herzien worden, geldt in de eerste jaren een extra rem.\n\n## Een voorbeeld\n\nJe leent in Gent aan een jaarlijks herzienbare rente van 3%. Stel dat de marktrente plots fors stijgt. In het tweede jaar kan je rente dan hoogstens 4% worden, in het derde jaar hoogstens 5%. Hoe hoog de markt ook gaat, 6% is het absolute plafond. Bij een lening van 200.000 euro op 25 jaar ligt de maandlast aan 3% rond 950 euro; zou 6% de hele looptijd gelden, dan loopt die op tot bijna 1.290 euro.\n\n## Wat onderzoek zegt\n\nTest-Aankoop en Wikifin, het financiële educatieplatform van de FSMA, beschrijven beide de verdubbelingsregel. Advocatenkantoor Clabots verwijst voor de stappen van 1 en 2 procentpunt naar artikel VII.143 van het Wetboek van economisch recht. Daarnaast bestaan formules als 5/5/5: de rente ligt dan enkele jaren vast en mag daarna maximaal een afgesproken aantal procentpunten stijgen of dalen.\n\n## Nuance of misverstand\n\nEen 'beschermde' variabele rente is geen garantie op een lage rente. Verdubbelen klinkt beperkt, maar op een lening van honderdduizenden euro's is het verschil groot. Bovendien bepaalt je contract vaak strengere grenzen (een 'cap') dan de wet; de wettelijke regel is alleen het minimum aan bescherming.\n\nOmgekeerd geldt: zakt de markt, dan profiteer je mee, wat een vaste rente niet doet.\n\n## Wat je ermee doet\n\nVraag bij elke offerte naar de referentie-index, de herzieningsmomenten en het maximum (cap). Reken je maandlast uit aan die maximale rente en vraag jezelf af of je die kunt dragen. Lukt dat niet, kies dan een vaste rente of een formule met een lange vaste periode.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wettelijke rem op variabele rente</text><line x1=\"50\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"40\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"50\" y1=\"55\" x2=\"330\" y2=\"55\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><text x=\"232\" y=\"50\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">nooit boven 6%</text><path d=\"M50 145 L110 145 L110 100 L170 100 L170 55 L330 55\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"56\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">3%</text><text x=\"116\" y=\"92\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">max 4%</text><text x=\"176\" y=\"72\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">max 5%</text><text x=\"80\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jaar 1</text><text x=\"140\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jaar 2</text><text x=\"200\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jaar 3</text><text x=\"280\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">later</text><circle r=\"6\" fill=\"#06d6a0\"><animateMotion dur=\"7s\" repeatCount=\"indefinite\" path=\"M60 145 L105 145 L115 102 L165 102 L175 70 L230 58 L320 58\"/></circle><text x=\"300\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">markt</text><line x1=\"300\" y1=\"120\" x2=\"300\" y2=\"82\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M300 82 L303 88 L297 88 Z\" fill=\"#06d6a0\"/></svg>",
+   "quiz": {
+    "q": "Je jaarlijks herzienbare lening start aan 2%. Wat is het absolute maximum?",
+    "o": [
+     "3%",
+     "Er is geen maximum",
+     "4%"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Test-Aankoop",
+     "u": "https://www.test-aankoop.be/geld/hypotheekleningen/nieuws/hypothecaire-lening-risico-variabele-rente"
+    },
+    {
+     "t": "Wikifin",
+     "u": "https://www.wikifin.be/nl/themas/lenen/hypothecaire-krediet/hoe-best-kiezen/vaste-variabel"
+    },
+    {
+     "t": "Clabots Advocaten",
+     "u": "https://www.clabotsadvocaten.be/blog/het-abc-van-het-hypothecaire-woonkrediet/"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Een huurwaarborg mag in Vlaanderen hoogstens drie maanden zijn",
+   "body": "Wie sinds 2019 in Vlaanderen een woning huurt, betaalt een huurwaarborg van maximaal drie maanden huur. Het geld hoort op een geblokkeerde rekening op naam van de huurder, niet op de rekening van de verhuurder. Het komt pas vrij met akkoord van beide partijen of na een beslissing van de vrederechter.",
+   "take": "Vraag bij een nieuw huurcontract een geblokkeerde waarborgrekening op jouw naam en weiger cash of een overschrijving naar de verhuurder.",
+   "deep": "## Hoe het werkt\n\nEen huurwaarborg is een buffer voor de verhuurder: als je bij het vertrek schade achterlaat of huur schuldig bent, kan hij dat bedrag aanspreken. Het Vlaams Woninghuurdecreet, van toepassing op huurcontracten vanaf 1 januari 2019, legt het maximum op drie maanden huur.\n\nDe meest gebruikte vorm is een geblokkeerde rekening bij een bank, op naam van de huurder. Niemand kan er alleen aan: bij het einde van de huur tekenen huurder en verhuurder samen voor de vrijgave, of beslist de vrederechter. Er bestaan ook andere vormen, zoals een bankwaarborg die je afbetaalt.\n\n## Een voorbeeld\n\nJe huurt een appartement in Leuven voor 850 euro per maand. De verhuurder mag hoogstens 2.550 euro waarborg vragen. Hij vraagt het geld op zijn eigen rekening te storten? Dat hoort niet: Vlaanderen.be stelt dat een verhuurder die de waarborg bijhoudt zonder ze te blokkeren, er de gemiddelde marktrente op verschuldigd is. Bij een correcte geblokkeerde rekening groeit de interest voor jou, de huurder.\n\n## Wat onderzoek zegt\n\nHet maximum van drie maanden staat in het Vlaams Woninghuurdecreet en wordt bevestigd door Vlaanderen.be, Wikifin en Test-Aankoop. Test-Aankoop wijst erop dat de regels per gewest verschillen: in Brussel en Wallonië gelden andere bedragen en voorwaarden. Voor sociale huurwoningen bij een woonmaatschappij geldt ook een eigen regeling.\n\n## Nuance of misverstand\n\nDrie maanden is een plafond, geen verplicht bedrag: je kunt met de verhuurder minder afspreken. En een waarborg is geen voorschot op de laatste maanden huur; je mag die huur niet gewoon 'opgebruiken' door niet meer te betalen.\n\nBij het einde van de huur doe je best een plaatsbeschrijving bij uittrede. Zonder die vergelijking met de intredebeschrijving is het moeilijk om te bewijzen wie welke schade veroorzaakte.\n\n## Wat je ermee doet\n\nLees bij het tekenen na hoeveel maanden waarborg er gevraagd wordt en in welke vorm. Laat de waarborg blokkeren op jouw naam en bewaar het bewijs. Plan bij je vertrek samen een plaatsbeschrijving, zodat je de vrijgave snel kunt ondertekenen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Huurwaarborg in Vlaanderen: max 3 maanden</text><rect x=\"40\" y=\"60\" width=\"66\" height=\"40\" rx=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.15;0.85;1\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></rect><text x=\"73\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maand 1</text><rect x=\"120\" y=\"60\" width=\"66\" height=\"40\" rx=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.15;0.85;1\" dur=\"6s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></rect><text x=\"153\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maand 2</text><rect x=\"200\" y=\"60\" width=\"66\" height=\"40\" rx=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.15;0.85;1\" dur=\"6s\" begin=\"1.6s\" repeatCount=\"indefinite\"/></rect><text x=\"233\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maand 3</text><rect x=\"280\" y=\"60\" width=\"50\" height=\"40\" rx=\"6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"305\" y=\"85\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">4</text><line x1=\"282\" y1=\"98\" x2=\"328\" y2=\"62\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><line x1=\"180\" y1=\"108\" x2=\"180\" y2=\"132\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M180 132 L177 126 L183 126 Z\" fill=\"#fff\"/><rect x=\"80\" y=\"138\" width=\"200\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><rect x=\"96\" y=\"156\" width=\"16\" height=\"14\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M99 156 v-5 a5 5 0 0 1 10 0 v5\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"195\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geblokkeerde rekening</text><text x=\"195\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">op naam van de huurder</text><text x=\"180\" y=\"208\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">interest is voor de huurder</text></svg>",
+   "quiz": {
+    "q": "Op wiens naam staat een geblokkeerde huurwaarborgrekening?",
+    "o": [
+     "Op naam van de huurder",
+     "Op naam van de verhuurder",
+     "Op naam van de gemeente"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Vlaanderen.be",
+     "u": "https://www.vlaanderen.be/huurwaarborg"
+    },
+    {
+     "t": "Test-Aankoop",
+     "u": "https://www.test-aankoop.be/woning-energie/huren/dossier/huurwaarborg"
+    },
+    {
+     "t": "Wikifin",
+     "u": "https://www.wikifin.be/nl/woning-en-hypothecaire-lening/woning-huren-verhuren/wat-de-huurwaarborg"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Contactloos betalen heeft een teller die je pincode vraagt",
+   "body": "Europese regels laten contactloos betalen zonder pincode toe tot 50 euro per betaling. Maar er telt ook een teller mee: na 150 euro samen of vijf betalingen op rij moet je opnieuw je pincode intikken. De bank kiest één van beide tellers. Je bankkaart en dezelfde kaart in je gsm hebben elk hun eigen teller.",
+   "take": "Vraagt de kassa plots je pincode bij een klein bedrag? Dan staat je teller vol; het is geen storing.",
+   "deep": "## Hoe het werkt\n\nSinds 2019 geldt in de EU 'sterke klantauthenticatie': een betaling moet bevestigd worden met twee van drie dingen, zoals iets wat je hebt (je kaart) en iets wat je weet (je pincode). De technische regels daarvoor (Gedelegeerde Verordening 2018/389) bevatten uitzonderingen, en contactloos betalen in een winkel is er één van.\n\nArtikel 11 zegt: geen pincode nodig als de betaling hoogstens 50 euro is en de teller niet vol zit. Die teller loopt sinds de laatste keer dat je je pincode gebruikte: hoogstens 150 euro samen, of hoogstens vijf contactloze betalingen. Daarna volgt één betaling mét pincode, en de teller springt terug op nul.\n\n## Een voorbeeld\n\nJe betaalt 's morgens een koffie, 's middags een broodje, een parkeerticket, een krant en een tram. Bij je zesde aankoop, een brood van 3,20 euro bij de bakker, vraagt de terminal toch je pincode. Je kaart werkt prima: de bank wil gewoon even bevestigen dat jij het bent.\n\n## Wat onderzoek zegt\n\nDe Europese Bankautoriteit (EBA) verduidelijkte in haar vraag-en-antwoorddatabank dat een bank voor één teller moet kiezen, het aantal of het bedrag, niet beide door elkaar. De teller loopt per betaalinstrument: een fysieke kaart en de digitale versie in je smartphone tellen apart. Alleen een pincode bij een betaling ter plaatse zet de teller terug op nul, niet een bevestiging bij een online aankoop. Tijdens de coronacrisis trokken verschillende landen hun contactloze limiet op naar 50 euro om minder pinautomaten te moeten aanraken.\n\n## Nuance of misverstand\n\nDe 50 euro is een Europees maximum, geen verplichting: een bank mag strenger zijn. Betalen met je gsm voelt soms 'onbeperkt', maar daar bevestig je vaak al met je vingerafdruk, gezicht of ontgrendelcode.\n\nVerlies je je kaart, dan beperkt de teller hoeveel een dief zonder pincode kan uitgeven.\n\n## Wat je ermee doet\n\nBlokkeer een verloren kaart meteen via Card Stop of je bankapp. Kijk in je bankapp of je zelf een lagere contactloze limiet kunt instellen. En wees niet verrast als een klein bedrag plots een pincode vraagt: het is een veiligheidsslot.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Contactloos zonder pincode</text><text x=\"180\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">elke betaling max 50 euro</text><circle cx=\"50\" cy=\"105\" r=\"16\" fill=\"#06d6a0\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1;0.15\" keyTimes=\"0;0.10;0.14;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></circle><text x=\"50\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1</text><circle cx=\"100\" cy=\"105\" r=\"16\" fill=\"#06d6a0\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1;0.15\" keyTimes=\"0;0.22;0.26;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></circle><text x=\"100\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2</text><circle cx=\"150\" cy=\"105\" r=\"16\" fill=\"#06d6a0\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1;0.15\" keyTimes=\"0;0.34;0.38;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></circle><text x=\"150\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3</text><circle cx=\"200\" cy=\"105\" r=\"16\" fill=\"#06d6a0\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1;0.15\" keyTimes=\"0;0.46;0.50;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></circle><text x=\"200\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">4</text><circle cx=\"250\" cy=\"105\" r=\"16\" fill=\"#06d6a0\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1;0.15\" keyTimes=\"0;0.58;0.62;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></circle><text x=\"250\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">5</text><rect x=\"290\" y=\"85\" width=\"50\" height=\"40\" rx=\"6\" fill=\"#ff6b9d\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1;0.15\" keyTimes=\"0;0.72;0.76;0.9;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><text x=\"315\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">PIN</text><text x=\"180\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">na 5 betalingen of 150 euro samen:</text><text x=\"180\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">één keer je pincode, teller op nul</text><text x=\"180\" y=\"205\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kaart en gsm tellen apart</text></svg>",
+   "quiz": {
+    "q": "Wat zet de teller voor contactloos betalen terug op nul?",
+    "o": [
+     "Een online aankoop bevestigen",
+     "Een betaling ter plaatse met je pincode",
+     "Een nieuwe dag"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Verordening 2018/389, art. 11",
+     "u": "https://www.legislation.gov.uk/eur/2018/389/article/11"
+    },
+    {
+     "t": "EBA Q&A",
+     "u": "https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2018_4226"
+    },
+    {
+     "t": "Bird & Bird",
+     "u": "https://www.twobirds.com/en/insights/2020/global/increase-of-contactless-payment-limits-in-order-to-slow-down-spread-of-covid-19"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Een domiciliëring kun je acht weken lang terugdraaien",
+   "body": "Bij een Europese domiciliëring mag je tot acht weken na de afhaling je geld terugvragen aan je bank, zonder reden op te geven. Was er nooit een geldige toestemming (mandaat), dan heb je tot dertien maanden. Maar let op: je schuld bij de firma verdwijnt niet. Tussen twee bedrijven geldt de achtwekenregel niet.",
+   "take": "Zie je een onverwachte domiciliëring? Vraag binnen acht weken de terugbetaling via je bankapp en contacteer daarna de firma.",
+   "deep": "## Hoe het werkt\n\nMet een domiciliëring geef je een bedrijf een mandaat om zelf geld van je rekening te halen, bijvoorbeeld voor je energiefactuur of gsm-abonnement. Omdat jij de betaling niet zelf start, beschermt de Europese SEPA-regeling (het 'Core'-schema) je op een andere manier: je kunt elke afhaling achteraf ongedaan maken.\n\nDe eerste acht weken hoef je niets uit te leggen. De bank stort het bedrag terug. Daarna, tot dertien maanden na de afhaling, kan het alleen nog als de afhaling niet toegestaan was: geen mandaat, een ongeldig mandaat of een vervallen mandaat. Een mandaat vervalt als er 36 maanden niets mee is afgehaald.\n\n## Een voorbeeld\n\nJe zegde in september je fitnessabonnement op, maar in oktober wordt er toch 39,99 euro afgehaald. Via de app van je bank vraag je de terugbetaling. Binnen de acht weken krijg je het geld terug. Wel moet je met de fitnessclub regelen dat de opzeg correct verwerkt is; anders sturen ze een herinnering of inningsbureau.\n\n## Wat onderzoek zegt\n\nBelfius beschrijft de termijnen zo: acht weken zonder reden, dertien maanden bij een niet-toegestane afhaling. BNP Paribas Fortis en KBC laten je de terugbetaling via app of internetbankieren aanvragen. De Duitse toezichthouder BaFin en de Europese Bankautoriteit bevestigen dat de achtwekenregel uit het Europese Core-schema komt. Voor zakelijke domiciliëringen (het B2B-schema) bestaat geen automatisch recht op terugbetaling. VRT NWS waarschuwde in 2023 dat een domiciliëring stopzetten bij je bank niet volstaat om een contract op te zeggen.\n\n## Nuance of misverstand\n\nDe terugbetaling is geen manier om van een schuld af te raken. Wikifin wijst erop dat je de leverancier nog altijd moet betalen als de factuur terecht was. Wie systematisch terugvordert, riskeert aanmaningskosten of een opgezegd contract.\n\nOmgekeerd beschermt de regel je wel tegen fouten: een dubbele afhaling, een verkeerd bedrag of een firma die na je opzeg blijft afhalen.\n\n## Wat je ermee doet\n\nControleer elke maand je rekeninguittreksels op onbekende afhalingen. Zeg een abonnement altijd op bij het bedrijf zelf, liefst schriftelijk, en zet daarna ook de domiciliëring stop. Merk je een fout, vraag dan binnen acht weken je geld terug.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een domiciliëring terugvragen</text><line x1=\"30\" y1=\"110\" x2=\"330\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"92\" width=\"90\" height=\"36\" fill=\"#06d6a0\" opacity=\"0.5\"/><rect x=\"120\" y=\"92\" width=\"210\" height=\"36\" fill=\"#ffd166\" opacity=\"0.3\"/><text x=\"30\" y=\"148\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">afhaling</text><text x=\"120\" y=\"148\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">8 weken</text><text x=\"330\" y=\"148\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">13 maanden</text><text x=\"75\" y=\"80\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zonder reden</text><text x=\"225\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">enkel zonder geldig mandaat</text><path d=\"M0 0 L-7 -12 L7 -12 Z\" fill=\"#ff6b9d\"><animateMotion dur=\"7s\" repeatCount=\"indefinite\" path=\"M32 90 L328 90\"/></path><text x=\"180\" y=\"185\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Let op: je schuld bij de firma blijft bestaan</text></svg>",
+   "quiz": {
+    "q": "Hoe lang mag je zonder reden een domiciliëring laten terugdraaien?",
+    "o": [
+     "Drie dagen",
+     "Dertien maanden",
+     "Acht weken"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Belfius",
+     "u": "https://www.belfius.be/info/NL/Betalen/Betaalmiddelen/Domiciliering/index.aspx"
+    },
+    {
+     "t": "Wikifin",
+     "u": "https://www.wikifin.be/nl/budget-betalen-lenen-en-verzekeren/betaalkaarten/andere-betaalmiddelen/automatische-betalingen"
+    },
+    {
+     "t": "BaFin",
+     "u": "https://www.bafin.de/ref/19627260"
+    },
+    {
+     "t": "VRT NWS",
+     "u": "https://www.vrt.be/vrtnws/nl/2023/11/06/een-domiciliering-stopzetten-via-de-bank-dat-is-niet-voldoende/"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Driekwart van het reclamegeld wordt door algoritmes verdeeld",
+   "body": "Mediabureau Dentsu voorspelde op 3 december dat in 2027 75% van alle reclamegeld in de twaalf grootste markten algoritmisch besteed wordt: software kiest dan waar, wanneer en tegen welke prijs een advertentie verschijnt. In mei was dat nog 73%. De wereldwijde reclamemarkt groeit volgens Dentsu met 6,3% tot 1.160 miljard dollar; tv nog maar met 0,4%.",
+   "take": "Zie je online een advertentie? Vraag je af welk signaal van jou (zoekterm, locatie, kijkgedrag) het algoritme deed kiezen.",
+   "deep": "## Hoe het werkt\n\nVroeger kocht een merk een tv-spot of een halve pagina in de krant: een mens onderhandelde over plaats en prijs. Bij algoritmische reclame gebeurt dat door software. Bij zoekmachines en sociale media bepaalt een veiling in een fractie van een seconde welke advertentie jij te zien krijgt, op basis van biedingen en de kans dat je klikt of koopt. Via programmatic kopen worden ook advertenties op nieuwssites, streamingdiensten en digitale reclameborden automatisch verhandeld.\n\nSteeds vaker stuurt AI die keuzes mee: welk beeld, welke tekst, welk publiek, welk budget per dag.\n\n## Een voorbeeld\n\nEen Vlaamse webwinkel in fietsen geeft een budget en een doel op, bijvoorbeeld 'zoveel mogelijk verkopen tegen maximaal 20 euro reclamekost per fiets'. Het platform test zelf beelden en doelgroepen, en schuift geld naar wat werkt. De marketeer ziet achteraf de resultaten, maar kiest niet meer elke plaatsing zelf.\n\n## Wat onderzoek zegt\n\nDentsu baseert zijn Global Ad Spend Forecasts van december 2026 op 56 markten. De reclamemarkt groeide in 2026 met 6,5% tot ongeveer 1.090 miljard dollar, meer dan de 5,0% die in mei verwacht werd, mee door het WK voetbal en de Winterspelen. Voor 2027 rekent Dentsu op 6,3% groei. Digitaal zou voor het eerst meer dan 70% van alle reclamegeld halen: 828 miljard dollar of 71,4%. Klassieke tv zakt met 2,2%; streaming-tv (+6,9%) houdt het tv-totaal net boven water (+0,4%). Alphabet, Meta en Amazon haalden in de eerste helft van 2026 samen 21,3% meer reclame-inkomsten dan een jaar eerder.\n\n## Nuance of misverstand\n\nHet zijn prognoses van één mediagroep, met eigen definities. Andere bureaus, zoals WARC en WPP Media, komen op andere totalen uit omdat ze anders tellen. Het cijfer van 75% geldt voor de twaalf grootste markten (onder meer de VS, China, Duitsland en Frankrijk), niet voor België apart.\n\nAlgoritmisch betekent ook niet dat er geen mensen meer aan te pas komen: iemand kiest nog altijd het doel, het budget en de creatie.\n\n## Wat je ermee doet\n\nWie reclame maakt, moet zijn doelen en meetpunten scherp formuleren, want het algoritme optimaliseert letterlijk wat je opgeeft. Als consument kun je in de advertentie-instellingen van Google en Meta bekijken welke interesses aan jou gekoppeld zijn en die aanpassen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Reclamegeld in de 12 grootste markten</text><rect x=\"40\" y=\"70\" width=\"280\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"40\" y=\"70\" width=\"210\" height=\"40\" rx=\"6\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"0;210;210\" keyTimes=\"0;0.5;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"60\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">algoritmes: 75%</text><text x=\"285\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">25%</text><text x=\"180\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Wereldmarkt 2027: 1.160 miljard dollar</text><rect x=\"40\" y=\"155\" width=\"200\" height=\"14\" fill=\"#ffd166\"/><rect x=\"240\" y=\"155\" width=\"80\" height=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"40\" y=\"190\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">digitaal 71,4%</text><text x=\"320\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">rest</text><circle cx=\"245\" cy=\"162\" r=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"3;7;3\" dur=\"3s\" repeatCount=\"indefinite\"/></circle></svg>",
+   "quiz": {
+    "q": "Welk deel van het reclamegeld in de twaalf grootste markten wordt volgens Dentsu in 2027 algoritmisch besteed?",
+    "o": [
+     "75%",
+     "25%",
+     "50%"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Dentsu Global Ad Spend Forecasts dec. 2026",
+     "u": "https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf"
+    },
+    {
+     "t": "MediaNews4U",
+     "u": "https://www.medianews4u.com/global-ad-spend-to-reach-1-16-trillion-in-2027-as-digital-takes-71-4-share-dentsu/"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Korting telt vanaf de laagste prijs van 30 dagen",
+   "body": "Kondigt een Belgische winkel een prijsvermindering aan, dan moet de doorstreepte prijs de laagste prijs zijn die hij de voorbije 30 dagen zelf vroeg. Zo verbiedt de Europese Omnibusrichtlijn trucjes waarbij een prijs vlak voor de solden kort wordt opgetrokken. Voor nieuwe producten geldt minstens 7 dagen, voor snel bederfbare waren geldt de regel niet.",
+   "take": "Twijfel je aan een korting? Maak een screenshot van de prijs en meld misleiding bij het meldpunt van de FOD Economie.",
+   "deep": "## Hoe het werkt\n\nEen korting is pas een korting als ze vertrekt van een echte prijs. Daarom bepaalt de wet welke 'oude prijs' een handelaar mag tonen: de referentieprijs. Dat is de laagste prijs die hij voor hetzelfde product toepaste in de 30 dagen vóór de prijsvermindering. De kortingspercentages moeten vanaf die prijs berekend worden.\n\nVolgens Unizo geldt de referentieprijs per verkoopkanaal: de webshop en de fysieke winkel kunnen dus elk hun eigen referentie hebben. Bij een reeks kortingen na elkaar, binnen maximaal 30 dagen, mag de handelaar de referentieprijs van vóór de eerste korting blijven gebruiken.\n\n## Een voorbeeld\n\nEen jas kost in november 100 euro, zakt twee weken naar 80 euro en gaat weer naar 100 euro. Begin december staat ze aangekondigd als 'van 100 voor 60 euro: -40%'. Dat mag niet: de laagste prijs van de voorbije 30 dagen was 80 euro, dus de echte korting is 25%.\n\n## Wat onderzoek zegt\n\nDe Europese Omnibusrichtlijn (2019/2161) maakte deze regel geldig in de hele EU; ze is van toepassing sinds eind mei 2022. In België staat ze in het Wetboek van economisch recht. Volgens advocatenkantoor Stibbe vallen producten die snel bederven niet onder de termijn van 30 dagen, al moet ook daar een referentieprijs vermeld worden. Test-Aankoop vindt bij promotiecontroles geregeld kortingen die uitgaan van een opgeblazen prijs.\n\n## Nuance of misverstand\n\nDe regel gaat over aankondigingen van een prijsvermindering, zoals een doorstreepte prijs of '-30%'. Een winkel die een prijs gewoon verlaagt zonder dat als korting te tonen, valt er niet onder. Ook vergelijkingen met een 'adviesprijs van de fabrikant' zijn een ander verhaal en kunnen alsnog misleidend zijn.\n\nEn een echte korting maakt een product nog niet goedkoop: de prijs bij de concurrent kan lager liggen.\n\n## Wat je ermee doet\n\nVolg grote aankopen een paar weken met een prijsvolger of screenshots. Reken kortingen zelf na vanaf de laagste prijs die je zag. Vind je een overtreding, meld die dan bij het online meldpunt van de FOD Economie.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Korting = tegen laagste prijs van 30 dagen</text><path d=\"M50 100 L80 100 L110 140 L140 140 L170 100 L230 100\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"45\" y=\"50\" width=\"190\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"5 4\"><animate attributeName=\"opacity\" values=\"0.4;1;0.4\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"140\" y=\"175\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">30 dagen ervoor</text><circle cx=\"125\" cy=\"140\" r=\"6\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"4;8;4\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"125\" y=\"128\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">€80</text><text x=\"65\" y=\"92\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">€100</text><text x=\"200\" y=\"92\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">€100</text><path d=\"M240 100 L280 150\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"155\" r=\"6\" fill=\"#ff6b9d\"/><text x=\"300\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">€60</text><text x=\"250\" y=\"198\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">-25% (niet -40%)</text></svg>",
+   "quiz": {
+    "q": "Welke prijs moet een winkel als 'oude prijs' tonen bij een korting?",
+    "o": [
+     "De hoogste prijs van het jaar",
+     "De laagste prijs van de voorbije 30 dagen",
+     "De adviesprijs van de fabrikant"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Unizo",
+     "u": "https://www.unizo.be/ondernemersgids/bedrijfsvoering/marketing-en-verkoop/prijsaanduiding"
+    },
+    {
+     "t": "Stibbe",
+     "u": "https://www.stibbe.com/nl/publications-and-insights/aankondigingen-van-prijsverminderingen-opnieuw-gereglementeerd"
+    },
+    {
+     "t": "Test-Aankoop",
+     "u": "https://www.test-aankoop.be/familie-prive/solden/pers/fake-kortingen-op-webshops"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "De Michelinman dronk ooit een glas vol nagels",
+   "body": "In 1894 zagen de broers André en Édouard Michelin op een tentoonstelling in Lyon een stapel banden die op een mens leek. In 1898 maakte O'Galop (Marius Rossillon) er een affiche van met 'Nunc est bibendum': nu moet er gedronken worden. Bibendum heft een glas vol nagels en glasscherven. Hij is wit omdat banden toen nog lichtgrijs waren.",
+   "take": "Wil je een merkfiguur? Laat hem je productvoordeel tonen, zoals Bibendum die 'obstakels drinkt', in plaats van alleen schattig te zijn.",
+   "deep": "## Hoe het werkt\n\nEen goede mascotte is een beeld dat het voordeel van een product samenvat, zonder woorden. In 1898 was een luchtband nog nieuw en wantrouwden veel mensen hem: hij kon lek gaan. Het affiche speelde daarop in. De figuur van opgestapelde banden heft het glas met nagels en scherven, met als boodschap: 'Le pneu Michelin boit l'obstacle', de Michelinband drinkt het obstakel.\n\nDe Latijnse slogan 'Nunc est bibendum' komt uit de Oden van de Romeinse dichter Horatius. De figuur kreeg zo zijn naam: Bibendum.\n\n## Een voorbeeld\n\nHet idee had een vreemde oorsprong. Volgens Michelin toonde tekenaar Marius Rossillon, bekend als O'Galop, aan André Michelin een ontwerp dat een brouwerij in München had geweigerd: een drinkende figuur met een groot glas. André herinnerde zich de bandenstapel uit Lyon, waar Édouard had gezegd: 'Met armen erbij zou het een man zijn.' Het bierglas werd een glas vol nagels, de drinker een bandenman.\n\n## Wat onderzoek zegt\n\nVolgens Michelin verscheen het eerste affiche in april 1898. De kleur verklaart Michelin zelf: vóór ongeveer 1912 waren banden grijswit of lichtbeige, de kleur van natuurrubber. Daarna voegden fabrikanten roet (carbon black) toe, wat banden sterker en duurzamer maakte, en zwart. Bibendum bleef wit. Michelin hield hem bewust wit: hem aanpassen zou meer dan een eeuw herkenning weggooien.\n\n## Nuance of misverstand\n\nBronnen verschillen over details, zoals hoe de geweigerde brouwerijtekening er precies uitzag en wanneer de naam Bibendum voor het eerst gebruikt werd. Wat wel vaststaat: Michelin gebruikte het affiche tot in de jaren 1910 grotendeels ongewijzigd. En de figuur is geen bewijs dat banden toen onkwetsbaar waren; lekke banden bleven een gewoon ongemak.\n\n## Wat je ermee doet\n\nTest of je logo of mascotte het belangrijkste voordeel van je product toont. Hou vast aan herkenbare elementen, zoals de witte kleur van Bibendum, ook als de werkelijkheid verandert: herkenning is een kapitaal dat je niet zomaar weggooit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van bandenstapel naar mascotte</text><g><ellipse cx=\"90\" cy=\"170\" rx=\"34\" ry=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"150\" rx=\"34\" ry=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"130\" rx=\"34\" ry=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><ellipse cx=\"90\" cy=\"110\" rx=\"34\" ry=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><animate attributeName=\"opacity\" values=\"1;1;0.35;0.35;1\" keyTimes=\"0;0.3;0.4;0.9;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g><text x=\"90\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1894: Lyon</text><line x1=\"135\" y1=\"130\" x2=\"185\" y2=\"130\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M185 130 L179 133 L179 127 Z\" fill=\"#ffd166\"/><g opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.35;0.45;0.9;1\" dur=\"8s\" repeatCount=\"indefinite\"/><circle cx=\"250\" cy=\"70\" r=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"95\" rx=\"22\" ry=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"112\" rx=\"26\" ry=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"129\" rx=\"28\" ry=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"146\" rx=\"24\" ry=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"226\" y1=\"105\" x2=\"200\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"274\" y1=\"105\" x2=\"300\" y2=\"88\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M296 70 L312 70 L309 90 L299 90 Z\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"304\" y=\"62\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nagels</text><text x=\"250\" y=\"180\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1898: Nunc est bibendum</text><text x=\"250\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wit, zoals banden toen</text></g></svg>",
+   "quiz": {
+    "q": "Waarom is de Michelinman wit?",
+    "o": [
+     "Wit was de huiskleur van Lyon",
+     "Om op sneeuw op te vallen",
+     "Banden waren toen lichtgrijs, vóór roet werd toegevoegd"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Michelin Guide",
+     "u": "https://guide.michelin.com/gb/en/article/features/the-michelin-man"
+    },
+    {
+     "t": "Michelin",
+     "u": "https://middle-east.michelin.com/en/the-birth-and-evolution-of-the-original-michelin-man"
+    },
+    {
+     "t": "HuffPost UK",
+     "u": "https://huffingtonpost.co.uk/entry/why-the-michelin-man-is-white_uk_66e2a5dce4b055a0b2a52a86"
+    }
+   ],
+   "date": "2026-12-08T06:00:00Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Bijna vier op tien webwinkels manipuleerden hun klanten",
+   "body": "Consumentenautoriteiten uit 23 EU-lidstaten, Noorwegen en IJsland lichtten samen met de Europese Commissie 399 webwinkels door. 148 gebruikten minstens één 'dark pattern': 42 een nep-aftelklok, 54 knoppen of opmaak die je een bepaalde keuze opdrongen, andere verborgen belangrijke informatie. Bij 102 bijhorende apps vonden ze 27 keer zulke trucs.",
+   "take": "Zie je een aftelklok of 'nog 2 op voorraad'? Herlaad de pagina even: blijft de deadline verschuiven, dan is ze waarschijnlijk nep.",
+   "deep": "## Hoe het werkt\n\nEen dark pattern is een ontwerp dat je, vaak ongemerkt, iets laat doen wat je eigenlijk niet wilde: sneller kopen, meer kopen of meer gegevens delen. Het werkt via bekende denkfouten. Een aftelklok speelt in op verliesaversie en tijdsdruk: je beslist sneller en vergelijkt minder. Een felgekleurde 'Ja'-knop naast een grijs, schuldig klinkend 'Nee, ik betaal liever meer' maakt de ene keuze makkelijker en de andere pijnlijker. En verstopte kosten duiken pas op als je al veel tijd in je bestelling stak.\n\n## Een voorbeeld\n\nJe boekt een citytrip. Boven het hotel staat 'Aanbieding verloopt over 09:59', en een melding zegt 'nog 1 kamer aan deze prijs'. Morgen, op een andere computer, staat er weer een klok van tien minuten. Zo'n nepdeadline is precies wat de controle viseerde.\n\n## Wat onderzoek zegt\n\nDe Europese Commissie maakte de resultaten op 30 januari 2023 bekend. Van de 399 webwinkels hadden er 148 minstens één van de drie onderzochte trucs: 42 sites gebruikten valse aftelklokken, 54 stuurden klanten via de opmaak naar bepaalde keuzes en andere verborgen informatie of maakten ze moeilijk vindbaar. De Commissie zag hierin mogelijke inbreuken op de richtlijn oneerlijke handelspraktijken. De nationale autoriteiten zouden daarna de betrokken handelaars aanspreken om de trucs te laten verwijderen.\n\n## Nuance of misverstand\n\nNiet elke aftelklok is vals: echte flashverkopen met een vaste einddatum zijn toegelaten. Het probleem is misleiding, zoals een deadline die telkens opnieuw start. En een 'sweep' is een gerichte steekproef, geen volledige telling van alle webwinkels in Europa: het cijfer zegt iets over de onderzochte sites.\n\n## Wat je ermee doet\n\nNeem bij tijdsdruk bewust even afstand: zet het product in je mandje en kom morgen terug. Lees de knoppen voor je klikt en kijk altijd naar de totaalprijs op de laatste stap. Twijfelachtige praktijken kun je in België melden bij het meldpunt van de FOD Economie.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">EU-controle van 399 webwinkels</text><rect x=\"30\" y=\"50\" width=\"300\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"50\" width=\"111\" height=\"30\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"0;111;111\" keyTimes=\"0;0.4;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"36\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">148</text><text x=\"325\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">399</text><text x=\"30\" y=\"98\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">minstens één manipulatieve truc</text><circle cx=\"80\" cy=\"160\" r=\"30\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><line x1=\"80\" y1=\"160\" x2=\"80\" y2=\"138\" stroke=\"#ffd166\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 80 160\" to=\"360 80 160\" dur=\"4s\" repeatCount=\"indefinite\"/></line><text x=\"80\" y=\"206\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">42: nep-aftelklok</text><rect x=\"170\" y=\"130\" width=\"150\" height=\"26\" rx=\"6\" fill=\"#06d6a0\"/><text x=\"245\" y=\"148\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">JA, ik wil korting!</text><text x=\"245\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\" opacity=\"0.5\">nee, ik betaal liever meer</text><text x=\"245\" y=\"206\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">54: sturende knoppen</text></svg>",
+   "quiz": {
+    "q": "Hoeveel van de 399 onderzochte webwinkels gebruikten minstens één dark pattern?",
+    "o": [
+     "27",
+     "148",
+     "399"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Europese Commissie",
+     "u": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_418/IP_23_418_EN.pdf"
+    },
+    {
+     "t": "CCPC Ierland",
+     "u": "https://www.ccpc.ie/business/?p=44825"
     }
    ],
    "date": "2026-12-08T06:00:00Z"
