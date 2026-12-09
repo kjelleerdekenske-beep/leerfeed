@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:46:17Z",
+ "updated": "2026-12-09T05:47:12Z",
  "cards": [
   {
    "cat": "geschiedenis",
@@ -1100,6 +1100,298 @@
     }
    ],
    "date": "2026-12-09T05:46:17Z"
+  },
+  {
+   "cat": "geld",
+   "title": "De ECB test de digitale euro vanaf 2027",
+   "body": "Op 2 december 2026 publiceerde de ECB haar eerste voortgangsrapport over de digitale euro. In de tweede helft van 2027 start een proef: personeel van de ECB en van 19 nationale centrale banken betaalt dan met een 'bètaversie', samen met 36 betaaldienstverleners en handelaars. Wettig betaalmiddel is die versie nog niet: daarvoor is eerst een Europese wet nodig.",
+   "take": "Hoor je 'digitale euro', onthoud dan: het is geen crypto, maar digitaal geld van de centrale bank zelf, en het bestaat nog niet.",
+   "deep": "## Hoe het werkt\n\nVandaag bestaat geld van de centrale bank voor gewone mensen alleen als cash: munten en biljetten. Het geld op je zichtrekening is iets anders: dat is een tegoed bij je bank, een belofte van die bank om je euro's te betalen. De digitale euro zou een derde vorm worden: digitaal geld dat, net als een bankbiljet, rechtstreeks een tegoed op de centrale bank is.\n\nJe zou het niet bij de ECB zelf bewaren, maar via een app of een wallet van je bank of een andere betaaldienstverlener. Die bedrijven doen het klantencontact, de ECB levert het onderliggende systeem: de regels (het zogenoemde rulebook) en het serviceplatform waarlangs betalingen lopen. Volgens het voorstel van de Europese Commissie zou je ook offline kunnen betalen, waarbij de gegevens van de betaling lokaal tussen betaler en ontvanger blijven: een privacyniveau dat dicht bij cash ligt.\n\n## Een voorbeeld\n\nStel: je betaalt met je gsm in een bakkerij in Gent, of in een winkel in Lissabon. Vandaag gaat zo'n betaling in het buitenland meestal via een internationaal kaartnetwerk. De digitale euro is bedoeld als één betaalmiddel dat in de hele eurozone op dezelfde manier werkt, in winkels, online en van persoon tot persoon.\n\n## Wat onderzoek zegt\n\nHet rapport van 2 december 2026 beschrijft de periode van 1 november 2025 tot 31 oktober 2026. De ECB werkte haar voorlopige rulebook bij na overleg met de sector en beoordeelde daarbij meer dan 4.000 opmerkingen. Ze ging ook van ongeveer 13 naar ongeveer 20 overlegmomenten met belanghebbenden per maand.\n\nDe proef in de tweede helft van 2027 gebruikt een bètaversie die technisch en functioneel dicht bij de digitale euro uit het wetsvoorstel ligt. Eerder schreef de ECB dat een eerste uitgifte in 2029 mogelijk was als de Europese wetgevers de verordening in de loop van 2026 zouden goedkeuren. Uitgifte hangt dus af van die wet, die nog in onderhandeling is.\n\n## Nuance of misverstand\n\nDe digitale euro is geen cryptomunt: zijn waarde is altijd precies één euro, en hij wordt uitgegeven door de centrale bank, niet door anonieme computers. Hij is ook niet bedoeld om cash te vervangen; de ECB presenteert hem als aanvulling. En niets ligt al vast: wat er in de wet komt (bijvoorbeeld over limieten en privacy) beslissen het Europees Parlement en de lidstaten.\n\n## Wat je ermee doet\n\nVoorlopig hoef je niets te doen. Volg wel het debat over de wet: daar wordt beslist hoeveel privacy je krijgt en hoe het zich verhoudt tot je bankrekening. En wees wantrouwig tegenover iemand die je nu al 'digitale euro's' wil verkopen: die bestaan nog niet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Digitale euro: van rapport tot proef</text><rect x=\"20\" y=\"50\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ECB</text><rect x=\"135\" y=\"50\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"73\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">bank/app</text><text x=\"180\" y=\"89\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wallet</text><rect x=\"250\" y=\"50\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">winkel</text><line x1=\"110\" y1=\"75\" x2=\"129\" y2=\"75\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M127 70 L135 75 L127 80 Z\" fill=\"#fff\"/><line x1=\"225\" y1=\"75\" x2=\"244\" y2=\"75\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M242 70 L250 75 L242 80 Z\" fill=\"#fff\"/><circle r=\"7\" fill=\"#ffd166\"><animateMotion dur=\"4s\" repeatCount=\"indefinite\" path=\"M65 112 L180 112 L295 112\"/></circle><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"170\" r=\"6\" fill=\"#06d6a0\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"60\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rapport dec. 2026</text><circle cx=\"180\" cy=\"170\" r=\"6\" fill=\"#ffd166\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">proef 2027</text><circle cx=\"300\" cy=\"170\" r=\"6\" fill=\"#ff6b9d\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wet nodig</text></svg>",
+   "quiz": {
+    "q": "Wat zal de proef met de digitale euro in 2027 nog níét hebben?",
+    "o": [
+     "De status van wettig betaalmiddel",
+     "Echte betaaldienstverleners",
+     "Winkels die meedoen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "ECB, persbericht 2 december 2026",
+     "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+    },
+    {
+     "t": "Brussels Times",
+     "u": "https://www.brusselstimes.com/eu-affairs/2435115/eu-edges-closer-to-digital-euro-with-2027-pilot-plans-revealed"
+    }
+   ],
+   "date": "2026-12-09T05:47:12Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Je bank checkt nu de naam bij elke overschrijving",
+   "body": "Sinds 9 oktober 2025 moeten banken in de eurozone overschrijvingen in euro binnen tien seconden kunnen uitvoeren, dag en nacht, en niet duurder dan een gewone overschrijving. Tegelijk werd een gratis naamcontrole verplicht: voor je betaalt, vergelijkt de bank van de ontvanger de naam die jij intypt met de rekeninghouder en meldt 'match', 'bijna-match' of 'geen match'.",
+   "take": "Krijg je 'geen match' bij een factuur of een 'nieuw rekeningnummer'? Stop en bel de afzender via een nummer dat je zelf opzoekt.",
+   "deep": "## Hoe het werkt\n\nDe regels komen uit de Europese verordening over directe betalingen (Instant Payments Regulation), goedgekeurd in maart 2024. Ze bevat twee dingen die samenhoren. Eén: een directe overschrijving moet binnen tien seconden afgehandeld zijn, 24 uur op 24, elke dag van het jaar, en mag niet meer kosten dan een gewone overschrijving bij dezelfde bank. Twee: elke betaler krijgt een gratis controle van de begunstigde (verification of payee).\n\nDie controle gebeurt in een paar stappen. Je typt naam en IBAN in. Jouw bank stuurt die combinatie naar de bank van de ontvanger. Die vergelijkt de naam met de echte rekeninghouder en antwoordt met een van vier uitkomsten: match, bijna-match, geen match, of controle niet mogelijk. Pas daarna beslis jij of je de betaling uitvoert. De controle geldt voor gewone én directe overschrijvingen.\n\n## Een voorbeeld\n\nJe krijgt een mail van 'je aannemer' met de melding dat zijn rekeningnummer veranderd is. Je typt zijn naam en het nieuwe nummer in, en je app meldt 'geen match': het nummer is van iemand anders. Bij een bijna-match tonen sommige banken de echte naam. De Ierse bank AIB geeft als voorbeeld: je typt 'John Smith' en ziet 'Jonathan Smith'.\n\n## Wat onderzoek zegt\n\nVoor landen in de eurozone werden het versturen van directe betalingen en de naamcontrole verplicht op 9 oktober 2025, zo staat op de ECB-site. Lidstaten buiten de eurozone hebben tijd tot 9 juli 2027, en betaal- en e-geldinstellingen in de eurozone tot 9 april 2027. Hoe streng de naam vergeleken wordt, bepaalt elke bank zelf. Daardoor kan dezelfde schrijfwijze bij de ene bank een match en bij de andere een bijna-match opleveren.\n\n## Nuance of misverstand\n\nDe naamcontrole zegt alleen of naam en rekening bij elkaar horen, niet of de ontvanger eerlijk is. Een oplichter die je geld laat storten op zijn eigen rekening, onder zijn eigen naam, krijgt gewoon een match. En je kunt na een waarschuwing toch doorgaan. Dan stuur je geld naar een rekening waarvan je weet dat de naam niet klopt; AIB waarschuwt dat de bank dat geld dan mogelijk niet terugkrijgt. Bij een directe overschrijving staat het bovendien binnen seconden op de andere rekening.\n\n## Wat je ermee doet\n\nTyp bij een nieuwe begunstigde de volledige naam zoals die op de factuur staat, en lees de uitkomst echt. Een bijna-match met een logische afwijking (een tweede voornaam, een bedrijfsvorm) is meestal in orde. Een 'geen match' bij een gewijzigd rekeningnummer is een rood licht.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Naamcontrole voor je betaalt</text><rect x=\"15\" y=\"60\" width=\"95\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"62\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jij typt</text><text x=\"62\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">naam + IBAN</text><rect x=\"135\" y=\"60\" width=\"90\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bank van</text><text x=\"180\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ontvanger</text><line x1=\"110\" y1=\"80\" x2=\"129\" y2=\"80\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M127 75 L135 80 L127 85 Z\" fill=\"#fff\"/><line x1=\"135\" y1=\"102\" x2=\"116\" y2=\"102\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M118 97 L110 102 L118 107 Z\" fill=\"#fff\"/><circle r=\"5\" fill=\"#ffd166\"><animateMotion dur=\"3s\" repeatCount=\"indefinite\" path=\"M62 130 L180 130 L62 130\"/></circle><rect x=\"250\" y=\"50\" width=\"95\" height=\"28\" rx=\"6\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"297\" y=\"68\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">match</text><rect x=\"250\" y=\"90\" width=\"95\" height=\"28\" rx=\"6\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"297\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bijna-match</text><rect x=\"250\" y=\"130\" width=\"95\" height=\"28\" rx=\"6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"297\" y=\"148\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen match</text><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Daarna: geld binnen 10 seconden</text></svg>",
+   "quiz": {
+    "q": "Wat garandeert een 'match' bij de naamcontrole?",
+    "o": [
+     "Dat de ontvanger betrouwbaar is",
+     "Dat naam en rekeningnummer bij elkaar horen",
+     "Dat je je geld altijd terugkrijgt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "ECB, Instant Payments Regulation",
+     "u": "https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.en.html"
+    },
+    {
+     "t": "AIB, Verification of Payee",
+     "u": "https://aib.ie/vop"
+    }
+   ],
+   "date": "2026-12-09T05:47:12Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Een koers-winstverhouding van 20 betekent: twintig jaar winst",
+   "body": "De koers-winstverhouding (K/W) deelt de aandelenkoers door de jaarwinst per aandeel. Kost een aandeel 100 euro en verdient het bedrijf 5 euro per aandeel, dan is de K/W 20: aan de huidige winst duurt het twintig jaar voor het bedrijf je aankoopprijs 'terugverdient'. Draai je de breuk om, dan krijg je het winstrendement: 5 procent.",
+   "take": "Vergelijk de K/W van een aandeel met die van sectorgenoten, en reken hem om naar een winstrendement om hem naast spaarrente te leggen.",
+   "deep": "## Hoe het werkt\n\nJe deelt twee getallen: de prijs die de beurs vandaag vraagt voor één aandeel en de winst die het bedrijf per aandeel maakte (meestal over het laatste jaar, soms over het verwachte volgende jaar). Het resultaat zegt hoeveel euro je betaalt voor één euro jaarwinst.\n\nEen hoge K/W betekent dat beleggers veel betalen voor de huidige winst. Dat doen ze vaak omdat ze verwachten dat de winst sterk zal groeien. Een lage K/W betekent dat de winst goedkoop is, of dat beleggers verwachten dat ze zal dalen. Het getal is dus een samenvatting van verwachtingen, geen oordeel.\n\n## Een voorbeeld\n\nNeem twee verzonnen bedrijven. Een nutsbedrijf met stabiele winst noteert aan 60 euro en verdient 5 euro per aandeel: K/W 12, winstrendement ruim 8 procent. Een snelgroeiend softwarebedrijf noteert aan 200 euro bij 4 euro winst: K/W 50, winstrendement 2 procent. Wie het tweede aandeel koopt, rekent erop dat die winst de komende jaren flink stijgt.\n\n## Wat onderzoek zegt\n\nEconoom Robert Shiller (Yale) maakte een strengere variant bekend: de CAPE, ook Shiller-K/W genoemd. Die deelt de koers van een beursindex door de gemiddelde winst van de voorbije tien jaar, gecorrigeerd voor inflatie. Zo dempt hij uitschieters door een recessie of een topjaar.\n\nVoor de Amerikaanse beurs ligt het langetermijngemiddelde sinds 1881 rond 16 à 17, afhankelijk van of je het gemiddelde of de mediaan neemt. Volgens Advisor Perspectives is de CAPE geen goed signaal om keerpunten van de beurs te timen, maar wel een sterke voorspeller van het rendement op lange termijn. Ook het tijdschrift van beleggersvereniging AAII schrijft dat hoge waarden historisch gevolgd werden door lagere langetermijnrendementen, al betwisten economen zoals Jeremy Siegel (University of Pennsylvania) hoe bruikbaar de maatstaf vandaag nog is.\n\n## Nuance of misverstand\n\nEen lage K/W is niet automatisch een koopje. Soms is de winst van vorig jaar eenmalig opgeblazen, of verwacht de markt terecht dat ze krimpt. Bij een verlieslatend bedrijf heeft de K/W zelfs geen betekenis. En sectoren verschillen sterk: een bank en een softwarebedrijf met dezelfde K/W vergelijken zegt weinig.\n\n## Wat je ermee doet\n\nGebruik de K/W als startvraag, niet als eindantwoord: waarom is dit getal hoog of laag? Reken hem om naar een winstrendement (1 gedeeld door de K/W) en vergelijk met sectorgenoten en met de rente die je risicoloos krijgt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">K/W 20: twintig jaar winst = prijs</text><rect x=\"60\" y=\"50\" width=\"70\" height=\"120\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"95\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koers 100 €</text><line x1=\"140\" y1=\"50\" x2=\"275\" y2=\"50\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"170\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"170\" width=\"70\" height=\"0\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;120;120\" keyTimes=\"0;0.8;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"170;50;50\" keyTimes=\"0;0.8;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><text x=\"235\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">opgetelde winst</text><text x=\"285\" y=\"144\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" opacity=\"0.2\">5 jaar<animate attributeName=\"opacity\" values=\"0.2;0.2;1;1\" keyTimes=\"0;0.2;0.22;1\" dur=\"8s\" repeatCount=\"indefinite\"/></text><text x=\"285\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" opacity=\"0.2\">10 jaar<animate attributeName=\"opacity\" values=\"0.2;0.2;1;1\" keyTimes=\"0;0.4;0.42;1\" dur=\"8s\" repeatCount=\"indefinite\"/></text><text x=\"285\" y=\"84\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" opacity=\"0.2\">15 jaar<animate attributeName=\"opacity\" values=\"0.2;0.2;1;1\" keyTimes=\"0;0.6;0.62;1\" dur=\"8s\" repeatCount=\"indefinite\"/></text><text x=\"285\" y=\"54\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" opacity=\"0.2\">20 jaar<animate attributeName=\"opacity\" values=\"0.2;0.2;1;1\" keyTimes=\"0;0.8;0.82;1\" dur=\"8s\" repeatCount=\"indefinite\"/></text><text x=\"180\" y=\"212\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">5 € winst per jaar: winstrendement 5%</text></svg>",
+   "quiz": {
+    "q": "Een aandeel kost 80 euro, de winst per aandeel is 4 euro. Wat is het winstrendement?",
+    "o": [
+     "4 procent",
+     "20 procent",
+     "5 procent"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "AAII Journal over de CAPE",
+     "u": "https://www.aaii.com/journal/article/281759-navigating-market-cycles-with-shillers-cape-ratio"
+    },
+    {
+     "t": "Advisor Perspectives over de CAPE",
+     "u": "https://www.advisorperspectives.com/commentaries/2018/01/05/cape-fear-why-cape-naysayers-are-wrong"
+    }
+   ],
+   "date": "2026-12-09T05:47:12Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Je eindejaarspremie is geen cadeau, maar een cao-afspraak",
+   "body": "Geen Belgische wet verplicht een werkgever tot een eindejaarspremie. Wie er een krijgt, dankt dat meestal aan een cao van de sector of het bedrijf. Bedienden in paritair comité 200 hebben er recht op na zes maanden anciënniteit: per gewerkte maand een twaalfde, bij een volledig jaar dus een maandloon. Het ACV noemt 15 december 2026 als betaaldatum.",
+   "take": "Zoek op je loonbrief je paritair comité op en lees de sectorregels voor je eindejaarspremie: die bepalen of en hoeveel je krijgt.",
+   "deep": "## Hoe het werkt\n\nIn België maken vakbonden en werkgevers per sector afspraken in paritaire comités. Wat ze afspreken, leggen ze vast in collectieve arbeidsovereenkomsten (cao's). Daarin staat vaak een eindejaarspremie, met eigen voorwaarden: hoeveel anciënniteit je nodig hebt, hoe de premie berekend wordt en wanneer ze betaald wordt. Zonder zo'n cao, of een afspraak in je contract of bedrijf, heb je geen recht op een premie.\n\nFiscaal is de premie gewoon loon. Er gaan sociale bijdragen af (voor werknemers 13,07 procent) en bedrijfsvoorheffing. Voor 'uitzonderlijke vergoedingen' zoals een eindejaarspremie gebruikt je werkgever een aparte tabel, waardoor er procentueel meer wordt ingehouden dan op je gewone maandloon.\n\n## Een voorbeeld\n\nLien werkt als bediende in PC 200, het aanvullend paritair comité voor bedienden, en begon op 1 april 2026. In december heeft ze meer dan zes maanden anciënniteit, dus krijgt ze een premie: negen twaalfde van haar maandloon, voor de negen maanden die ze gewerkt heeft. Haar collega die al jaren in dienst is, krijgt een volledig maandloon.\n\n## Wat onderzoek zegt\n\nVolgens Securex geldt in PC 200 een anciënniteitsvoorwaarde van zes maanden, en de berekening van een twaalfde per gewerkte maand over de periode van 1 januari tot 31 december. Het ACV vermeldt voor 2026 uitbetaling op 15 december (of de dichtstbijzijnde werkdag). Bij ontslag om dringende reden vervalt de premie. Securex wijst er ook op dat de regels per sector verschillen: andere paritaire comités hebben andere bedragen en voorwaarden.\n\n## Nuance of misverstand\n\nDat de premie 'zwaarder belast' wordt, klopt maar half. De hogere inhouding is bedrijfsvoorheffing, en die is in principe een voorschot op je personenbelasting. Bij je belastingaangifte wordt je hele jaarinkomen samengeteld en verrekend: werd er te veel ingehouden, dan krijg je geld terug; te weinig, dan betaal je bij. Wat er netto op je rekening komt in december, is dus nog niet je definitieve belasting op die premie.\n\n## Wat je ermee doet\n\nKijk welk paritair comité op je loonbrief staat en zoek de cao-regels op via je sociaal secretariaat, je vakbond of werk.belgie.be. Plan je eindejaarsuitgaven op het nettobedrag, en verwacht niet dat het een exacte kopie van je maandloon is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">PC 200: 1/12 per gewerkte maand</text><rect x=\"30\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.00;0.03;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"55\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.08;0.11;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"80\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.15;0.18;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"105\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.23;0.26;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"130\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.31;0.34;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"155\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.38;0.41;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"180\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.46;0.49;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"205\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.54;0.57;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"230\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.62;0.65;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"255\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.69;0.72;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"280\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.77;0.80;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"305\" y=\"70\" width=\"20\" height=\"40\" rx=\"3\" fill=\"#ffd166\" opacity=\"0.15\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1\" keyTimes=\"0;0.85;0.88;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><text x=\"40\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jan</text><text x=\"315\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dec</text><line x1=\"180\" y1=\"140\" x2=\"180\" y2=\"159\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M175 157 L180 165 L185 157 Z\" fill=\"#fff\"/><rect x=\"110\" y=\"168\" width=\"140\" height=\"34\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">± 1 maandloon bruto</text><text x=\"180\" y=\"52\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">cao, niet de wet</text></svg>",
+   "quiz": {
+    "q": "Waarom krijgen bedienden in PC 200 een eindejaarspremie?",
+    "o": [
+     "Omdat de wet het oplegt aan elke werkgever",
+     "Omdat het in een sectorale cao staat",
+     "Omdat de RSZ ze uitbetaalt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Securex, eindejaarspremie PC 200",
+     "u": "https://www.securex.be/nl/lex4you/werkgever/paritaire-comites/200-000/premies/premie(s)-op-het-einde-van-het-jaar/eindejaarspremie"
+    },
+    {
+     "t": "Securex, wie heeft recht op een eindejaarspremie",
+     "u": "https://www.securex.be/nl/lex4you/werkgever/nieuws/eindejaarspremie-wie-heeft-er-recht-op-en-hoe-wordt-ze-berekend-12-2025"
+    },
+    {
+     "t": "ACV, kroniek eindejaarspremie PC 200 2026",
+     "u": "https://www.hetacv.be/docs/default-source/acvbie-cscbie-document/sectoraal-sectoriel/grafische-graphique/130.01/kronieken-chroniques/kroniek-psc13001-pc200-eindejaarspremie-ndl-2025-hr.pdf?sfvrsn=fe197106_1"
+    }
+   ],
+   "date": "2026-12-09T05:47:12Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Intermarché haalt zijn virale kerstwolf terug: slim gezien",
+   "body": "Op 5 december 2026 ging 'Le Mal-Aimé 2' in première op de Franse tv: het vervolg op de kerstfilm uit 2025 van supermarktketen Intermarché over een eenzame wolf die vriendschap sluit met de bosdieren. Nu voedt hij een verloren welpje op. Het Parijse bureau Romance maakte beide films; het eerste deel haalde volgens het bureau wereldwijd een miljard views.",
+   "take": "Heb je een reclamefiguur die werkt? Hergebruik hem jarenlang in plaats van elke campagne opnieuw te beginnen.",
+   "deep": "## Hoe het werkt\n\nEen merk wil twee dingen: dat mensen een reclame leuk vinden, en dat ze onthouden van wie ze was. Dat tweede loopt vaak mis: kijkers herinneren zich het verhaal maar niet het merk. Een terugkerend personage lost dat op. Wie de wolf herkent, denkt meteen aan Intermarché, nog voor het logo verschijnt.\n\nOnderzoeker Orlando Wood van System1 noemt zulke figuren of vaste scenario's 'fluent devices'. Elke nieuwe aflevering bouwt verder op hetzelfde geheugenspoor, in plaats van een nieuw spoor te moeten aanleggen. De vertrouwdheid maakt de reclame ook makkelijker te verwerken: je brein hoeft minder te zoeken.\n\n## Een voorbeeld\n\nIn de film van 2025 probeert een gevreesde wolf vrienden te maken in het bos, op het nummer 'Le mal-aimé' van Claude François. In het vervolg neemt de wolf een welpje op dat zijn moeder kwijt is, maar dat liever jaagt op de dieren met wie de oude wolf bevriend is. De boodschap blijft dezelfde als die van de keten al jaren: beter eten.\n\nOok in Vlaanderen ken je het principe: een reclamefiguur die je al jaren ziet terugkomen, herken je na één seconde, ook als je de rest van de spot niet volgt.\n\n## Wat onderzoek zegt\n\nSystem1 werkte voor zijn onderzoek naar fluent devices samen met effectiviteitsexpert Peter Field en de Britse reclamevereniging IPA. Ze stelden vast dat campagnes met zo'n terugkerend element vaker leidden tot winstgroei en groter marktaandeel dan campagnes zonder. In een latere analyse schatte System1 dat een fluent device evenveel oplevert als twaalf procentpunt extra 'share of voice', je aandeel in alle reclame in je categorie. Bekende voorbeelden zijn de gekko van verzekeraar Geico en de stokstaartjes van Comparethemarket.\n\n## Nuance of misverstand\n\nViews zijn geen verkoop. Het cijfer van een miljard komt van het reclamebureau zelf; Ground News meldde lager: meer dan 150 miljoen in Frankrijk en zo'n 600 miljoen wereldwijd. En veel van het onderzoek naar fluent devices komt van System1, dat zulke analyses ook verkoopt. Een vervolg kan bovendien tegenvallen als het alleen herhaalt zonder nieuw verhaal.\n\n## Wat je ermee doet\n\nWerk je aan communicatie voor een vereniging of zaak? Kies één herkenbaar element (een figuur, een zin, een melodie) en blijf het gebruiken. Saai voor jou, want jij ziet het elke dag; nieuw voor je publiek, dat het maar af en toe ziet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Terugkerend personage = herkenning</text><rect x=\"25\" y=\"55\" width=\"80\" height=\"55\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">film 2025</text><text x=\"65\" y=\"97\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de wolf</text><rect x=\"140\" y=\"55\" width=\"80\" height=\"55\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">film 2026</text><text x=\"180\" y=\"97\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wolf + welp</text><rect x=\"255\" y=\"55\" width=\"80\" height=\"55\" rx=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"295\" y=\"87\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">volgende?</text><line x1=\"105\" y1=\"82\" x2=\"134\" y2=\"82\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M132 77 L140 82 L132 87 Z\" fill=\"#fff\"/><line x1=\"220\" y1=\"82\" x2=\"249\" y2=\"82\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M247 77 L255 82 L247 87 Z\" fill=\"#fff\"/><circle cx=\"180\" cy=\"165\" r=\"10\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"10;30;10\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"169\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">merk</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">elk deel versterkt hetzelfde geheugenspoor</text></svg>",
+   "quiz": {
+    "q": "Wat is volgens System1 een 'fluent device'?",
+    "o": [
+     "Een terugkerend personage of scenario in reclame",
+     "Een vloeiend lettertype in een logo",
+     "Een advertentie die automatisch vertaald wordt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Famous Campaigns, december 2026",
+     "u": "https://www.famouscampaigns.com/2026/12/intermarche-brings-back-its-billion-view-wolf-for-a-christmas-sequel/"
+    },
+    {
+     "t": "LBB Online",
+     "u": "https://lbbonline.com/news/intermarche-s-christmas-sequel-teaches-a-young-wolf-new-tricks"
+    },
+    {
+     "t": "System1, Fluent Devices 2",
+     "u": "https://system1group.com/blog/fluent-devices-2-this-time-its-digital"
+    }
+   ],
+   "date": "2026-12-09T05:47:12Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Je ogen ontwijken alles wat op reclame lijkt",
+   "body": "In 1998 merkten Jan Panero Benway en David Lane van Rice University dat zoekende websitebezoekers opvallende banners vaak misten, zelfs als daar de gezochte link in stond. Ze noemden het 'banner blindness'. Eyetracking van de Nielsen Norman Group bevestigde later: mensen kijken amper naar wat op een advertentie lijkt, ook als het echte inhoud is.",
+   "take": "Maak je een website of nieuwsbrief? Geef belangrijke info nooit de vorm van een felle banner in een hoek: lezers slaan ze over.",
+   "deep": "## Hoe het werkt\n\nJe aandacht is beperkt. Wie een webpagina bezoekt met een doel (een openingsuur, een prijs, een artikel), scant gericht en filtert alles wat niet bij dat doel lijkt te passen. Na jaren surfen heeft je brein geleerd hoe reclame eruitziet: felle kaders, een vaste plek bovenaan of rechts, bewegende beelden, het woord 'advertentie'. Zulke vormen worden overgeslagen nog voor je ze bewust bekeken hebt.\n\nDat filter werkt op de vorm, niet op de inhoud. Daarom slaat het ook nuttige informatie over die toevallig op reclame lijkt.\n\n## Een voorbeeld\n\nJe zoekt op de site van je gemeente wanneer het containerpark open is. Het antwoord staat in een opvallend gekleurd blok in de rechterkolom, met een grote foto. Je scrolt er drie keer voorbij en zoekt verder in het menu, omdat dat blok eruitziet als reclame.\n\n## Wat onderzoek zegt\n\nBenway en Lane publiceerden hun studie in 1998 in de proceedings van de Human Factors and Ergonomics Society. Opvallend: hun effect ging over elke link die visueel extra in de verf werd gezet, niet alleen over advertenties.\n\nIn 2007 schreef Jakob Nielsen op basis van eyetracking dat gebruikers bijna nooit kijken naar iets dat op een advertentie lijkt, of het nu echt een advertentie is of niet. Tekstadvertenties tussen zoekresultaten waren een uitzondering: die kregen wel blikken. De latere update van de Nielsen Norman Group vond hetzelfde patroon op mobiel én desktop, en merkte op dat advertenties tegenwoordig overal op een pagina kunnen staan, wat gebruikers ook weten.\n\n## Nuance of misverstand\n\nBlind is niet hetzelfde als onschuldig. Een studie op de CHI-conferentie van 2004 vond dat deelnemers de advertenties achteraf niet konden herinneren, maar dat ze wel afgeleid werden en trager zochten. En adverteerders passen zich aan: reclame die eruitziet als gewone inhoud ('native advertising') ontsnapt net aan het filter, omdat ze de vorm van een artikel aanneemt.\n\n## Wat je ermee doet\n\nOntwerp je zelf iets, zet belangrijke boodschappen dan in de gewone tekststroom, met een duidelijke titel, niet in een knipperend kader. En als lezer: als iets eruitziet als een artikel, check of er ergens 'gesponsord' of 'advertentie' staat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Je blik ontwijkt wat op reclame lijkt</text><rect x=\"30\" y=\"40\" width=\"300\" height=\"165\" rx=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"45\" y=\"52\" width=\"270\" height=\"28\" rx=\"4\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"180\" y=\"71\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">BANNER</text><rect x=\"240\" y=\"92\" width=\"75\" height=\"100\" rx=\"4\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"277\" y=\"146\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">advertentie</text><line x1=\"50\" y1=\"100\" x2=\"220\" y2=\"100\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"50\" y1=\"120\" x2=\"210\" y2=\"120\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"50\" y1=\"140\" x2=\"220\" y2=\"140\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"50\" y1=\"160\" x2=\"200\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"50\" y1=\"180\" x2=\"215\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.6\"/><circle r=\"7\" fill=\"#ffd166\"><animateMotion dur=\"6s\" repeatCount=\"indefinite\" path=\"M60 100 L210 100 L60 120 L200 120 L60 140 L210 140 L60 160 L190 160 L60 180 L205 180\"/></circle></svg>",
+   "quiz": {
+    "q": "Waarop reageert 'banner blindness' vooral?",
+    "o": [
+     "Op de inhoud van de boodschap",
+     "Op de kleur van het merklogo",
+     "Op de vorm en plaats die op reclame lijken"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Nielsen Norman Group",
+     "u": "https://www.nngroup.com/articles/banner-blindness-old-and-new-findings/"
+    },
+    {
+     "t": "Benway & Lane (1998), HFES",
+     "u": "https://journals.sagepub.com/doi/10.1177/154193129804200504"
+    },
+    {
+     "t": "CHI 2004-paper over banners",
+     "u": "https://hci.rwth-aachen.de/materials/conferences/CHI2004/2p1139.pdf"
+    }
+   ],
+   "date": "2026-12-09T05:47:12Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "'Betaal wat je wilt' loont meer met goed doel",
+   "body": "In een pretpark testten Ayelet en Uri Gneezy en collega's hoe bezoekers hun ritfoto kochten. Aan een vaste prijs van 12,95 dollar kocht 0,5%. Mochten ze zelf de prijs kiezen, dan kocht 8,4%, maar voor gemiddeld 92 dollarcent. Ging de helft naar een goed doel, dan kocht 4,5%, voor gemiddeld 5,33 dollar. De studie verscheen in 2010 in Science.",
+   "take": "Vraag je een vrije bijdrage? Koppel er een zichtbaar goed doel aan, en reken op een lagere gemiddelde prijs dan bij een vaste prijs.",
+   "deep": "## Hoe het werkt\n\nBij 'betaal wat je wilt' bepaalt de klant de prijs, zelfs nul. Economisch gezien zou iedereen dan zo weinig mogelijk betalen. Toch doen mensen dat niet helemaal, omdat ze ook iets kopen voor hun zelfbeeld: niemand wil zich gierig voelen.\n\nWordt een deel van de opbrengst aan een goed doel geschonken, dan verandert de vraag in je hoofd. Het gaat niet meer alleen over 'wat is deze foto waard?', maar ook over 'wat voor persoon ben ik?'. De onderzoekers noemden dat gedeelde maatschappelijke verantwoordelijkheid: het bedrijf geeft, en de klant geeft mee.\n\n## Een voorbeeld\n\nIn 2007 bracht de band Radiohead het album 'In Rainbows' uit als download waarvoor je zelf de prijs koos. In Vlaanderen ken je het van een vrije bijdrage bij een benefietconcert of een buurtfeest. In beide gevallen speelt hetzelfde: wie betaalt, laat ook zien wat hij ervan vindt.\n\n## Wat onderzoek zegt\n\nHet veldexperiment van Ayelet Gneezy, Uri Gneezy, Leif Nelson en Amber Brown liep met tienduizenden pretparkbezoekers die na een rit een foto van zichzelf konden kopen. Volgens de Haas School of Business (Berkeley) kocht bij de vaste prijs van 12,95 dollar slechts 0,5 procent. Bij vrije prijs kocht 8,4 procent, maar betaalden ze gemiddeld 92 cent, iets minder dan wat de foto kostte om te maken.\n\nMet de belofte dat de helft naar een goed doel ging, kocht 4,5 procent, voor gemiddeld 5,33 dollar per foto. Zo leverde die combinatie het park meer op dan de vaste prijs.\n\n## Nuance of misverstand\n\nDit werkt vooral als het maken van één extra exemplaar weinig kost: een digitale foto, een download, een plaats in een halfvolle zaal. Bij een product met hoge kosten per stuk kan een gemiddelde van 92 cent je failliet maken. En het effect hangt af van de context: een goed doel dat kopers niet geloven of niet zien, helpt weinig.\n\n## Wat je ermee doet\n\nWerk je met een vrije bijdrage, maak dan duidelijk waar het geld naartoe gaat en geef eventueel een richtbedrag. Als koper: besef dat je bij 'betaal wat je wilt' ook betaalt voor je eigen gevoel, en dat dat oké is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wie koopt de ritfoto? (Science, 2010)</text><line x1=\"30\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"55\" y=\"165\" width=\"40\" height=\"5\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;5;5\" keyTimes=\"0;0.4;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"170;165;165\" keyTimes=\"0;0.4;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"75\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vaste prijs</text><text x=\"75\" y=\"202\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">0,5%</text><rect x=\"160\" y=\"86\" width=\"40\" height=\"84\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;84;84\" keyTimes=\"0;0.4;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"170;86;86\" keyTimes=\"0;0.4;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zelf kiezen</text><text x=\"180\" y=\"202\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">8,4%</text><rect x=\"265\" y=\"125\" width=\"40\" height=\"45\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;45;45\" keyTimes=\"0;0.4;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"170;125;125\" keyTimes=\"0;0.4;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"285\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+ goed doel</text><text x=\"285\" y=\"202\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4,5%</text><text x=\"75\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">$12,95</text><text x=\"180\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gem. $0,92</text><text x=\"285\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gem. $5,33</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er toen de helft van de opbrengst naar een goed doel ging?",
+    "o": [
+     "Iedereen kocht een foto",
+     "Minder kopers dan bij vrije prijs, maar ze betaalden veel meer",
+     "Niemand betaalde nog iets"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Berkeley Haas Newsroom",
+     "u": "https://newsroom.haas.berkeley.edu/?p=391"
+    },
+    {
+     "t": "National Geographic",
+     "u": "https://www.nationalgeographic.com/science/article/caring-with-cash-or-how-radiohead-could-have-made-more-money"
+    }
+   ],
+   "date": "2026-12-09T05:47:12Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een AI-agent stelt een onbekende kwantumchip zelf af",
+   "body": "Quantum Machines stelde op 8 december 2026 Quanta voor: AI-software die een kwantumprocessor die ze nog nooit zag, zonder menselijke hulp kalibreert tot hij betrouwbare bewerkingen uitvoert. Op een chip met 21 qubits haalde ze, enkel vertrekkend van de ontwerpwaarden, een mediane betrouwbaarheid van 99,92% voor bewerkingen op één qubit en 98,75% op twee qubits.",
+   "take": "Lees je over een kwantumdoorbraak? Vraag dan altijd: zijn de cijfers onafhankelijk gemeten, en hoeveel procent fouten blijft er over?",
+   "deep": "## Hoe het werkt\n\nEen supergeleidende qubit is een piepklein elektrisch circuit, gekoeld tot vlak bij het absolute nulpunt. Geen twee qubits komen exact gelijk uit de fabriek: hun eigenschappen wijken af van het ontwerp. Om ze te gebruiken, moet je eerst uitzoeken hoe elke qubit precies reageert en welke microgolfpulsen (frequentie, sterkte, duur) een bewerking juist uitvoeren. Dat heet kalibreren.\n\nKalibreren is een lus: meten, bijstellen, testen, opnieuw meten. Omdat de eigenschappen ook na verloop van tijd verschuiven, moet dat regelmatig opnieuw. Tot nu toe deden fysici met veel ervaring dat grotendeels met de hand en met scripts. Een AI-agent beslist zelf welke meting hij als volgende doet en hoe hij de resultaten interpreteert.\n\n## Een voorbeeld\n\nVergelijk het met een piano stemmen voor een concert: elke snaar moet apart, en na een tijd moet je opnieuw beginnen omdat de snaren verlopen. Stel je nu een piano voor met honderden snaren die je niet rechtstreeks kunt horen, maar alleen via indirecte metingen. Dat is het werk dat Quanta wil automatiseren.\n\n## Wat onderzoek zegt\n\nQuantum Machines stelde Quanta voor op de Q2B26 x Chicago Quantum Summit. Volgens het bedrijf bracht de software een processor met 21 qubits van chipmaker QuantWare, in het Israel Quantum Computing Center (IQCC), van een ongekarakteriseerde begintoestand tot werkende bewerkingen: mediaan 99,92 procent betrouwbaarheid op één qubit en 98,75 procent voor de tweequbitbewerking (CZ-poort).\n\nQuanta draait volgens het bedrijf al bij IQCC, IQMP en Academia Sinica; ruimere beschikbaarheid volgt begin 2027. De CEO wijst op de stijgende hoeveelheid werkuren van gepromoveerde experts die nodig zijn om de hardware gekalibreerd en stabiel te houden. Ook academische groepen werken aan zulke agenten.\n\n## Nuance of misverstand\n\nDit zijn cijfers van het bedrijf zelf. Volgens The Quantum Insider zijn er nog geen onafhankelijke benchmarks, en prijs en licentievoorwaarden zijn niet bekendgemaakt. En 98,75 procent klinkt hoog, maar betekent ongeveer één fout per tachtig tweequbitbewerkingen. Nuttige berekeningen vragen er duizenden achter elkaar, en dus foutcorrectie. Betere kalibratie helpt, maar maakt een kwantumcomputer nog niet foutloos.\n\n## Wat je ermee doet\n\nOnthoud het patroon: in kwantumtechnologie verschuift de flessenhals van 'een chip bouwen' naar 'een chip draaiend houden'. Lees bij elke aankondiging het foutpercentage, niet alleen het aantal qubits.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">AI-agent kalibreert een kwantumchip</text><circle cx=\"180\" cy=\"115\" r=\"60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"0;-48\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><rect x=\"135\" y=\"38\" width=\"90\" height=\"26\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"56\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">meten</text><rect x=\"230\" y=\"102\" width=\"105\" height=\"26\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"282\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">bijstellen</text><rect x=\"135\" y=\"166\" width=\"90\" height=\"26\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">testen</text><rect x=\"20\" y=\"102\" width=\"105\" height=\"26\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"72\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">herhalen</text><circle cx=\"180\" cy=\"115\" r=\"16\" fill=\"#ffd166\" opacity=\"0.8\"><animate attributeName=\"r\" values=\"12;18;12\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">21 qubits: 99,92% (1 qubit), 98,75% (2 qubits)</text></svg>",
+   "quiz": {
+    "q": "Waarom moeten qubits gekalibreerd worden?",
+    "o": [
+     "Omdat ze te warm worden in de koelkast",
+     "Omdat ze anders geen stroom krijgen",
+     "Omdat elke qubit afwijkt van het ontwerp en verloopt"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "The Quantum Insider, 8 december 2026",
+     "u": "https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration/"
+    },
+    {
+     "t": "Quantum Machines (persbericht)",
+     "u": "https://www.prnewswire.com/news-releases/quantum-machines-launches-quanta-the-industrys-first-agentic-ai-system-built-into-the-quantum-control-stack-302960694.html"
+    }
+   ],
+   "date": "2026-12-09T05:47:12Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Netflix zet zijn eigen servers bij je internetprovider",
+   "body": "Wie Netflix kijkt, haalt de video meestal niet uit Amerika. Netflix geeft internetproviders gratis eigen servers, Open Connect Appliances; de provider zorgt voor plaats, stroom en aansluiting. Tijdens rustige uren, vaak 's nachts, vullen die servers zich met wat in de regio populair is. Volgens Netflix loopt bijna 90% van zijn verkeer via rechtstreekse verbindingen tussen Open Connect en providers.",
+   "take": "Hapert een stream? Kijk dan eerst naar je eigen wifi: de video komt vaak van een server dicht bij je provider, niet van overzee.",
+   "deep": "## Hoe het werkt\n\nEen video die miljoenen mensen tegelijk bekijken, kun je niet telkens van één centrale plek over de hele wereld sturen: de lange verbindingen zouden overvol raken. Daarom werkt Netflix, zoals andere grote streamingdiensten, met een content delivery network (CDN): kopieën van populaire bestanden staan op servers dicht bij de kijkers.\n\nNetflix bouwt dat netwerk zelf, onder de naam Open Connect. Het bedrijf levert de servers gratis aan providers die in aanmerking komen. Netflix voorspelt wat er in een regio bekeken zal worden en kopieert die bestanden op voorhand, tijdens een 'vulvenster' in de daluren. Een Netflix-presentatie noemde als standaard 2 tot 6 uur 's nachts lokale tijd, instelbaar per provider. Druk je 's avonds op play, dan stuurt je app je naar een server die dichtbij staat en de film al heeft.\n\n## Een voorbeeld\n\nOp vrijdagavond start in heel Vlaanderen een nieuwe reeks. Als die afleveringen de nacht ervoor al op servers in het netwerk van je provider zijn gezet, reist je stream maar een kort stukje, in plaats van telkens over zeekabels en internationale knooppunten.\n\n## Wat onderzoek zegt\n\nOp een bijeenkomst van netwerkbeheerders (NANOG) in 2012 vertelde Netflix dat één server ongeveer 80 procent van het Netflix-verkeer bij een provider kon opvangen, en een groep servers samen meer dan 95 procent. In zijn huidige uitleg schrijft Netflix dat bijna 90 procent van zijn verkeer via rechtstreekse verbindingen tussen Open Connect en de providers van thuisgebruikers loopt.\n\n## Nuance of misverstand\n\nGratis is niet helemaal gratis. De provider levert ruimte, stroom en aansluiting, en het vullen van de servers kost zelf ook bandbreedte. Een criticus merkte in 2014 op een NANOG-forum op dat dat vullen bij sommige providers flink wat capaciteit vraagt. En een server dichtbij lost geen haperende wifi in je woonkamer op: het laatste stukje is vaak de zwakste schakel.\n\n## Wat je ermee doet\n\nSnap je hoe een CDN werkt, dan begrijp je ook waarom een nieuwe aflevering soms in hogere kwaliteit start dan een oude, vergeten titel: populaire bestanden staan dichter bij je. En test bij problemen eerst je eigen netwerk.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Netflix-video komt van dichtbij</text><rect x=\"15\" y=\"80\" width=\"80\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"55\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Netflix</text><text x=\"55\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">centraal</text><rect x=\"145\" y=\"80\" width=\"80\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"185\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">server bij</text><text x=\"185\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">provider</text><rect x=\"275\" y=\"80\" width=\"70\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"310\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jouw tv</text><line x1=\"95\" y1=\"105\" x2=\"145\" y2=\"105\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 6\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"2s\" repeatCount=\"indefinite\"/></line><text x=\"120\" y=\"72\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">'s nachts</text><text x=\"120\" y=\"148\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vullen</text><line x1=\"225\" y1=\"105\" x2=\"275\" y2=\"105\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"8 4\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1s\" repeatCount=\"indefinite\"/></line><text x=\"250\" y=\"72\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">'s avonds</text><text x=\"250\" y=\"148\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kijken</text><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Korte weg = minder verkeer over lange lijnen</text></svg>",
+   "quiz": {
+    "q": "Wanneer vult Netflix zijn servers bij providers meestal?",
+    "o": [
+     "Tijdens rustige uren, vaak 's nachts",
+     "Tijdens de drukste kijkuren",
+     "Alleen als een kijker op play drukt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Netflix, werken met providers",
+     "u": "https://about.netflix.com/en/news/how-netflix-works-with-isps-around-the-globe-to-deliver-a-great-viewing-experience"
+    },
+    {
+     "t": "Netflix op NANOG 55 (2012)",
+     "u": "https://archive.nanog.org/meetings/nanog55/presentations/Tuesday/Temkin.pdf"
+    }
+   ],
+   "date": "2026-12-09T05:47:12Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Het eerste internetbericht crashte na twee letters",
+   "body": "Op 29 oktober 1969, om 22.30 uur, probeerde student Charley Kline vanaf de universiteit UCLA 'login' te sturen naar een computer in Stanford, via het ARPANET. Na 'l' en 'o' crashte het systeem. Dat netwerk hakte berichten in kleine pakketjes, een idee dat Paul Baran (RAND) en Donald Davies (Britse NPL) los van elkaar bedachten.",
+   "take": "Begrijp waarom je videogesprek hapert maar niet wegvalt: er gaan pakketjes verloren of komen te laat, terwijl de rest gewoon doorloopt.",
+   "deep": "## Hoe het werkt\n\nHet klassieke telefoonnet werkte met circuitschakeling: voor een gesprek werd een vaste lijn van begin tot eind vrijgehouden, ook tijdens stiltes. Pakketschakeling werkt anders. Een bericht wordt in kleine stukjes geknipt. Elk pakketje krijgt een label met afzender, bestemming en volgnummer. Knooppunten in het netwerk sturen elk pakketje door naar een volgende stap, en verschillende pakketjes kunnen een andere route nemen.\n\nAan de overkant worden de pakketjes in de juiste volgorde weer samengezet. Ontbreekt er een, dan kan het opnieuw gevraagd worden. Zo delen veel gebruikers dezelfde lijnen, en kan het verkeer rond een kapotte of drukke verbinding gestuurd worden.\n\n## Een voorbeeld\n\nJe stuurt vanuit Antwerpen een foto naar een vriendin in Leuven. Die foto vertrekt niet als één geheel, maar als honderden pakketjes die via routers van je provider en andere netwerken reizen. Ze komen niet per se in dezelfde volgorde aan, maar haar gsm zet ze netjes weer samen.\n\n## Wat onderzoek zegt\n\nPaul Baran werkte begin jaren 1960 bij de denktank RAND aan een communicatienetwerk dat een kernaanval kon overleven, met 'berichtblokken' die zelf hun weg zochten. Onafhankelijk daarvan werkte Donald Davies van het National Physical Laboratory in Groot-Brittannië vanaf 1965 hetzelfde idee uit; van hem komt de term 'packet'.\n\nDavies' collega Roger Scantlebury stelde het werk in oktober 1967 voor op een symposium in de VS, waar Larry Roberts van ARPA het oppikte voor het ARPANET. Op 29 oktober 1969 volgde het eerste bericht van UCLA naar Stanford. Britannica beschrijft het als het eerste pakketgeschakelde bericht tussen twee computers.\n\n## Nuance of misverstand\n\nEen hardnekkig verhaal zegt dat het ARPANET gebouwd werd om een kernoorlog te overleven. Volgens de geschiedenis van de Internet Society, geschreven door onder meer pioniers van het net, klopt dat niet: het gerucht ontstond door een aparte RAND-studie over een netwerk dat een kernaanval kon doorstaan. Voor het ARPANET zelf was dat nooit het doel.\n\n## Wat je ermee doet\n\nAls je de volgende keer een vastgelopen download of een haperend gesprek hebt, weet je wat er gebeurt: pakketjes zijn onderweg verloren of vertraagd. Herstarten van je router of dichter bij je wifi gaan helpt vaak meer dan wachten.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een bericht reist in pakketjes</text><rect x=\"10\" y=\"90\" width=\"60\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"40\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">UCLA</text><rect x=\"290\" y=\"90\" width=\"62\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"321\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Stanford</text><circle cx=\"130\" cy=\"60\" r=\"12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"160\" r=\"12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"60\" r=\"12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"160\" r=\"12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"110\" r=\"12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M70 110 L130 60 L230 60 L290 110 M70 110 L180 110 L290 110 M70 110 L130 160 L230 160 L290 110\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\" opacity=\"0.5\"/><rect x=\"-6\" y=\"-6\" width=\"12\" height=\"12\" fill=\"#ffd166\"><animateMotion dur=\"4s\" repeatCount=\"indefinite\" path=\"M70 110 L130 60 L230 60 L290 110\"/></rect><rect x=\"-6\" y=\"-6\" width=\"12\" height=\"12\" fill=\"#06d6a0\"><animateMotion dur=\"4s\" begin=\"0.7s\" repeatCount=\"indefinite\" path=\"M70 110 L180 110 L290 110\"/></rect><rect x=\"-6\" y=\"-6\" width=\"12\" height=\"12\" fill=\"#ff6b9d\"><animateMotion dur=\"4s\" begin=\"1.4s\" repeatCount=\"indefinite\" path=\"M70 110 L130 160 L230 160 L290 110\"/></rect><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">elk pakketje: eigen adreslabel, eigen route</text></svg>",
+   "quiz": {
+    "q": "Hoe reist een bericht over een pakketgeschakeld netwerk?",
+    "o": [
+     "In stukjes die elk een eigen route kunnen nemen",
+     "Als één geheel over een vrijgehouden lijn",
+     "Via een satelliet die alles bundelt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Britannica, ARPANET",
+     "u": "https://www.britannica.com/topic/ARPANET/A-packet-of-data"
+    },
+    {
+     "t": "Internet Society, Brief History of the Internet",
+     "u": "https://www.internetsociety.org/wp-content/uploads/2017/09/ISOC-History-of-the-Internet_2012Oct.pdf"
+    }
+   ],
+   "date": "2026-12-09T05:47:12Z"
   }
  ],
  "dives": [
