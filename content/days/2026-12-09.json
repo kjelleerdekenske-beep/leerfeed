@@ -774,38 +774,6 @@
    "date": "2026-12-09T05:44:25Z"
   },
   {
-   "cat": "geld",
-   "title": "Je IBAN verraadt een tikfout dankzij het getal 97",
-   "body": "De twee cijfers na BE in je rekeningnummer zijn controlecijfers. Je bank zet BE en die cijfers achteraan, vervangt de letters door getallen (B=11, E=14) en deelt het geheel door 97. Is de rest niet precies 1, dan is er een tikfout. Zo vangt de norm ISO 7064 elk verkeerd getypt cijfer en bijna elke omwisseling.",
-   "take": "Krijg je bij een overschrijving de melding 'ongeldig rekeningnummer'? Dan zit de fout bij jou: herlees cijfer per cijfer.",
-   "deep": "## Hoe het werkt\n\nEen Belgisch IBAN telt 16 tekens: de landcode BE, twee controlecijfers, een bankcode van drie cijfers, zeven cijfers rekeningnummer en nog twee nationale controlecijfers. De twee cijfers na BE worden berekend met de methode modulo 97 uit de internationale norm ISO 13616.\n\nControleren gaat zo. Je neemt de eerste vier tekens, BE plus de controlecijfers, en zet ze achteraan. Daarna vervang je elke letter door een getal: A wordt 10, B wordt 11, tot Z, dat 35 wordt. Zo krijg je één heel lang getal. Dat deel je door 97 en je kijkt naar de rest. Is die rest 1, dan is het IBAN geldig. Bij het aanmaken van een nieuw nummer werkt de bank omgekeerd: ze kiest de controlecijfers zo dat de rest precies 1 uitkomt.\n\n## Een voorbeeld\n\nHet voorbeeldnummer BE68 5390 0754 7034 wordt na het verschuiven 539007547034 gevolgd door 111468. Deel je dat door 97, dan blijft er 1 over: in orde. Typ je per ongeluk 5930 in plaats van 5390, dan is de rest iets anders en weigert je bankapp de overschrijving meteen, nog voor er geld vertrekt.\n\nDezelfde truc zit in de gestructureerde mededeling op je facturen, zoals +++123/4567/89002+++. Volgens de standaard van Febelfin zijn de laatste twee cijfers de rest van de eerste tien bij deling door 97. Is die rest 0, dan gebruik je 97.\n\n## Wat onderzoek zegt\n\nDe norm ISO/IEC 7064, waarop de IBAN-controle steunt, belooft dat haar controlesystemen alle enkelvoudige vervangingsfouten opsporen, dus elk verkeerd getypt teken. Ze vangen ook alle of bijna alle omwisselingen van naburige tekens. Daardoor wordt een tikfout bijna altijd opgemerkt voor er geld vertrekt.\n\n## Nuance of misverstand\n\nEen geldig IBAN wil niet zeggen dat de rekening bestaat of van de juiste persoon is. Het betekent alleen dat het nummer goed gevormd is. Oplichters gebruiken dus gewoon geldige nummers.\n\n## Wat je ermee doet\n\nKopieer een IBAN liefst in plaats van het over te typen. Krijg je een melding dat het nummer ongeldig is, zoek dan een tikfout. Is het nummer nieuw of komt het uit een onverwachte mail of sms, controleer het dan bij de ontvanger via een ander kanaal.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zo controleert je bank een IBAN</text><text x=\"180\" y=\"58\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">BE68 5390 0754 7034</text><rect x=\"30\" y=\"74\" width=\"300\" height=\"28\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.1;0.3;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"93\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1. zet BE68 achteraan</text><rect x=\"30\" y=\"112\" width=\"300\" height=\"28\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;0.2;1;1;0.2\" keyTimes=\"0;0.3;0.4;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"131\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2. letters worden cijfers: B=11, E=14</text><rect x=\"30\" y=\"150\" width=\"300\" height=\"28\" rx=\"6\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;0.2;1;1;0.2\" keyTimes=\"0;0.6;0.7;0.95;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"169\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3. deel door 97: rest moet 1 zijn</text><text x=\"180\" y=\"204\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">één tikfout? dan klopt de rest niet meer</text></svg>",
-   "quiz": {
-    "q": "Wanneer is een IBAN volgens de modulo-97-controle geldig?",
-    "o": [
-     "Als het getal deelbaar is door 97",
-     "Als de rest bij deling door 97 gelijk is aan 1",
-     "Als de som van de cijfers 97 is"
-    ],
-    "a": 1
-   },
-   "src": [
-    {
-     "t": "XE: Belgisch IBAN-formaat",
-     "u": "https://www.xe.com/en-us/ibancalculator/belgium/"
-    },
-    {
-     "t": "ISO/IEC 7064",
-     "u": "https://www.iso.org/standard/31531.html"
-    },
-    {
-     "t": "Febelfin: OGM/VCS-standaard",
-     "u": "https://febelfin.be/media/pages/publicaties/2023/febelfin-standaarden-voor-online-bankieren/c4626c3d5a-1738925080/febelfin-aos-ogmvcs_0.pdf"
-    }
-   ],
-   "date": "2026-12-09T05:44:25Z"
-  },
-  {
    "cat": "marketing",
    "title": "Reclamemarkt groeit dit jaar met 11 procent",
    "body": "Mediabureau WPP Media trok op 7 december 2026 zijn prognose op: wereldwijd groeien de reclame-inkomsten dit jaar met 11 procent tot 1.314 miljard dollar, zonder Amerikaanse politieke reclame. Sociale media nemen 34,5 procent voor hun rekening, retail media 196 miljard. Voor 2027 verwacht WPP 8,5 procent groei. Sinds 2022 overtrof de markt elke decemberprognose.",
