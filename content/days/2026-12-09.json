@@ -1,0 +1,91 @@
+{
+ "updated": "2026-12-09T05:38:05Z",
+ "cards": [],
+ "dives": [
+  {
+   "id": "2026-12-09",
+   "title": "Hoe komt je pakje bij je thuis? Van webshop tot voordeur",
+   "emoji": "📦",
+   "cat": "tech",
+   "date": "2026-12-09T05:38:05Z",
+   "chapters": [
+    {
+     "h": "Klik op 'bestellen': het magazijn komt in actie",
+     "text": "Je drukt op 'bestellen' en meteen begint er achter de schermen een kettingreactie. Je bestelling wordt een digitale opdracht die naar het magazijn van de webshop (of van een logistieke partner) gaat. Daar moet iemand, of iets, je spullen uit de rekken halen: dat heet 'picking'.\n\n## Lopen of laten komen\n\nIn een klassiek magazijn wandelt een orderpicker met een lijst of scanner langs de rekken. Dat kost veel stappen. Grote spelers draaien dat om. In de fulfillmentcentra van Amazon brengen robots hele rekken naar een vaste werkpost, waar een medewerker het juiste artikel eruit neemt. Dat principe heet 'goods-to-person': de goederen komen naar de mens.\n\n## Slim kiezen welk exemplaar\n\nEen algoritme beslist welk exemplaar uit welk rek gepickt wordt, want hetzelfde product ligt vaak op meerdere plekken. Bestel je drie dingen tegelijk, dan worden die volgens Amazon apart gepickt en verderop via een sorteersysteem weer samengebracht.\n\n## Doos en label\n\nDaarna gaat alles in een doos en krijgt die een verzendlabel met een barcode. Die barcode is vanaf nu het paspoort van je pakje: elke volgende machine leest hem en weet zo waar het naartoe moet. De webshop meldt de vervoerder ondertussen digitaal dat er een pakje aankomt.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"30\" width=\"60\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"20\" y=\"90\" width=\"60\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"20\" y=\"150\" width=\"60\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"50\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Opslag (rekken)</text><path d=\"M80 110 H250\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 5\" fill=\"none\"/><g><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"24\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><animateMotion path=\"M95 110 H235 H95\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"165\" y=\"95\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">robot brengt rek</text><circle cx=\"290\" cy=\"85\" r=\"12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M290 97 V130 M290 108 L272 118 M290 108 L308 118 M290 130 L278 150 M290 130 L302 150\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><text x=\"290\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">picker</text><rect x=\"265\" y=\"182\" width=\"50\" height=\"22\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"290\" y=\"198\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bak</text><path d=\"M240 160 L262 190\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"/><path d=\"M256 190 L264 193 L263 184 Z\" fill=\"#06d6a0\"/><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Goederen naar de mens, niet omgekeerd</text></svg>"
+    },
+    {
+     "h": "Het sorteercentrum: waar heel België samenkomt",
+     "text": "Vrachtwagens halen de pakjes op bij webshops en brengen ze naar een sorteercentrum. Bij bpost is het hart daarvan Brussel X, in Neder-Over-Heembeek.\n\n## Een fabriekshal van 80.000 m²\n\nHet vernieuwde centrum werd in oktober 2017 officieel geopend. Volgens bpost is het met 80.000 vierkante meter het grootste sorteercentrum van de Benelux en het op één na grootste van Europa. Het verwerkt de brieven voor Brussel en Vlaams-Brabant, en daarnaast de pakjes voor het hele land.\n\n## Capaciteit verdubbeld\n\nDe nieuwe pakjessorteermachine verdubbelde de sorteercapaciteit van bpost in één klap tot zo'n 300.000 pakjes per dag. De machine scant pakjes langs alle kanten (360 graden) en kan ook grotere pakjes aan, tot 120 bij 70 bij 60 centimeter.\n\n## Waarom centraliseren?\n\nHet idee is eenvoudig: in plaats van overal een beetje te sorteren, komen pakjes samen op één plek waar dure, snelle machines ze in één beweging per bestemming verdelen. Van daaruit vertrekken ze naar regionale depots, dichter bij jouw huis. Later breidde bpost ook andere centra uit, zoals Antwerpen X, zodat de werklast beter verdeeld raakt, zeker in drukke periodes zoals de eindejaarsdrukte.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Sorteercentrum: alles komt samen</text><rect x=\"20\" y=\"70\" width=\"70\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"55\" y=\"94\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Inkomend</text><rect x=\"145\" y=\"60\" width=\"70\" height=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"94\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Sorteren</text><rect x=\"270\" y=\"40\" width=\"70\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"305\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Depot A</text><rect x=\"270\" y=\"80\" width=\"70\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"305\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Depot B</text><rect x=\"270\" y=\"120\" width=\"70\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"305\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Depot C</text><path d=\"M90 90 H145 M215 90 L270 55 M215 90 L270 95 M215 90 L270 135\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M139 85 L145 90 L139 95 Z\" fill=\"#06d6a0\"/><text x=\"180\" y=\"170\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Brussel X: 80.000 m²</text><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tot 300.000 pakjes per dag</text></svg>"
+    },
+    {
+     "h": "De sorteerband: scannen, rekenen, afbuigen",
+     "text": "Hoe vindt één pakje tussen tienduizenden zijn weg? Het antwoord is een samenspel van band, scanner en software.\n\n## Stap 1: op een rij\n\nPakjes komen in een grote hoop binnen. Eerst worden ze 'gesingulariseerd': uit elkaar gehaald en één voor één op de band gezet, met ruimte ertussen.\n\n## Stap 2: de scantunnel\n\nDan rijden ze door een tunnel vol camera's en lezers. In Antwerpen X leest zo'n 360-gradenscanner de barcode zelfs als die onderaan of op de zijkant zit, en registreert hij ook het gewicht, de afmetingen en de bestemming van elk pakje.\n\n## Stap 3: op het juiste moment eraf\n\nDe software zoekt bij de barcode de bestemming op en berekent wanneer het pakje bij de juiste uitgang passeert. Bij een zogenoemde cross-belt-sorter staat elk pakje op een klein bandje dat op dat ene moment zijwaarts draait en het pakje in een glijgoot duwt.\n\n## Antwerpen X in cijfers\n\nDe nieuwe machine van bpost in Antwerpen X, volledig in gebruik sinds november 2023, sorteert 20.000 pakjes per uur, tegenover 9.000 vroeger. Ze heeft 160 glijgoten voor 400 bestemmingen, een band van meer dan 1,2 kilometer en een automatische rem in elke glijgoot om schade te beperken. Op een gewone dag gaan er 75.000 tot 95.000 pakjes door, in piekperiodes 130.000 tot 200.000.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Scannen en afbuigen</text><path d=\"M20 80 H340\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><path d=\"M20 110 H340\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><rect x=\"60\" y=\"62\" width=\"50\" height=\"66\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"85\" y=\"55\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">scan 360°</text><g><rect x=\"-9\" y=\"-9\" width=\"18\" height=\"18\" fill=\"#ff6b9d\" stroke=\"#fff\" stroke-width=\"2\"/><animateMotion path=\"M25 95 H250 V170\" dur=\"5s\" repeatCount=\"indefinite\"/></g><path d=\"M160 110 L150 160 M200 110 L190 160 M250 110 L250 160 M300 110 L310 160\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><rect x=\"235\" y=\"160\" width=\"30\" height=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;0.3;1;0.3\" keyTimes=\"0;0.6;0.8;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">glijgoten per bestemming</text><text x=\"110\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">juist moment</text></svg>"
+    },
+    {
+     "h": "De last mile: de duurste kilometers",
+     "text": "Na het sorteercentrum gaat je pakje naar een depot in je regio. Daar begint de 'last mile': het laatste stuk tot aan je deur. Dat lijkt het kleinste stuk van de reis, maar het is het moeilijkste, want één bestelwagen moet tientallen of honderden adressen af.\n\n## Een klassieke rekenpuzzel\n\nIn welke volgorde rij je best langs al die adressen? Wiskundigen noemen dat een variant van het 'handelsreizigersprobleem': met elk extra adres groeit het aantal mogelijke volgordes explosief. Daarom rekenen vervoerders met optimalisatiesoftware.\n\n## Wat dat oplevert\n\nHet bekendste voorbeeld is ORION van de Amerikaanse pakjesreus UPS. Volgens UPS scheelt die routesoftware gemiddeld 6 tot 8 mijl (zo'n 10 tot 13 kilometer) per route per dag. Opgeteld over het hele netwerk gaat het volgens het bedrijf om ongeveer 100 miljoen mijl en 10 miljoen gallon brandstof per jaar.\n\n## Meer dan de kortste weg\n\nGoede routesoftware houdt niet alleen rekening met afstand. Ook afgesproken tijdvensters, eenrichtingsstraten en veiligheid tellen mee. UPS stelt zijn routes bijvoorbeeld zo op dat chauffeurs minder vaak links moeten afslaan, vooral om veiligheidsredenen. Het principe is hetzelfde bij elke vervoerder: elke vermeden kilometer spaart tijd, brandstof en uitstoot.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Last mile: één slimme ronde</text><rect x=\"20\" y=\"95\" width=\"50\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"45\" y=\"142\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">depot</text><path d=\"M70 110 L130 60 L210 70 L290 110 L230 170 L130 160 Z\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 5\"/><circle cx=\"130\" cy=\"60\" r=\"6\" fill=\"#ffd166\"/><circle cx=\"210\" cy=\"70\" r=\"6\" fill=\"#ffd166\"/><circle cx=\"290\" cy=\"110\" r=\"6\" fill=\"#ffd166\"/><circle cx=\"230\" cy=\"170\" r=\"6\" fill=\"#ffd166\"/><circle cx=\"130\" cy=\"160\" r=\"6\" fill=\"#ffd166\"/><circle r=\"7\" fill=\"#06d6a0\"><animateMotion path=\"M70 110 L130 60 L210 70 L290 110 L230 170 L130 160 Z\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><text x=\"305\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stop</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Software kiest de volgorde van de stops</text></svg>"
+    },
+    {
+     "h": "Pakjesautomaat: de laatste meter zelf doen",
+     "text": "Het lastigste moment voor een koerier: aanbellen en niemand thuis. Dan volgt een tweede poging of een omweg via een afhaalpunt. Pakjesautomaten pakken dat probleem aan.\n\n## Hoe het werkt\n\nDe bezorger zet in één stop tientallen pakjes in de vakjes van een automaat. Jij krijgt een bericht met een code, en haalt je pakje op wanneer het je past. De bestelwagen hoeft dus niet langs elke deur, en een gemiste levering omdat je niet thuis was, is er niet meer bij.\n\n## Snelle groei in België\n\nBpost noemt zijn automaten 'bbox'. Eind 2024 stonden er ruim 1.250; het doel was om dat in 2025 te verdubbelen tot 2.500. In december 2025 werd de 2.500ste bbox geplaatst, bij een Albert Heijn in Sint-Niklaas. Het gebruik van de bestaande bboxen verdubbelde dat jaar, en voor 2026 kondigde bpost meer dan duizend extra exemplaren aan. Ook andere spelers, zoals Mondial Relay, plaatsen automaten.\n\n## Is het echt groener?\n\nBpost stelt dat gebundelde levering via afhaalpunten en automaten gemiddeld zo'n 30 procent minder CO₂ uitstoot dan thuislevering. Let wel: dat is een berekening van het bedrijf zelf. Het voordeel hangt ook af van jou: rij je speciaal met de auto naar de automaat, dan gaat een deel van de winst weer verloren. Ga je te voet of met de fiets, of combineer je het met je boodschappen, dan maak je de cirkel echt rond.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"100\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Pakjesautomaat</text><rect x=\"190\" y=\"40\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"235\" y=\"40\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"280\" y=\"40\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"190\" y=\"85\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"235\" y=\"85\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"280\" y=\"85\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"190\" y=\"130\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"235\" y=\"130\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"280\" y=\"130\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"235\" y=\"85\" width=\"40\" height=\"40\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.3;0.7;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"30\" y=\"80\" width=\"110\" height=\"50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"85\" y=\"103\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">code op je gsm</text><text x=\"85\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">482 913</text><path d=\"M140 105 H225\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\"/><path d=\"M219 100 L227 105 L219 110 Z\" fill=\"#ffd166\"/><text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Eén stop voor veel pakjes, ophalen wanneer jij wil</text></svg>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wat betekent 'goods-to-person' in een magazijn?",
+     "o": [
+      "De medewerker wandelt langs alle rekken",
+      "Robots brengen de rekken naar de medewerker",
+      "De klant haalt zijn pakje in het magazijn op"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Hoeveel pakjes per uur sorteert de nieuwe machine van bpost in Antwerpen X?",
+     "o": [
+      "20.000",
+      "2.000",
+      "200.000"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Hoeveel bboxen (pakjesautomaten) had bpost eind 2025 bereikt?",
+     "o": [
+      "250",
+      "25.000",
+      "2.500"
+     ],
+     "a": 2
+    }
+   ],
+   "src": [
+    {
+     "t": "bpost – Grootste sorteercentrum van de Benelux",
+     "u": "https://press.bpost.be/bpost-opens-biggest-sorting-center-in-the-benelux"
+    },
+    {
+     "t": "bpost – Nieuwe pakjessorteermachine Antwerpen X",
+     "u": "https://press.bpost.be/new-parcels-sorting-machine-comes-onstream-at-antwerp-x"
+    },
+    {
+     "t": "bpost – Mijlpaal van 2.500 bboxen",
+     "u": "https://press.bpost.be/bpost-reaches-milestone-of-2500-bboxes-usage-has-doubled"
+    },
+    {
+     "t": "UPS – ORION routeoptimalisatie",
+     "u": "https://about.ups.com/gb/en/newsroom/press-releases/innovation-driven/ups-to-enhance-orion-with-continuous-delivery-route-optimization.html"
+    },
+    {
+     "t": "INFORMS – Robotic picking bij Amazon",
+     "u": "https://ideas.repec.org/a/inm/orinte/v53y2023i4p266-282.html"
+    }
+   ]
+  }
+ ]
+}
