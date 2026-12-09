@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:43:27Z",
+ "updated": "2026-12-09T05:44:25Z",
  "cards": [
   {
    "cat": "geschiedenis",
@@ -592,6 +592,278 @@
     }
    ],
    "date": "2026-12-09T05:43:27Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een haan kraait zichzelf niet doof dankzij een klepje",
+   "body": "Een haan haalt aan de ingang van zijn eigen gehoorgang tot 142,3 decibel. Toch wordt hij niet doof. Onderzoekers van de UAntwerpen en UGent zagen met micro-CT-scans waarom: opent een haan zijn snavel, dan klapt zijn gehoorgang deels dicht en bedekt zacht weefsel een stuk van het trommelvlies. Bij hennen vernauwt de gang alleen.",
+   "take": "Sta je naast een luide speaker of boormachine? Je hebt geen ingebouwd klepje zoals een haan: draag oordopjes.",
+   "deep": "## Hoe het werkt\n\nGeluid is een drukgolf die via de gehoorgang naar het trommelvlies reist. Hoe luider, hoe groter de druk en hoe meer de fijne haarcellen in het binnenoor te verduren krijgen. Een haan heeft daar een slimme bescherming voor, die meebeweegt met zijn eigen gekraai. Om te kraaien moet hij zijn snavel wijd openen. Daarbij verschuift weefsel in zijn kop. In de buitenste gehoorgang zit een spleetvormige uitstulping die bij hanen zo gevormd is dat ze de gang dan gedeeltelijk afsluit. Tegelijk schuift zacht weefsel over een deel van het trommelvlies. Het resultaat werkt als een ingebouwde oordop die vanzelf dichtgaat wanneer het lawaai begint.\n\n## Een voorbeeld\n\nWie op het platteland in de Kempen of de Westhoek woont, kent het: een haan die om vijf uur 's ochtends begint. Op een paar meter afstand is dat hinderlijk luid. Voor de haan zelf zit de bron vlak naast zijn oren, en precies daar meten de onderzoekers de hoogste waarden. Zonder bescherming zou hij elke ochtend opnieuw schade oplopen.\n\n## Wat onderzoek zegt\n\nHet onderzoek verscheen in 2018 in het vakblad Zoology. Het team van de Universiteit Antwerpen en de Universiteit Gent hing microfoontjes aan de ingang van de gehoorgang van hanen. Het hoogst gemeten niveau was 142,3 decibel. Gemiddeld haalde een kraai meer dan 130 decibel gedurende een à twee seconden. Daarna maakten ze micro-CT-scans van de kop van een haan en een hen, met de snavel open en dicht. Bij de haan sloot ongeveer een kwart van de gehoorgang af en werd de helft van het trommelvlies bedekt. Bij de hen werd de gang enkel smaller.\n\n## Nuance of misverstand\n\nHet klepje is niet de enige reden waarom hanen niet doof worden. Vogels kunnen, in tegenstelling tot mensen, beschadigde haarcellen in het binnenoor weer aanmaken. Gehoorschade herstelt bij hen dus deels vanzelf. Het is ook geen perfecte oordop: volgens de auteurs dempt het klepje mogelijk tientallen decibel, maar zeker niet alles. En het onderzoek keek naar een klein aantal dieren, dus de exacte cijfers kunnen per haan verschillen.\n\n## Wat je ermee doet\n\nJij hebt geen klepje en je haarcellen groeien niet terug. Schade door lawaai is bij mensen blijvend. Draag dus oordopjes bij luide muziek, een fuif, een kettingzaag of een slijpschijf. Merk je na een concert een piep of een dof gevoel in je oren, dan was het al te luid.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Waarom een haan niet doof wordt</text><path d=\"M60 70 Q90 40 130 60 L150 100 Q120 150 70 140 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M130 60 L175 75 L150 100\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"d\" values=\"M130 60 L175 75 L150 100;M130 60 L178 52 L150 100;M130 60 L175 75 L150 100\" dur=\"4s\" repeatCount=\"indefinite\"/></path><circle cx=\"100\" cy=\"80\" r=\"4\" fill=\"#fff\"/><path d=\"M190 80 Q200 70 190 60\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M205 90 Q222 70 205 50\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2s\" begin=\"0.4s\" repeatCount=\"indefinite\"/></path><path d=\"M220 100 Q244 70 220 40\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></path><text x=\"250\" y=\"80\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">tot 142 dB</text><rect x=\"40\" y=\"160\" width=\"120\" height=\"24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"90\" y=\"160\" width=\"16\" height=\"24\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;24;24;0\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"100\" y=\"202\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dicht bij open snavel</text><rect x=\"210\" y=\"160\" width=\"120\" height=\"24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"260\" y=\"160\" width=\"16\" height=\"10\" fill=\"#ffd166\"/><text x=\"270\" y=\"202\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">enkel smaller</text><text x=\"100\" y=\"152\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">haan</text><text x=\"270\" y=\"152\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">hen</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er met de gehoorgang van een haan als hij zijn snavel opent?",
+    "o": [
+     "Hij wordt wijder om het geluid af te voeren",
+     "Hij sluit zich gedeeltelijk af",
+     "Er verandert niets"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Phys.org over de studie",
+     "u": "https://phys.org/news/2018-01-roosters-dont-deaf-loud-crowing.html"
+    },
+    {
+     "t": "PubMed: Claes e.a., Zoology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29373167/"
+    }
+   ],
+   "date": "2026-12-09T05:44:25Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Vogels in V-formatie surfen op elkaars luchtwervels",
+   "body": "Elke vleugeltip laat een draaiende luchtwervel achter: net naast de vogel stroomt lucht omhoog, recht erachter omlaag. In 2014 volgden onderzoekers 14 heremietibissen met gps-loggers en zagen dat volgers precies in die opwaartse lucht vlogen en hun vleugelslag afstemden op de vogel voor hen. Bij pelikanen in formatie lag de hartslag lager: geschat 11 tot 14 procent energiewinst.",
+   "take": "Fiets je in groep tegen de wind? Ook daar bespaar je in de luwte. Wissel geregeld de kop, zodat niemand alle wind vangt.",
+   "deep": "## Hoe het werkt\n\nEen vleugel draagt een vogel doordat hij lucht naar beneden duwt. Aan de vleugeltip krult die lucht om en vormt een draaiende wervel. Daardoor ontstaan twee zones. Recht achter de vogel stroomt de lucht naar beneden: daar vliegen is zwaarder. Net schuin naast en achter de vleugeltip stroomt lucht naar boven. Een vogel die daar vliegt, krijgt er gratis wat lift bij. In een V zit elke volger schuin achter de vogel voor hem, precies in die opwaartse zone. Alleen de kopvogel vliegt in ongestoorde lucht.\n\nBij klapperende vleugels is dat lastiger dan bij een vliegtuig, want de wervels bewegen op en neer. De volger moet zijn vleugelslag dus timen, zodat zijn vleugeltip hetzelfde golvende pad volgt als de tip van de vogel voor hem.\n\n## Een voorbeeld\n\nIn de herfst en het voorjaar zie je boven Vlaanderen ganzen en kraanvogels in een V of een schuine lijn voorbijtrekken. Dezelfde logica kennen wielrenners in een waaier bij zijwind, waar iedereen schuin achter zijn voorganger rijdt.\n\n## Wat onderzoek zegt\n\nIn 2001 publiceerde Henri Weimerskirch in Nature metingen bij getrainde witte pelikanen. Vogels in formatie hadden een lagere hartslag dan vogels die alleen vlogen, wat neerkwam op een geschatte energiebesparing van 11,4 tot 14 procent. In 2014 toonde het team van Steven Portugal, ook in Nature, hoe het precies gebeurt. Ze rustten 14 heremietibissen uit met gps-loggers die elke vleugelslag registreerden tijdens 43 minuten trekvlucht. De vogels kozen posities die de aerodynamische theorie als optimaal voorspelt. In een V volgde hun vleugeltip het pad van de tip voor hen. Vloog een ibis recht achter een andere, dan sloeg hij net in tegenfase, zodat hij de neerwaartse lucht ontweek.\n\n## Nuance of misverstand\n\nHartslag is een onrechtstreekse maat voor energieverbruik, dus het exacte percentage is een schatting. Bovendien keken beide studies naar kleine groepen van één soort, en de kopvogel profiteert zelf niet: die vliegt in ongestoorde lucht.\n\n## Wat je ermee doet\n\nLuwte en meezuigen zijn echte energiebesparing, in de lucht en op de weg. Rij je in groep, dan bespaar je achter een ander. Maar de kopman betaalt de prijs: wissel af, zodat niemand alle wind vangt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Meeliften op de vleugeltip voor je</text><path d=\"M180 60 l-10 6 l10 -2 l10 2 Z\" fill=\"#ffd166\"/><path d=\"M140 95 l-10 6 l10 -2 l10 2 Z\" fill=\"#fff\"/><path d=\"M220 95 l-10 6 l10 -2 l10 2 Z\" fill=\"#fff\"/><path d=\"M100 130 l-10 6 l10 -2 l10 2 Z\" fill=\"#fff\"/><path d=\"M260 130 l-10 6 l10 -2 l10 2 Z\" fill=\"#fff\"/><path d=\"M170 66 Q160 80 150 94\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"4 4\"><animate attributeName=\"stroke-dashoffset\" values=\"16;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M130 101 Q120 115 110 129\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"4 4\"><animate attributeName=\"stroke-dashoffset\" values=\"16;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M190 66 Q200 80 210 94\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"4 4\"><animate attributeName=\"stroke-dashoffset\" values=\"16;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M230 101 Q240 115 250 129\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"4 4\"><animate attributeName=\"stroke-dashoffset\" values=\"16;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M180 68 L180 120\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M175 114 L180 124 L185 114 Z\" fill=\"#ff6b9d\"/><text x=\"180\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">neerwaarts: vermijden</text><text x=\"20\" y=\"80\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">opwaartse lucht</text><text x=\"20\" y=\"94\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">aan de tip</text><rect x=\"60\" y=\"170\" width=\"240\" height=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"170\" width=\"30\" height=\"14\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;30;30\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"204\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pelikanen: 11 tot 14% energie bespaard</text></svg>",
+   "quiz": {
+    "q": "Waar vliegt een volger in een V-formatie het liefst?",
+    "o": [
+     "Schuin achter de vleugeltip van zijn voorganger",
+     "Recht achter zijn voorganger",
+     "Een stuk boven zijn voorganger"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Nature: Portugal e.a. 2014",
+     "u": "https://www.nature.com/articles/nature12939"
+    },
+    {
+     "t": "Science News over de ibissen",
+     "u": "https://www.sciencenews.org/article/v-flying-birds-pick-efficient-flapping-pattern"
+    },
+    {
+     "t": "Nature: Weimerskirch e.a. 2001",
+     "u": "https://link.springer.com/article/10.1038/35099670"
+    }
+   ],
+   "date": "2026-12-09T05:44:25Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Sporten lijkt MS-opstoten wat minder vaak te maken",
+   "body": "Begin december 2026 bundelde een studie in de Journal of Neurology, Neurosurgery & Psychiatry 87 gerandomiseerde proeven met 5.022 mensen met multiple sclerose. Wie trainde, kreeg minder vaak een opstoot: 4,8 procent tegenover 6,9 procent zonder training, een relatief 27 procent lager risico. Sport bleek veilig. Wel duurden de meeste programma's maar enkele weken.",
+   "take": "Heb je MS? Vraag je neuroloog of kinesitherapeut naar een trainingsprogramma op maat: angst voor een opstoot is geen reden om stil te zitten.",
+   "deep": "## Hoe het werkt\n\nMultiple sclerose is een ziekte waarbij het afweersysteem de beschermende laag rond zenuwbanen in hersenen en ruggenmerg aanvalt. Veel patiënten krijgen opstoten: periodes waarin klachten zoals zichtstoornissen, krachtverlies of tintelingen plots verergeren. Vroeger raadden artsen mensen met MS soms aan om zich niet te veel in te spannen, uit vrees dat dat een opstoot zou uitlokken. Lichaamsbeweging heeft echter effecten die verder gaan dan spieren: ze beïnvloedt ontstekingsprocessen en het afweersysteem. Daarom vroegen onderzoekers zich af of training het aantal opstoten zou kunnen verlagen in plaats van verhogen.\n\n## Een voorbeeld\n\nNeem een vrouw van 35 met MS die al een tijd twijfelt om opnieuw te gaan zwemmen of fietsen. Ze vreest dat inspanning haar ziekte erger maakt. Deze analyse wijst de andere kant uit: in de proeven kregen trainende deelnemers net iets minder vaak een opstoot. Een programma onder begeleiding van een kinesitherapeut ligt dus voor de hand.\n\n## Wat onderzoek zegt\n\nDe studie, die begin december 2026 in het nieuws kwam, is een meta-analyse. De auteurs verzamelden alle Engelstalige gerandomiseerde proeven tot september 2025 waarin mensen met MS een trainingsprogramma volgden en waarin opstoten werden geteld. Dat leverde 87 proeven met samen 5.022 deelnemers op. In de controlegroepen kreeg 6,9 procent een opstoot, in de trainingsgroepen 4,8 procent. Dat komt neer op een relatief risico dat ongeveer 27 procent lager ligt. Het maakte weinig uit of een programma korter of langer dan tien weken duurde. Het type training maakte meestal ook geen significant verschil. De auteurs besluiten dat training veilig lijkt en mogelijk ziekteremmend werkt.\n\n## Nuance of misverstand\n\nDe meeste proeven waren kort. Of het effect over jaren standhoudt, weten we nog niet. Het absolute verschil is ook bescheiden: ongeveer twee procentpunten. Sport vervangt dus geen MS-medicatie. Eerdere overzichten vonden een vergelijkbare trend, maar die was toen statistisch niet overtuigend.\n\n## Wat je ermee doet\n\nWie MS heeft, hoeft beweging niet uit angst te mijden. Bespreek met je neuroloog welke vorm en intensiteit bij jou past, en bouw rustig op met begeleiding. Ken je iemand met MS, dan is samen wandelen of zwemmen een concrete steun.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Kans op een MS-opstoot in de proeven</text><line x1=\"70\" y1=\"180\" x2=\"300\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"70\" width=\"60\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;110;110\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;70;70\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"210\" y=\"104\" width=\"60\" height=\"76\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;76;76\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;104;104\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"130\" y=\"62\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">6,9%</text><text x=\"240\" y=\"96\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">4,8%</text><text x=\"130\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geen training</text><text x=\"240\" y=\"198\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">training</text><text x=\"180\" y=\"214\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">87 proeven, 5.022 mensen met MS</text></svg>",
+   "quiz": {
+    "q": "Hoeveel deelnemers in de trainingsgroepen kregen een opstoot?",
+    "o": [
+     "Ongeveer 27 procent",
+     "Ongeveer 4,8 procent",
+     "Ongeveer 6,9 procent"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Medical Xpress, december 2026",
+     "u": "https://medicalxpress.com/news/2026-12-lessens-relapse-multiple-sclerosis.html"
+    },
+    {
+     "t": "Brightsurf: persbericht",
+     "u": "https://www.brightsurf.com/news/1WRDX0WL/exercise-likely-lessens-relapse-risk-in-multiple-sclerosis-ms.html"
+    }
+   ],
+   "date": "2026-12-09T05:44:25Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Deze kleine robot loopt op gekweekt spierweefsel",
+   "body": "Ingenieurs van Northwestern University publiceerden op 2 december 2026 in Matter een robotje dat beweegt op twee bundels in het lab gekweekte spieren. Zachte geleidende vezels van het polymeer PEDOT zitten ín de spieren. Ze prikkelen elke bundel apart, met veel lagere spanning dan vroeger, zodat het robotje kan draaien. Dezelfde vezels meten ook hoe moe de spier is.",
+   "take": "Lees je over 'levende robots'? Vraag je af wat het nut is: hier gaat het vooral om testplatformen voor medicijnen, niet om robotbutlers.",
+   "deep": "## Hoe het werkt\n\nEen biohybride robot combineert levend weefsel met techniek. Hier gaat het om spiercellen die in het lab tot twee bundels zijn gekweekt en op een zacht skelet zijn gezet. Een spier trekt samen als hij een elektrisch signaal krijgt. Vroegere ontwerpen gaven dat signaal van buitenaf, met elektroden in de vloeistof rond de spier en vrij hoge spanningen. Dat werkt, maar kan het gevoelige weefsel na verloop van tijd beschadigen en stuurt alle spieren tegelijk aan.\n\nHet team van Jonathan Rivnay legde daarom soepele, geleidende vezels van het polymeer PEDOT in de spierbundels zelf. Elke bundel kan zo apart en met een lage spanning geprikkeld worden. Prikkel je beide, dan schuift het robotje vooruit. Prikkel je er één, dan draait het. Dezelfde vezels vangen ook de elektrische signalen van de spier op. Zo ontstaat een gesloten lus: de besturing ziet wanneer een spier vermoeid raakt en laat hem rusten, zodat er minder melkzuur opstapelt.\n\n## Een voorbeeld\n\nVergelijk het met een kinesitherapeut die met elektroden op je huid een spier traint. Hier zitten de draadjes niet op de huid maar in de spier, en meten ze tegelijk hoe die spier reageert, alsof de elektrode ook een sensor is.\n\n## Wat onderzoek zegt\n\nDe studie verscheen op 2 december 2026 in het vakblad Matter, volgens het persbericht van Northwestern University. Het robotje gebruikt twee parallelle spierbundels en kan zowel vooruitgaan als draaien. Volgens berichtgeving volstaan voor de vezels spanningen rond één volt. Het team wil nu ook biochemische sensoren toevoegen, om vermoeidheid rechtstreeks in de spier te meten, en de spieren langer laten overleven buiten een broedstoof.\n\n## Nuance of misverstand\n\nDit is basisonderzoek: een labprototype. Levend weefsel heeft voeding en een warme, steriele omgeving nodig. Een loopje door je woonkamer zit er niet in. Rivnay wijst zelf op een nuchterder toepassing: zulke platformen kunnen in labs dienen om geneesmiddelen op spierweefsel te testen.\n\n## Wat je ermee doet\n\nOnthoud het principe: een sensor en een aandrijving in hetzelfde materiaal laten een systeem zichzelf bijsturen. Dat idee van een gesloten lus vind je ook in je thermostaat en in je cruisecontrol.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Robot op echte spieren</text><rect x=\"90\" y=\"70\" width=\"180\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"110\" y=\"84\" width=\"140\" height=\"14\" rx=\"7\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"140;110;140\" dur=\"2s\" repeatCount=\"indefinite\"/></rect><rect x=\"110\" y=\"112\" width=\"140\" height=\"14\" rx=\"7\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"140;110;140\" dur=\"2s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><line x1=\"110\" y1=\"91\" x2=\"250\" y2=\"91\" stroke=\"#ffd166\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"/><line x1=\"110\" y1=\"119\" x2=\"250\" y2=\"119\" stroke=\"#ffd166\" stroke-width=\"1.5\" stroke-dasharray=\"3 3\"/><text x=\"285\" y=\"95\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">spier links</text><text x=\"285\" y=\"123\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">spier rechts</text><text x=\"180\" y=\"160\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geleidende vezel in de spier</text><path d=\"M100 190 L260 190\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M256 185 L266 190 L256 195 Z\" fill=\"#06d6a0\"/><text x=\"180\" y=\"210\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">beide prikkelen = vooruit, één = draaien</text><text x=\"30\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">stuurt + meet</text></svg>",
+   "quiz": {
+    "q": "Hoe laat de onderzoekers het robotje draaien?",
+    "o": [
+     "Met een klein wieltje aan de voorkant",
+     "Door de twee spierbundels apart te prikkelen",
+     "Met een magneet onder de tafel"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Northwestern University",
+     "u": "https://news.northwestern.edu/stories/2026/12/walking-biohybrid-robots-combine-embedded-electronics-with-organic-muscles?fj=1"
+    },
+    {
+     "t": "TechXplore",
+     "u": "https://techxplore.com/news/2026-12-biohybrid-robots-combine-embedded-electronics.html"
+    },
+    {
+     "t": "Interesting Engineering via Yahoo",
+     "u": "https://tech.yahoo.com/science/articles/one-volt-fibers-help-us-124000870.html"
+    }
+   ],
+   "date": "2026-12-09T05:44:25Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Klittenband werd bedacht na een wandeling met de hond",
+   "body": "In 1941 keerde de Zwitserse ingenieur George de Mestral terug van een jachttocht in de Alpen. Kleren en hond zaten vol klitten. Onder de microscoop zag hij piepkleine haakjes die in lusjes bleven hangen. Hij bootste dat na, eerst met katoen, later met nylon, en vroeg in 1951 patent aan. Velcro komt van velours en crochet.",
+   "take": "Zit een probleem vast? Kijk hoe de natuur het oplost: zoek een plant of dier dat hetzelfde 'probleem' al heeft.",
+   "deep": "## Hoe het werkt\n\nKlittenband bestaat uit twee stroken. Op de ene staan duizenden stijve haakjes, op de andere duizenden zachte lusjes. Druk je ze samen, dan glijden veel haakjes in een lusje en blijven daar hangen. Eén haakje houdt bijna niets, maar samen houden ze veel vast. Trek je evenwijdig aan de band, dan moeten alle haakjes tegelijk loslaten en houdt hij stevig. Pel je de band van één kant los, dan geven de haakjes rij per rij mee. Daarom gaat je schoen zo makkelijk open met een ruk aan het lipje, terwijl hij tijdens het lopen niet losschiet.\n\n## Een voorbeeld\n\nWandel je in de nazomer door een berm in de Kempen, dan hangen er soms ronde klitten aan je broek of aan de vacht van je hond. Dat zijn de vruchten van de grote klis. Zo verspreidt de plant haar zaden: ze liften mee met wie voorbijkomt. Precies dat zag de Mestral in 1941.\n\n## Wat onderzoek zegt\n\nVolgens het Lemelson-MIT-programma en de Wereldorganisatie voor Intellectuele Eigendom (WIPO) bekeek George de Mestral de klitten onder de microscoop en zag hij de haakjes die zich vastzetten in de lussen van stof en vacht. Hij werkte jaren aan een namaakversie. Zijn eerste versies waren van katoen, maar nylon bleek veel beter te werken. In 1951 diende hij in Zwitserland een patent in. Bronnen verschillen over het jaar van toekenning, 1954 of 1955. Later volgden patenten in Frankrijk en de Verenigde Staten. De merknaam Velcro plakt twee Franse woorden samen: velours (fluweel) en crochet (haak).\n\n## Nuance of misverstand\n\nVelcro is een merknaam, geen algemeen woord: in het Nederlands spreek je van klittenband. En het idee kwam niet in één geniale flits tot een product: tussen de wandeling en het patent zat tien jaar knutselen.\n\n## Wat je ermee doet\n\nWie een ontwerpprobleem heeft, kan de natuur als catalogus gebruiken. Dat heet biomimicry. Vraag jezelf af: welke plant of welk dier moet ook iets vastgrijpen, afstoten of koel houden? En sluit klittenband in de was altijd, anders haken de haakjes in je truien.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Haakjes vangen lusjes</text><g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 32;0 32;0 0\" keyTimes=\"0;0.35;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/><rect x=\"70\" y=\"58\" width=\"220\" height=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M80 70 L80 92 Q80 98 86 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M104 70 L104 92 Q104 98 110 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M128 70 L128 92 Q128 98 134 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M152 70 L152 92 Q152 98 158 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M176 70 L176 92 Q176 98 182 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M200 70 L200 92 Q200 98 206 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M224 70 L224 92 Q224 98 230 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M248 70 L248 92 Q248 98 254 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M272 70 L272 92 Q272 98 278 96\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/></g><rect x=\"70\" y=\"150\" width=\"220\" height=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M76 150 Q82 118 88 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M100 150 Q106 118 112 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M124 150 Q130 118 136 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M148 150 Q154 118 160 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M172 150 Q178 118 184 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M196 150 Q202 118 208 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M220 150 Q226 118 232 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M244 150 Q250 118 256 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M268 150 Q274 118 280 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"300\" y=\"68\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">haakjes</text><text x=\"300\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">lusjes</text><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">idee: klitten van de grote klis, 1941</text><text x=\"180\" y=\"208\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">velours + crochet = velcro</text></svg>",
+   "quiz": {
+    "q": "Waar komt de naam Velcro vandaan?",
+    "o": [
+     "Van de Franse woorden velours en crochet",
+     "Van de achternaam van de uitvinder",
+     "Van een Zwitsers dorp"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Lemelson-MIT: George de Mestral",
+     "u": "https://lemelson.mit.edu/resources/george-de-mestral"
+    },
+    {
+     "t": "WIPO: The Velcro IP story",
+     "u": "https://www.wipo.int/fr/web/ip-advantage/w/stories/the-velcro-ip-story"
+    }
+   ],
+   "date": "2026-12-09T05:44:25Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een waterontharder ruilt kalk in voor natrium",
+   "body": "In een ontharder stroomt leidingwater door een kolom harsbolletjes waaraan losjes natriumionen hangen. Calcium en magnesium, de stoffen die kalk vormen, hechten sterker aan de hars en verdrijven het natrium naar het water. Zijn de bolletjes vol, dan spoelt het toestel ze met pekel uit het zoutvat: het natrium neemt zijn plaats terug in, de kalk gaat naar de riool.",
+   "take": "Heb je een ontharder? Controleer het zoutvat elke maand: zonder zout regenereert de hars niet en stroomt er gewoon weer hard water.",
+   "deep": "## Hoe het werkt\n\nHard water bevat veel opgeloste calcium- en magnesiumionen. Bij opwarmen slaan die neer als kalk, in je ketel, boiler en douchekop. Een ontharder haalt ze eruit met ionenwisseling. In het toestel zit een kolom met kleine harsbolletjes. Op hun oppervlak zitten negatief geladen plekjes waaraan positieve natriumionen losjes vasthangen. Stroomt er hard water door, dan grijpen de calcium- en magnesiumionen die plekjes, omdat ze er sterker aan hechten. Het natrium komt in het water terecht. Voor elk calciumion met twee positieve ladingen komen er twee natriumionen vrij.\n\nNa een tijd zitten alle plekjes vol kalkvormers. Dan start de regeneratie. Het toestel haalt pekel uit het zoutvat en spoelt die door de hars. Er is nu zoveel natrium dat het de calcium en magnesium weer van de bolletjes verdringt. Die gaan met het spoelwater naar de riool. Daarna spoelt het toestel eerst traag, dan snel na, om het overtollige zout te verwijderen.\n\n## Een voorbeeld\n\nIs je leidingwater hard, dan merk je dat snel. Wie geen ontharder heeft, ontkalkt geregeld zijn waterkoker met azijn of citroenzuur. Met een ontharder zie je minder witte vlekken op de douchewand en blijft het verwarmingselement van je wasmachine schoner. Daarom staat er in veel garages een toestel met een zak zoutblokjes ernaast.\n\n## Wat onderzoek zegt\n\nDe landbouwvoorlichtingsdiensten van Penn State en North Dakota State University beschrijven dit proces: natrium zit losjes op de hars en wordt makkelijk vervangen door calcium en magnesium. Bij de regeneratie duwt de hoge concentratie natrium in de pekel de hardheidsionen weer weg. Het gebruikte spoelwater bevat in het begin veel calciumchloride. De Amerikaanse milieuagentschap EPA wijst erop dat regenereren behoorlijk wat water kost.\n\n## Nuance of misverstand\n\nKalk in drinkwater is niet ongezond; het is vooral lastig voor toestellen. Onthard water bevat daarentegen wat extra natrium. Wie een zoutarm dieet moet volgen, overlegt dus best met zijn arts of laat een aparte kraan met onbehandeld water voorzien. Een ontharder maakt water ook niet zuiverder: bacteriën of andere stoffen blijven gewoon.\n\n## Wat je ermee doet\n\nVraag bij je watermaatschappij hoe hard jouw water is voor je een ontharder koopt. Heb je er een, vul dan op tijd regeneratiezout bij en stel de hardheid juist in, zodat je niet meer zout en water verbruikt dan nodig.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Ontharder: kalk eruit, natrium erin</text><rect x=\"140\" y=\"50\" width=\"80\" height=\"130\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"158\" cy=\"70\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"158\" cy=\"95\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"158\" cy=\"120\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"158\" cy=\"145\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"158\" cy=\"165\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"180\" cy=\"70\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"180\" cy=\"95\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"180\" cy=\"120\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"180\" cy=\"145\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"180\" cy=\"165\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"202\" cy=\"70\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"202\" cy=\"95\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"202\" cy=\"120\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"202\" cy=\"145\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"202\" cy=\"165\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M40 60 L150 60 L170 100\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M40 60 L150 60 L190 130\" dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M190 140 L215 175 L330 175\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M170 110 L215 175 L330 175\" dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><text x=\"30\" y=\"46\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">hard water</text><text x=\"30\" y=\"82\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">calcium, magnesium</text><text x=\"240\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">zacht water</text><text x=\"240\" y=\"198\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">natrium</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">harsbolletjes, opgeladen met zout</text></svg>",
+   "quiz": {
+    "q": "Waarvoor dient het zout in een waterontharder?",
+    "o": [
+     "Om het water zouter te laten smaken",
+     "Om bacteriën te doden",
+     "Om de harsbolletjes weer met natrium op te laden"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Penn State Extension",
+     "u": "https://extension.psu.edu/water-softening"
+    },
+    {
+     "t": "NDSU: ion exchange",
+     "u": "https://www.ag.ndsu.edu/publications/home-farm/water-softening-ion-exchange/"
+    },
+    {
+     "t": "EPA: water softener guide",
+     "u": "https://www.epa.gov/system/files/documents/2026-05/ws-products-water-softener-guide.pdf"
+    }
+   ],
+   "date": "2026-12-09T05:44:25Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Je IBAN verraadt een tikfout dankzij het getal 97",
+   "body": "De twee cijfers na BE in je rekeningnummer zijn controlecijfers. Je bank zet BE en die cijfers achteraan, vervangt de letters door getallen (B=11, E=14) en deelt het geheel door 97. Is de rest niet precies 1, dan is er een tikfout. Zo vangt de norm ISO 7064 elk verkeerd getypt cijfer en bijna elke omwisseling.",
+   "take": "Krijg je bij een overschrijving de melding 'ongeldig rekeningnummer'? Dan zit de fout bij jou: herlees cijfer per cijfer.",
+   "deep": "## Hoe het werkt\n\nEen Belgisch IBAN telt 16 tekens: de landcode BE, twee controlecijfers, een bankcode van drie cijfers, zeven cijfers rekeningnummer en nog twee nationale controlecijfers. De twee cijfers na BE worden berekend met de methode modulo 97 uit de internationale norm ISO 13616.\n\nControleren gaat zo. Je neemt de eerste vier tekens, BE plus de controlecijfers, en zet ze achteraan. Daarna vervang je elke letter door een getal: A wordt 10, B wordt 11, tot Z, dat 35 wordt. Zo krijg je één heel lang getal. Dat deel je door 97 en je kijkt naar de rest. Is die rest 1, dan is het IBAN geldig. Bij het aanmaken van een nieuw nummer werkt de bank omgekeerd: ze kiest de controlecijfers zo dat de rest precies 1 uitkomt.\n\n## Een voorbeeld\n\nHet voorbeeldnummer BE68 5390 0754 7034 wordt na het verschuiven 539007547034 gevolgd door 111468. Deel je dat door 97, dan blijft er 1 over: in orde. Typ je per ongeluk 5930 in plaats van 5390, dan is de rest iets anders en weigert je bankapp de overschrijving meteen, nog voor er geld vertrekt.\n\nDezelfde truc zit in de gestructureerde mededeling op je facturen, zoals +++123/4567/89002+++. Volgens de standaard van Febelfin zijn de laatste twee cijfers de rest van de eerste tien bij deling door 97. Is die rest 0, dan gebruik je 97.\n\n## Wat onderzoek zegt\n\nDe norm ISO/IEC 7064, waarop de IBAN-controle steunt, belooft dat haar controlesystemen alle enkelvoudige vervangingsfouten opsporen, dus elk verkeerd getypt teken. Ze vangen ook alle of bijna alle omwisselingen van naburige tekens. Daardoor wordt een tikfout bijna altijd opgemerkt voor er geld vertrekt.\n\n## Nuance of misverstand\n\nEen geldig IBAN wil niet zeggen dat de rekening bestaat of van de juiste persoon is. Het betekent alleen dat het nummer goed gevormd is. Oplichters gebruiken dus gewoon geldige nummers.\n\n## Wat je ermee doet\n\nKopieer een IBAN liefst in plaats van het over te typen. Krijg je een melding dat het nummer ongeldig is, zoek dan een tikfout. Is het nummer nieuw of komt het uit een onverwachte mail of sms, controleer het dan bij de ontvanger via een ander kanaal.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zo controleert je bank een IBAN</text><text x=\"180\" y=\"58\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">BE68 5390 0754 7034</text><rect x=\"30\" y=\"74\" width=\"300\" height=\"28\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.1;0.3;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"93\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1. zet BE68 achteraan</text><rect x=\"30\" y=\"112\" width=\"300\" height=\"28\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;0.2;1;1;0.2\" keyTimes=\"0;0.3;0.4;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"131\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2. letters worden cijfers: B=11, E=14</text><rect x=\"30\" y=\"150\" width=\"300\" height=\"28\" rx=\"6\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;0.2;1;1;0.2\" keyTimes=\"0;0.6;0.7;0.95;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"169\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3. deel door 97: rest moet 1 zijn</text><text x=\"180\" y=\"204\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">één tikfout? dan klopt de rest niet meer</text></svg>",
+   "quiz": {
+    "q": "Wanneer is een IBAN volgens de modulo-97-controle geldig?",
+    "o": [
+     "Als het getal deelbaar is door 97",
+     "Als de rest bij deling door 97 gelijk is aan 1",
+     "Als de som van de cijfers 97 is"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "XE: Belgisch IBAN-formaat",
+     "u": "https://www.xe.com/en-us/ibancalculator/belgium/"
+    },
+    {
+     "t": "ISO/IEC 7064",
+     "u": "https://www.iso.org/standard/31531.html"
+    },
+    {
+     "t": "Febelfin: OGM/VCS-standaard",
+     "u": "https://febelfin.be/media/pages/publicaties/2023/febelfin-standaarden-voor-online-bankieren/c4626c3d5a-1738925080/febelfin-aos-ogmvcs_0.pdf"
+    }
+   ],
+   "date": "2026-12-09T05:44:25Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Reclamemarkt groeit dit jaar met 11 procent",
+   "body": "Mediabureau WPP Media trok op 7 december 2026 zijn prognose op: wereldwijd groeien de reclame-inkomsten dit jaar met 11 procent tot 1.314 miljard dollar, zonder Amerikaanse politieke reclame. Sociale media nemen 34,5 procent voor hun rekening, retail media 196 miljard. Voor 2027 verwacht WPP 8,5 procent groei. Sinds 2022 overtrof de markt elke decemberprognose.",
+   "take": "Vergelijk je eigen reclamekosten met vorig jaar: als de hele markt 11 procent duurder wordt, zegt een stijgende kost per klik niet alles.",
+   "deep": "## Hoe het werkt\n\nGrote mediabureaus maken twee keer per jaar een prognose van de wereldwijde reclamemarkt. WPP Media, het mediabureau van reclamegroep WPP, noemt zijn rapport This Year Next Year. Het telt op wat bedrijven uitgeven aan televisie, radio, kranten, affiches, zoekmachines, sociale media, streaming en retail media: reclame in de webwinkels en apps van winkelketens. Die cijfers komen uit eigen aankoopdata, bedrijfsresultaten van mediabedrijven en ramingen per land. Omdat een paar grote platformen het merendeel van het digitale geld binnenhalen, kunnen hun kwartaalcijfers een prognose sterk doen schuiven.\n\n## Een voorbeeld\n\nEen Vlaamse webwinkel in fietsonderdelen ziet zijn advertenties op sociale media en in zoekmachines elk jaar duurder worden. Dat komt niet alleen door zijn eigen concurrenten: wereldwijd stroomt er meer geld naar dezelfde advertentieruimte. Ook supermarkten verkopen nu reclameplekken in hun app, en merken betalen om bovenaan in die zoekresultaten te staan. Dat is retail media.\n\n## Wat onderzoek zegt\n\nIn het rapport van 7 december 2026 trok WPP Media de groei voor 2026 op van 8,9 naar 11 procent. Dat brengt de wereldwijde reclame-inkomsten op 1.314,4 miljard dollar zonder Amerikaanse politieke reclame, en 1.327,8 miljard met. Sociale media groeien met 21,5 procent tot 453,9 miljard dollar, goed voor 34,5 procent van alle reclame-inkomsten. Retail media groeit met 11,8 procent tot 196,3 miljard dollar. Advertenties in generatieve zoekmachines halen naar schatting 9,8 miljard dollar dit jaar en 22,9 miljard in 2027. Voor 2027 verwacht WPP 8,5 procent groei, tot 1.426,7 miljard dollar. Opvallend: sinds 2022 overtrof de markt elke decemberprognose, gemiddeld met 3,8 procentpunt per jaar.\n\n## Nuance of misverstand\n\nDit is een prognose van een bedrijf dat zelf reclame verkoopt en inkoopt. De cijfers zijn in dollar, dus wisselkoersen tellen mee. En groei van het totaal betekent niet dat elk medium groeit: het geld verschuift vooral naar een handvol grote digitale platformen, terwijl klassieke media het lastiger hebben.\n\n## Wat je ermee doet\n\nWie adverteert, kijkt best naar wat een klant echt oplevert, niet enkel naar de prijs per klik. Stijgende prijzen kunnen marktbreed zijn. Test ook kanalen waar minder concurrentie zit, zoals lokale media of je eigen nieuwsbrief.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wereldwijde reclame-inkomsten</text><line x1=\"60\" y1=\"180\" x2=\"310\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"90\" y=\"88\" width=\"70\" height=\"92\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;92;92\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;88;88\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"210\" y=\"80\" width=\"70\" height=\"100\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;0;100;100\" keyTimes=\"0;0.3;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;180;80;80\" keyTimes=\"0;0.3;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"125\" y=\"78\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1.314 mld $</text><text x=\"245\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1.427 mld $</text><text x=\"125\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2026: +11%</text><text x=\"245\" y=\"198\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2027: +8,5%</text><text x=\"180\" y=\"50\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sociale media: 34,5% van alles</text></svg>",
+   "quiz": {
+    "q": "Welk aandeel van alle reclame-inkomsten gaat in 2026 volgens WPP Media naar sociale media?",
+    "o": [
+     "Ongeveer een tiende",
+     "Ongeveer twee derde",
+     "Ongeveer een derde"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "WPP Media, december 2026",
+     "u": "https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026"
+    },
+    {
+     "t": "Indian Television",
+     "u": "https://indiantelevision.com/mam/global-ad-revenue-to-hit-1-31-trillion-in-2026-wpp-media/"
+    }
+   ],
+   "date": "2026-12-09T05:44:25Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een luidere krak maakt chips verser",
+   "body": "Oxford-onderzoekers Massimiliano Zampini en Charles Spence lieten proefpersonen in 2004 Pringles bijten terwijl ze hun eigen kauwgeluid via een koptelefoon hoorden. Maakten ze dat geluid luider, of versterkten ze de hoge tonen, dan vonden mensen dezelfde chips knapperiger en verser. Het leverde hen in 2008 een Ig Nobelprijs op.",
+   "take": "Verkoop je iets? Denk ook aan het geluid: het klikje van een doos, de krak van een verpakking of het sissen bij openen stuurt mee.",
+   "deep": "## Hoe het werkt\n\nJe brein beoordeelt eten niet alleen met je tong en neus. Het combineert alles wat binnenkomt: geur, smaak, textuur, uitzicht en ook geluid. Knapperigheid is grotendeels iets wat je hoort. Een verse chip breekt met een scherpe, hoge krak. Een oude, vochtige chip buigt eerst en klinkt doffer. Omdat je brein die koppeling kent, gebruikt het het geluid als aanwijzing voor versheid. Verander je het geluid, dan verandert je oordeel mee, zelfs als de chip zelf exact dezelfde blijft.\n\n## Een voorbeeld\n\nOpen een zak chips die al een week openstaat op de salontafel. Ze smaken slap, en dat merk je vooral aan de stille hap. Een verse zak klinkt helder. Merken weten dat ook: een knisperende verpakking en een luide eerste hap horen bij de belevenis die ze verkopen.\n\n## Wat onderzoek zegt\n\nMassimiliano Zampini en Charles Spence van de Universiteit van Oxford publiceerden hun proef in 2004 in de Journal of Sensory Studies. Deelnemers beten Pringles af voor een microfoon. Hun kauwgeluid werd onmiddellijk aangepast en teruggestuurd via een koptelefoon. Was het geluid luider of waren de hoge frequenties versterkt, dan beoordeelden ze de chips als knapperiger en verser. Met gedempt of doffer geluid leken ze ouder en zachter. In 2008 kregen de onderzoekers er de Ig Nobelprijs voor voeding voor, een prijs voor onderzoek dat eerst doet lachen en dan doet nadenken.\n\n## Nuance of misverstand\n\nHet ging om een kleine labproef met één soort chip, en de deelnemers proefden met een koptelefoon op. In het dagelijkse leven speelt geluid mee, maar het overstemt de echte textuur niet: een oude chip wordt niet vers door een luidere koptelefoon. Het onderzoek toont wel hoe sterk zintuigen elkaar beïnvloeden, iets wat Spence later uitbouwde tot een heel onderzoeksveld rond multizintuiglijke waarneming.\n\n## Wat je ermee doet\n\nWil je dat iets fris aanvoelt, denk dan ook aan het geluid. Bij eten is dat een knisperende verpakking of een krokante korst. Bij producten is het het klikje van een deksel of de toon van een knop. En thuis: bewaar chips goed afgesloten, want vocht dempt de krak.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Je oren proeven mee</text><ellipse cx=\"60\" cy=\"110\" rx=\"30\" ry=\"18\" fill=\"#ffd166\"/><text x=\"60\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">chips</text><path d=\"M95 110 L165 110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><rect x=\"165\" y=\"90\" width=\"50\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"190\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geluid luider,</text><text x=\"190\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">meer hoge tonen</text><path d=\"M215 110 L265 110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M272 120 Q272 80 300 80 Q328 80 328 120\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><rect x=\"266\" y=\"112\" width=\"12\" height=\"20\" fill=\"#06d6a0\"/><rect x=\"322\" y=\"112\" width=\"12\" height=\"20\" fill=\"#06d6a0\"/><text x=\"300\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koptelefoon</text><rect x=\"100\" y=\"182\" width=\"160\" height=\"12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"182\" width=\"120\" height=\"12\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"100;160;100\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">smaakt knapperiger en verser</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er toen het kauwgeluid luider werd gemaakt?",
+    "o": [
+     "Mensen vonden de chips knapperiger en verser",
+     "Mensen vonden de chips zouter",
+     "Mensen merkten geen verschil"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Oxford Neuroscience: publicatie",
+     "u": "https://www.neuroscience.ox.ac.uk/publications/4405"
+    },
+    {
+     "t": "BMJ over de Ig Nobelprijzen 2008",
+     "u": "https://www.bmj.com/content/337/bmj.a1992.full"
+    },
+    {
+     "t": "Improbable Research",
+     "u": "https://improbable.com/2008/06/02/the-scientific-spur-of-pringles/"
+    }
+   ],
+   "date": "2026-12-09T05:44:25Z"
   }
  ],
  "dives": [
