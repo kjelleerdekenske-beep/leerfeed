@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:42:23Z",
+ "updated": "2026-12-09T05:43:27Z",
  "cards": [
   {
    "cat": "geschiedenis",
@@ -304,6 +304,294 @@
     }
    ],
    "date": "2026-12-09T05:42:23Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Velociraptor blijkt misschien vier soorten te zijn",
+   "body": "Op 7 december 2026 verscheen in PNAS een studie van Stony Brook University en het American Museum of Natural History: de fossielen die als Velociraptor mongoliensis te boek stonden, zouden vier soorten zijn. Twee nieuwe Velociraptor-soorten (V. galtuul, V. djadokhtari) en een nieuw geslacht, Pterolestes fenex. Andere experten vragen nog extra toetsing.",
+   "take": "Lees je 'nieuwe soort ontdekt' in een fossielenbericht? Vraag je af hoe ze groeiverschillen tussen jong en volwassen dier hebben uitgesloten.",
+   "deep": "## Hoe het werkt\n\nPaleontologen hebben geen DNA van dinosaurussen. Wie wil weten of twee fossielen tot dezelfde soort horen, kan alleen botten vergelijken. Het probleem: een jong dier ziet er anders uit dan een volwassen exemplaar, en ook binnen één soort verschillen individuen. Lang moesten onderzoekers dus op hun oordeel vertrouwen om te beslissen waar een soort ophoudt.\n\nHet team rond paleontoloog James Napoli ontwikkelde daarom een statistische methode, PRION (Probabilistic Recognition of Individual and Ontogenetic Variation). Die leert eerst bij levende krokodilachtigen, zoals alligators, welke schedelkenmerken stabiel blijven tijdens de groei. Daarna kijkt het model alleen naar zulke kenmerken bij de fossielen. Verschillen die overblijven, wijzen eerder op aparte soorten dan op leeftijd of toeval.\n\n## Een voorbeeld\n\nVelociraptor werd in 1924 beschreven uit de Gobiwoestijn in Mongolië. Het bekendste fossiel is de 'Fighting Dinosaurs': een Velociraptor die verstrengeld ligt met een Protoceratops. Volgens de nieuwe studie houden net dat exemplaar en het oorspronkelijke typefossiel de naam V. mongoliensis. Andere vondsten uit dezelfde streek krijgen nu een eigen naam.\n\n## Wat onderzoek zegt\n\nDe studie verscheen op 7 december 2026 in Proceedings of the National Academy of Sciences, onder de titel 'Cryptic species in the dinosaur fossil record'. De auteurs onderscheiden vier groepen: V. mongoliensis, V. galtuul, V. djadokhtari en een nieuw geslacht, Pterolestes fenex. Medeauteur Alexander Ruebenstahl merkt op dat Velociraptor al meer dan een eeuw bekend is, en dat er dus nog verrassingen in oude collecties kunnen zitten.\n\n## Nuance of misverstand\n\nDit is een voorstel, geen eindoordeel. Buitenstaanders prijzen dat de methode objectiever is dan 'op het oog' beslissen, maar willen dat PRION ook getraind wordt op andere levende dieren, zoals vogels, die evolutionair dichter bij Velociraptor staan dan krokodillen. Ze willen het ook toetsen aan de ouderdom van de gesteentelagen. Bovendien: het aantal goede fossielen is klein, dus één nieuw skelet kan het beeld nog veranderen. De filmraptors uit Jurassic Park hebben trouwens weinig met deze dieren te maken: de echte Velociraptor was ongeveer zo groot als een kalkoen.\n\n## Wat je ermee doet\n\nOnthoud het principe: soorten herkennen in fossielen is statistiek, geen fotoalbum. Zie je nieuwsberichten over nieuwe dinosaurussoorten, kijk dan of het gaat om een nieuw fossiel of om een nieuwe interpretatie van oude fossielen, en of andere experts al gereageerd hebben. Bij een bezoek aan het Museum voor Natuurwetenschappen in Brussel kun je zelf eens letten op hoe verschillend jonge en volwassen dieren van eenzelfde soort eruitzien.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eén naam, vier soorten?</text><rect x=\"130\" y=\"40\" width=\"100\" height=\"36\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"63\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">10 fossielen</text><path d=\"M180 76 L50 146\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><circle cx=\"50\" cy=\"160\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><text x=\"50\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">V. mongoliensis</text><path d=\"M180 76 L140 146\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><circle cx=\"140\" cy=\"160\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></circle><text x=\"140\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">V. galtuul</text><path d=\"M180 76 L230 146\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><circle cx=\"230\" cy=\"160\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"1.6s\" repeatCount=\"indefinite\"/></circle><text x=\"230\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">V. djadokhtari</text><path d=\"M180 76 L320 146\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 4\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><circle cx=\"320\" cy=\"160\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"2.4000000000000004s\" repeatCount=\"indefinite\"/></circle><text x=\"320\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Pterolestes</text><text x=\"180\" y=\"212\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">PRION: groeiverschil of echte soort?</text></svg>",
+   "quiz": {
+    "q": "Waarop baseert de PRION-methode zich om soorten te onderscheiden?",
+    "o": [
+     "Op DNA uit de botten",
+     "Op schedelkenmerken die stabiel blijven tijdens de groei",
+     "Op de ouderdom van de gesteentelaag alleen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Stony Brook University",
+     "u": "https://news.stonybrook.edu/university/stony-brook-led-study-multiple-species-of-the-fearsome-velociraptor-existed/"
+    },
+    {
+     "t": "Live Science",
+     "u": "https://www.livescience.com/animals/dinosaurs/fearsome-velociraptor-may-actually-be-4-different-dinosaur-species-study-suggests"
+    }
+   ],
+   "date": "2026-12-09T05:43:27Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Licht kaatst voor het eerst terug op een tijdsgrens",
+   "body": "Begin december 2026 meldden fysici van het Technion in Science dat ze voor het eerst 'tijdreflectie' van licht op optische frequenties zagen. Ze lieten een dun laagje in ongeveer 7 femtoseconden zo sterk veranderen dat een deel van het midden-infrarode licht omkeerde, met een andere frequentie. Eerder lukte dat alleen met geluid, watergolven en microgolven.",
+   "take": "Hoor je 'licht reist terug in de tijd'? Corrigeer vriendelijk: alleen de richting van de golf keert om, niet de tijd zelf.",
+   "deep": "## Hoe het werkt\n\nEen gewone spiegel is een grens in de ruimte: licht botst op een ander materiaal en kaatst terug. Bij tijdreflectie verandert niet de plaats, maar het moment. Het hele materiaal waar het licht doorheen gaat, krijgt plots andere eigenschappen, overal tegelijk. Daardoor splitst de lichtgolf: een deel gaat verder, een deel keert om.\n\nEr is een belangrijk verschil met een spiegel. Bij een gewone reflectie blijft de kleur (frequentie) gelijk. Bij een tijdreflectie blijft de golflengte in het materiaal behouden en verandert de frequentie. Het teruggekaatste licht heeft dus een andere 'kleur'. De lastige voorwaarde: de verandering moet sneller gaan dan één trilling van de golf, anders past het licht zich gewoon geleidelijk aan.\n\n## Een voorbeeld\n\nDenk aan een rij mensen die een wave doen in een voetbalstadion. Een muur aan het eind kaatst de wave terug: dat is gewone reflectie. Stel nu dat iedereen in het stadion op hetzelfde moment van stoel wisselt. Dan kan een deel van de wave plots in de omgekeerde richting lopen, zonder dat er ergens een muur stond.\n\n## Wat onderzoek zegt\n\nHet team rond Mordechai Segev en Ohad Segal (Technion, Israël) publiceerde begin december 2026 in Science. Ze stuurden midden-infrarood licht door een dunne film en gebruikten een ultrakorte laserpuls om de brekingsindex van die film in ongeveer 7 femtoseconden (miljoenste van een miljardste seconde) te laten springen. Het teruggekeerde licht had een verschoven frequentie, wat het onderscheidt van een gewone weerkaatsing aan het oppervlak. Als controle: alleen als het licht tijdens de snelle omschakeling aankwam, zagen ze het effect. Een tragere omschakeling gaf niets.\n\n## Nuance of misverstand\n\nNee, niets reist terug in de tijd. De onderzoekers benadrukken dat alleen de richting van de golf omkeert. Ook is dit nog geen toepassing: slechts een klein deel van het licht keert om, en het materiaal herstelt te traag om dit snel na elkaar te herhalen. Het idee zelf is oud; de uitvoering bij zulke hoge frequenties was het moeilijke deel.\n\n## Wat je ermee doet\n\nZie dit als bouwsteen voor 'fotonische tijdkristallen': materialen die herhaaldelijk in de tijd veranderen en zo licht kunnen versterken of nieuwe lichtbronnen opleveren. Leer er vooral het verschil uit tussen een grens in de ruimte en een grens in de tijd. En lees koppen over 'tijdreizend licht' met een korrel zout.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Reflectie in de tijd</text><rect x=\"20\" y=\"70\" width=\"320\" height=\"70\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);rgba(255,209,102,0.45);rgba(255,255,255,0.14)\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dunne laag: index springt in ~7 fs</text><circle r=\"6\" fill=\"#06d6a0\"><animateMotion path=\"M30 105 L180 105\" dur=\"4s\" keyTimes=\"0;0.5;1\" keyPoints=\"0;1;1\" calcMode=\"linear\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;1;0;0\" keyTimes=\"0;0.5;0.51;1\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M180 105 L30 105\" dur=\"4s\" keyTimes=\"0;0.5;1\" keyPoints=\"0;0;1\" calcMode=\"linear\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.5;0.51;1\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><circle r=\"6\" fill=\"#06d6a0\"><animateMotion path=\"M180 105 L330 105\" dur=\"4s\" keyTimes=\"0;0.5;1\" keyPoints=\"0;0;1\" calcMode=\"linear\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0;0;0.6;0.6\" keyTimes=\"0;0.5;0.51;1\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"55\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">licht erin</text><text x=\"270\" y=\"55\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">deel gaat door</text><text x=\"110\" y=\"190\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">deel keert om,</text><text x=\"110\" y=\"206\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met andere frequentie</text><text x=\"270\" y=\"198\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen spiegel nodig</text></svg>",
+   "quiz": {
+    "q": "Wat verandert er bij tijdreflectie van licht, anders dan bij een spiegel?",
+    "o": [
+     "Het licht reist terug in de tijd",
+     "Er is altijd een dikke metalen laag nodig",
+     "De frequentie van het teruggekaatste licht"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Phys.org",
+     "u": "https://phys.org/news/2026-12-physicists-optical-lab.html"
+    }
+   ],
+   "date": "2026-12-09T05:43:27Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Diamant en potloodstift zijn allebei puur koolstof",
+   "body": "Diamant en grafiet bestaan uit precies hetzelfde: koolstofatomen. In diamant is elk atoom aan vier buren gebonden in een stevig 3D-rooster, daarom is het de hardste natuurlijke stof. In grafiet zitten atomen in platte zeshoekige lagen, onderling zwak verbonden. Die lagen schuiven makkelijk, dus je potlood laat sporen na.",
+   "take": "Schrijft je potlood stroef? Denk aan de lagen: een zachter potlood (B) bevat meer grafiet en laat dus makkelijker lagen achter.",
+   "deep": "## Hoe het werkt\n\nKoolstof kan zich op meerdere manieren aan zichzelf binden. Zulke vormen van één element heten allotropen. In diamant deelt elk koolstofatoom een sterke covalente binding met vier buren, die in een piramidevorm (tetraëder) rond het atoom staan. Zo ontstaat een netwerk dat in alle richtingen even stevig is: er is geen zwakke plek waarlangs het kristal makkelijk schuift.\n\nIn grafiet bindt elk atoom zich met slechts drie buren, in een plat vlak van zeshoeken, zoals kippengaas. Binnen zo'n laag zijn de bindingen zeer sterk. Maar de lagen liggen ongeveer 0,34 nanometer van elkaar en worden alleen door zwakke krachten bijeengehouden. Druk je erop, dan glijden de lagen over elkaar. Het vierde elektron van elk atoom kan bovendien vrij bewegen, daarom geleidt grafiet stroom en diamant niet.\n\n## Een voorbeeld\n\nIn Antwerpen worden al eeuwen diamanten geslepen. Een slijper kan een diamant enkel bewerken met... diamant: schijven met diamantstof. Een paar straten verder kras je met een HB-potlood op papier en laat je duizenden flinterdunne grafietlaagjes achter. Zelfde atomen, totaal ander gedrag.\n\n## Wat onderzoek zegt\n\nHet verschil in structuur verklaart alle eigenschappen: diamant is hard, doorzichtig en isoleert; grafiet is zacht, zwart en geleidt stroom. Dat staat in elk handboek scheikunde en in het overzicht van koolstofallotropen van de Aalto-universiteit. Wanneer onderzoekers één enkele grafietlaag afpellen, krijg je grafeen. Andre Geim en Konstantin Novoselov kregen daarvoor in 2010 de Nobelprijs fysica.\n\n## Nuance of misverstand\n\nDiamant is niet 'voor altijd' in de zin van de stabielste vorm. Bij gewone druk en temperatuur is grafiet eigenlijk de stabielere vorm van koolstof. Diamant zet in de praktijk toch niet om, omdat die omzetting extreem traag gaat: de atomen moeten eerst al hun sterke bindingen loslaten. En nee, je potlood bevat geen lood: de naam is een overblijfsel van vroeger, toen men grafiet voor een loodsoort hield.\n\n## Wat je ermee doet\n\nGebruik dit voorbeeld om te onthouden dat eigenschappen niet alleen van de bouwstenen afhangen, maar van hoe ze geschikt zijn. Dat geldt ook voor ijs en water, of voor eiwitten in je lichaam. Wil je grafiet aan het werk zien? Wrijf wat potloodstift in een stroef slot: de schuivende lagen werken als droog smeermiddel.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"90\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Diamant</text><text x=\"270\" y=\"22\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Grafiet</text><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"200\" stroke=\"#fff\" stroke-width=\"1\" opacity=\"0.4\"/><g><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 90 110;360 90 110\" dur=\"8s\" repeatCount=\"indefinite\"/><line x1=\"90\" y1=\"115\" x2=\"90\" y2=\"60\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"60\" r=\"8\" fill=\"#ffd166\"/><line x1=\"90\" y1=\"115\" x2=\"45\" y2=\"140\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"140\" r=\"8\" fill=\"#ffd166\"/><line x1=\"90\" y1=\"115\" x2=\"135\" y2=\"140\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"135\" cy=\"140\" r=\"8\" fill=\"#ffd166\"/><line x1=\"90\" y1=\"115\" x2=\"90\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"160\" r=\"8\" fill=\"#ffd166\"/><circle cx=\"90\" cy=\"115\" r=\"9\" fill=\"#ffd166\"/></g><text x=\"90\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4 sterke bindingen, 3D</text><g><path d=\"M205 65 l15 -9 l15 9 l15 -9 l15 9 l15 -9 l15 9 l15 -9\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"/></g><g> <animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;14 0;0 0\" dur=\"4s\" repeatCount=\"indefinite\"/><path d=\"M205 110 l15 -9 l15 9 l15 -9 l15 9 l15 -9 l15 9 l15 -9\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"/></g><g><path d=\"M205 155 l15 -9 l15 9 l15 -9 l15 9 l15 -9 l15 9 l15 -9\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"/></g><text x=\"270\" y=\"90\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zwak</text><text x=\"270\" y=\"135\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zwak</text><text x=\"270\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lagen glijden over elkaar</text></svg>",
+   "quiz": {
+    "q": "Waarom is grafiet zacht en diamant hard?",
+    "o": [
+     "Grafiet bestaat uit lagen die zwak aan elkaar hangen",
+     "Grafiet bevat lood",
+     "Diamant bevat meer soorten atomen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Aalto University",
+     "u": "https://wiki.aalto.fi/spaces/SSC/pages/203118922/Allotropy+of+carbon"
+    }
+   ],
+   "date": "2026-12-09T05:43:27Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een koekoeksjong gooit zijn stiefbroers uit het nest",
+   "body": "Een koekoeksvrouwtje legt haar ei in het nest van een andere vogel, zoals de kleine karekiet. Ze haalt er één ei van de gastheer uit en legt het hare in amper tien seconden. Het koekoeksjong duwt enkele dagen oud met zijn rug de andere eieren over de rand. De pleegouders voeden alleen nog de indringer.",
+   "take": "Hoor je in het voorjaar 'koe-koek' bij een rietkraag? Kijk dan naar de kleine karekieten: die hebben er misschien een ongewenste gast bij.",
+   "deep": "## Hoe het werkt\n\nDe gewone koekoek is een broedparasiet: hij bouwt geen nest en broedt zelf niet. Het vrouwtje zoekt vanaf een uitkijkpost naar nesten van een gastheersoort. Zodra die even weg is, zweeft ze naar beneden, neemt één ei van de gastheer weg en legt er haar eigen ei in. Per nest legt ze maar één ei.\n\nDaarna begint een wapenwedloop. Gastheren die vreemde eieren herkennen, gooien ze buiten. Koekoeken reageerden daarop met eieren die sterk lijken op die van hun gastheer. Verschillende koekoeksvrouwtjes zijn gespecialiseerd in verschillende gastheersoorten. Komt het jong uit, dan schuift het de andere eieren of jongen met zijn rug over de nestrand; het heeft daarvoor een kuiltje in de rug.\n\n## Een voorbeeld\n\nIn Vlaamse rietkragen is de kleine karekiet een bekende gastheer. Wie in mei of juni bij een rietveld de typische roep hoort, heeft goede kans dat er in de buurt een koekoeksvrouwtje nesten in het oog houdt. Later in de zomer kun je soms een klein karekietje een koekoeksjong zien voeren dat veel groter is dan zichzelf.\n\n## Wat onderzoek zegt\n\nDe Britse bioloog Nick Davies (Universiteit van Cambridge) onderzocht dit decennialang in het moerasgebied Wicken Fen. Met Michael Brooke toonde hij in de zomers van 1985 en 1986 hoe kleine karekieten reageren op koekoekseieren. Volgens hun werk weigeren de gastheren echte koekoekseieren in ongeveer 19% van de geparasiteerde nesten. Cambridge beschrijft hoe het leggen soms in amper 10 seconden gebeurt. Recenter onderzoek toont dat gastheren vooral op het uiterlijk van het ei afgaan om een indringer te herkennen.\n\n## Nuance of misverstand\n\nHet jong 'beseft' niet wat het doet: het is een aangeboren reflex om alles wat tegen zijn rug ligt omhoog te duwen. Het gaat ook niet altijd goed: soms ontdekken de gastheren het vreemde ei of verlaten ze het nest. En niet elke koekoekssoort werkt zo: er bestaan wereldwijd veel koekoekssoorten die zelf hun jongen grootbrengen.\n\n## Wat je ermee doet\n\nHet verhaal van de koekoek is een schoolvoorbeeld van coëvolutie: twee soorten die elkaar steeds slimmer maken. Je komt hetzelfde patroon tegen bij virussen en vaccins, of bij spam en spamfilters. Ben je natuurliefhebber, noteer dan je koekoekswaarnemingen op een platform zoals waarnemingen.be: zo help je onderzoekers die de achteruitgang van de soort volgen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Het koekoeksjong ruimt het nest</text><path d=\"M90 150 Q180 210 270 150\" stroke=\"#fff\" stroke-width=\"2\" fill=\"rgba(255,255,255,0.14)\"/><ellipse cx=\"160\" cy=\"150\" rx=\"26\" ry=\"18\" fill=\"#ff6b9d\"/><text x=\"160\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koekoeksjong</text><ellipse cx=\"205\" cy=\"148\" rx=\"9\" ry=\"12\" fill=\"#06d6a0\"><animateMotion path=\"M0 0 Q40 -80 110 20\" dur=\"4s\" keyTimes=\"0;0.3;1\" keyPoints=\"0;0;1\" calcMode=\"linear\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;1;1;0\" keyTimes=\"0;0.3;0.9;1\" dur=\"4s\" repeatCount=\"indefinite\"/></ellipse><ellipse cx=\"225\" cy=\"150\" rx=\"9\" ry=\"12\" fill=\"#06d6a0\" opacity=\"0.6\"/><text x=\"290\" y=\"205\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ei van de gastheer</text><text x=\"80\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1 ei per nest</text><text x=\"80\" y=\"86\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">in ~10 seconden</text></svg>",
+   "quiz": {
+    "q": "Hoeveel eieren legt een koekoeksvrouwtje per gastheernest?",
+    "o": [
+     "Een volledig legsel van vier",
+     "Twee, voor de zekerheid",
+     "Eén"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "University of Cambridge",
+     "u": "https://www.cam.ac.uk/research/news/neighbourhood-watch-and-more-how-reed-warblers-watch-out-when-theres-a-cuckoo-about"
+    },
+    {
+     "t": "Stanford Birds",
+     "u": "https://web.stanford.edu/group/stanfordbirds/text/essays/Brood_Parasitism.html"
+    },
+    {
+     "t": "Countryfile",
+     "u": "https://www.countryfile.com/wildlife/where-to-see/guide-to-cuckoos-where-to-see-in-britain-and-why-the-species-is-in-decline"
+    }
+   ],
+   "date": "2026-12-09T05:43:27Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Geen enkele van tien huidkanker-apps slaagde voor de test",
+   "body": "Dermatologen van Northwestern en Memorial Sloan Kettering testten tien apps die met een foto huidkanker zouden herkennen. Volgens hun studie in Annals of Internal Medicine (in het nieuws op 1 december 2026) haalde geen enkele app beide normen: minstens 90% van de kankers vinden én minstens 80% van de onschuldige vlekken correct geruststellen.",
+   "take": "Twijfel je over een moedervlek die verandert? Laat hem bekijken door je huisarts of dermatoloog, ook als een app 'laag risico' zegt.",
+   "deep": "## Hoe het werkt\n\nEen test die iets moet opsporen, wordt op twee manieren beoordeeld. Sensitiviteit: welk deel van de echte kankers vindt hij? Specificiteit: welk deel van de onschuldige vlekken noemt hij terecht onschuldig? Je kunt de ene makkelijk opdrijven ten koste van de andere. Een app die bij alles alarm slaat, mist geen enkele kanker, maar stuurt iedereen ongerust naar de dokter. Een app die alles geruststellend vindt, is aangenaam maar gevaarlijk.\n\n## Een voorbeeld\n\nStel: je merkt na de zomer een moedervlek op je rug die wat donkerder lijkt. Je maakt een foto en een app zegt 'laag risico'. Precies daar zit het gevaar volgens de onderzoekers: wie zich onterecht gerustgesteld voelt, gaat misschien te laat naar de dokter. Omgekeerd kan een app die bij elke onschuldige ouderdomsvlek alarm slaat, wachtlijsten bij dermatologen onnodig doen groeien.\n\n## Wat onderzoek zegt\n\nDe onderzoekers, onder wie dermatoloog Murad Alam, testten tien apps die in april 2026 beschikbaar waren. Ze gebruikten foto's van ongeveer 200 patiënten met 110 goedaardige en 83 (voor)kwaadaardige letsels, waaronder 20 melanomen. Ze legden de lat op minstens 90% sensitiviteit en 80% specificiteit. Twee apps vonden alle kankers, maar haalden een specificiteit van slechts 13,9% en 14,5%: ze sloegen bij bijna elke foto alarm. Eén app herkende goedaardige vlekken goed, maar miste veel kankers. Geen enkele haalde beide normen.\n\n## Nuance of misverstand\n\nDit betekent niet dat AI nooit huidkanker kan helpen opsporen. Alam zegt zelf dat niet alle zulke apps slecht of nutteloos zijn. Het gaat over apps voor consumenten, met foto's van een gsm. Systemen die artsen gebruiken met speciale camera's (dermatoscopie) worden apart onderzocht. En de resultaten gelden voor de versies die in 2026 getest werden; apps veranderen snel.\n\n## Wat je ermee doet\n\nGebruik een app hoogstens als geheugensteun, bijvoorbeeld om foto's van een moedervlek over tijd te vergelijken. Voor een oordeel ga je naar een arts, zeker bij een vlek die groeit, van vorm of kleur verandert, jeukt of bloedt. En onthoud de vuistregel voor elke test: vraag altijd naar allebei de cijfers, niet alleen naar 'hoeveel kankers hij vindt'.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Een goede app moet twee dingen kunnen</text><text x=\"20\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">Kanker vinden</text><text x=\"20\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">Geruststellen bij</text><text x=\"20\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">onschuldige vlek</text><rect x=\"150\" y=\"45\" width=\"190\" height=\"22\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"150\" y=\"45\" width=\"190\" height=\"22\" rx=\"4\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"0;190;190\" keyTimes=\"0;0.5;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"150\" y=\"122\" width=\"190\" height=\"22\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"150\" y=\"122\" width=\"26\" height=\"22\" rx=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"0;26;26\" keyTimes=\"0;0.5;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><line x1=\"321\" y1=\"38\" x2=\"321\" y2=\"74\" stroke=\"#ffd166\" stroke-width=\"2\"/><line x1=\"302\" y1=\"115\" x2=\"302\" y2=\"151\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"250\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">app A: 100% (norm 90%)</text><text x=\"250\" y=\"167\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">app A: ~14% (norm 80%)</text><text x=\"180\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Alles alarm slaan is geen kunst</text></svg>",
+   "quiz": {
+    "q": "Waarom was 100% sensitiviteit bij twee apps geen goed nieuws?",
+    "o": [
+     "Ze sloegen ook bij bijna alle onschuldige vlekken alarm",
+     "Ze werkten alleen op een computer",
+     "Ze vonden geen enkel melanoom"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Northwestern University",
+     "u": "https://news.northwestern.edu/stories/2026/11/ai-apps-that-analyze-photos-for-skin-cancer-fall-short-on-accuracy"
+    },
+    {
+     "t": "Euronews",
+     "u": "https://www.euronews.com/2026/12/01/ai-powered-apps-often-fail-to-detect-skin-cancer-study-finds"
+    },
+    {
+     "t": "Annals of Internal Medicine",
+     "u": "https://www.acpjournals.org/doi/10.7326/ANNALS-25-05128"
+    }
+   ],
+   "date": "2026-12-09T05:43:27Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "LDL en HDL zijn geen cholesterol, maar pakjesdiensten",
+   "body": "Cholesterol is vet en lost niet op in bloed. Daarom reist het in pakketjes van eiwit en vet: lipoproteïnen. LDL brengt cholesterol van de lever naar je cellen; te veel ervan zet zich af in je vaatwand. HDL brengt overschot terug naar de lever. 'Goede' en 'slechte' cholesterol is dus eigenlijk één stof in twee busjes.",
+   "take": "Krijg je bloedresultaten? Kijk vooral naar je LDL-waarde en bespreek die met je arts, in plaats van enkel op 'totaal cholesterol' te letten.",
+   "deep": "## Hoe het werkt\n\nJe lichaam heeft cholesterol nodig, onder meer voor celwanden en hormonen. Je lever maakt het grootste deel zelf. Omdat vet niet oplost in water, kan cholesterol niet zomaar door je bloed drijven. Het wordt verpakt in lipoproteïnen: bolletjes met een buitenlaag van eiwit en vetachtige stoffen, met het cholesterol binnenin.\n\nEr zijn verschillende soorten. VLDL vervoert vooral triglyceriden. LDL (low-density lipoprotein) vervoert vooral cholesterol naar de cellen. Blijft er te veel LDL in het bloed, dan kan het in de wand van slagaders terechtkomen en bijdragen aan plaque. HDL (high-density lipoprotein) haalt cholesterol op uit weefsels en brengt het terug naar de lever, die het afvoert.\n\n## Een voorbeeld\n\nBij een bloedafname bij je huisarts krijg je vaak een rijtje: totaal cholesterol, HDL, LDL en triglyceriden. Twee mensen met hetzelfde totaal kunnen een heel ander profiel hebben: de ene met veel LDL, de andere met veel HDL. Daarom zegt het totaal alleen weinig.\n\n## Wat onderzoek zegt\n\nMedlinePlus, de gezondheidsdienst van de Amerikaanse National Library of Medicine, beschrijft LDL en HDL als lipoproteïnen die cholesterol vervoeren. Lang dacht men: meer HDL is altijd beter. Maar medicijnen die HDL verhoogden, stelden teleur. Torcetrapib verhoogde HDL met ongeveer 70%, maar ging gepaard met meer hart- en vaatproblemen. Niacine bovenop statines (studie AIM-HIGH) verhoogde HDL, maar verminderde hartproblemen niet. Ook genetisch onderzoek (Mendeliaanse randomisatie) vond dat een aangeboren hoger HDL niet duidelijk beschermt tegen hartinfarct.\n\n## Nuance of misverstand\n\nDe bijnaam 'goede cholesterol' is dus misleidend. Het is dezelfde molecule; het verschil zit in het busje. En een hoge HDL-waarde is geen vrijgeleide: wat lijkt te tellen is vooral hoe goed HDL werkt, niet alleen hoeveel er is. Onderzoekers zijn het daar nog niet over eens. Bij LDL is het verband met hart- en vaatziekten wel veel steviger onderbouwd.\n\n## Wat je ermee doet\n\nLaat je cholesterol meten als je arts dat aanraadt, en vraag naar je LDL. Wat je zelf kunt doen, is bekend: niet roken, bewegen en minder verzadigd vet eten. Of medicatie nodig is, hangt af van je totale risico, niet van één getal. En wanneer iemand zegt dat je 'goede cholesterol' kunt bijeten, weet je nu dat het zo eenvoudig niet is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"80\" width=\"90\" height=\"60\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Lever</text><rect x=\"250\" y=\"80\" width=\"90\" height=\"60\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Cellen &amp;</text><text x=\"295\" y=\"124\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vaatwand</text><path d=\"M110 95 L250 95\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M250 95 l-8 -4 v8 z\" fill=\"#fff\"/><path d=\"M250 125 L110 125\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M110 125 l8 -4 v8 z\" fill=\"#fff\"/><circle r=\"9\" fill=\"#ff6b9d\"><animateMotion path=\"M115 95 L240 95\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle r=\"7\" fill=\"#06d6a0\"><animateMotion path=\"M240 125 L115 125\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"70\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">LDL brengt cholesterol</text><text x=\"180\" y=\"158\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">HDL haalt terug</text><text x=\"180\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Pakjes van eiwit en vet, geen soorten</text></svg>",
+   "quiz": {
+    "q": "Wat doet HDL?",
+    "o": [
+     "Het maakt cholesterol aan in je darmen",
+     "Het brengt cholesterol terug naar de lever",
+     "Het lost cholesterol op in water"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "MedlinePlus (cholesterol)",
+     "u": "https://medlineplus.gov/cholesterol.html"
+    },
+    {
+     "t": "MedlinePlus (HDL)",
+     "u": "https://medlineplus.gov/hdlthegoodcholesterol.html"
+    },
+    {
+     "t": "Medscape",
+     "u": "https://www.medscape.com/viewarticle/764015"
+    }
+   ],
+   "date": "2026-12-09T05:43:27Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Een gebroken bot bouwt eerst een tijdelijke steiger",
+   "body": "Breekt een bot, dan vormt zich eerst een bloedstolsel en volgt een ontsteking. Binnen enkele weken groeit er een zachte callus van kraakbeen over de breuk. Die verandert in een harde callus van ruw bot, stevig genoeg voor belasting. Daarna boetseert je lichaam dat maanden tot jaren bij tot gewoon, sterk bot.",
+   "take": "Mag je gips eraf maar voelt je pols nog stijf? Normaal: de harde callus is klaar, het hermodelleren loopt nog lang door.",
+   "deep": "## Hoe het werkt\n\nBotgenezing verloopt in vier fasen die in elkaar overlopen. Eerst bloedt de breuk en ontstaat er een stolsel (hematoom). Ontstekingscellen ruimen dood weefsel op en lokken herstelcellen. Dat duurt enkele dagen.\n\nDan vormt zich de zachte callus: een brug van vooral kraakbeen en bindweefsel tussen de botuiteinden, meestal in de tweede tot derde week. Op een röntgenfoto zie je daar nog weinig van, omdat kraakbeen niet verkalkt is. Daarna wordt dat kraakbeen stap voor stap omgezet in ruw, 'geweven' bot: de harde callus. Die is zwakker dan normaal bot, maar kan al belast worden. Ten slotte hermodelleert het bot: botafbrekende en botopbouwende cellen vervangen het ruwe bot door geordend, gelaagd bot en schaven de verdikking weg.\n\n## Een voorbeeld\n\nEen kind valt van een klimrek en breekt de pols. Na een paar weken gips toont een controlefoto een wolkje rond de breuk: de callus. Het gips mag eraf, maar de pols voelt nog stijf en er zit soms een bultje op het bot. Bij kinderen verdwijnt zo'n verdikking vaak grotendeels door het hermodelleren.\n\n## Wat onderzoek zegt\n\nDe Royal Children's Hospital in Melbourne beschrijft dit verloop in zijn opleiding over breuken: harde callus komt overeen met 'klinische genezing', terwijl het hermodelleren jaren kan duren. Het opleidingsmateriaal van de AO Foundation, een internationale organisatie van traumachirurgen, plaatst de harde callus ruwweg tussen week 3 en 12 en beschrijft hoe het kraakbeen via verbening (endochondrale ossificatie) bot wordt. De exacte weken verschillen per bron, per bot en per leeftijd.\n\n## Nuance of misverstand\n\n'Het bot wordt sterker dan voordien op de breukplek' hoor je vaak, maar zo eenvoudig is het niet: de callus is tijdelijk dikker, niet per se sterker op lange termijn. En gips eraf betekent niet dat het bot volledig hersteld is; het is stevig genoeg, niet klaar. Kinderen genezen doorgaans sneller dan volwassenen.\n\n## Wat je ermee doet\n\nVolg het advies van je arts of kinesitherapeut over belasten: te vroeg te zwaar kan de jonge callus beschadigen, maar te lang stilzitten maakt spieren en gewrichten stijf. Wees geduldig met een stijf gevoel na het gips: je lichaam is nog volop aan het verbouwen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zo heelt een botbreuk</text><g opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.15;0.3;0.45\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/><rect x=\"15\" y=\"75\" width=\"28\" height=\"14\" fill=\"#fff\"/><rect x=\"57\" y=\"75\" width=\"28\" height=\"14\" fill=\"#fff\"/><ellipse cx=\"50\" cy=\"82\" rx=\"9.0\" ry=\"9\" fill=\"#ff6b9d\" opacity=\"0.8\"/><text x=\"50\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bloedstolsel</text><text x=\"50\" y=\"142\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dagen</text></g><path d=\"M80 170 L107 170\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M107 170 l-7 -4 v8 z\" fill=\"#fff\"/><g opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.15;0.3;0.45\" dur=\"8s\" begin=\"2s\" repeatCount=\"indefinite\"/><rect x=\"102\" y=\"75\" width=\"28\" height=\"14\" fill=\"#fff\"/><rect x=\"144\" y=\"75\" width=\"28\" height=\"14\" fill=\"#fff\"/><ellipse cx=\"137\" cy=\"82\" rx=\"15.0\" ry=\"14\" fill=\"#06d6a0\" opacity=\"0.8\"/><text x=\"137\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zachte callus</text><text x=\"137\" y=\"142\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">weken</text></g><path d=\"M167 170 L194 170\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M194 170 l-7 -4 v8 z\" fill=\"#fff\"/><g opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.15;0.3;0.45\" dur=\"8s\" begin=\"4s\" repeatCount=\"indefinite\"/><rect x=\"189\" y=\"75\" width=\"28\" height=\"14\" fill=\"#fff\"/><rect x=\"231\" y=\"75\" width=\"28\" height=\"14\" fill=\"#fff\"/><ellipse cx=\"224\" cy=\"82\" rx=\"15.0\" ry=\"12\" fill=\"#ffd166\" opacity=\"0.8\"/><text x=\"224\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">harde callus</text><text x=\"224\" y=\"142\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">weken-maanden</text></g><path d=\"M254 170 L281 170\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M281 170 l-7 -4 v8 z\" fill=\"#fff\"/><g opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.15;0.3;0.45\" dur=\"8s\" begin=\"6s\" repeatCount=\"indefinite\"/><rect x=\"276\" y=\"75\" width=\"28\" height=\"14\" fill=\"#fff\"/><rect x=\"318\" y=\"75\" width=\"28\" height=\"14\" fill=\"#fff\"/><ellipse cx=\"311\" cy=\"82\" rx=\"11.0\" ry=\"8\" fill=\"#fff\" opacity=\"0.8\"/><text x=\"311\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hermodelleren</text><text x=\"311\" y=\"142\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maanden-jaren</text></g><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">eerst een steiger, dan echt bot</text></svg>",
+   "quiz": {
+    "q": "Waaruit bestaat de zachte callus vooral?",
+    "o": [
+     "Uit gelaagd, volgroeid bot",
+     "Uit gestold bloed",
+     "Uit kraakbeen en bindweefsel"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Royal Children's Hospital Melbourne",
+     "u": "https://www.rch.org.au/fracture-education/fracture_healing/"
+    },
+    {
+     "t": "AO Foundation",
+     "u": "https://media.aofoundation.org/trauma/-/media/project/aocd/aotrauma/documents/competency-based-education/6orphandoutenglishbone-anatomy-and-healing.pdf?rev=9567d1a158424a70acf74bf1cf596bf4"
+    }
+   ],
+   "date": "2026-12-09T05:43:27Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Een Belgische fysicus liet in 1832 tekeningen bewegen",
+   "body": "In 1832 bouwde de Brusselse fysicus Joseph Plateau de fenakistiscoop: een draaiende schijf met tekeningen en spleten die je in een spiegel bekeek. De beelden leken te bewegen. Hij wilde eigenlijk meten hoelang een beeld op je netvlies blijft hangen. Plateau werd later professor in Gent en verloor rond 1843 zijn zicht.",
+   "take": "Maak zelf een flipboekje met tien tekeningen in de hoek van een schrift: zo voel je meteen hoe weinig beelden je brein nodig heeft.",
+   "deep": "## Hoe het werkt\n\nEen fenakistiscoop is een kartonnen schijf met rondom een reeks tekeningen, telkens net iets anders, en daartussen smalle spleten. Je houdt de schijf voor een spiegel, laat ze draaien en kijkt door de spleten naar het spiegelbeeld. Telkens een spleet voorbijkomt, zie je één tekening heel even. Tussen twee flitsen zie je niets. Je hersenen plakken die korte, opeenvolgende beelden aan elkaar tot één vloeiende beweging. Zonder de spleten zie je alleen een wazige vlek.\n\n## Een voorbeeld\n\nJe kent het principe van tekenfilms, en zelfs van een gif op je gsm: een reeks stilstaande beelden die snel na elkaar verschijnen. Plateau zette die stap al meer dan zestig jaar voor de eerste filmvoorstellingen van de gebroeders Lumière in 1895. De Universiteit Gent bewaart een collectie met zijn toestellen en schijven.\n\n## Wat onderzoek zegt\n\nPlateau (1801-1883) onderzocht hoe lang een lichtindruk op het netvlies blijft. Daarvoor keek hij ooit zo'n 25 seconden recht in de zon. In 1832 ontwikkelde hij de fenakistiscoop. In hetzelfde jaar vond de Weense wiskundige Simon von Stampfer onafhankelijk een gelijkaardig toestel uit. Plateau werd professor fysica in Gent en raakte rond 1843 volledig blind. Hij bleef nadien wel wetenschap doen, met hulp van familie en collega's, onder meer over zeepvliezen.\n\n## Nuance of misverstand\n\nPlateau gaf zelf de schuld aan zijn zonexperiment, maar latere artsen denken dat een oogontsteking (uveïtis) een grote rol speelde. Het verband is dus niet zeker. Ook het idee dat we beweging zien door 'nawerking van het netvlies' is te simpel: moderne onderzoekers leggen het vooral uit via hoe je hersenen beweging berekenen uit opeenvolgende beelden.\n\n## Wat je ermee doet\n\nKijk nooit rechtstreeks in de zon, ook niet even: dat kan je netvlies blijvend beschadigen. Voor het leuke deel: knip een kartonnen schijf, teken acht beeldjes van een stuiterende bal, snij spleten tussen de beeldjes en draai voor een spiegel. Zo bouw je in een halfuur het toestel na dat de weg naar de film opende.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Fenakistiscoop (1832)</text><g><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 120 120;360 120 120\" dur=\"6s\" repeatCount=\"indefinite\"/><circle cx=\"120\" cy=\"120\" r=\"75\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"195.0\" y1=\"120.0\" x2=\"182.0\" y2=\"120.0\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"158.8\" cy=\"136.0\" r=\"5.0\" fill=\"#ffd166\"/><line x1=\"173.0\" y1=\"173.0\" x2=\"163.8\" y2=\"163.8\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"136.2\" cy=\"158.8\" r=\"6.1\" fill=\"#ffd166\"/><line x1=\"120.0\" y1=\"195.0\" x2=\"120.0\" y2=\"182.0\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"104.0\" cy=\"158.8\" r=\"7.1\" fill=\"#ffd166\"/><line x1=\"67.0\" y1=\"173.0\" x2=\"76.2\" y2=\"163.8\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"81.2\" cy=\"136.2\" r=\"7.8\" fill=\"#ffd166\"/><line x1=\"45.0\" y1=\"120.0\" x2=\"58.0\" y2=\"120.0\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"81.2\" cy=\"104.0\" r=\"8.0\" fill=\"#ffd166\"/><line x1=\"67.0\" y1=\"67.0\" x2=\"76.2\" y2=\"76.2\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"103.8\" cy=\"81.2\" r=\"7.8\" fill=\"#ffd166\"/><line x1=\"120.0\" y1=\"45.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"136.0\" cy=\"81.2\" r=\"7.1\" fill=\"#ffd166\"/><line x1=\"173.0\" y1=\"67.0\" x2=\"163.8\" y2=\"76.2\" stroke=\"#fff\" stroke-width=\"4\"/><circle cx=\"158.8\" cy=\"103.8\" r=\"6.1\" fill=\"#ffd166\"/></g><path d=\"M230 120 L205 120\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M205 120 l8 -4 v8 z\" fill=\"#fff\"/><text x=\"290\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kijk door de</text><text x=\"290\" y=\"116\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">spleten in</text><text x=\"290\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">een spiegel</text><circle cx=\"290\" cy=\"170\" r=\"8\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"5;11;5\" dur=\"1.5s\" repeatCount=\"indefinite\"/></circle><text x=\"290\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">beeldjes bewegen</text></svg>",
+   "quiz": {
+    "q": "Waarom bouwde Plateau oorspronkelijk zijn draaischijf?",
+    "o": [
+     "Om geld te verdienen met kermisattracties",
+     "Om te onderzoeken hoe lang een beeld blijft nawerken in het oog",
+     "Om sterren te fotograferen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Koninklijke Sterrenwacht van België",
+     "u": "https://200year.observatory.be/en-gb/14oct"
+    },
+    {
+     "t": "Animation Studies",
+     "u": "https://blog.animationstudies.org/the-temporality-of-seeing-reconsidering-the-origins-of-the-phenakistiscope/"
+    }
+   ],
+   "date": "2026-12-09T05:43:27Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Het terracottaleger was oorspronkelijk kleurrijk beschilderd",
+   "body": "De ruim 8000 kleisoldaten bij het graf van de Chinese keizer Qin Shi Huang zijn nu bruingrijs, maar waren beschilderd in rood, paars, roze en groen. De verf zat op een laklaag. Bij opgraving droogt die lak snel uit: ze krult al na 15 seconden en bladdert binnen vier minuten af.",
+   "take": "Zie je grijze beelden in een museum, van China tot Griekenland? Vraag je af welke kleuren eraf zijn: veel oude beelden waren beschilderd.",
+   "deep": "## Hoe het werkt\n\nDe ambachtslui van keizer Qin Shi Huang, die in 221 voor Christus China verenigde, maakten de beelden uit klei en bakten ze. Daarna brachten ze een laag natuurlijke lak aan, gewonnen uit het sap van de lakboom. Bovenop die lak kwamen pigmenten in felle kleuren. Ruim tweeduizend jaar lang zaten de beelden onder de grond in vochtige omstandigheden. Bij een opgraving droogt de lak plots uit: ze trekt samen, krult op en neemt de verflaag mee.\n\n## Een voorbeeld\n\nIn 1974 stootten boeren die een waterput groeven nabij Xi'an op scherven. Het bleek om een gigantische grafsite te gaan. Wie vandaag het museum bezoekt, ziet rijen grijsbruine soldaten. Hier en daar zie je nog sporen van kleur. Restauratoren tonen met reconstructies hoe kleurrijk het leger oorspronkelijk was, tot op het gezicht en de kleding van elke soldaat.\n\n## Wat onderzoek zegt\n\nVolgens schattingen uit 2007 bevatten de drie putten samen meer dan 8000 soldaten, 130 strijdwagens met 520 paarden en 150 cavaleriepaarden. Chinese onderzoekers stelden vast dat de lak onder de verf al na 15 seconden begint te krullen en na vier minuten afschilfert. Daarom gaan archeologen nu voorzichtiger te werk: ze graven langzamer, houden de vochtigheid hoog en gebruiken technieken om de verf te fixeren. De site staat sinds 1987 op de Werelderfgoedlijst van UNESCO.\n\n## Nuance of misverstand\n\nPas op met virale foto's die 'de echte kleuren vlak voor ze verdwenen' zouden tonen: zulke beelden zijn niet altijd wat ze beweren. Het getal van 8000 is bovendien een schatting: niet alle putten zijn volledig opgegraven. Ook bij ons geldt: Griekse en Romeinse marmeren beelden waren vaak beschilderd. Het 'witte' antieke beeld is een product van tijd en verwering.\n\n## Wat je ermee doet\n\nBezoek je een tentoonstelling met oude beelden of opgegraven objecten, zoek dan naar verfsporen in plooien en hoekjes. En onthoud het grotere principe: opgraven is ook vernietigen. Daarom laten archeologen bewust delen van sites onaangeroerd, wachtend op betere technieken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van kleur naar klei in minuten</text><circle cx=\"180\" cy=\"62\" r=\"16\" stroke=\"#fff\" stroke-width=\"2\" fill=\"#ff6b9d\"><animate attributeName=\"fill\" values=\"#ff6b9d;#ff6b9d;#b08060\" keyTimes=\"0;0.3;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><rect x=\"155\" y=\"80\" width=\"50\" height=\"60\" rx=\"6\" stroke=\"#fff\" stroke-width=\"2\" fill=\"#06d6a0\"><animate attributeName=\"fill\" values=\"#06d6a0;#06d6a0;#b08060\" keyTimes=\"0;0.3;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"158\" y=\"140\" width=\"18\" height=\"40\" stroke=\"#fff\" stroke-width=\"2\" fill=\"#ffd166\"><animate attributeName=\"fill\" values=\"#ffd166;#ffd166;#b08060\" keyTimes=\"0;0.3;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"184\" y=\"140\" width=\"18\" height=\"40\" stroke=\"#fff\" stroke-width=\"2\" fill=\"#ffd166\"><animate attributeName=\"fill\" values=\"#ffd166;#ffd166;#b08060\" keyTimes=\"0;0.3;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"70\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lak + verf</text><text x=\"70\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">in de grond</text><text x=\"290\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">droge lucht:</text><text x=\"290\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lak krult</text><text x=\"290\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">en bladdert af</text><path d=\"M100 130 L140 130\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M140 130 l-8 -4 v8 z\" fill=\"#fff\"/><path d=\"M215 130 L245 130\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M245 130 l-8 -4 v8 z\" fill=\"#fff\"/><text x=\"180\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">15 seconden: krullen, 4 minuten: afbladderen</text></svg>",
+   "quiz": {
+    "q": "Waarom verdwijnt de verf van de kleisoldaten zo snel na opgraving?",
+    "o": [
+     "De onderliggende laklaag droogt uit en bladdert af",
+     "Zonlicht bleekt de pigmenten binnen seconden",
+     "De verf lost op in regenwater"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "National Geographic",
+     "u": "https://www.nationalgeographic.com/magazine/article/terra-cotta-warriors"
+    },
+    {
+     "t": "Terracotta Army (overzicht)",
+     "u": "https://en.wikipedia.org/wiki/Terracotta_Army"
+    }
+   ],
+   "date": "2026-12-09T05:43:27Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Japans heiligste schrijn wordt elke twintig jaar herbouwd",
+   "body": "Ise Jingu, het belangrijkste shintoschrijn van Japan, wordt sinds het jaar 690 om de twintig jaar volledig opnieuw gebouwd, naast het vorige. Dat ritueel heet Shikinen Sengu. De 62e herbouw gebeurde in 2013, de 63e staat gepland voor 2033. Ondanks onderbrekingen van meer dan 120 jaar loopt de traditie al ruim 1300 jaar.",
+   "take": "Wil je een vaardigheid niet verliezen? Plan zoals Ise een vaste 'herhaalbeurt' waarin je ze volledig opnieuw doet, niet alleen bekijkt.",
+   "deep": "## Hoe het werkt\n\nIse Jingu ligt in de prefectuur Mie en bestaat uit een binnenschrijn (Naikū) en een buitenschrijn (Gekū), met daaromheen meer dan honderd kleinere schrijnen. Naast elk hoofdgebouw ligt een leeg perceel van dezelfde grootte. Elke twintig jaar bouwen ambachtslui op dat lege perceel een exacte kopie, met nieuw hout en volgens oude technieken. Daarna verhuist de godheid in een ceremonie naar het nieuwe gebouw en wordt het oude afgebroken. Twintig jaar later gebeurt hetzelfde in omgekeerde richting.\n\n## Een voorbeeld\n\nStel je voor dat de Sint-Romboutskathedraal in Mechelen elke generatie volledig zou worden afgebroken en ernaast exact opnieuw opgetrokken, door ambachtslui die het vak geleerd hebben van wie het de vorige keer deed. Dat is wat in Ise gebeurt. De voorbereiding, van het kappen van het hout tot de ceremonies, duurt jaren.\n\n## Wat onderzoek zegt\n\nVolgens Japan for Sustainability gebeurde de eerste herbouw in 690, in het vierde regeringsjaar van keizerin Jitō; de cyclus van twintig jaar wordt vaak toegeschreven aan keizer Tenmu. National Geographic en Smithsonian Magazine beschrijven de 62e herbouw in 2013. Tijdens de onrustige Sengoku-periode lag de traditie meer dan 120 jaar stil, en ze werd ook enkele keren uitgesteld.\n\n## Nuance of misverstand\n\nIs het schrijn dan 1300 jaar oud of maar een paar jaar? Allebei, afhankelijk van hoe je ernaar kijkt. In Europa bewaren we vooral originele stenen. In Ise wordt niet het materiaal bewaard, maar de kennis en het ontwerp. Het getal '1300 jaar' is een afgerond aantal vanaf 690, met onderbrekingen.\n\n## Wat je ermee doet\n\nGebruik Ise als denkkader: wat je wilt bewaren, kun je soms best bewaren door het opnieuw te doen. Dat geldt voor ambachten, maar ook voor kennis op je werk: laat een procedure af en toe door een nieuwe collega volledig uitvoeren onder begeleiding. Ga je naar Japan, dan is Ise een bezoek waard; de volgende grote ceremonie staat gepland voor 2033.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Om de 20 jaar naar het buurperceel</text><rect x=\"40\" y=\"110\" width=\"120\" height=\"70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><rect x=\"200\" y=\"110\" width=\"120\" height=\"70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"100\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">perceel A</text><text x=\"260\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">perceel B</text><g><path d=\"M60 170 L60 135 L140 135 L140 170 M50 135 L100 105 L150 135\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"rgba(255,255,255,0.14)\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 0;160 0;160 0;0 0\" keyTimes=\"0;0.35;0.5;0.85;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">nieuw schrijn naast het oude,</text><text x=\"180\" y=\"78\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">daarna verdwijnt het oude</text><text x=\"180\" y=\"96\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">690 ... 2013 ... 2033</text></svg>",
+   "quiz": {
+    "q": "Wanneer staat de 63e herbouw van Ise Jingu gepland?",
+    "o": [
+     "2026",
+     "2053",
+     "2033"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Smithsonian Magazine",
+     "u": "https://www.smithsonianmag.com/smart-news/this-japanese-shrine-has-been-torn-down-and-rebuilt-every-20-years-for-the-past-millennium-575558/"
+    },
+    {
+     "t": "Japan for Sustainability",
+     "u": "https://www.japanfs.org/en/news/archives/news_id034293.html"
+    },
+    {
+     "t": "National Geographic",
+     "u": "https://www.nationalgeographic.com/travel/article/this-japanese-shrine-is-torn-down-every-20-years"
+    }
+   ],
+   "date": "2026-12-09T05:43:27Z"
   }
  ],
  "dives": [
