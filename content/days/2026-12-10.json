@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:59:53Z",
+ "updated": "2026-12-10T06:04:38Z",
  "cards": [
   {
    "cat": "gezondheid",
@@ -916,6 +916,310 @@
     }
    ],
    "date": "2026-12-10T05:59:43Z"
+  },
+  {
+   "cat": "tech",
+   "title": "De millenniumbug bleef stil omdat hij hersteld was",
+   "body": "Veel oude software noteerde jaren met twee cijfers: '99' werd na '00' plots 1900. Wereldwijd werd volgens schattingen 300 tot 600 miljard dollar uitgegeven om systemen te herstellen. Op 1 januari 2000 bleven grote rampen uit. Er waren wel kleine fouten, zoals een Amerikaanse overheidswebsite die het jaar '19100' toonde.",
+   "take": "Hoor je 'Y2K was een hype'? Bedenk dat een probleem dat niet gebeurt, soms net bewijst dat de voorbereiding werkte.",
+   "deep": "## Hoe het werkt\n\nIn de jaren 1960 en 1970 was computergeheugen duur. Programmeurs bespaarden ruimte door jaartallen met twee cijfers op te slaan: 72 in plaats van 1972. Dat werkte prima, zolang alle data in dezelfde eeuw vielen. Maar op 1 januari 2000 zou '00' na '99' komen. Een programma dat leeftijden, rentes of vervaldata berekent, zou dan denken dat er 99 jaar terug in de tijd gesprongen werd. Iemand geboren in '65' zou in '00' min 65 jaar oud zijn. Facturen zouden een eeuw te laat lijken, en systemen die op datums steunden, konden vastlopen.\n\n## Een voorbeeld\n\nEen bank berekent de rente op een spaarrekening van 1 december 1999 tot 1 februari 2000. Met twee cijfers wordt dat van 99 naar 00: een periode van min 99 jaar. Het resultaat kan negatieve rente zijn, een foutmelding, of een programma dat crasht. Bedrijven in België en elders lieten daarom in 1998 en 1999 hun code doorlichten, testten systemen met de klok vooruitgezet en vervingen oude software.\n\n## Wat onderzoek zegt\n\nVolgens Mental Floss liep de wereldwijde kostprijs op tot 300 à 600 miljard dollar; een analyse van IDC schatte de Amerikaanse kosten op 134 miljard dollar, plus 13 miljard voor het herstel van kleine problemen in 2000 en 2001. Britannica schrijft dat er na de jaarwisseling weinig grote storingen waren, deels omdat de maatregelen werkten en deels omdat het risico overdreven werd. Er waren wel incidenten: een Amerikaanse overheidswebsite toonde de datum als 1 januari 19100, een Duits operahuis zag zijn systeem terugspringen naar 1900, en bij het Amerikaanse ATF liep software voor wapenvergunningen vast.\n\n## Nuance of misverstand\n\nEr zijn twee foute conclusies mogelijk: 'het was allemaal hype' en 'zonder de miljarden was de wereld ingestort'. De waarheid zit ertussen. Veel kritieke systemen hadden echt aanpassingen nodig, maar sommige voorspellingen over vliegtuigen die uit de lucht vallen waren overdreven. Een vergelijkbaar probleem staat trouwens nog gepland: veel Unix-systemen tellen seconden sinds 1970 en lopen in 2038 tegen hun limiet aan, al zijn de meeste moderne systemen intussen aangepast.\n\n## Wat je ermee doet\n\nHet 'preventieparadox' geldt ook buiten IT: als een inenting, dijk of veiligheidscontrole werkt, zie je achteraf niets gebeuren, en lijkt het overbodig. Onthoud dat bij discussies over onderhoud en preventie. En als je zelf iets programmeert of in een spreadsheet werkt: sla jaartallen altijd voluit op.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"60\" width=\"120\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"90\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"22\" text-anchor=\"middle\">19</text><g><text x=\"122\" y=\"90\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"22\" text-anchor=\"middle\">99</text><animate attributeName=\"opacity\" values=\"1;1;0;0\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0\"><text x=\"122\" y=\"90\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"22\" text-anchor=\"middle\">00</text><animate attributeName=\"opacity\" values=\"0;0;1;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><text x=\"90\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">opgeslagen: 2 cijfers</text><line x1=\"160\" y1=\"95\" x2=\"192.0\" y2=\"95.0\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M200 95 L192.0 99.0 L192.0 91.0 Z\" fill=\"#fff\"/><rect x=\"210\" y=\"60\" width=\"130\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"275\" y=\"90\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"20\" text-anchor=\"middle\">1900?</text><text x=\"275\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">leeftijd: -65 jaar</text><text x=\"180\" y=\"170\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">herstelkost: 300-600 miljard dollar</text><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1 januari 2000: weinig grote storingen</text></svg>",
+   "quiz": {
+    "q": "Waarom bleven er op 1 januari 2000 weinig grote storingen?",
+    "o": [
+     "Computers hadden toen nog geen datum",
+     "Veel systemen waren vooraf hersteld en het risico werd soms overdreven",
+     "De jaarwisseling werd uitgesteld"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Britannica: Y2K bug",
+     "u": "https://www.britannica.com/technology/Y2K-bug"
+    },
+    {
+     "t": "Mental Floss: problems caused by Y2K",
+     "u": "https://www.mentalfloss.com/history/problems-caused-by-y2k"
+    },
+    {
+     "t": "Computerworld: Y2K, the good, the bad and the crazy",
+     "u": "https://www.computerworld.com/article/2522197/y2k--the-good--the-bad-and-the-crazy.html"
+    }
+   ],
+   "date": "2026-12-10T06:04:25Z"
+  },
+  {
+   "cat": "tech",
+   "title": "De taal achter bijna elke website kreeg tien dagen",
+   "body": "In mei 1995 schreef Brendan Eich bij Netscape in ongeveer tien dagen de eerste versie van een scripttaal voor de browser, om de planning van Navigator 2.0 te halen. Ze heette eerst Mocha, in september LiveScript en in december JavaScript, na een akkoord met Sun, de maker van Java. Ondanks de naam zijn het twee totaal verschillende talen.",
+   "take": "Op een website die raar doet? Druk F12 in je browser: in de 'console' zie je vaak de JavaScript-fout die het probleem veroorzaakt.",
+   "deep": "## Hoe het werkt\n\nEen webpagina bestaat uit drie lagen. HTML bepaalt de inhoud en structuur, CSS de vormgeving, en JavaScript het gedrag: wat er gebeurt als je klikt, typt of scrolt. Je browser heeft een ingebouwde JavaScript-motor die de code van de website meteen uitvoert op jouw toestel. Daardoor kan een pagina reageren zonder telkens een nieuwe pagina van de server te halen: een winkelmandje dat bijwerkt, een kaart die je kunt verslepen, een formulier dat meteen zegt dat je e-mailadres fout is.\n\n## Een voorbeeld\n\nJe bestelt online een treinticket. Als je een datum kiest, verschijnen meteen de beschikbare treinen en prijzen, zonder dat de pagina herlaadt. Dat is JavaScript dat op de achtergrond gegevens ophaalt en de pagina bijwerkt. Ook Leerfeed, de app waarin je dit leest, draait op HTML, CSS en JavaScript.\n\n## Wat onderzoek zegt\n\nVolgens O'Reilly's 'Speaking JavaScript' en andere bronnen schreef Brendan Eich de eerste versie in mei 1995 in ongeveer tien dagen, om het schema van de bètaversie van Netscape Navigator 2.0 te halen. De werknaam was Mocha, mogelijk bedacht door Netscape-medeoprichter Marc Andreessen. In september 1995 werd het LiveScript. Volgens Eich zelf sloten Netscape en Sun begin december een licentieakkoord, waarna de naam JavaScript werd. De verklaring dat Netscape wilde meeliften op de populariteit van Java komt vooral uit secundaire bronnen. Later werd de taal gestandaardiseerd onder de naam ECMAScript, en vandaag draait ze ook buiten de browser, bijvoorbeeld op servers.\n\n## Nuance of misverstand\n\n'In tien dagen gemaakt' gaat over een eerste prototype, niet over de taal zoals je ze nu kent. JavaScript is sindsdien dertig jaar lang uitgebreid door commissies en browsermakers. Wel bleven enkele eigenaardigheden uit die haastige start hangen, omdat je oude websites niet wilt breken. En Java en JavaScript hebben nauwelijks iets gemeen behalve een deel van hun naam: het is zoals 'auto' en 'autobiografie'.\n\n## Wat je ermee doet\n\nWil je leren programmeren, dan is JavaScript een laagdrempelige start: je hebt alleen een browser nodig. Open de console via F12 en typ bijvoorbeeld 2 + 2 of alert('hallo'). En zie je in een vacature 'Java' en 'JavaScript' door elkaar gebruikt worden: dat zijn twee verschillende vaardigheden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><g opacity=\"0.3\"><rect x=\"20\" y=\"70\" width=\"75\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"57.5\" y=\"89.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">10 dagen</text><text x=\"57.5\" y=\"105.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mei 1995</text><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.2;0.7;1\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><rect x=\"105\" y=\"70\" width=\"75\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"142.5\" y=\"89.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Mocha</text><text x=\"142.5\" y=\"105.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">werknaam</text><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.2;0.7;1\" dur=\"6s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><rect x=\"190\" y=\"70\" width=\"75\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"227.5\" y=\"89.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">LiveScript</text><text x=\"227.5\" y=\"105.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sept 1995</text><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.2;0.7;1\" dur=\"6s\" begin=\"3.0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><rect x=\"275\" y=\"70\" width=\"75\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"312.5\" y=\"89.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">JavaScript</text><text x=\"312.5\" y=\"105.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dec 1995</text><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.2;0.7;1\" dur=\"6s\" begin=\"4.5s\" repeatCount=\"indefinite\"/></g><line x1=\"95\" y1=\"92\" x2=\"97.0\" y2=\"92.0\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M105 92 L97.0 96.0 L97.0 88.0 Z\" fill=\"#fff\"/><line x1=\"180\" y1=\"92\" x2=\"182.0\" y2=\"92.0\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M190 92 L182.0 96.0 L182.0 88.0 Z\" fill=\"#fff\"/><line x1=\"265\" y1=\"92\" x2=\"267.0\" y2=\"92.0\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M275 92 L267.0 96.0 L267.0 88.0 Z\" fill=\"#fff\"/><text x=\"180\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Brendan Eich, Netscape</text><text x=\"180\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">HTML = inhoud · CSS = vorm · JS = gedrag</text><text x=\"180\" y=\"195\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Java ≠ JavaScript</text></svg>",
+   "quiz": {
+    "q": "Hoe heette JavaScript eerst, tijdens de ontwikkeling bij Netscape?",
+    "o": [
+     "Java Lite",
+     "Mocha",
+     "Coffee"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "O'Reilly: How JavaScript was created",
+     "u": "https://www.oreilly.com/library/view/speaking-javascript/9781449365028/ch04.html"
+    },
+    {
+     "t": "Red Hat: The browser wars and the birth of JavaScript",
+     "u": "https://developers.redhat.com/blog/2019/07/23/the-browser-wars-and-the-birth-of-javascript"
+    },
+    {
+     "t": "Wikipedia: Brendan Eich",
+     "u": "https://en.wikipedia.org/wiki/Brendan_Eich"
+    }
+   ],
+   "date": "2026-12-10T06:04:25Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een ijsvogel gaf de Japanse hogesnelheidstrein zijn neus",
+   "body": "Japanse hogesnelheidstreinen veroorzaakten bij het uitrijden van tunnels een luide knal: de 'tunnelboom'. JR West-ingenieur en vogelaar Eiji Nakatsu dacht aan de ijsvogel, die zonder plons in het water duikt. De 500-serie uit de jaren 1990 kreeg een lange, spitse neus naar het model van een ijsvogelsnavel, getest in windtunnels en met supercomputers.",
+   "take": "Zit je vast met een ontwerpprobleem? Vraag: 'Welk dier of welke plant heeft dit al opgelost?' Biomimicry levert vaak verrassende ideeën.",
+   "deep": "## Hoe het werkt\n\nEen trein die met hoge snelheid een tunnel binnenrijdt, duwt de lucht voor zich uit als een zuiger. Er ontstaat een drukgolf die door de tunnel loopt en aan de andere kant naar buiten knalt: een harde boem die omwonenden tot op honderden meters kunnen horen. Hoe botter de neus, hoe sterker die drukgolf. Een lange, geleidelijk versmallende neus duwt de lucht geleidelijker opzij, zodat de druk minder plots oploopt. De ijsvogel doet iets gelijkaardigs: hij duikt van lucht, een licht medium, in water, een veel zwaarder medium, met nauwelijks een plons, dankzij de vorm van zijn snavel en kop.\n\n## Een voorbeeld\n\nStel je voor dat je met je hand plat op het water slaat: een harde klap en veel spatten. Steek je je hand er met de vingertoppen eerst in, dan glijdt ze er bijna geruisloos in. Dat verschil in vorm is wat Nakatsu zocht. Ook de vleugels van uilen inspireerden hem: hun veren hebben kartelige randen die het geluid van luchtwervels dempen, en hij gebruikte dat idee voor de stroomafnemer op het dak van de trein.\n\n## Wat onderzoek zegt\n\nEiji Nakatsu, ingenieur bij de spoorwegmaatschappij JR West en lid van een vogelclub, leidde in de jaren 1990 het ontwerp van de Shinkansen 500-serie. Volgens Interesting Engineering en Ferrovial werd de neusvorm naar de ijsvogel ontworpen en uitgebreid getest in windtunnels en met computersimulaties. De trein reed vanaf 1997 en was stiller bij het uitrijden van tunnels. Vaak hoor je ook dat hij sneller en zuiniger was; die cijfers komen vooral uit commerciële bronnen en zijn moeilijker te controleren.\n\n## Nuance of misverstand\n\nDe natuur levert zelden een kant-en-klaar ontwerp. Nakatsu gebruikte de ijsvogel als inspiratie en vertrekpunt; daarna volgden jaren rekenen, testen en bijsturen. En niet elke 'geïnspireerd door de natuur'-claim in marketing is zo goed onderbouwd als deze. Bovendien rijdt de 500-serie nog maar op een beperkt deel van het net: nieuwere treinen kregen nog andere neusvormen, met dezelfde fysica in gedachten.\n\n## Wat je ermee doet\n\nBiomimicry is een bruikbare denkoefening voor elk probleem: hoe blijft een gekko aan het plafond hangen, hoe houdt een termietenheuvel zich koel, hoe blijft een lotusblad schoon? Kijk bij een volgend ontwerp- of verbeterproject eens bewust naar de natuur voor ideeën.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 140 L240 140 L240 60 L20 60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"130\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tunnel</text><g><path d=\"M-120 120 L-20 120 C10 120 30 110 50 100 L-120 100 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;300 0\" dur=\"4s\" repeatCount=\"indefinite\"/></g><g opacity=\"0\"><path d=\"M250 80 q15 20 0 40\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><path d=\"M262 70 q22 30 0 60\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><animate attributeName=\"opacity\" values=\"0;0;0.3;0\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><text x=\"300\" y=\"105\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zachtere boem</text><path d=\"M40 190 L100 185 L140 175 L100 195 Z\" fill=\"rgba(255,209,102,0.4)\" stroke=\"#ffd166\" stroke-width=\"2\"></path><circle cx=\"110\" cy=\"183\" r=\"3\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"220\" y=\"190\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ijsvogelsnavel = model</text></svg>",
+   "quiz": {
+    "q": "Welk probleem wilde Eiji Nakatsu oplossen met de ijsvogelneus?",
+    "o": [
+     "De knal bij het uitrijden van tunnels",
+     "Vogels die tegen de trein vlogen",
+     "Te veel wrijving op de rails"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Interesting Engineering: How kingfisher inspired bullet trains",
+     "u": "https://interestingengineering.com/ie-originals/engineers-muse/season-1/ep-1-how-kingfisher-inspired-bullet-trains"
+    },
+    {
+     "t": "Ferrovial: Martín pescador",
+     "u": "https://www.ferrovial.com/blog/en/?p=45614"
+    }
+   ],
+   "date": "2026-12-10T06:04:25Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Speculoos werd Biscoff dankzij vliegtuigkoffie",
+   "body": "Lotus Bakeries werd in 1932 in Lembeke opgericht door de broers Jan, Emiel en Henri Boone. Hun speculoos werd verkocht als koekje bij de koffie. Toen luchtvaartmaatschappijen het halverwege de jaren 1980 aan boord serveerden, kreeg het een internationale naam: Biscoff, van 'biscuit' en 'coffee'. Vandaag is het een wereldmerk.",
+   "take": "Wil je product naar het buitenland? Test of de naam daar iets betekent; soms werkt een nieuwe naam die het gebruik uitlegt beter.",
+   "deep": "## Hoe het werkt\n\nEen merknaam moet in één oogopslag zeggen wat iets is of waarvoor het dient. 'Speculoos' is voor Belgen en Nederlanders vanzelfsprekend, maar voor een Amerikaan of Japanner betekent het niets en is het moeilijk uit te spreken. 'Biscoff' combineert twee woorden die bijna iedereen kent, biscuit en coffee, en vertelt meteen het gebruiksmoment: een koekje bij je koffie. Door een duidelijk moment te claimen, wordt het product een gewoonte.\n\n## Een voorbeeld\n\nJe zit in een vliegtuig en krijgt bij je koffie een klein, verpakt kaneelkoekje. Je proeft, vindt het lekker, en kijkt naar de naam op het zakje: Biscoff. Thuis zoek je het in de supermarkt. Duizenden reizigers per dag maakten zo kennis met een Vlaams koekje, zonder dat Lotus overal advertenties moest kopen. Het vliegtuig werkte als proefstand en reclamebord tegelijk. Later kwamen er Biscoff-pasta, ijs en zelfs smaakvarianten in koffiebars.\n\n## Wat onderzoek zegt\n\nVolgens Wikipedia en The Low Countries werd Lotus in 1932 in Lembeke opgericht door Jan, Emiel en Henri Boone. Jan koos de naam Lotus naar de bloem die voor zuiverheid staat. De speculoos werd vooral in de regio populair als begeleider van koffie. Halverwege de jaren 1980 begonnen verschillende luchtvaartmaatschappijen het koekje aan boord te serveren, onder de nieuwe naam Biscoff. Bronnen dateren de merknaam rond 1986. In 2020 kondigde CEO Jan Boone aan dat de naam speculoos in België zou verdwijnen; na een golf van boze reacties krabbelde Lotus terug en bleven beide namen naast elkaar op de verpakking staan, zo meldde de VRT.\n\n## Nuance of misverstand\n\nLotus heeft speculoos niet uitgevonden: het koekje bestaat al eeuwen in onze streken, en veel bakkers maken het. Lotus maakte er een merkproduct van. En 'speculoos' is geen beschermde naam van Lotus: ook andere merken gebruiken het woord. Het succes van Biscoff zit dus niet in het recept alleen, maar in de combinatie van een duidelijke naam, een vast gebruiksmoment en een slim distributiekanaal.\n\n## Wat je ermee doet\n\nDenk bij elk product na over het moment waarop mensen het gebruiken, en of je naam dat oproept. Zoek ook kanalen waar mensen je product kunnen proeven of testen zonder er zelf voor te kiezen: samples op een evenement, een samenwerking met een koffiebar, of zoals Lotus: aan boord van een vliegtuig.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"70\" width=\"120\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"80.0\" y=\"104.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">speculoos</text><text x=\"80\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">België, 1932</text><line x1=\"145\" y1=\"100\" x2=\"192.0\" y2=\"100.0\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 5\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M200 100 L192.0 104.0 L192.0 96.0 Z\" fill=\"#fff\"/><g transform=\"translate(-10 -35)\"><path d=\"M175 70 L195 60 L205 62 L192 72 L210 72 L215 66 L219 67 L215 76 L192 78 L205 88 L198 90 L178 80 Z\" fill=\"rgba(255,255,255,0.3)\" stroke=\"#fff\" stroke-width=\"2\"></path><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -4;0 0\" dur=\"2s\" repeatCount=\"indefinite\"/></g><rect x=\"210\" y=\"70\" width=\"130\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"275.0\" y=\"104.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Biscoff</text><text x=\"275\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">biscuit + coffee</text><text x=\"180\" y=\"195\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">midden jaren 1980: aan boord geserveerd</text></svg>",
+   "quiz": {
+    "q": "Waar komt de naam Biscoff van?",
+    "o": [
+     "Van de familie Biscoffe",
+     "Van 'biscuit' en 'coffee'",
+     "Van een Nederlands dorp"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Lotus Bakeries",
+     "u": "https://en.wikipedia.org/wiki/Lotus_Bakeries"
+    },
+    {
+     "t": "The Low Countries: Biscoff",
+     "u": "https://www.the-low-countries.com/article/biscoff/"
+    },
+    {
+     "t": "VRT NWS: Lotus en de naam speculoos",
+     "u": "https://www.vrt.be/vrtnws/nl/2020/10/31/lotus-zal-geen-speculoos-meer-verkopen-wel-biscoffs/"
+    }
+   ],
+   "date": "2026-12-10T06:04:25Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "De olifant van Côte d'Or kwam van een postzegel",
+   "body": "Côte d'Or werd in 1883 in Schaarbeek opgericht. De naam verwijst naar de Goudkust, het vroegere koloniale Ghana, waar veel cacao vandaan kwam. Het eerste logo, uit 1906, toonde een olifant, een palmboom en drie piramides, volgens merkhistorici overgenomen van een postzegel van de Goudkust. Vandaag bleef alleen de olifant over.",
+   "take": "Ontwerp je een logo? Hou één sterk, eenvoudig beeld over; details zoals palmbomen en piramides vallen na jaren meestal toch weg.",
+   "deep": "## Hoe het werkt\n\nEen logo moet herkenbaar zijn op een wikkel, een vrachtwagen en een gsm-scherm. Vroege logo's waren vaak kleine schilderijtjes vol details: landschappen, gebouwen, figuren. Naarmate verpakkingen kleiner werden en reclame sneller, vereenvoudigden merken hun logo tot één symbool. Zo'n symbool krijgt na verloop van tijd zijn eigen betekenis: de olifant van Côte d'Or staat voor veel Belgen gewoon voor 'chocolade', zonder dat ze aan Ghana denken.\n\n## Een voorbeeld\n\nKijk eens naar een reep Côte d'Or in de supermarkt: de olifant met opgeheven slurf is in een fractie van een seconde herkenbaar, ook in een rek vol andere merken. Vergelijk dat met het eerste ontwerp, met een olifant tussen palmbomen en piramides: mooi, maar op een kleine wikkel nauwelijks leesbaar. Ook andere merken deden die beweging, zoals Shell, Apple of Starbucks, die hun logo's telkens verder vereenvoudigden.\n\n## Wat onderzoek zegt\n\nVolgens Wikipedia en het merk zelf werd Côte d'Or in 1883 opgericht in Schaarbeek bij Brussel; de naam verwijst naar de Goudkust, het vroegere koloniale Ghana, een belangrijke herkomst van cacaobonen. Over de oprichter verschillen de bronnen: Charles Neuhaus volgens sommigen, Jacques Neuhaus volgens RTBF en The Brussels Times. Het eerste logo verscheen in 1906 en toonde een olifant, een palmboom en drie piramides; volgens merkontwerpers zou Lambert Michiels het motief van een postzegel van de Goudkust overgenomen hebben. Het huidige logo houdt enkel de olifant over. Het merk is sinds jaren in handen van de Amerikaanse groep Mondelēz.\n\n## Nuance of misverstand\n\nEen logo dat verwijst naar een koloniale benaming draagt geschiedenis mee. De naam Goudkust werd gegeven door Europese handelaars vanwege het goud dat er verhandeld werd; het land heet sinds de onafhankelijkheid in 1957 Ghana. En of Côte d'Or nog 'Belgisch' is, is een terugkerende discussie: het hoofdkantoor ligt in de VS, maar de chocolade wordt nog in Halle gemaakt.\n\n## Wat je ermee doet\n\nWil je een sterk merkbeeld? Kies één eenvoudig, onderscheidend symbool en hou het jarenlang consequent vol. Test of het herkenbaar blijft als het heel klein of in één kleur gedrukt wordt. En vraag je af welke geschiedenis je logo vertelt: die kan na een eeuw nog meespelen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"90\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1906</text><text x=\"270\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vandaag</text><rect x=\"20\" y=\"45\" width=\"140\" height=\"120\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><path d=\"M50 140 C50 110 70 95 95 95 C120 95 130 110 130 140 M60 140 L60 155 M120 140 L120 155 M50 115 C40 120 35 135 38 150\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M140 150 L140 100 M140 100 l-12 8 M140 100 l12 8 M140 100 l-8 -10 M140 100 l8 -10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M60 90 L72 70 L84 90 Z M80 90 L95 62 L110 90 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\"/><g><rect x=\"200\" y=\"45\" width=\"140\" height=\"120\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect></g><g><path d=\"M230 140 C230 110 250 95 275 95 C300 95 310 110 310 140 M240 140 L240 155 M300 140 L300 155 M230 115 C220 120 215 135 218 150\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"/><animate attributeName=\"stroke-width\" values=\"2;4;2\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><line x1=\"165\" y1=\"105\" x2=\"187.0\" y2=\"105.0\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M195 105 L187.0 109.0 L187.0 101.0 Z\" fill=\"#fff\"/><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">van postzegelprent naar één symbool</text></svg>",
+   "quiz": {
+    "q": "Waar verwijst de naam Côte d'Or naar?",
+    "o": [
+     "Een wijnstreek in Frankrijk",
+     "De Goudkust, het vroegere Ghana",
+     "Een straat in Schaarbeek"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Côte d'Or (chocolate)",
+     "u": "https://en.wikipedia.org/wiki/C%C3%B4te_d%27Or_(chocolate)"
+    },
+    {
+     "t": "Made Good Designs: Côte d'Or brand guidelines",
+     "u": "https://madegooddesigns.com/cote-dor-brand-guidelines/"
+    },
+    {
+     "t": "Brussels Times: Côte d'Or turns 140",
+     "u": "https://www.brusselstimes.com/belgium/389198/cote-dor-chocolate-turns-140-this-year-but-is-it-still-belgian/"
+    }
+   ],
+   "date": "2026-12-10T06:04:25Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Haribo is de naam en stad van zijn oprichter",
+   "body": "Op 13 december 1920 begon Hans Riegel in een kleine keuken in Bonn snoep te maken. De merknaam plakt de eerste letters samen: HAns RIegel BOnn. In 1922 bedacht hij de 'Tanzbär', een dansende beer van gom, groter en slanker dan het huidige Goldbär. Dat beertje werd in 1960 herwerkt tot het compacte model van vandaag.",
+   "take": "Zoek je een merknaam? Een korte, uitspreekbare samentrekking van eigen naam of plaats kan, mits ze in andere talen niets vreemds betekent.",
+   "deep": "## Hoe het werkt\n\nVeel merknamen zijn acroniemen of samentrekkingen: IKEA komt van de initialen van oprichter Ingvar Kamprad en de namen van zijn boerderij en dorp; Adidas van Adolf 'Adi' Dassler. Zo'n naam heeft voordelen: hij is uniek, makkelijk te beschermen als merk, en hij betekent in geen enkele taal iets negatiefs. Het nadeel: hij zegt niets over het product. Daarom moet een merk zo'n naam laden met betekenis via het product zelf, de verpakking en reclame. Bij Haribo gebeurde dat vooral via het gombeertje en jarenlange reclame.\n\n## Een voorbeeld\n\nJe staat aan de kassa met een zakje Goldbären. De naam op de zak zegt niets over gom of snoep, maar na een eeuw reclame en een herkenbaar gouden beertje weet iedereen wat erin zit. Het beertje is zelf het merk geworden: een vorm die je meteen herkent, zelfs zonder logo.\n\n## Wat onderzoek zegt\n\nVolgens de officiële geschiedenis van Haribo begon Hans Riegel op 13 december 1920 met het maken van snoep in een kleine keuken in Bonn. In 1922 bedacht hij de Tanzbär, een gombeer die groter maar slanker was dan het latere Goldbär. De Smithsonian noemt het de eerste gombeer ter wereld, geïnspireerd op de dansende beren die toen op jaarmarkten te zien waren. In 1925 kwamen er dropproducten bij. Het beertje kreeg in 1960 zijn compactere vorm en de naam Goldbär. De merknaam Haribo is gevormd uit HAns RIegel BOnn. Volgens Wikipedia stond de oprichter in het handelsregister als Johannes Riegel; Hans is de gebruikelijke korte vorm.\n\n## Nuance of misverstand\n\nHaribo is intussen niet meer alleen een Bonner bedrijf: het hoofdkantoor verhuisde naar Grafschaft, niet ver van Bonn, en er zijn fabrieken in verschillende landen. En de 'dansende beren' op jaarmarkten waren echte beren die gedwongen werden om te 'dansen', een praktijk die vandaag als dierenmishandeling geldt.\n\n## Wat je ermee doet\n\nBedenk je een naam voor een bedrijf, vereniging of project? Test drie dingen: is hij kort en uitspreekbaar, is het domein of de merknaam nog vrij, en betekent hij in andere talen niets vreemds? Een samentrekking zoals Haribo kan een sterke start zijn, maar reken erop dat je de betekenis zelf moet opbouwen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"50\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><rect x=\"135\" y=\"50\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><rect x=\"240\" y=\"50\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"75\" y=\"82\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">HAns</text><text x=\"180\" y=\"82\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">RIegel</text><text x=\"285\" y=\"82\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">BOnn</text><g opacity=\"0\"><text x=\"180\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"24\" text-anchor=\"middle\">HA·RI·BO</text><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><circle cx=\"320\" cy=\"170\" r=\"10\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><ellipse cx=\"320\" cy=\"192\" rx=\"12\" ry=\"14\" fill=\"#ffd166\"/><text x=\"60\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">13 december 1920</text><text x=\"60\" y=\"206\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">keuken in Bonn</text></svg>",
+   "quiz": {
+    "q": "Hoe heette het eerste gombeertje van Haribo uit 1922?",
+    "o": [
+     "Goldbär",
+     "Tanzbär",
+     "Gummibär Bonn"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Haribo: 100 years of history",
+     "u": "https://www.haribo.com/en/about-us/history"
+    },
+    {
+     "t": "Smithsonian: History of Haribo Goldbears",
+     "u": "https://www.smithsonianmag.com/history/the-colorful-history-of-haribo-goldbears-the-worlds-first-gummy-bears-180980094/"
+    }
+   ],
+   "date": "2026-12-10T06:04:25Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Zelf een begrippenkaart tekenen wint van er een bekijken",
+   "body": "Een meta-analyse uit 2017 van Chad Schroeder, John Nesbit en collega's bundelde 142 effectgroottes met 11.814 leerlingen en studenten. Leren met begrippenkaarten, schema's met begrippen en pijlen, hielp gemiddeld matig: g = 0,58. Zelf een kaart bouwen werkte beter (0,72) dan een kant-en-klare kaart bestuderen (0,43).",
+   "take": "Na een les of vergadering? Teken uit je hoofd een schema met de vijf belangrijkste begrippen en pijlen ertussen, en vergelijk dan met je notities.",
+   "deep": "## Hoe het werkt\n\nEen begrippenkaart, in het Engels concept map, is een schema waarin je begrippen in vakjes zet en ze verbindt met pijlen waarop staat hoe ze samenhangen: 'veroorzaakt', 'is een soort van', 'bestaat uit'. Door zo'n kaart te maken, moet je actief nadenken over verbanden, niet alleen over losse feiten. Dat is een vorm van diepe verwerking: je organiseert de stof, ontdekt gaten in je begrip en legt koppelingen met wat je al weet. Een mindmap lijkt erop, maar is losser: één centraal woord met vertakkingen, vaak zonder benoemde verbanden.\n\n## Een voorbeeld\n\nJe studeert voor een examen economie over inflatie. In plaats van je samenvatting voor de vierde keer te lezen, neem je een leeg blad. In het midden zet je 'inflatie'. Daarrond: 'energieprijzen', 'lonen', 'index', 'rente', 'ECB'. Dan trek je pijlen: 'energieprijzen stijgen → inflatie stijgt', 'inflatie → index → lonen stijgen', 'ECB verhoogt rente → remt inflatie'. Waar je een pijl niet kunt benoemen, weet je wat je nog moet herhalen.\n\n## Wat onderzoek zegt\n\nJohn Nesbit en Olusola Adesope publiceerden in 2006 een eerste grote meta-analyse: 55 studies met 5.818 deelnemers lieten zien dat leren met begrippenkaarten samenging met betere kennisretentie, met effecten van klein tot groot naargelang de situatie. In 2017 volgde een update van Chad Schroeder, Nesbit, Anguiano en Adesope met 142 effectgroottes en 11.814 deelnemers. Het gemiddelde effect was matig en significant (g = 0,58). Zelf kaarten bouwen had een groter voordeel (g = 0,72) dan bestaande kaarten bestuderen (g = 0,43).\n\n## Nuance of misverstand\n\nDie cijfers gaan over begrippenkaarten, niet over de populaire, kleurrijke mindmaps uit boeken van Tony Buzan. Volgens een overzicht uit 2024 zijn mindmaps minder formeel en gestructureerd, dus je kunt de resultaten niet zomaar overzetten. Bovendien vergeleken veel studies begrippenkaarten met passieve methodes zoals lezen; tegenover andere actieve methodes, zoals jezelf overhoren, is het voordeel kleiner of onduidelijk.\n\n## Wat je ermee doet\n\nGebruik begrippenkaarten als je stof moet begrijpen in plaats van alleen onthouden: processen, oorzaken en gevolgen, systemen. Teken ze zelf, liefst uit je hoofd, en benoem elke pijl. Combineer het daarna met overhoren: probeer de kaart een paar dagen later opnieuw te tekenen zonder te kijken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"140\" y=\"90\" width=\"80\" height=\"34\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"180.0\" y=\"111.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">inflatie</text><rect x=\"20\" y=\"30\" width=\"90\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"65.0\" y=\"49.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">energie</text><rect x=\"250\" y=\"30\" width=\"90\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"295.0\" y=\"49.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lonen</text><rect x=\"20\" y=\"170\" width=\"90\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"65.0\" y=\"189.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">rente</text><rect x=\"250\" y=\"170\" width=\"90\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"295.0\" y=\"189.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">index</text><path d=\"M110 50 L145 92\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 4\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M220 107 L255 172\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 4\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M295 170 L295 60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 4\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M65 170 L145 120\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 4\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><text x=\"240\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">→</text><text x=\"180\" y=\"215\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zelf bouwen: g = 0,72 · bekijken: g = 0,43</text></svg>",
+   "quiz": {
+    "q": "Wat werkte volgens de meta-analyse van 2017 het best?",
+    "o": [
+     "Een kant-en-klare kaart bestuderen",
+     "Zelf een begrippenkaart bouwen",
+     "Een samenvatting herlezen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Schroeder e.a. 2017 (Educational Psychology Review)",
+     "u": "https://link.springer.com/doi/10.1007/s10648-017-9403-9"
+    },
+    {
+     "t": "Nesbit & Adesope 2006 (Review of Educational Research)",
+     "u": "https://www.sfu.ca/~jcnesbit/articles/nesbitadesope2006.htm"
+    }
+   ],
+   "date": "2026-12-10T06:04:25Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Leren in 'jouw leerstijl' heeft geen bewijs",
+   "body": "Veel mensen denken dat ze visueel, auditief of 'doend' leren en dat lesgeven in hun stijl beter werkt. In 2008 zochten Harold Pashler, Mark McDaniel, Doug Rohrer en Robert Bjork naar studies die dat correct testten. Die waren zeldzaam, en wie het testte, vond vaak het tegendeel. Hun conclusie: geen basis om onderwijs op leerstijlen te bouwen.",
+   "take": "Kies je leermethode op basis van de stof, niet je 'stijl': kaarten tekenen voor aardrijkskunde, hardop oefenen voor talen, jezelf overhoren voor alles.",
+   "deep": "## Hoe het werkt\n\nHet populaire idee heet de 'meshing'-hypothese: als je lesgeeft in de stijl die bij iemand past, leert die persoon meer. Om dat te testen, moet je mensen eerst indelen volgens hun stijl, bijvoorbeeld visueel en auditief, en hen dan willekeurig een visuele of een auditieve les geven. Pas als visuele leerders het best scoren met de visuele les én auditieve leerders het best met de auditieve, heb je bewijs. Onderzoekers noemen dat een kruisinteractie.\n\n## Een voorbeeld\n\nEen student zegt: 'Ik ben visueel, dus ik leer niets van podcasts.' In de praktijk hangt het vooral af van de stof. Een kaart van Europa leer je beter met een kaart dan met een gesproken uitleg, ongeacht je 'stijl'. De uitspraak van een Franse zin leer je beter door ze te horen. Wat je zelf prettig vindt, is wel echt: mensen hebben voorkeuren. Maar een voorkeur is niet hetzelfde als een betere leeruitkomst.\n\n## Wat onderzoek zegt\n\nPashler, McDaniel, Rohrer en Bjork publiceerden hun overzicht in 2008 in Psychological Science in the Public Interest. Ze vonden heel weinig studies met een opzet die de meshing-hypothese echt kon testen. In de studies die dat wel deden, vonden ze vrijwel geen bewijs voor de vereiste kruisinteractie, en verschillende resultaten spraken het idee zelfs regelrecht tegen. Hun conclusie: er is geen voldoende bewijsbasis om leerstijltests in het gewone onderwijs te gebruiken, en tijd en geld gaan beter naar methodes met sterker bewijs. Latere studies, onder meer een overzicht uit 2023, vonden evenmin steun.\n\n## Nuance of misverstand\n\nDe auteurs zeggen niet dat elke variant van leerstijlen getest en weerlegd is; veel varianten zijn gewoon nooit goed onderzocht. Ook betekent het niet dat afwisseling in lesvormen nutteloos is: tekst combineren met beelden helpt vaak iedereen. Het misverstand zit in het etiket: iemand vastpinnen op één stijl kan zelfs schaden, omdat die persoon dan andere, effectievere methodes links laat liggen.\n\n## Wat je ermee doet\n\nGebruik methodes met sterk bewijs: jezelf overhoren, stof spreiden over meerdere dagen, onderwerpen afwisselen, en uitleggen in je eigen woorden. Kies de vorm volgens wat je leert. En als je kind of collega zegt 'ik ben gewoon geen lezer', moedig dan aan om verschillende manieren te proberen in plaats van één label te geloven.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wat je zou moeten zien als het klopt</text><line x1=\"60\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"50\" stroke=\"#fff\" stroke-width=\"2\"></line><text x=\"120\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">visuele les</text><text x=\"260\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">auditieve les</text><path d=\"M100 70 L280 160\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"></path><path d=\"M100 160 L280 70\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"4 4\"></path><text x=\"300\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verwacht</text><g opacity=\"0\"><path d=\"M100 110 L280 112\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><path d=\"M100 118 L280 120\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><text x=\"190\" y=\"145\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wat studies vonden</text><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><text x=\"40\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">score</text></svg>",
+   "quiz": {
+    "q": "Wat vonden Pashler en collega's in 2008 over lesgeven volgens leerstijlen?",
+    "o": [
+     "Het verdubbelt de leerwinst",
+     "Er is geen voldoende bewijs voor",
+     "Het werkt alleen bij visuele leerders"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PubMed: Learning Styles: Concepts and Evidence",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26162104/"
+    },
+    {
+     "t": "Association for Psychological Science",
+     "u": "https://www.psychologicalscience.org/journals/pspi/j.1539-6053.2009.01038.x/"
+    }
+   ],
+   "date": "2026-12-10T06:04:25Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Tien minuten pauze tussen vergaderingen stopt de stressopbouw",
+   "body": "In maart 2021 liet het Human Factors Lab van Microsoft 14 mensen een EEG-kap dragen tijdens videovergaderingen. Bij vier vergaderingen van een halfuur na elkaar bouwde de stressgerelateerde hersenactiviteit op. Met tien minuten pauze, waarin ze mediteerden, zakte ze telkens terug. In november 2026 breidde Google Calendar zijn optie uit om vergaderingen standaard vijf minuten later te laten beginnen.",
+   "take": "Plan vergaderingen van 25 of 50 minuten, of start ze om vijf over: zo heeft iedereen even tijd om te wandelen, drinken of ademen.",
+   "deep": "## Hoe het werkt\n\nEen vergadering vraagt aandacht, sociale alertheid en vaak snel schakelen. Na afloop moet je brein nog verwerken wat er gezegd werd, terwijl de volgende vergadering al begint. Zonder overgang stapelt de spanning zich op. Een korte pauze laat je brein even resetten: je stress zakt, je aandacht herstelt, en je start de volgende sessie frisser. Daarom bouwen sommige agenda's automatisch een buffer in.\n\n## Een voorbeeld\n\nJe hebt op dinsdag van 9 tot 12 uur zes vergaderingen van een halfuur, allemaal in Teams. Om 10.30 merk je dat je minder goed luistert, je mail open hebt staan en geïrriteerd raakt. Zou elke vergadering vijf minuten later beginnen of vroeger stoppen, dan kun je even rechtstaan, water halen en een notitie maken. Het kost per vergadering weinig, maar de hele ochtend verandert.\n\n## Wat onderzoek zegt\n\nHet Human Factors Lab van Microsoft deed in maart 2021 een kleine studie met 14 deelnemers die een EEG-kap droegen. Op de ene dag hadden ze vier videovergaderingen van een halfuur na elkaar, op een andere dag dezelfde vergaderingen met tien minuten pauze ertussen, waarin ze een meditatie-app gebruikten. Zonder pauzes stegen de bètagolven, die met stress geassocieerd worden, vooral rond de overgangen en ze bouwden op over de ochtend. Met pauzes 'resetten' die waarden telkens naar een laag niveau, en de hersenen vertoonden tekenen van meer betrokkenheid. Microsoft voegde daarna in Outlook een optie toe om vergaderingen korter te maken. Volgens de Google Workspace Updates-blog van november 2026 kun je in Google Calendar nu kiezen of je 'speedy meetings' vijf minuten later laat beginnen of vroeger laat eindigen.\n\n## Nuance of misverstand\n\nVeertien deelnemers is een kleine groep, en de studie kwam van een bedrijf met een eigen product. Bovendien is een instelling geen garantie: gebruikers merken op dat veel vergaderingen gewoon uitlopen tot het hele uur. Het effect hangt dus af van afspraken in het team, niet van de software alleen.\n\n## Wat je ermee doet\n\nZet in je agenda standaard kortere vergaderingen of een latere start, en spreek met je team af dat je die tijd ook respecteert. Gebruik de pauze echt als pauze: niet je mail checken, maar bewegen, drinken of even uit het raam kijken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"90\" y=\"25\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zonder pauze</text><text x=\"270\" y=\"25\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">met 10 min pauze</text><line x1=\"20\" y1=\"170\" x2=\"170\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"190\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M20 150 L55 135 L90 115 L125 95 L165 70\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"200\"><animate attributeName=\"stroke-dashoffset\" from=\"200\" to=\"0\" dur=\"4s\" repeatCount=\"indefinite\"/></path><path d=\"M190 150 L215 135 L225 155 L250 138 L260 155 L285 138 L295 155 L330 140\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"250\"><animate attributeName=\"stroke-dashoffset\" from=\"250\" to=\"0\" dur=\"4s\" repeatCount=\"indefinite\"/></path><rect x=\"20\" y=\"178\" width=\"30\" height=\"10\" fill=\"rgba(255,255,255,0.3)\"/><rect x=\"57\" y=\"178\" width=\"30\" height=\"10\" fill=\"rgba(255,255,255,0.3)\"/><rect x=\"94\" y=\"178\" width=\"30\" height=\"10\" fill=\"rgba(255,255,255,0.3)\"/><rect x=\"131\" y=\"178\" width=\"30\" height=\"10\" fill=\"rgba(255,255,255,0.3)\"/><rect x=\"190\" y=\"178\" width=\"24\" height=\"10\" fill=\"rgba(255,255,255,0.3)\"/><rect x=\"227\" y=\"178\" width=\"24\" height=\"10\" fill=\"rgba(255,255,255,0.3)\"/><rect x=\"264\" y=\"178\" width=\"24\" height=\"10\" fill=\"rgba(255,255,255,0.3)\"/><rect x=\"301\" y=\"178\" width=\"24\" height=\"10\" fill=\"rgba(255,255,255,0.3)\"/><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stresssignaal (bètagolven) in het brein</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er met de stresssignalen als er pauzes tussen de vergaderingen zaten?",
+    "o": [
+     "Ze bouwden sneller op",
+     "Ze zakten telkens terug",
+     "Ze verdwenen helemaal voor de hele dag"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Microsoft WorkLab: Brain research",
+     "u": "https://www.microsoft.com/en-us/worklab/work-trend-index/brain-research"
+    },
+    {
+     "t": "Google Workspace Updates: default buffer",
+     "u": "https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html"
+    },
+    {
+     "t": "CNBC: Microsoft's Outlook fix",
+     "u": "https://www.cnbc.com/2021/04/20/microsofts-new-outlook-fix-to-end-brain-drain-of-work-meetings.html"
+    }
+   ],
+   "date": "2026-12-10T06:04:25Z"
+  },
+  {
+   "cat": "geld",
+   "title": "De beroemdste belastingcurve werd op een servet getekend",
+   "body": "In 1974 tekende econoom Arthur Laffer in een Washingtons restaurant een curve voor medewerkers van president Ford, onder wie Dick Cheney. Bij 0 procent belasting brengt die niets op, bij 100 procent ook niet, want niemand werkt dan nog officieel. Ergens ertussen ligt een maximum. Journalist Jude Wanniski noemde het later de Laffercurve.",
+   "take": "Hoor je 'belastingen verlagen betaalt zichzelf terug'? Vraag dan: liggen we nu boven of onder het maximum van de curve?",
+   "deep": "## Hoe het werkt\n\nBelastingopbrengst is tarief maal belastbare basis. Bij een tarief van 0 procent haalt de overheid niets op. Bij 100 procent zou ook niemand nog officieel werken of winst aangeven, want je houdt er niets aan over; de basis verdwijnt. Daartussen ligt een tarief waarbij de opbrengst het hoogst is. Ligt het huidige tarief boven dat punt, dan kan een verlaging de opbrengst zelfs verhogen, omdat mensen meer gaan werken, investeren of minder ontwijken. Ligt het eronder, dan brengt een verlaging gewoon minder op.\n\n## Een voorbeeld\n\nDenk aan accijnzen op sigaretten. Verhoogt de overheid ze een beetje, dan stijgt de opbrengst meestal, want rokers kopen nog ongeveer evenveel. Maar bij een heel hoge accijns rijden mensen naar het buitenland of kopen ze op de zwarte markt, en kan de opbrengst dalen. Belgen die over de grens in Luxemburg tanken of sigaretten kopen, tonen hoe gevoelig de basis kan zijn.\n\n## Wat onderzoek zegt\n\nVolgens de Smithsonian kwamen Arthur Laffer, toen econoom aan de universiteit van Chicago, en journalist Jude Wanniski in 1974 samen met medewerkers van de regering-Ford in het restaurant Two Continents in Washington. Laffer tekende er de curve op een servet. Over de details verschillen de verhalen: de datum, of Donald Rumsfeld erbij was, en vooral het servet zelf. Het exemplaar in het Smithsonian-museum werd gevonden bij de bezittingen van Wanniski; Laffer zei volgens The New York Times dat hij het waarschijnlijk jaren later op Wanniski's vraag tekende. Wanniski gaf de curve de naam Laffercurve, onder meer in zijn boek uit 1978. Laffer zelf benadrukte dat het idee veel ouder is.\n\n## Nuance of misverstand\n\nDat de curve bestaat, betwisten economen nauwelijks. De echte discussie gaat over waar het maximum ligt en waar een land nu staat. De meeste studies vinden dat de belastingtarieven in westerse landen voor de meeste mensen onder het maximum liggen, zodat verlagingen niet zichzelf terugbetalen. Bij heel hoge tarieven of heel mobiele belastingbases, zoals vermogen of grote winsten, kan het anders liggen. Het servetverhaal maakte de curve ook een politiek symbool, vooral voor de belastingverlagingen onder Ronald Reagan.\n\n## Wat je ermee doet\n\nGebruik de Laffercurve als denkkader, niet als bewijs. Als iemand belastingverlagingen of -verhogingen verdedigt, vraag naar cijfers: hoe reageren mensen en bedrijven echt op het tarief? Zo kom je voorbij de slogan.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"30\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"30\" y1=\"190\" x2=\"30\" y2=\"30\" stroke=\"#fff\" stroke-width=\"2\"></line><text x=\"185\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">belastingtarief: 0% → 100%</text><text x=\"38\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">opbrengst</text><path d=\"M30 190 C90 40 250 40 330 190\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"></path><circle r=\"7\" fill=\"#06d6a0\"><animateMotion path=\"M30 190 C90 40 250 40 330 190\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><line x1=\"180\" y1=\"190\" x2=\"180\" y2=\"78\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"3 4\"></line><text x=\"180\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">maximum?</text><text x=\"40\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">0%</text><text x=\"330\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">100%</text><text x=\"180\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">servet, 1974</text></svg>",
+   "quiz": {
+    "q": "Wat brengt een belastingtarief van 100 procent volgens de Laffercurve op?",
+    "o": [
+     "Het maximum",
+     "Ongeveer de helft",
+     "Niets"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Smithsonian: Restaurant doodle launched a political movement",
+     "u": "https://www.smithsonianmag.com/smithsonian-institution/restaurant-doodle-launched-political-movement-180963466/"
+    },
+    {
+     "t": "NYT via Smithsonian: This is not Laffer's napkin (pdf)",
+     "u": "https://torch.si.edu/wp-content/uploads/2017/10/This-Is-Not-Arthur-Laffer%E2%80%99s-Famous-Napkin-The-New-York-Times-10.13.17.pdf"
+    },
+    {
+     "t": "Wikipedia: Laffer curve",
+     "u": "https://en.wikipedia.org/wiki/Laffer_curve"
+    }
+   ],
+   "date": "2026-12-10T06:04:25Z"
   }
  ],
  "dives": []
