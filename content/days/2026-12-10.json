@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:50:13Z",
+ "updated": "2026-12-10T05:54:56Z",
  "cards": [
   {
    "cat": "gezondheid",
@@ -304,6 +304,310 @@
     }
    ],
    "date": "2026-12-10T05:49:29Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Fijngemalen zwavel geeft batterij 25 procent meer energie",
+   "body": "Onderzoekers van Stanford en het SLAC-lab verbeterden een experimentele vaste-stof-lithium-zwavelbatterij met twee eenvoudige stappen: de zwavel vacuüm bewaren en de positieve elektrode heel snel fijnmalen. Zo deed ongeveer 90 procent van de zwavel mee bij laden en ontladen, goed voor zo'n 25 procent meer bruikbare energie dan vergelijkbare ontwerpen. Gepubliceerd in Nature Materials.",
+   "take": "Lees je over een 'doorbraakbatterij'? Kijk naar twee dingen: hoeveel laadcycli ze haalt en of ze al buiten het lab gemaakt wordt.",
+   "deep": "## Hoe het werkt\n\nIn een gewone lithium-ionbatterij, zoals in je gsm, slaat een elektrode van metaaloxiden met kobalt, nikkel of ijzer de lithiumionen op. Zwavel kan per kilogram veel meer lithium opnemen en is spotgoedkoop: het is een restproduct van de olie-industrie. Het probleem: zwavel geleidt slecht, en in vloeibare elektrolyten lossen tussenproducten op, waardoor de batterij snel slijt. In een vaste-stofbatterij vervang je de vloeistof door een vast materiaal. Dan moet je er wel voor zorgen dat lithiumionen en elektronen elk zwavelkorreltje vlot bereiken. Wat niet bereikt wordt, is dood gewicht.\n\n## Een voorbeeld\n\nVergelijk het met suiker oplossen in koffie: grove klontjes lossen traag en onvolledig op, fijne poedersuiker bijna meteen. Door de elektrode met hoge snelheid te malen, raken zwavel, geleidend materiaal en vaste elektrolyt veel innigere contact. Het vacuüm bewaren haalt vocht en ongewenste stoffen weg die de reacties hinderen. Resultaat: veel meer zwavel doet echt mee.\n\n## Wat onderzoek zegt\n\nVolgens Stanford News konden de onderzoekers zo ongeveer 90 procent van de zwavel laten meedoen bij het laden en ontladen. Dat leverde ongeveer 25 procent meer bruikbare energie op dan vergelijkbare ontwerpen in ontwikkeling. Volgens The Stanford Daily verscheen de studie op 20 november in Nature Materials; Stanford bracht er begin december nieuws over. Stanford verwacht dat commerciële lithium-zwavelbatterijen per kilowattuur ongeveer de helft zouden kunnen kosten van lithium-ion, en ze zijn lichter, wat interessant is voor elektrische auto's en drones.\n\n## Nuance of misverstand\n\nDit is labwerk. De studie toonde niet aan wat productie op grote schaal zou kosten. En vaste-stof-lithium-zwavelbatterijen hebben voorlopig een relatief korte levensduur: ze verliezen sneller capaciteit dan de batterij in je auto of gsm. Een betere benutting van de zwavel lost dat probleem niet vanzelf op. Tussen een labcel en een autobatterij zitten doorgaans jaren van ontwikkeling.\n\n## Wat je ermee doet\n\nBij nieuws over batterijen helpt een vaste checklist: hoeveel energie per kilogram, hoeveel laadcycli, welke grondstoffen, en is het al op grote schaal gemaakt? Deze studie scoort goed op de eerste vraag en de grondstoffen, maar nog niet op de andere twee. Mooi om te volgen, maar je volgende elektrische wagen rijdt er nog niet op.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"90\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">grove korrels</text><text x=\"270\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">fijn gemalen</text><rect x=\"30\" y=\"45\" width=\"120\" height=\"110\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"210\" y=\"45\" width=\"120\" height=\"110\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><circle cx=\"55\" cy=\"75\" r=\"12\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"90\" cy=\"75\" r=\"12\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"125\" cy=\"75\" r=\"12\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"55\" cy=\"115\" r=\"12\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"90\" cy=\"115\" r=\"12\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"125\" cy=\"115\" r=\"12\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"225\" cy=\"60\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"236\" cy=\"60\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"247\" cy=\"60\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"258\" cy=\"60\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"269\" cy=\"60\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"280\" cy=\"60\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"291\" cy=\"60\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"302\" cy=\"60\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"313\" cy=\"60\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"225\" cy=\"72\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"236\" cy=\"72\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"247\" cy=\"72\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"258\" cy=\"72\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"269\" cy=\"72\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"280\" cy=\"72\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"291\" cy=\"72\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"302\" cy=\"72\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"313\" cy=\"72\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"225\" cy=\"84\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"236\" cy=\"84\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"247\" cy=\"84\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"258\" cy=\"84\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"269\" cy=\"84\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"280\" cy=\"84\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"291\" cy=\"84\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"302\" cy=\"84\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"313\" cy=\"84\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"225\" cy=\"96\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"236\" cy=\"96\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"247\" cy=\"96\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"258\" cy=\"96\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"269\" cy=\"96\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"280\" cy=\"96\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"291\" cy=\"96\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"302\" cy=\"96\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"313\" cy=\"96\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"225\" cy=\"108\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"236\" cy=\"108\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"247\" cy=\"108\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"258\" cy=\"108\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"269\" cy=\"108\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"280\" cy=\"108\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"291\" cy=\"108\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"302\" cy=\"108\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"313\" cy=\"108\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"225\" cy=\"120\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"236\" cy=\"120\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"247\" cy=\"120\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"258\" cy=\"120\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"269\" cy=\"120\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"280\" cy=\"120\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"291\" cy=\"120\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"302\" cy=\"120\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"313\" cy=\"120\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"225\" cy=\"132\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"236\" cy=\"132\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"247\" cy=\"132\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"258\" cy=\"132\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"269\" cy=\"132\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"280\" cy=\"132\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"291\" cy=\"132\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"302\" cy=\"132\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"313\" cy=\"132\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"225\" cy=\"144\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"236\" cy=\"144\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"247\" cy=\"144\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"258\" cy=\"144\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"269\" cy=\"144\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"280\" cy=\"144\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"291\" cy=\"144\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"302\" cy=\"144\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"313\" cy=\"144\" r=\"4\" fill=\"#ffd166\"/><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M10 180 L150 180\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M190 180 L340 180\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M190 180 L340 180\" dur=\"1.5s\" begin=\"-0.75s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">veel zwavel doet niet mee</text><text x=\"270\" y=\"205\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">± 90% doet mee: +25%</text></svg>",
+   "quiz": {
+    "q": "Welke twee stappen verbeterden de lithium-zwavelbatterij?",
+    "o": [
+     "Opwarmen en afkoelen",
+     "Vacuüm bewaren en heel fijn malen",
+     "Water toevoegen en drogen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Stanford News: cheaper, lighter EV batteries",
+     "u": "https://news.stanford.edu/stories/2026/12/cheaper-lighter-ev-batteries"
+    },
+    {
+     "t": "The Stanford Daily: Research Roundup",
+     "u": "https://stanforddaily.com/2026/12/03/research-roundup-batteries-chip-wiring-burnout/"
+    }
+   ],
+   "date": "2026-12-10T05:54:38Z"
+  },
+  {
+   "cat": "tech",
+   "title": "AI-labs vonden zwakke plekken in de wiskunde van internetbeveiliging",
+   "body": "Op 5 december meldden OpenAI en Anthropic samen dat hun onderzoekers, los van elkaar, met nog niet uitgebrachte AI-modellen zwaktes vonden in de wiskunde achter internetversleuteling. Welke algoritmes, zeggen ze niet. Volgens de bedrijven is er geen onmiddellijk gevaar en zijn de nieuwe post-kwantumstandaarden van het Amerikaanse NIST niet geraakt. Ze vervroegen hun eigen overstap naar 2027.",
+   "take": "Hou je toestellen en apps up-to-date: overstappen op nieuwe versleuteling gebeurt via updates, niet via iets wat je zelf moet instellen.",
+   "deep": "## Hoe het werkt\n\nAls je een website met een slotje bezoekt of in je bankapp inlogt, gebruiken je toestel en de server publieke-sleutelcryptografie. Die steunt op wiskundige problemen die makkelijk zijn in één richting en heel moeilijk in de andere, zoals twee grote priemgetallen vermenigvuldigen tegenover het product weer ontbinden. Zolang niemand een slimme omweg vindt, zou het kraken langer duren dan het heelal bestaat. Al jaren bereidt de sector zich voor op kwantumcomputers die zulke problemen wel snel kunnen oplossen. Daarom heeft het Amerikaanse NIST nieuwe 'post-kwantum'-algoritmes gestandaardiseerd, gebaseerd op andere wiskunde.\n\n## Een voorbeeld\n\nDenk aan een cijferslot met miljarden combinaties. Het is veilig, tot iemand ontdekt dat het mechanisme bij bepaalde cijfers een klikje geeft. Dan hoef je niet meer alle combinaties te proberen. Een zwakte in de wiskunde werkt vergelijkbaar: ze maakt het rekenwerk kleiner, en de vraag is dan hoeveel kleiner.\n\n## Wat onderzoek zegt\n\nIn hun gezamenlijke verklaring van 5 december 2026 schrijven OpenAI en Anthropic dat onderzoekers van elk bedrijf onafhankelijk zwaktes vonden tijdens het testen van nog niet uitgebrachte modellen. De zwaktes zitten volgens hen in de onderliggende wiskunde en bestonden altijd al; AI heeft ze alleen gevonden. De bedrijven noemen de getroffen algoritmes niet, zeggen dat er geen onmiddellijke dreiging is en dat ze de bevindingen meteen aan de Amerikaanse overheid meldden. Volgens berichtgeving raken ze de post-kwantumstandaarden van NIST niet. Beide bedrijven vervroegen de migratie van hun eigen systemen naar post-kwantumcryptografie van 'enkele jaren' naar de eerste helft van 2027, en bouwen extra beveiliging in hun modellen zodat die niet kunnen helpen bij nieuwe aanvallen op versleuteling.\n\n## Nuance of misverstand\n\nEr is veel onduidelijk: welke systemen, hoe ernstig, en wat het kost om over te stappen, staat niet in de verklaring. Er zijn ook tegenstrijdige berichten over in hoeverre de bedrijven hun cryptografieonderzoek nu afschermen. Wees dus voorzichtig met paniekerige koppen. 'Zwakte gevonden' betekent niet automatisch dat je bankrekening morgen open ligt.\n\n## Wat je ermee doet\n\nVoor gewone gebruikers verandert er voorlopig weinig: de overstap naar nieuwe versleuteling gebeurt achter de schermen, via updates van je besturingssysteem, browser en apps. Zet automatische updates aan, gebruik een wachtwoordbeheerder en tweestapsverificatie. Werk je in IT, dan is dit een duidelijk signaal om je eigen plan voor post-kwantumcryptografie niet langer uit te stellen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"135\" y=\"90\" width=\"90\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M150 90 L150 65 C150 40 210 40 210 65 L210 90\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><circle cx=\"180\" cy=\"120\" r=\"8\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><line x1=\"180\" y1=\"128\" x2=\"180\" y2=\"145\" stroke=\"#ffd166\" stroke-width=\"2\"></line><g opacity=\"0\"><path d=\"M225 100 l20 -10 l-6 18 l22 -6\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><text x=\"300\" y=\"95\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zwakte in</text><text x=\"300\" y=\"110\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de wiskunde</text><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><line x1=\"180\" y1=\"170\" x2=\"180.0\" y2=\"182.0\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M180 190 L176.0 182.0 L184.0 182.0 Z\" fill=\"#fff\"/><rect x=\"95\" y=\"192\" width=\"170\" height=\"24\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"180\" y=\"208\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">post-kwantum tegen 2027</text><text x=\"70\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">5 december</text><text x=\"70\" y=\"76\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">OpenAI + Anthropic</text></svg>",
+   "quiz": {
+    "q": "Wat zeiden OpenAI en Anthropic over het gevaar van de gevonden zwaktes?",
+    "o": [
+     "Er is geen onmiddellijk gevaar",
+     "Alle banken moeten meteen sluiten",
+     "De zwaktes werden door AI zelf veroorzaakt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "OpenAI: Joint statement on recent advances in cryptography",
+     "u": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "t": "TechCrunch: not an immediate threat",
+     "u": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "t": "CyberScoop",
+     "u": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/"
+    }
+   ],
+   "date": "2026-12-10T05:54:38Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Lufthansa verkoopt reclame in zijn lounges en vliegtuigwifi",
+   "body": "Lufthansa Group bouwt een eigen reclamenetwerk met software van Platform 195. Adverteerders kopen ruimte op de websites, in de lounges en op de inlogpagina van de wifi aan boord. Na de start in september 2026 staan de eerste loungecampagnes gepland vanaf december. Wifi-reclame volgt later, verspreid over zo'n 850 vliegtuigen tegen 2029.",
+   "take": "Zie je reclame in een app of winkel die je al gebruikt? Vraag je af welke klantgegevens er gebruikt worden om ze te tonen.",
+   "deep": "## Hoe het werkt\n\nRetail media is reclame die een bedrijf verkoopt op zijn eigen kanalen, met zijn eigen klantgegevens. Supermarkten doen het al jaren in hun apps en webwinkels; Amazon verdient er miljarden mee. Het idee: wie zijn klanten goed kent, kan adverteerders een heel gericht publiek aanbieden. Een luchtvaartmaatschappij weet wie er reist, waarheen, in welke klasse en hoe vaak. Dat publiek is voor merken van horloges, hotels of software aantrekkelijk: vaak zakenreizigers met koopkracht.\n\n## Een voorbeeld\n\nJe zit in een Lufthansa-lounge in Frankfurt of München te wachten op je aansluiting naar Brussel. Op de schermen en in de app zie je reclame voor een autoverhuurder op je bestemming. Later log je aan boord in op de wifi en krijg je eerst een advertentiepagina te zien. Voor Lufthansa levert dat extra inkomsten op zonder dat het ticket duurder wordt; voor de adverteerder is het een publiek dat letterlijk onderweg is.\n\n## Wat onderzoek zegt\n\nVolgens vakmedium PPC Land koos Lufthansa Group software van Platform 195, een specialist in reisreclame. Het eigen team van Lufthansa Group Media verkoopt de ruimte; Platform 195 levert de technologie. Het netwerk startte in september 2026, met de eerste campagnes in de lounges gepland vanaf december 2026. Wifi aan boord is al actief op een deel van de vluchten en wordt tegen 2029 uitgerold over ongeveer 850 toestellen. De bestaande wifi-portal FlyNet bereikt volgens dezelfde bron zo'n 820.000 reizigers per maand.\n\n## Nuance of misverstand\n\nHet persbericht zegt niet of gegevens van het spaarprogramma Miles & More gebruikt worden om reclame te richten of te meten. Dat is een belangrijke vraag, want in Europa gelden onder de GDPR strikte regels voor het gebruik van persoonsgegevens voor reclame. Ook is de start in december een gepland moment: het is niet bevestigd dat alles al loopt. En reclame aan boord is niet nieuw: inflightmagazines en schermen bestaan al decennia. Nieuw is de koppeling met data en online inkoop.\n\n## Wat je ermee doet\n\nRetail media groeit snel, en steeds meer bedrijven die geen mediabedrijf zijn, worden er toch een: supermarkten, banken, treinoperatoren, nu ook luchtvaartmaatschappijen. Werk je in marketing, dan is dit een kanaal om te bekijken. Als consument kun je in je privacy-instellingen nagaan welke toestemming je gaf voor gepersonaliseerde reclame.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 120 L160 110 L250 60 L270 62 L200 112 L300 108 L320 95 L330 98 L315 120 L320 140 L310 142 L295 130 L200 132 L270 175 L250 178 L160 132 L40 130 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></path><path d=\"M102 80 A8 8 0 0 1 118 80\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"3s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></path><path d=\"M94 80 A16 16 0 0 1 126 80\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"3s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></path><path d=\"M86 80 A24 24 0 0 1 134 80\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"3s\" begin=\"1.0s\" repeatCount=\"indefinite\"/></path><text x=\"110\" y=\"98\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wifi</text><rect x=\"230\" y=\"175\" width=\"110\" height=\"34\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"285\" y=\"196\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">reclame</text><rect x=\"20\" y=\"170\" width=\"110\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"75\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lounge-scherm</text><text x=\"250\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vliegtuig als mediakanaal</text></svg>",
+   "quiz": {
+    "q": "Waar toont Lufthansa vanaf december 2026 de eerste campagnes van zijn reclamenetwerk?",
+    "o": [
+     "Op de vleugels",
+     "In de lounges",
+     "Op de instapkaarten"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PPC Land: Lufthansa licenses Platform 195",
+     "u": "https://ppc.land/lufthansa-group-licenses-platform-195-software-for-72-touchpoint-ad-network/"
+    },
+    {
+     "t": "PPC Land: Wi-Fi ads on 850 aircraft",
+     "u": "https://ppc.land/lufthansa-group-plans-wi-fi-ads-on-850-aircraft-by-2029/"
+    }
+   ],
+   "date": "2026-12-10T05:54:38Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Ponzi beloofde 50 procent winst met postzegelbonnen",
+   "body": "In 1920 beloofde Charles Ponzi in Boston 50 procent rendement in 45 dagen. Zijn verhaal: internationale antwoordcoupons van de post goedkoop kopen in Italië en duurder inwisselen in de VS. In werkelijkheid betaalde hij oude beleggers met het geld van nieuwe. Bij de eindcontrole vond men amper 61 dollar aan coupons.",
+   "take": "Belooft iemand een hoog, vast rendement zonder risico? Vraag waar de winst precies vandaan komt en wie dat onafhankelijk controleert.",
+   "deep": "## Hoe het werkt\n\nEen ponzischema is een fraude waarbij beleggers 'rendement' krijgen dat niet uit echte winst komt, maar uit het geld van nieuwe beleggers. Zolang er genoeg nieuwe instappers zijn, lijkt alles te werken: de eersten krijgen netjes uitbetaald, vertellen het rond, en dat lokt nog meer mensen. Maar het aantal nieuwkomers moet steeds sneller groeien om de beloofde uitbetalingen te betalen. Op een dag stokt de instroom, vragen te veel mensen tegelijk hun geld terug, en stort het kaartenhuis in.\n\n## Een voorbeeld\n\nPonzi's verhaal klonk slim. Internationale antwoordcoupons waren bonnen waarmee je in een ander land een postzegel kon kopen voor een antwoordbrief. Door verschillen in wisselkoersen na de Eerste Wereldoorlog kon je met een dollar in Italië meer coupons kopen dan wat ze in de VS aan postzegels waard waren. Op kleine schaal klopte die arbitrage. Maar er werden lang niet genoeg coupons verkocht om de bedragen te verantwoorden die Ponzi ophaalde. Vandaag zie je hetzelfde patroon bij nepcryptoplatformen die 'gegarandeerd' 1 procent per dag beloven.\n\n## Wat onderzoek zegt\n\nVolgens het Smithsonian National Postal Museum en andere bronnen beloofde Ponzi 50 procent winst binnen 45 dagen, of 100 procent binnen 90 dagen. Hij zou in ongeveer acht maanden zo'n 15 miljoen dollar opgehaald hebben. De krant The Boston Post onderzocht het schema en won er in 1921 een Pulitzerprijs voor. Bij de eindcontrole van zijn bedrijf werd voor amper 61 dollar aan coupons teruggevonden. Ponzi was niet de eerste met deze truc, maar zijn naam bleef eraan hangen. Het grootste bekende ponzischema is dat van Bernie Madoff, ontmaskerd in 2008.\n\n## Nuance of misverstand\n\nEen ponzischema is niet hetzelfde als een piramidespel, al lijken ze op elkaar. Bij een piramidespel weet je dat je moet ronselen om te verdienen; bij een ponzischema denk je dat je belegt in iets echts. Ook niet elke belegging met hoge winsten is fraude, maar een combinatie van hoog én stabiel rendement, geheimzinnige strategie en druk om snel in te stappen is een klassiek alarmsignaal.\n\n## Wat je ermee doet\n\nIn België kun je bij de FSMA, de financiële waakhond, nagaan of een aanbieder een vergunning heeft; ze publiceert ook waarschuwingslijsten. Laat je niet overtuigen door verhalen van vrienden die al 'uitbetaald' werden: dat is precies hoe het schema groeit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"140\" y=\"20\" width=\"80\" height=\"34\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"180.0\" y=\"41.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Ponzi</text><rect x=\"40\" y=\"90\" width=\"80\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"80.0\" y=\"109.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">belegger</text><rect x=\"140\" y=\"90\" width=\"80\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"180.0\" y=\"109.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">belegger</text><rect x=\"240\" y=\"90\" width=\"80\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"280.0\" y=\"109.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">belegger</text><rect x=\"10\" y=\"160\" width=\"50\" height=\"26\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"68\" y=\"160\" width=\"50\" height=\"26\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"126\" y=\"160\" width=\"50\" height=\"26\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"184\" y=\"160\" width=\"50\" height=\"26\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"242\" y=\"160\" width=\"50\" height=\"26\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"300\" y=\"160\" width=\"50\" height=\"26\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"180\" y=\"210\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">nieuwe instappers betalen de oude</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M35 160 L80 120 L180 54\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M210 160 L180 120 L180 54\" dur=\"3s\" begin=\"-1s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M180 54 L280 90\" dur=\"3s\" begin=\"-1.5s\" repeatCount=\"indefinite\"/></circle><text x=\"320\" y=\"70\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">'winst'</text></svg>",
+   "quiz": {
+    "q": "Hoeveel aan antwoordcoupons vond men bij de eindcontrole van Ponzi's bedrijf?",
+    "o": [
+     "Ongeveer 15 miljoen dollar",
+     "Ongeveer 61 dollar",
+     "Ongeveer 61.000 dollar"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Smithsonian National Postal Museum: Ponzi",
+     "u": "https://postalmuseum.si.edu/exhibition/behind-the-badge-case-histories-scams-and-schemes/ponzi-scheme"
+    },
+    {
+     "t": "Smithsonian Magazine: In Ponzi We Trust",
+     "u": "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/"
+    },
+    {
+     "t": "Wikipedia: Charles Ponzi",
+     "u": "https://en.wikipedia.org/wiki/Charles_Ponzi"
+    }
+   ],
+   "date": "2026-12-10T05:54:38Z"
+  },
+  {
+   "cat": "geld",
+   "title": "De eerste betaalkaart was van karton, voor restaurants",
+   "body": "Volgens Diners Club vergat zakenman Frank McNamara in 1949 zijn portefeuille in een New Yorks restaurant. Op 8 februari 1950 betaalde hij er met een kartonnen Diners Club-kaart: 'The First Supper'. De kaart ging eerst naar zo'n 200 mensen. Tegen 1952 werkten er al 400 restaurants mee. Historici noemen het portefeuilleverhaal wel 'waarschijnlijk apocrief'.",
+   "take": "Betaal je met een kredietkaart? Weet dat de handelaar een commissie betaalt, en dat jij rente betaalt als je niet op tijd volledig aflost.",
+   "deep": "## Hoe het werkt\n\nDiners Club was een 'charge card': de leden konden in aangesloten restaurants eten zonder contant geld. Diners Club betaalde de rekening aan het restaurant, min een commissie, en stuurde de klant elke maand één afrekening die hij volledig moest betalen. Het restaurant gaf een deel van zijn omzet op, maar kreeg er nieuwe, kapitaalkrachtige klanten voor in de plaats. Dat driehoeksmodel, met klant, handelaar en kaartmaatschappij in het midden, is nog altijd de basis van Visa, Mastercard en American Express.\n\n## Een voorbeeld\n\nJe eet met klanten in een restaurant en de rekening komt. In plaats van cash geef je een kaartje. Een maand later krijg je een overzicht van al je zakenlunches, handig voor de boekhouding. Dat was de belofte van Diners Club aan zakenmensen. Vandaag gebeurt hetzelfde als je contactloos betaalt, alleen loopt alles elektronisch en in seconden.\n\n## Wat onderzoek zegt\n\nVolgens de eigen geschiedenis van Diners Club at Frank McNamara in 1949 met klanten in Major's Cabin Grill in Manhattan toen hij merkte dat hij zijn portefeuille vergeten was. Samen met zijn advocaat Ralph Schneider werkte hij het idee uit. Op 8 februari 1950 keerden ze terug naar het restaurant en betaalde McNamara met een kartonnen kaart, wat het bedrijf later 'The First Supper' noemde. Volgens een bron van Forbes ging de kaart eerst naar zo'n 200 mensen, vooral kennissen van McNamara. Tegen 1952 omvatte het netwerk volgens EBSCO 400 restaurants, 30 hotels, 200 autoverhuurders en vijf bloemisten.\n\n## Nuance of misverstand\n\nEen academische bron noemt het verhaal van de vergeten portefeuille 'krachtig, vaak herhaald en waarschijnlijk apocrief': een mooi oprichtingsverhaal dat achteraf de ronde deed. En Diners Club was niet het allereerste krediet op afbetaling: warenhuizen en oliemaatschappijen gaven al eerder klantenkaarten uit, maar die werkten maar bij één bedrijf. Diners Club was een van de eerste kaarten die bij veel verschillende zaken werkte. Het was ook geen echte kredietkaart met doorlopend krediet; dat kwam later, onder meer met BankAmericard, de voorloper van Visa.\n\n## Wat je ermee doet\n\nKen het verschil tussen een debetkaart, die meteen van je rekening afschrijft, en een kredietkaart, die achteraf afrekent. Los je een kredietkaart niet volledig af, dan betaal je vaak een hoge rente. Gebruik ze dus als uitgesteld betalen, niet als lening.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"130\" y=\"20\" width=\"100\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"180.0\" y=\"44.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Diners Club</text><rect x=\"20\" y=\"140\" width=\"100\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"70.0\" y=\"164.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">klant</text><rect x=\"240\" y=\"140\" width=\"100\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"290.0\" y=\"164.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">restaurant</text><rect x=\"140\" y=\"150\" width=\"80\" height=\"48\" rx=\"6\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kaart</text><line x1=\"120\" y1=\"160\" x2=\"132.8\" y2=\"166.4\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M140 170 L131.1 170.0 L134.6 162.8 Z\" fill=\"#fff\"/><path d=\"M290 140 L210 60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 4\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><text x=\"300\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rekening</text><path d=\"M150 60 L70 140\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 4\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><text x=\"60\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maandoverzicht</text><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M180 60 L290 140\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"250\" y=\"75\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">betaalt</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">8 februari 1950: 'The First Supper'</text></svg>",
+   "quiz": {
+    "q": "Hoe moest je bij de eerste Diners Club-kaart betalen?",
+    "o": [
+     "Met afbetaling over een jaar",
+     "Eén maandelijkse afrekening, volledig te betalen",
+     "Met punten die je spaarde"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Diners Club: history",
+     "u": "https://dinersclub.com/about-us/history"
+    },
+    {
+     "t": "EBSCO: Diners Club begins a new industry",
+     "u": "https://www.ebsco.com/research-starters/history/diners-club-begins-new-industry"
+    },
+    {
+     "t": "Wikipedia: Diners Club International",
+     "u": "https://en.wikipedia.org/wiki/Diners_Club_International"
+    }
+   ],
+   "date": "2026-12-10T05:54:38Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Ook Isaac Newton verloor geld in een beurszeepbel",
+   "body": "In 1720 schoten aandelen van de Britse Zuidzeecompagnie de hoogte in en stortten daarna in. Volgens wiskundige Andrew Odlyzko zakte Newtons vermogen van iets meer dan 30.000 pond kort vóór de zeepbel naar ongeveer 20.000 pond in 1721. Het bekende citaat over 'de waanzin van mensen' is wel pas via een biograaf overgeleverd.",
+   "take": "Wil je instappen in iets wat 'iedereen' koopt en dat al fors steeg? Beslis vooraf hoeveel je maximaal inzet en verlies.",
+   "deep": "## Hoe het werkt\n\nEen zeepbel ontstaat als de prijs van iets veel sneller stijgt dan de onderliggende waarde, omdat mensen vooral kopen in de verwachting dat de prijs verder stijgt. Elke stijging trekt nieuwe kopers aan, wat de prijs weer opdrijft. Wie vroeg instapte, verdient, en dat verhaal verspreidt zich. Maar zodra de instroom van nieuwe kopers vertraagt of een paar grote spelers verkopen, kan de prijs razendsnel instorten. Wie laat instapte, verliest het meest.\n\n## Een voorbeeld\n\nDe Zuidzeecompagnie kreeg van de Britse staat een handelsmonopolie op Zuid-Amerika en nam in ruil een deel van de staatsschuld over. In 1720 stegen haar aandelen in enkele maanden spectaculair, om daarna in het najaar te crashen. Het patroon zou je later herkennen in de dotcom-zeepbel rond 2000 en in verschillende cryptogolven. Bij Newton zou het zo gegaan zijn: hij verkocht eerst met winst, zag de koers verder stijgen, stapte opnieuw in tegen hogere prijzen en verloor fors bij de crash.\n\n## Wat onderzoek zegt\n\nAndrew Odlyzko van de universiteit van Minnesota reconstrueerde Newtons financiën. Hij schat dat Newtons vermogen kort vóór de zeepbel iets meer dan 30.000 pond bedroeg en tegen midden 1721 gedaald was tot ongeveer 20.000 pond. Volgens hem klopt de anekdote dus grotendeels, al zijn Newtons financiën beter gedocumenteerd na de crash dan in het cruciale jaar 1720 zelf. Het project Newton and the Mint van de universiteit van Oxford is voorzichtiger: Newton verloor waarschijnlijk geld, maar het bewijs is niet sluitend. Het verlies van precies 20.000 pond is volgens Oxford eerder overlevering.\n\n## Nuance of misverstand\n\nHet beroemde citaat, ongeveer 'Ik kan de beweging van hemellichamen berekenen, maar niet de waanzin van mensen', heeft geen betrouwbare bron uit die tijd. Het komt uit tweede hand, via de biograaf William Stukeley, en een vergelijkbare uitspraak wordt elders aan een andere belegger toegeschreven. Gebruik het dus als illustratie, niet als historisch feit.\n\n## Wat je ermee doet\n\nSlimheid in één domein beschermt je niet tegen groepsdenken op de beurs. Spreid je beleggingen, beleg op lange termijn en vermijd instappen omdat de prijs al hard steeg. Schrijf vooraf op waarom je koopt en wanneer je zou verkopen; zo voorkom je dat emotie de beslissing neemt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"30\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"30\" y1=\"190\" x2=\"30\" y2=\"30\" stroke=\"#fff\" stroke-width=\"2\"></line><text x=\"185\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1720</text><path d=\"M30 180 C100 175 130 160 160 100 C175 60 185 40 200 40 C215 40 225 120 240 160 C260 180 300 178 340 176\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"420\"><animate attributeName=\"stroke-dashoffset\" from=\"420\" to=\"0\" dur=\"5s\" repeatCount=\"indefinite\"/></path><circle cx=\"140\" cy=\"135\" r=\"6\" fill=\"#06d6a0\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><text x=\"110\" y=\"128\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">verkoopt</text><circle cx=\"190\" cy=\"45\" r=\"6\" fill=\"#ff6b9d\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle><text x=\"180\" y=\"30\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">koopt opnieuw</text><text x=\"300\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">crash</text><text x=\"300\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">±30.000 →</text><text x=\"300\" y=\"76\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">±20.000 pond</text></svg>",
+   "quiz": {
+    "q": "Hoe betrouwbaar is het citaat over 'de waanzin van mensen'?",
+    "o": [
+     "Het staat in Newtons dagboek",
+     "Het komt uit tweede hand, via een biograaf",
+     "Newton zei het in het parlement"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Oxford: Newton and the South Sea Bubble",
+     "u": "https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble"
+    },
+    {
+     "t": "Odlyzko: Newton's financial misadventures (pdf)",
+     "u": "https://www-users.cse.umn.edu/%7Eodlyzko/doc/mania13c.pdf"
+    },
+    {
+     "t": "Smithsonian: The market crash that cost Newton a fortune",
+     "u": "https://www.smithsonianmag.com/smart-news/market-crash-cost-newton-fortune-180961655/"
+    }
+   ],
+   "date": "2026-12-10T05:54:38Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Schelpjes uit de Malediven waren eeuwenlang wereldgeld",
+   "body": "De geldkauri, Monetaria moneta, is een klein, stevig slakkenhuisje dat in grote hoeveelheden bij de Malediven gevonden werd. Handelaars brachten ze tot in India en via de Sahara naar West-Afrika. Ibn Battuta zag ze in de 14de eeuw als geld in het Malirijk. Moeilijk na te maken, handig te tellen en bijna onverwoestbaar.",
+   "take": "Vraag je bij elke betaalmiddel af: is het schaars, duurzaam, deelbaar en moeilijk te vervalsen? Dan kan het als geld werken.",
+   "deep": "## Hoe het werkt\n\nGeld moet een paar eigenschappen hebben: mensen moeten het aanvaarden, het moet lang meegaan, makkelijk te tellen en te vervoeren zijn, en niet zomaar bij te maken. Kaurischelpen voldeden daaraan. Ze zijn klein, glanzend, bijna allemaal even groot, en je kunt ze niet namaken. Bovendien kwamen ze vooral uit één gebied, de Malediven, waardoor het aanbod beperkt was voor wie er ver vandaan woonde. Zo werden ze een soort kleingeld voor dagelijkse aankopen, terwijl goud en zilver dienden voor grote bedragen.\n\n## Een voorbeeld\n\nStel je een markt voor in de 14de eeuw in het Malirijk, rond Timboektoe. Een handelaar koopt zout of groenten en betaalt met snoeren of manden schelpjes die duizenden kilometers ver kwamen: van de eilanden in de Indische Oceaan, per schip naar Bengalen, en later via de karavaanroutes door de Sahara. Je kunt het vergelijken met hoe de euro vandaag in heel wat landen buiten de eurozone aanvaard wordt: vertrouwen en gewoonte maken het geld.\n\n## Wat onderzoek zegt\n\nVolgens historische overzichten is de Malediven altijd het centrum geweest van een lucratieve handel in deze schelpen. De Marokkaanse reiziger Ibn Battuta beschreef in de 14de eeuw dat ze als geld circuleerden in het Malirijk. In Bengalen en Orissa werden ze ook lang als munt gebruikt, tot koloniale muntslag ze verdrong. Een donkere kant: in de 18de en 19de eeuw werden kauri's door Europese handelaars massaal naar West-Afrika gebracht en gebruikt in de trans-Atlantische slavenhandel. Na de afschaffing van die handel door Groot-Brittannië in 1807 daalde de vraag sterk. Een bankbiljet van de Malediven toont vandaag nog twee van deze schelpen.\n\n## Nuance of misverstand\n\nKauri's waren niet 'primitief' geld dat vanzelf verdween omdat munten beter waren. Ze werkten eeuwenlang goed. Hun ondergang kwam vooral door overaanbod, toen Europese schepen er enorme hoeveelheden aanvoerden en de waarde instortte: een vroeg voorbeeld van inflatie. Ook moet je voorzichtig zijn met beweringen dat ze 'het eerste wereldgeld' waren: dat klinkt mooi, maar is moeilijk te bewijzen.\n\n## Wat je ermee doet\n\nKijk met deze bril naar moderne betaalmiddelen: waarom aanvaardt iedereen een euro, en waarom twijfelen mensen aan een nieuwe cryptomunt? Vertrouwen, schaarste en gebruiksgemak bepalen of iets geld wordt. En wat in onbeperkte hoeveelheid bijgemaakt kan worden, verliest zijn waarde.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"40\" width=\"90\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"65.0\" y=\"64.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Malediven</text><rect x=\"150\" y=\"90\" width=\"80\" height=\"36\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"190.0\" y=\"112.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Bengalen</text><rect x=\"260\" y=\"150\" width=\"90\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"305.0\" y=\"174.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">West-Afrika</text><path d=\"M65 80 C80 110 120 110 150 108\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 4\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M230 108 C280 110 300 120 305 150\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 4\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><ellipse rx=\"7\" ry=\"5\" fill=\"#ffd166\"><animateMotion path=\"M65 80 C80 110 120 110 190 108 C280 110 300 120 305 150\" dur=\"5s\" begin=\"-0.0s\" repeatCount=\"indefinite\"/></ellipse><ellipse rx=\"7\" ry=\"5\" fill=\"#ffd166\"><animateMotion path=\"M65 80 C80 110 120 110 190 108 C280 110 300 120 305 150\" dur=\"5s\" begin=\"-1.6s\" repeatCount=\"indefinite\"/></ellipse><ellipse rx=\"7\" ry=\"5\" fill=\"#ffd166\"><animateMotion path=\"M65 80 C80 110 120 110 190 108 C280 110 300 120 305 150\" dur=\"5s\" begin=\"-3.2s\" repeatCount=\"indefinite\"/></ellipse><text x=\"60\" y=\"175\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Monetaria moneta</text><ellipse cx=\"60\" cy=\"140\" rx=\"22\" ry=\"15\" fill=\"rgba(255,209,102,0.3)\" stroke=\"#ffd166\" stroke-width=\"2\"/><line x1=\"45\" y1=\"140\" x2=\"75\" y2=\"140\" stroke=\"#ffd166\" stroke-width=\"2\"></line><text x=\"305\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geld in het Malirijk</text></svg>",
+   "quiz": {
+    "q": "Waar kwamen de meeste geldkauri's vandaan?",
+    "o": [
+     "De Malediven",
+     "De Noordzee",
+     "Het Middellandse Zeegebied"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "The Marginalian: Monetaria moneta",
+     "u": "https://www.themarginalian.org/2022/09/02/monetaria-moneta/"
+    },
+    {
+     "t": "The Collector: Cowrie shells as global currency",
+     "u": "https://www.thecollector.com/cowrie-shells-global-currency/"
+    },
+    {
+     "t": "Pearson: Money and the Maldives",
+     "u": "https://qualifications.pearson.com/en/news-policy/subject-updates/economics/money-and-the-maldives.html"
+    }
+   ],
+   "date": "2026-12-10T05:54:38Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een geëtst vliegje in het urinoir werd wereldberoemd",
+   "body": "Op Schiphol kregen urinoirs begin jaren 1990 een afbeelding van een vlieg, ontworpen met fabrikant Sphinx. Mannen mikken er spontaan op, wat morsen zou verminderen. Het vaak geciteerde cijfer van 80 procent minder spatten werd echter nooit in een gepubliceerde studie getest. Schiphol schatte de besparing op schoonmaak zelf eerder op 8 procent.",
+   "take": "Wil je gedrag veranderen? Geef een concreet doelwit in plaats van een verbod: 'Mik hier' werkt vaak beter dan 'Niet morsen'.",
+   "deep": "## Hoe het werkt\n\nHet vliegje is een schoolvoorbeeld van een 'nudge', een duwtje: een kleine verandering in de omgeving die gedrag stuurt zonder verbod, beloning of uitleg. Mensen, en zeker mannen bij een urinoir, richten hun aandacht graag op een doelwit. Door de vlieg net naast de afvoer te plaatsen, op een plek waar weinig terugspat, mikken ze vanzelf op de beste plek. Niemand hoeft een bordje te lezen.\n\n## Een voorbeeld\n\nJe ziet het principe overal. In sommige stations staan voetstapjes op de grond die je naar de trap leiden. Een supermarkt zet fruit vooraan in de winkel. Op een vuilbak in de stad staat een basketbalring zodat mensen hun afval 'scoren'. In Vlaamse scholen hangen soms pijlen en lijnen op de speelplaats om drukte bij de ingang te sturen. Het idee is telkens: maak het gewenste gedrag makkelijk en een beetje leuk.\n\n## Wat onderzoek zegt\n\nHet verhaal gaat terug op Schiphol. Volgens Aad Kieboom, toen verantwoordelijk voor de ontwikkeling bij de luchthaven, kwam een onderhoudsmedewerker, Jos van Bedaf, op het idee na zijn legerdienst, waar iemand rode stipjes in een urinoir had getekend. Een Nederlandse universiteitsbron schrijft dat sanitairfabrikant Sphinx samen met Schiphol in 1992 het urinoir met ingebouwde vlieg ontwierp. Het idee werd wereldberoemd via het boek Nudge van Richard Thaler en Cass Sunstein. The Decision Lab wijst er echter op dat er nooit studies uitgevoerd zijn die de vaak geciteerde 80 procent minder morsen onderbouwen; het gaat om schattingen. Kieboom zelf raamde de besparing op schoonmaakkosten op ongeveer 8 procent, niet 20.\n\n## Nuance of misverstand\n\nHet vliegje werkt waarschijnlijk wel een beetje, maar de exacte cijfers zijn overlevering. Ook de namen en jaartallen verschillen tussen bronnen. Dat is een les op zich: ook in de gedragswetenschap circuleren 'feiten' die vooral goed klinken. En nudges zijn geen wondermiddel: grote problemen los je zelden op met een slim stickertje alleen.\n\n## Wat je ermee doet\n\nWil je thuis, op het werk of in je winkel gedrag veranderen? Zoek een eenvoudig, zichtbaar doelwit of een standaardkeuze die het gewenste gedrag makkelijk maakt. Test het daarna echt: tel voor en na, in plaats van te vertrouwen op een mooi verhaal.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M110 30 L250 30 L240 170 C230 200 130 200 120 170 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></path><circle cx=\"180\" cy=\"160\" r=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></circle><g transform=\"translate(165 130)\"><ellipse cx=\"0\" cy=\"0\" rx=\"6\" ry=\"4\" fill=\"#fff\"/><ellipse cx=\"-4\" cy=\"-4\" rx=\"4\" ry=\"2\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><ellipse cx=\"4\" cy=\"-4\" rx=\"4\" ry=\"2\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/></g><circle cx=\"165\" cy=\"130\" r=\"10\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"8;20;8\" dur=\"2.5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0.2;1\" dur=\"2.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"110\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">mik hier</text><line x1=\"270\" y1=\"115\" x2=\"192.9\" y2=\"128.6\" stroke=\"#ffd166\" stroke-width=\"2\"></line><path d=\"M185 130 L192.2 124.7 L193.6 132.5 Z\" fill=\"#ffd166\"/><text x=\"180\" y=\"214\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">'80% minder morsen' werd nooit getest</text></svg>",
+   "quiz": {
+    "q": "Wat is er mis met het vaak geciteerde cijfer van 80 procent minder morsen?",
+    "o": [
+     "Het werd nooit in een gepubliceerde studie getest",
+     "Het was eigenlijk 800 procent",
+     "Het ging over vrouwentoiletten"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "The Decision Lab: the urinal fly",
+     "u": "https://thedecisionlab.com/intervention/how-a-picture-of-a-fly-reduced-washroom-cleaning-costs-by-8"
+    },
+    {
+     "t": "TU Eindhoven Cursor",
+     "u": "https://web.tue.nl/cursor/internet/jaargang52/cursor33/news/news.php?page=e_x3"
+    }
+   ],
+   "date": "2026-12-10T05:54:38Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "We kiezen liever nul risico dan minder risico",
+   "body": "In een studie uit 1993 van Jonathan Baron, Rajeev Gowda en Howard Kunreuther kozen mensen bij het opruimen van giftig afval liever één vervuilde plek helemaal schoon te maken dan twee plekken deels, ook als dat laatste het totale risico meer verkleinde. Dat heet de nulrisicobias: risico volledig wegnemen voelt beter dan het meest risico wegnemen.",
+   "take": "Twijfel je tussen twee veiligheidsmaatregelen? Reken het totale risico uit in plaats van te kiezen voor de optie die iets 'helemaal' oplost.",
+   "deep": "## Hoe het werkt\n\nOns brein houdt van zekerheid. Een risico van 1 naar 0 brengen voelt als een echte overwinning: het probleem is weg. Een risico van 10 naar 5 brengen voelt minder bevredigend, ook al is de winst objectief vijf keer groter. Psychologen noemen dat de nulrisicobias. Ze hangt samen met hoe we kansen ervaren: het verschil tussen 'een beetje' en 'helemaal niet' weegt zwaarder dan het verschil tussen 'veel' en 'iets minder'.\n\n## Een voorbeeld\n\nEen gemeente heeft budget om de verkeersveiligheid te verbeteren. Optie A: één gevaarlijk kruispunt volledig ombouwen, zodat er daar geen ongevallen meer gebeuren. Optie B: op tien kruispunten slimme maatregelen nemen die samen dubbel zoveel ongevallen voorkomen. Veel burgers en politici kiezen A, omdat het 'probleem opgelost' klinkt. Ook thuis: mensen betalen extra voor een verzekering die een klein risico volledig dekt, terwijl een grotere maar onvolledige bescherming meer zou opleveren.\n\n## Wat onderzoek zegt\n\nBaron, Gowda en Kunreuther publiceerden hun studie in 1993 in het vakblad Risk Analysis, over houdingen tegenover het opruimen van gevaarlijk afval. Deelnemers verkozen bijvoorbeeld nul risico op één site boven een grotere vermindering van het totale, maar niet-nul, risico op twee sites. Verschillende groepen deelnemers gaven vergelijkbare antwoorden. Het effect werd later ook in andere domeinen beschreven, zoals voedselveiligheid en gezondheidszorg. Critici van beleid wijzen erop dat de bias kan leiden tot geld uitgeven aan het laatste restje van één risico, terwijl andere, grotere risico's blijven bestaan.\n\n## Nuance of misverstand\n\nNul risico nastreven is niet altijd fout. Soms heeft volledig uitschakelen een eigen waarde: geruststelling, eenvoud van controle, of omdat het risico catastrofaal is. Uitroeiing van een ziekte zoals pokken was een bewuste nulrisicokeuze die zeer zinvol bleek. De bias zit in het systematisch overwaarderen van 'nul', ook als dat minder totale veiligheid oplevert.\n\n## Wat je ermee doet\n\nBij beslissingen over veiligheid, gezondheid of geld: zet de opties naast elkaar in absolute cijfers. Hoeveel ongevallen, ziektegevallen of euro's verlies voorkom je in totaal? Kies dan bewust. Op het werk helpt het om bij een risicoanalyse expliciet te vragen: 'Kiezen we dit omdat het het meeste oplevert, of omdat het het netst klinkt?'",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"95\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">A: één plek naar 0</text><text x=\"265\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">B: twee plekken half</text><rect x=\"70\" y=\"60\" width=\"50\" height=\"100\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"72\" y=\"62\" width=\"46\" height=\"96\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"96;0;0;96\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"62;158;158;62\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"220\" y=\"60\" width=\"40\" height=\"100\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"280\" y=\"60\" width=\"40\" height=\"100\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"222\" y=\"62\" width=\"36\" height=\"96\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"96;30;30;96\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"62;128;128;62\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"282\" y=\"62\" width=\"36\" height=\"96\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"96;30;30;96\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"62;128;128;62\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"95\" y=\"185\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voelt beter</text><text x=\"270\" y=\"185\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">meer risico weg</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Baron, Gowda en Kunreuther, 1993</text></svg>",
+   "quiz": {
+    "q": "Wat is de nulrisicobias?",
+    "o": [
+     "We onderschatten altijd kleine risico's",
+     "We kiezen liever één risico helemaal weg dan meer totaal risico weg",
+     "We nemen nooit risico's"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Baron e.a.: Attitudes toward managing hazardous waste",
+     "u": "https://www.sas.upenn.edu/~baron/papers.htm/gowda.html"
+    },
+    {
+     "t": "Wikipedia: Zero-risk bias",
+     "u": "https://en.wikipedia.org/wiki/Zero-risk_bias"
+    }
+   ],
+   "date": "2026-12-10T05:54:38Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Mozart maakte studenten slimmer, voor een kwartiertje",
+   "body": "In 1993 lieten Frances Rauscher en collega's 36 studenten 10 minuten een sonate van Mozart horen. Daarna scoorden ze tijdelijk beter op ruimtelijke puzzels. De media maakten er 'Mozart maakt baby's slimmer' van. Een meta-analyse uit 2010 van 39 studies door de universiteit van Wenen vond geen specifiek Mozart-effect.",
+   "take": "Zet muziek op omdat je ze graag hoort of omdat ze je oppept, niet omdat ze je IQ zou verhogen.",
+   "deep": "## Hoe het werkt\n\nDe oorspronkelijke studie mat iets heel specifieks: ruimtelijk redeneren, bijvoorbeeld voorspellen hoe een gevouwen en ingeknipt blad papier eruitziet als je het openvouwt. Deelnemers luisterden tien minuten naar Mozarts sonate voor twee piano's in D-groot, naar een ontspanningsopname of naar stilte. Na Mozart scoorden ze wat beter, maar het effect verdween binnen ongeveer een kwartier. Latere onderzoekers vermoeden dat het eerder om opwinding en stemming ging: muziek die je wakker en goedgezind maakt, helpt even bij een taak, of het nu Mozart is of iets anders dat je leuk vindt.\n\n## Een voorbeeld\n\nEen vriendin speelt klassieke muziek voor haar baby omdat ze gelezen heeft dat dit de hersenen ontwikkelt. Er is niks mis met muziek voor baby's, maar het idee dat ze daardoor slimmer worden, steunt niet op de studie: die ging over volwassen studenten en een tijdelijk effect. In 1998 stelde de gouverneur van de Amerikaanse staat Georgia zelfs voor om elke pasgeborene een cd met klassieke muziek mee te geven. Zo snel kan een nuancering verdwijnen.\n\n## Wat onderzoek zegt\n\nFrances Rauscher, Gordon Shaw en Katherine Ky publiceerden in 1993 een korte brief in Nature, met 36 studenten. Al snel volgden mislukte herhalingen. In 2010 combineerden Jakob Pietschnig, Martin Voracek en Anton Formann van de universiteit van Wenen 39 studies in een meta-analyse in het vakblad Intelligence. Hun conclusie: een specifiek Mozart-effect zoals in 1993 gesuggereerd, kon niet bevestigd worden. Studies van Rauscher zelf of van een andere onderzoeker die het effect steunde, vonden gemiddeld veel grotere effecten dan onafhankelijke studies. Rauscher benadrukte later dat haar werk nooit over intelligentie in het algemeen ging en dat muziekles, niet luisteren, de interessantere factor is.\n\n## Nuance of misverstand\n\nHet misverstand zit vooral in de vertaling naar 'Mozart maakt slimmer'. De oorspronkelijke studie claimde dat nooit. Ook interessant: of muziekles op lange termijn iets doet voor denkvermogen, is een aparte vraag waarover onderzoekers nog debatteren.\n\n## Wat je ermee doet\n\nGebruik muziek bewust: iets opgewekts om op gang te komen, iets zonder tekst als je moet lezen, stilte als je je echt moet concentreren. Wil je je kind iets meegeven, dan is samen muziek maken leuker en waarschijnlijk zinvoller dan passief luisteren.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60 150 L60 60 L120 45 L120 135\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><ellipse cx=\"50\" cy=\"150\" rx=\"12\" ry=\"9\" fill=\"#ffd166\"/><ellipse cx=\"110\" cy=\"135\" rx=\"12\" ry=\"9\" fill=\"#ffd166\"/><text x=\"90\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">10 minuten Mozart</text><line x1=\"170\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"170\" y1=\"170\" x2=\"170\" y2=\"40\" stroke=\"#fff\" stroke-width=\"2\"></line><text x=\"255\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">minuten na het luisteren</text><path d=\"M175 130 L200 80 C230 80 250 150 340 160\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"300\"><animate attributeName=\"stroke-dashoffset\" from=\"300\" to=\"0\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"215\" y=\"70\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">klein, kort effect</text><text x=\"255\" y=\"30\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2010: 39 studies, geen Mozart-effect</text></svg>",
+   "quiz": {
+    "q": "Wat mat de oorspronkelijke Mozart-studie uit 1993?",
+    "o": [
+     "Het IQ van baby's",
+     "Tijdelijk ruimtelijk redeneren bij studenten",
+     "Schoolresultaten na een jaar"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Universiteit Wenen: Mozart's music does not make you smarter",
+     "u": "https://medienportal.univie.ac.at/media/aktuelle-pressemeldungen/detailansicht/artikel/mozarts-music-does-not-make-you-smarter"
+    },
+    {
+     "t": "NPR: Mozart effect was just what we wanted to hear",
+     "u": "https://www.npr.org/2010/06/28/128104580/mozart-effect-was-just-what-we-wanted-to-hear"
+    },
+    {
+     "t": "Wikipedia: Mozart effect",
+     "u": "https://en.wikipedia.org/wiki/Mozart_effect"
+    }
+   ],
+   "date": "2026-12-10T05:54:38Z"
   }
  ],
  "dives": []
