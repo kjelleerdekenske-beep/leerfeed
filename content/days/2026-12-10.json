@@ -1,0 +1,310 @@
+{
+ "updated": "2026-12-10T05:50:13Z",
+ "cards": [
+  {
+   "cat": "gezondheid",
+   "title": "Hersenvriespijn komt van een bloedvat dat openzet",
+   "body": "Een harvardteam onder Jorge Serrador liet in 2012 dertien vrijwilligers ijswater tegen hun gehemelte zuigen. Met een echodoppler zagen ze dat de voorste hersenslagader plots verwijdde en extra bloed aanvoerde. Precies dan kwam de pijn. Toen het bloedvat weer vernauwde, verdween ze. De verwijding warmt mogelijk de hersenen op.",
+   "take": "Hersenvries bij een ijsje? Druk je tong of duim tegen je gehemelte of drink lauw water: de pijn verdwijnt meestal binnen een minuut.",
+   "deep": "## Hoe het werkt\n\nJe gehemelte zit vol zenuwen en bloedvaten en ligt vlak onder je hersenen. Neem je een grote hap ijs of een slok ijskoude slush, dan koelt die zone razendsnel af. Volgens het onderzoek van Jorge Serrador reageren de bloedvaten in je hoofd daarop: de voorste hersenslagader, de arteria cerebri anterior, verwijdt zich plots en stuurt een golf warm bloed naar de hersenen. Omdat je schedel een gesloten doos is, stijgt de druk binnenin kort. Die drukstijging zou de stekende pijn achter je voorhoofd veroorzaken. Zodra de slagader weer vernauwt, zakt de druk en verdwijnt de pijn.\n\n## Een voorbeeld\n\nOp een warme dag aan de kust bestel je een groot ijsje of een slush puppy en neem je enthousiast een paar snelle happen. Binnen enkele seconden voel je een scherpe pijn in je voorhoofd, alsof iemand erop drukt. Na twintig tot dertig seconden is het voorbij. Kinderen kennen het allemaal, en wie snel drinkt, krijgt het vaker.\n\n## Wat onderzoek zegt\n\nHet team van Serrador, verbonden aan Harvard Medical School, stelde het werk voor op het congres Experimental Biology 2012 in San Diego. Dertien gezonde volwassenen zogen ijswater via een rietje dat tegen hun gehemelte gedrukt werd, en daarna water op kamertemperatuur. Met transcraniële doppler, een echotechniek, maten de onderzoekers de bloedstroom in verschillende hersenslagaders. De voorste hersenslagader verwijdde snel en de pijn volgde; bij vernauwing zakte de pijn. Serrador opperde dat de verwijding een beschermingsreflex is om de hersenen warm te houden, en dat de snelle vernauwing de druk binnen veilige grenzen houdt.\n\n## Nuance of misverstand\n\nHet ging om een congresabstract met een kleine groep deelnemers, geen groot gepubliceerd onderzoek. De verklaring is dus aannemelijk, maar niet definitief. De onderzoekers hoopten dat het mechanisme ook iets zegt over migraine, waar bloedvaten ook een rol lijken te spelen, maar dat is voorlopig een hypothese. Hersenvries is onschuldig: het beschadigt je hersenen niet.\n\n## Wat je ermee doet\n\nEet koude dingen trager en laat ze eerst wat in het voorste deel van je mond. Krijg je toch een aanval, druk dan je tong tegen je gehemelte of drink iets lauws: zo warm je de zone sneller op. En vertel kinderen gerust dat de pijn zo weer weg is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M120 190 C80 190 70 150 80 120 C70 60 120 25 180 25 C250 25 290 70 280 120 C285 160 260 190 230 190 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></path><path d=\"M110 150 L230 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"></path><text x=\"170\" y=\"170\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koud gehemelte</text><path d=\"M180 140 C180 110 170 85 150 65\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\"><animate attributeName=\"stroke-width\" values=\"3;9;3\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"300\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">slagader</text><text x=\"300\" y=\"76\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">verwijdt</text><line x1=\"280\" y1=\"64\" x2=\"200\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"3 4\"></line><circle cx=\"150\" cy=\"60\" r=\"10\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"6;22;6\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0;1\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"60\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">pijn</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er volgens Serrador vlak voor de hersenvriespijn begon?",
+    "o": [
+     "De hersenen bevroren een beetje",
+     "De voorste hersenslagader verwijdde plots",
+     "Je hart stopte heel even"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Live Science: Cause of Brain Freeze Revealed",
+     "u": "https://www.livescience.com/19834-brain-freeze-blood-flow-migraines.html"
+    },
+    {
+     "t": "Scientific American: Brain freeze explained",
+     "u": "https://www.scientificamerican.com/article/brain-freeze-explained/"
+    }
+   ],
+   "date": "2026-12-10T05:49:29Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een hersenloze slijmzwam tekende het treinnet van Tokio",
+   "body": "Japanse onderzoekers legden in 2010 havervlokken op de plaatsen van steden rond Tokio en zetten er de gele slijmzwam Physarum polycephalum bij. Binnen ongeveer een dag vormde die een netwerk van buisjes dat qua efficiëntie, kost en storingsbestendigheid vergelijkbaar was met het echte spoornet. Gepubliceerd in Science.",
+   "take": "Moet je een route of netwerk plannen? Begin breed met veel verbindingen en schrap dan wat weinig gebruikt wordt.",
+   "deep": "## Hoe het werkt\n\nPhysarum polycephalum is een eencellig wezen zonder hersenen of zenuwen. Het is één grote cel met veel celkernen, die als een geel netwerk van buisjes over de grond kruipt. Door die buisjes stroomt cytoplasma heen en weer. Waar veel voedsel is, stroomt meer; buisjes met veel stroming worden dikker, buisjes met weinig stroming verschrompelen. Zo ontstaat vanzelf een efficiënt netwerk: eerst verkent de zwam alles, dan versterkt hij de nuttige verbindingen en laat hij de rest verdwijnen. Licht werkt als hindernis, want de zwam vermijdt fel licht.\n\n## Een voorbeeld\n\nHet team van Atsushi Tero en Toshiyuki Nakagaki, van de Hokkaido-universiteit, legde havervlokken op een plaat in de vorm van de regio rond Tokio, op de plaatsen van de grote steden. De zwam startte in het midden, op de plek van Tokio. Met licht bootsten ze bergen, meren en zee na. De zwam spreidde zich eerst gelijkmatig uit, en na ongeveer een dag bleven vooral de dikke buizen tussen de havervlokken over. Het patroon leek verrassend sterk op het echte spoorwegnet van de Japanse hoofdstad. Je kunt het vergelijken met hoe de NMBS zou moeten kiezen welke lijnen tussen Antwerpen, Gent, Brussel en Leuven het meest opleveren.\n\n## Wat onderzoek zegt\n\nHet artikel 'Rules for Biologically Inspired Adaptive Network Design' verscheen op 22 januari 2010 in Science. De onderzoekers vergeleken de netwerken van de zwam met het echte treinnet op drie punten: hoe efficiënt reizigers verbonden worden, hoeveel het kost aan totale lengte, en hoe goed het netwerk blijft werken als één verbinding wegvalt. Op alle drie scoorde de zwam vergelijkbaar. Daarna maakten ze een wiskundig model op basis van de regels van de zwam. Met de juiste instellingen leverde dat model netwerken op die sterk leken op zowel de zwam als het Japanse spoor.\n\n## Nuance of misverstand\n\nDe slijmzwam is niet 'slim' zoals een mens. Hij plant niet vooruit en weet niet wat een trein is. Het knappe zit in eenvoudige lokale regels die samen een goed resultaat geven. Bovendien zag Tokio's spoornet er niet alleen zo uit door efficiëntie: geschiedenis, politiek en geld speelden mee. De vergelijking zegt vooral dat beide systemen een vergelijkbaar compromis vonden.\n\n## Wat je ermee doet\n\nIngenieurs gebruiken zulke biologische regels als inspiratie voor communicatie- en transportnetwerken. Je kunt het principe ook zelf toepassen: bij een nieuw project of team eerst veel verbindingen en ideeën toelaten, dan bijhouden wat echt gebruikt wordt, en het onnodige bewust laten afsterven.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"180\" cy=\"110\" r=\"7\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"90\" cy=\"60\" r=\"7\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"270\" cy=\"55\" r=\"7\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"80\" cy=\"170\" r=\"7\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"290\" cy=\"170\" r=\"7\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"180\" cy=\"30\" r=\"7\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"180\" cy=\"195\" r=\"7\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"180\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Tokio</text><path d=\"M180 110 L90 60\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"stroke-width\" values=\"1;5;5\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M180 110 L270 55\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"stroke-width\" values=\"1;5;5\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M180 110 L80 170\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"stroke-width\" values=\"1;5;5\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M180 110 L290 170\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"stroke-width\" values=\"1;5;5\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M90 60 L80 170\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M270 55 L290 170\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M90 60 L180 30\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M80 170 L180 195\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M290 170 L180 195\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M180 30 L270 55\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"214\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eerst alles verbinden, dan het nuttige houden</text><text x=\"20\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">havervlokken = steden</text></svg>",
+   "quiz": {
+    "q": "Wat legden de onderzoekers op de plaats van de steden rond Tokio?",
+    "o": [
+     "Suikerklontjes",
+     "Havervlokken",
+     "Lampjes"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PubMed: Tero e.a. 2010, Science",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/20093467/"
+    },
+    {
+     "t": "Scientific American: Slime mold validates Tokyo rail",
+     "u": "https://www.scientificamerican.com/blog/observations/slime-mold-validates-efficiency-of-tokyo-rail-network/"
+    },
+    {
+     "t": "National Geographic: Slime mould simulates Tokyo rail",
+     "u": "https://www.nationalgeographic.com/science/article/slime-mould-attacks-simulates-tokyo-rail-network"
+    }
+   ],
+   "date": "2026-12-10T05:49:29Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Op Uranus duurt een winternacht 21 jaar",
+   "body": "Uranus draait bijna op zijn zij: zijn as helt ongeveer 98 graden. Daardoor schijnt de zon tijdens een deel van zijn baan van 84 jaar recht op één pool, terwijl de andere helft 21 jaar in het donker zit. Volgens NASA heeft Uranus zo de extreemste seizoenen van het zonnestelsel.",
+   "take": "Leg seizoenen eens uit met een sinaasappel en een lamp: kantel de as en je ziet meteen waarom zomer en winter bestaan.",
+   "deep": "## Hoe het werkt\n\nSeizoenen ontstaan niet doordat een planeet dichter bij of verder van de zon staat, maar door de schuine stand van de draaias. De aarde helt ongeveer 23,4 graden: in juni krijgt het noordelijk halfrond de zon steiler binnen en is het zomer, in december is het omgekeerd. Uranus helt zo'n 98 graden. Hij rolt dus als het ware op zijn zij rond de zon. Een omloop duurt ongeveer 84 aardse jaren. Tijdens ongeveer een kwart daarvan wijst de ene pool bijna recht naar de zon, een kwart later staat de evenaar naar de zon gericht, en daarna is de andere pool aan de beurt. Elk seizoen duurt zo'n 21 jaar.\n\n## Een voorbeeld\n\nStel je voor dat je op de noordpool van Uranus zou wonen. Twintig jaar lang staat de zon dag en nacht aan de hemel en cirkelt ze rond zonder onder te gaan. Daarna volgt een overgang, en dan verdwijnt de zon 21 jaar lang volledig. Een kind dat bij het begin van die winter geboren wordt, ziet de zon pas weer opkomen als het volwassen is. Ter vergelijking: op de Noordkaap in Noorwegen duurt de poolnacht 'maar' ongeveer twee maanden.\n\n## Wat onderzoek zegt\n\nNASA beschrijft Uranus als een planeet die bijna op zijn zij draait, met een ashelling van 98 graden, wat volgens het agentschap de extreemste seizoenen van het zonnestelsel geeft. Een andere NASA-factsheet noemt 97,77 graden. Het enige ruimtetuig dat Uranus ooit van dichtbij bezocht, is Voyager 2, in januari 1986. Wetenschappers denken dat een enorme botsing met een object ter grootte van de aarde, vroeg in de geschiedenis van het zonnestelsel, Uranus omver heeft geduwd, maar dat is een hypothese.\n\n## Nuance of misverstand\n\nHet getal 98 hangt af van een afspraak. Volgens de rechterhandregel draait Uranus vooruit met een helling van 98 graden. De Internationale Astronomische Unie definieert de noordpool anders, en dan spreek je van 82 graden en een achterwaartse draaiing. Het beschrijft hetzelfde: de planeet ligt bijna plat. Ook belangrijk: Uranus is een ijsreus zonder vast oppervlak, dus 'op de noordpool wonen' is een gedachte-experiment.\n\n## Wat je ermee doet\n\nAls iemand beweert dat het zomer is omdat de aarde dichter bij de zon staat, heb je nu een sterk tegenvoorbeeld. De aarde staat zelfs het dichtst bij de zon begin januari, midden in onze winter. Seizoenen gaan over hoek, niet over afstand. Kijk op een heldere herfstavond eens met een verrekijker en een sterrenkaart-app: Uranus is dan soms net zichtbaar als een zwak groenblauw puntje.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"180\" cy=\"110\" r=\"24\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"180\" y=\"115\" fill=\"#000\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zon</text><ellipse cx=\"180\" cy=\"110\" rx=\"150\" ry=\"62\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/><g><circle cx=\"0\" cy=\"0\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><line x1=\"-4\" y1=\"-20\" x2=\"4\" y2=\"20\" stroke=\"#06d6a0\" stroke-width=\"2\"></line><animateMotion path=\"M330 110 A150 62 0 1 1 30 110 A150 62 0 1 1 330 110\" dur=\"8s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">as helt 98°: Uranus rolt op zijn zij</text><text x=\"180\" y=\"212\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">elk seizoen ongeveer 21 jaar</text></svg>",
+   "quiz": {
+    "q": "Waarom heeft Uranus zulke extreme seizoenen?",
+    "o": [
+     "Zijn baan is heel langgerekt",
+     "Zijn draaias helt ongeveer 98 graden",
+     "Hij draait heel snel rond zijn as"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "NASA: Uranus facts",
+     "u": "https://science.nasa.gov/uranus/facts/"
+    },
+    {
+     "t": "EarthSky: Seasons of Uranus",
+     "u": "https://earthsky.org/space/seasons-of-uranus-strange-sideways-world/"
+    },
+    {
+     "t": "Museum of Science: Unusual Uranus",
+     "u": "https://www.mos.org/article/planetary-profile-unusual-uranus"
+    }
+   ],
+   "date": "2026-12-10T05:49:29Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "De kettingzagende liervogel woonde in een dierentuin",
+   "body": "Het beroemde filmpje van David Attenborough waarin een liervogel een kettingzaag en camerasluiter nadoet, is echt, maar die vogels waren in gevangenschap opgegroeid, in Healesville Sanctuary en de zoo van Adelaide. Wilde liervogels imiteren vooral andere vogels, en ze leren dat van oudere liervogels. Machinegeluiden in het wild zijn volgens onderzoekers uiterst zeldzaam.",
+   "take": "Zie je een spectaculaire natuurclip? Vraag even: wild of in gevangenschap gefilmd? Dat verandert wat je eruit mag besluiten.",
+   "deep": "## Hoe het werkt\n\nDe liervogel, genoemd naar de staart van het mannetje die op een lier lijkt, leeft in de bossen van Zuidoost-Australië. Mannetjes zingen in de winter, het broedseizoen, lange liederen op een kleine open plek of heuvel. Een groot deel van dat lied bestaat uit imitaties van andere vogels: kookaburra's, papegaaien, zangvogels. Ze leren die geluiden niet rechtstreeks van de originele soorten, maar vooral door oudere liervogels na te bootsen. Zo geven ze een soort 'repertoire' door van generatie op generatie. De imitaties spelen vooral een rol bij het aantrekken van vrouwtjes.\n\n## Een voorbeeld\n\nIn de BBC-reeks The Life of Birds uit 1998 hoor je een liervogel een camerasluiter met motor, een autoalarm en een kettingzaag nadoen. Volgens een producer van de reeks gaat het om vogels die in gevangenschap opgegroeid waren: de 'camera'-vogel zat in Healesville Sanctuary in Victoria, de 'kettingzaag'-vogel in de dierentuin van Adelaide. In 2026 ging nog een filmpje rond van Nova, een liervogel in de zoo van Adelaide die een polaroidcamera imiteerde. Allemaal knap, maar het toont vooral wat een vogel doet die opgroeit tussen mensen en hun machines.\n\n## Wat onderzoek zegt\n\nEen liervogelonderzoeker schreef in The Conversation dat de vakliteratuur geen bewijs bevat voor wilde liervogels die kettingzagen nadoen: 'ja als je op internet zoekt, nee als je de literatuur leest'. Het naslagwerk Handbook of the Birds of the World noemt verhalen over nagebootste menselijke geluiden vaak overdreven, met weinig wilde gevallen. Volgens dezelfde onderzoeker is er maar één gesuggereerd voorbeeld van een nagebootst menselijk geluid in het territoriumlied van een liervogel: het lied van de zogenoemde fluitliervogels.\n\n## Nuance of misverstand\n\nDit betekent niet dat de liervogel overschat wordt: hij is een van de beste imitators ter wereld en zijn vogelimitaties zijn zo goed dat zelfs vogelkenners zich vergissen. Maar de iconische 'kettingzaag' is geen bewijs dat wilde vogels massaal bouwlawaai in hun lied opnemen. Een onderzoeker van de UTS wees er ook op dat er geen bewijs is dat liervogels andere soorten bewust willen misleiden.\n\n## Wat je ermee doet\n\nNatuurdocumentaires gebruiken soms dieren in gevangenschap omdat filmen in het wild bijna onmogelijk is. Dat is op zich geen bedrog, maar het verandert de conclusie. Hou bij virale dierenfilmpjes altijd twee vragen in je hoofd: waar is dit gefilmd, en is dit typisch gedrag of een uitzondering?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60 160 C60 120 90 100 110 100 C130 100 140 120 130 140 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></path><path d=\"M70 150 C40 90 30 60 50 30\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"></path><path d=\"M80 150 C70 90 70 60 90 30\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"></path><circle cx=\"118\" cy=\"108\" r=\"3\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"2\"></circle><path d=\"M150 90 q10 20 0 40\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2.4s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></path><path d=\"M180 84 q10 24 0 48\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2.4s\" begin=\"0.6s\" repeatCount=\"indefinite\"/></path><path d=\"M210 78 q10 28 0 56\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2.4s\" begin=\"1.2s\" repeatCount=\"indefinite\"/></path><path d=\"M240 72 q10 32 0 64\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2.4s\" begin=\"1.7999999999999998s\" repeatCount=\"indefinite\"/></path><text x=\"295\" y=\"40\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">in het wild</text><rect x=\"240\" y=\"50\" width=\"110\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"295.0\" y=\"74.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">andere vogels</text><text x=\"295\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">in gevangenschap</text><rect x=\"240\" y=\"150\" width=\"110\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"295.0\" y=\"174.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kettingzaag</text></svg>",
+   "quiz": {
+    "q": "Waar leefden de liervogels uit het bekende kettingzaagfilmpje?",
+    "o": [
+     "In gevangenschap",
+     "In een houtkapgebied",
+     "In het regenwoud van Borneo"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "The Conversation: Lyrebirds mimicking chainsaws, fact or lie?",
+     "u": "https://theconversation.com/lyrebirds-mimicking-chainsaws-fact-or-lie-22529"
+    },
+    {
+     "t": "Audubon: The Lyrebird",
+     "u": "https://www.audubon.org/magazine/lyrebird"
+    },
+    {
+     "t": "SBS: Lyrebirds mimicking chainsaws",
+     "u": "https://www.sbs.com.au/news/article/lyrebirds-mimicking-chainsaws-fact-or-lie/z81p3cdh4"
+    }
+   ],
+   "date": "2026-12-10T05:49:29Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "'Slechts 7 procent zit in je woorden' klopt niet",
+   "body": "De regel 7-38-55, woorden, toon en lichaamstaal, komt uit twee kleine studies van Albert Mehrabian uit 1967. Deelnemers hoorden losse woorden zoals 'dear' of 'terrible' en beoordeelden of de spreker hen mocht. Het ging dus enkel over gevoelens en houdingen, niet over gewone communicatie. Mehrabian waarschuwt zelf al jaren voor de verkeerde lezing.",
+   "take": "Hoor je op een opleiding '93 procent is non-verbaal'? Vraag dan: 'Zou je een buitenlandse film zonder ondertitels voor 93 procent snappen?'",
+   "deep": "## Hoe het werkt\n\nAlbert Mehrabian, psycholoog aan de universiteit van Californië in Los Angeles, wilde in 1967 weten wat de doorslag geeft als woorden en toon elkaar tegenspreken. In een eerste studie lazen sprekers losse woorden voor, positief, neutraal of negatief, op verschillende tonen. Luisteraars beoordeelden hoe positief de spreker tegenover hen stond. In een tweede studie kwamen er foto's van gezichtsuitdrukkingen bij. Uit die resultaten rekende Mehrabian een formule voor 'totale sympathie' uit: ongeveer 7 procent woorden, 38 procent stem en 55 procent gezicht.\n\n## Een voorbeeld\n\nIemand zegt 'fantastisch' met een zure blik en een vermoeide zucht. Dan geloof je de blik en de zucht, niet het woord. Dat is wat Mehrabian mat: tegenstrijdige signalen over gevoelens. Maar als je collega uitlegt hoe je de nieuwe kassasoftware moet gebruiken, haal je de inhoud niet voor 93 procent uit haar toon en gezicht. Zonder de woorden zou je niets begrijpen, hoe expressief ze ook kijkt.\n\n## Wat onderzoek zegt\n\nDe twee studies verschenen in 1967, met kleine groepen deelnemers, vaak vrouwelijke studenten, en kunstmatige situaties met losse woorden. Er kwamen geen vervolgstudies die de verhouding 7-38-55 in andere omstandigheden bevestigden. Volgens de samenvatting op Mehrabians eigen Wikipedia-pagina zijn de vergelijkingen alleen van toepassing als iemand over gevoelens of houdingen praat. Communicatieprofessor David Lapakko schreef dat het onderzoek breed verkeerd geïnterpreteerd is en dat je er geen algemene conclusies over communicatie uit kunt trekken. Mehrabian zelf heeft herhaaldelijk gezegd dat zijn bevindingen misbruikt worden.\n\n## Nuance of misverstand\n\nHet omgekeerde is ook niet waar: toon en lichaamstaal doen er wel degelijk toe. Ze kleuren hoe je boodschap aankomt, vooral bij emoties, vertrouwen en ironie. Het misverstand zit alleen in het exacte percentage en in het idee dat dit voor alle communicatie geldt. Een cijfer met drie getallen klinkt wetenschappelijk, en precies daarom verspreidt het zich zo makkelijk in trainingen en op LinkedIn.\n\n## Wat je ermee doet\n\nBereid de inhoud van een presentatie of sollicitatiegesprek grondig voor: die blijft het belangrijkst. Zorg daarnaast dat je toon en houding niet tegen je woorden ingaan, zeker als je iets gevoeligs vertelt. En wanneer iemand met '7-38-55' komt aanzetten, weet je nu dat het om losse woorden en gevoelens ging, niet om een vergadering of een mail.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">waar Mehrabian het over had: gevoelens</text><rect x=\"70\" y=\"50\" width=\"0\" height=\"28\" rx=\"4\" fill=\"#fff\"><animate attributeName=\"width\" values=\"0;14;14;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"62\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">woord</text><text x=\"90\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">7%</text><rect x=\"70\" y=\"95\" width=\"0\" height=\"28\" rx=\"4\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;76;76;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"62\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">toon</text><text x=\"152\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">38%</text><rect x=\"70\" y=\"140\" width=\"0\" height=\"28\" rx=\"4\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"0;110;110;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"62\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">gezicht</text><text x=\"186\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">55%</text><rect x=\"250\" y=\"60\" width=\"100\" height=\"90\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"300\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">uitleg op</text><text x=\"300\" y=\"106\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">het werk?</text><text x=\"300\" y=\"130\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">woorden tellen</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">losse woorden, twee kleine studies uit 1967</text></svg>",
+   "quiz": {
+    "q": "Waarover gingen de studies van Mehrabian echt?",
+    "o": [
+     "Over presentaties voor een groot publiek",
+     "Over sollicitatiegesprekken",
+     "Over gevoelens bij losse, tegenstrijdige woorden"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Albert Mehrabian",
+     "u": "https://en.wikipedia.org/wiki/Albert_Mehrabian"
+    },
+    {
+     "t": "Big Think: The 7-38-55 rule debunked",
+     "u": "https://bigthink.com/the-learning-curve/the-7-38-55-rule-debunking-the-golden-ratio-of-conversation"
+    }
+   ],
+   "date": "2026-12-10T05:49:29Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Een langere pijnproef werd verkozen boven een kortere",
+   "body": "In 1993 hielden deelnemers hun hand 60 seconden in water van 14 °C. Een andere keer duurde het 90 seconden, maar de laatste 30 werd het water iets minder koud. Toen ze één van beide mochten herhalen, kozen de meesten de langere. Daniel Kahneman en collega's noemden het de piek-eindregel: we onthouden het ergste en het einde.",
+   "take": "Plan een saaie vergadering, workshop of uitstap zo dat het einde goed is: sluit af met iets aangenaams, niet met de moeilijkste punt.",
+   "deep": "## Hoe het werkt\n\nJe herinnering aan een ervaring is geen opname van elke seconde. Je brein bewaart een soort samenvatting, en die leunt sterk op twee momenten: het intensiefste moment, de piek, en het einde. Hoe lang iets duurde, telt verrassend weinig mee; psychologen noemen dat duurverwaarlozing. Daardoor kan een ervaring die objectief méér ongemak bevat, toch milder herinnerd worden, zolang ze maar beter eindigt.\n\n## Een voorbeeld\n\nJe gaat naar de tandarts. Bij de eerste behandeling stopt ze meteen na het pijnlijkste stuk. Bij de tweede gaat ze nog een paar minuten rustig verder met iets dat nauwelijks pijn doet. Volgens de piek-eindregel onthoud je de tweede behandeling vaak als minder erg, hoewel je in totaal langer in de stoel lag. Hetzelfde zie je bij reizen: een vakantie met regen maar een prachtige laatste dag blijft vaak beter hangen dan je zou verwachten.\n\n## Wat onderzoek zegt\n\nDaniel Kahneman, Barbara Fredrickson, Charles Schreiber en Donald Redelmeier publiceerden in 1993 'When More Pain Is Preferred to Less'. Deelnemers dompelden een hand 60 seconden in water van 14 °C. In een andere proef duurde het 90 seconden: eerst 60 seconden op 14 °C, daarna 30 seconden waarin de temperatuur licht steeg tot ongeveer 15 °C, nog steeds pijnlijk koud. Gevraagd welke proef ze wilden herhalen, koos een meerderheid de langere. In 2003 testten Redelmeier, Katz en Kahneman het in de praktijk: 682 patiënten kregen een gewone colonoscopie of een versie waarbij aan het einde een kort, minder pijnlijk stuk werd toegevoegd. Wie het langere onderzoek kreeg, beoordeelde het achteraf als minder onaangenaam en kwam iets vaker terug voor een volgend onderzoek.\n\n## Nuance of misverstand\n\nDe regel is geen wet. Bij sommige ervaringen telt de duur wel mee, en ook het verloop, bijvoorbeeld of iets beter of slechter wordt. Bovendien roept het ethische vragen op: een medisch onderzoek bewust verlengen om de herinnering te sturen is niet vanzelf goed, en een recente analyse in het Journal of Evaluation in Clinical Practice bespreekt precies die vraag.\n\n## Wat je ermee doet\n\nOntwerp eindes. Sluit een les af met een succeservaring, een klantgesprek met iets positiefs, een moeilijk gesprek met een warme zin. Wil je een eigen herinnering eerlijker beoordelen, denk dan bewust aan het geheel en niet alleen aan de piek en het slot.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"30\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"30\" y1=\"190\" x2=\"30\" y2=\"30\" stroke=\"#fff\" stroke-width=\"2\"></line><text x=\"185\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tijd</text><text x=\"26\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">pijn</text><path d=\"M30 150 L60 70 L150 75 L190 75\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><text x=\"125\" y=\"98\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">60 s, 14 °C</text><path d=\"M190 75 L330 120\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"200\"><animate attributeName=\"stroke-dashoffset\" from=\"200\" to=\"0\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"270\" y=\"85\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+30 s iets warmer</text><g><circle cx=\"60\" cy=\"70\" r=\"6\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"60\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">piek</text></g><circle cx=\"330\" cy=\"120\" r=\"6\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"4;9;4\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"330\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">einde</text><text x=\"185\" y=\"175\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">herinnering = piek + einde</text></svg>",
+   "quiz": {
+    "q": "Welke proef kozen de meeste deelnemers om te herhalen?",
+    "o": [
+     "De kortere van 60 seconden",
+     "De langere, met een minder koud einde",
+     "Geen van beide"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Kahneman e.a. 1993 (pdf)",
+     "u": "https://ius.uzh.ch/dam/jcr:5ae9adc9-61ec-4174-b37c-4b752f36c23b/Kahnemann%20et%20al.%20-%20When%20More%20Pain%20is%20Preferred%20to%20Less%20(1993).pdf"
+    },
+    {
+     "t": "Redelmeier e.a. 2003: Memories of colonoscopy",
+     "u": "https://yorkspace.library.yorku.ca/items/1237abd1-7e5a-4a48-bb27-c6e37bac1c34"
+    },
+    {
+     "t": "Wikipedia: Peak–end rule",
+     "u": "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule"
+    }
+   ],
+   "date": "2026-12-10T05:49:29Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "De toendra was in 2026 groener dan ooit gemeten",
+   "body": "De Arctic Report Card 2026, verschenen op 8 december, meldt de hoogste toendragroenheid sinds de satellietmetingen rond 2000 begonnen. Zes van de zeven groenste zomers vielen sinds 2020. Ook het maximale zee-ijs in maart was voor het tweede jaar op rij het laagste ooit. Het rapport verscheen voor het eerst zonder steun van het Amerikaanse NOAA.",
+   "take": "Lees je 'het noorden wordt groener'? Onthoud: meer struiken op de toendra is geen goed nieuws, maar een teken van snelle opwarming.",
+   "deep": "## Hoe het werkt\n\nSatellieten meten hoeveel rood en nabij-infrarood licht het aardoppervlak terugkaatst. Groene planten slorpen rood licht op voor fotosynthese en weerkaatsen veel infrarood. Uit de verhouding tussen beide berekenen onderzoekers een groenheidsindex. Op de toendra, het boomloze landschap rond de Noordpool, stijgt die index omdat de zomers warmer en langer worden. Struiken en grassen groeien hoger en dichter, en waar vroeger mos en kale grond domineerden, rukken wilgen en elzen op.\n\n## Een voorbeeld\n\nDenk aan het verschil tussen een gazon in een koele, korte zomer en een gazon na een lange warme zomer: dat laatste groeit voller. Op de toendra werkt het vergelijkbaar, alleen gaat het om een gebied dat groter is dan Europa. Het groener worden heeft gevolgen: struiken vangen sneeuw, die isoleert de bodem, en donkerder struiken weerkaatsen minder zonlicht, wat de opwarming verder kan versterken. Ook voor rendieren en kariboes verandert het voedselaanbod.\n\n## Wat onderzoek zegt\n\nDe Arctic Report Card verschijnt al twintig jaar. Volgens Eos toont de editie van 2026, verschenen op 8 december, regionale contrasten en sombere mijlpalen. De gemiddelde maximale groenheid van de toendra bereikte een record in de satellietreeks die rond 2000 begon. Volgens een Alaskaanse klimaatnieuwsbrief vielen zes van de zeven groenste zomers sinds 2020. De maximale uitbreiding van het zee-ijs in maart was voor het tweede jaar op rij de laagste in de satellietgeschiedenis, en de Grote Oceaan-kant van het Noordpoolgebied wordt beschreven als het eerste uitgebreid 'corrosieve' zeegebied: het water is zo zuur dat schelpdieren moeite krijgen om hun kalkskelet te bouwen. Opvallend: het is de eerste editie zonder steun van NOAA, die in augustus stopte. Onafhankelijke redacteurs en partners namen het over.\n\n## Nuance of misverstand\n\nGroener betekent niet overal groener. Het rapport van vorig jaar wees al op veel lokale plekken waar de groenheid daalt, door bosbranden, extreem weer of plagen. En groener betekent niet dat het Noordpoolgebied meer CO₂ opslaat: ontdooiende permafrost kan juist broeikasgassen vrijgeven. Bovendien dreigde een belangrijke dataset over toendragroenheid niet meer bijgewerkt te worden door besparingen bij NASA.\n\n## Wat je ermee doet\n\nHet Noordpoolgebied warmt sneller op dan de rest van de wereld, en wat daar gebeurt, beïnvloedt ook onze zeespiegel en ons weer. Volg zulke jaarlijkse rapporten als een thermometer: niet één jaar is belangrijk, maar de reeks.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"30\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"></line><text x=\"60\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2000</text><text x=\"310\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2026</text><rect x=\"40\" y=\"150\" width=\"16\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"61\" y=\"145\" width=\"16\" height=\"45\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"82\" y=\"148\" width=\"16\" height=\"42\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"103\" y=\"135\" width=\"16\" height=\"55\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"124\" y=\"140\" width=\"16\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"145\" y=\"130\" width=\"16\" height=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"166\" y=\"132\" width=\"16\" height=\"58\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"187\" y=\"125\" width=\"16\" height=\"65\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"208\" y=\"128\" width=\"16\" height=\"62\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"229\" y=\"120\" width=\"16\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"250\" y=\"105\" width=\"16\" height=\"85\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"271\" y=\"100\" width=\"16\" height=\"90\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"292\" y=\"102\" width=\"16\" height=\"88\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"313\" y=\"80\" width=\"16\" height=\"110\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"1\"/><g><text x=\"330\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">record</text><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><text x=\"30\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">groenheid van de toendra</text><path d=\"M60 150 Q 150 120 200 110 T 320 75\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 5\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path></svg>",
+   "quiz": {
+    "q": "Wat meldde de Arctic Report Card 2026 over de toendra?",
+    "o": [
+     "De groenheid bereikte een record",
+     "De toendra werd voor het eerst bruiner",
+     "Er groeien nu bossen tot aan de Noordpool"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Eos: The 2026 Arctic Report Card",
+     "u": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones"
+    },
+    {
+     "t": "Arctic Report Card 2026",
+     "u": "https://arcticreportcard.org/"
+    },
+    {
+     "t": "Alaska and Arctic Climate Newsletter",
+     "u": "https://alaskaclimate.substack.com/p/2026-arctic-report-card"
+    }
+   ],
+   "date": "2026-12-10T05:49:29Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Fruitvliegsperma knipt zijn eigen energiecentrale-DNA weg",
+   "body": "Onderzoekers van de universiteit van Toronto ontdekten een eiwit, Hotaru, dat in zich ontwikkelende zaadcellen van fruitvliegen het DNA van de mitochondriën in stukken knipt. Dat DNA wordt daarna afgebroken, zodat rijpe zaadcellen het niet meer meedragen. Zonder het gen bleef het wel aanwezig. Het helpt verklaren waarom mitochondriën via de moeder overerven. Gepubliceerd in Science.",
+   "take": "Hoor je 'mitochondriaal DNA erf je van je moeder'? Weet dan dat cellen daar actief voor zorgen, met eigen scharen.",
+   "deep": "## Hoe het werkt\n\nMitochondriën zijn de energiecentrales van je cellen. Ze hebben een eigen, klein stukje DNA, los van het DNA in de celkern. Bij de meeste dieren, ook bij mensen, komt dat mitochondriaal DNA alleen van de moeder. Een zaadcel bevat wel mitochondriën, want ze heeft energie nodig om te zwemmen, maar haar mitochondriaal DNA geraakt niet in het embryo. Hoe dat precies gebeurt, verschilt per soort en is nog niet helemaal opgehelderd. Bij fruitvliegen blijkt het eiwit Hotaru een sleutelrol te spelen: het werkt als een schaar die het mitochondriaal DNA in jonge zaadcellen doorknipt, waarna de cel de stukjes opruimt.\n\n## Een voorbeeld\n\nVergelijk het met een verhuisdoos die al leeg gemaakt wordt voor ze vertrekt. De zaadcel neemt de 'machines' mee om te kunnen bewegen, maar de handleiding, het DNA, is er al uitgehaald. Zo kan alleen de handleiding van de moeder doorgegeven worden aan het embryo.\n\n## Wat onderzoek zegt\n\nVolgens een bericht van News-Medical van 4 december 2026 vond het team van de universiteit van Toronto Hotaru in zich ontwikkelende zaadcellen van fruitvliegen. Bij normale vliegen was het mitochondriaal DNA volledig afwezig in rijpe zaadcellen. Bij vliegen zonder het gen bleef het wel aanwezig. De studie verscheen in Science. Eerder onderzoek, onder meer van DeLuca en O'Farrell in 2012, had al aangetoond dat een ander enzym, endonuclease G, nodig is om mitochondriaal DNA uit zaadcellen van fruitvliegen te verwijderen. Hotaru voegt een nieuw stuk aan die puzzel toe.\n\n## Nuance of misverstand\n\nMedeauteur Hurd benadrukt dat de studie niet verklaart waarom overerving via de moeder zo wijdverspreid is in het dierenrijk. Ze toont alleen hoe het bij fruitvliegen technisch gebeurt. Of mensen een vergelijkbaar eiwit gebruiken, is niet onderzocht. Bij zoogdieren wordt het mitochondriaal DNA van de vader op andere manieren uitgeschakeld, onder meer na de bevruchting. Het team onderzoekt nu wat er op lange termijn gebeurt met vliegen die toch DNA van vaders kant meekrijgen.\n\n## Wat je ermee doet\n\nMitochondriaal DNA wordt gebruikt in stamboomonderzoek en forensisch onderzoek, net omdat het ongewijzigd via de moederlijn doorgaat. Ook sommige erfelijke ziektes worden zo doorgegeven. Weten hoe cellen het DNA van de vader wegwerken, helpt onderzoekers begrijpen wat er misloopt als dat systeem faalt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 110 C70 80 100 80 120 110 C100 140 70 140 40 110 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></path><path d=\"M120 110 C150 100 170 125 200 110\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"80\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zaadcel</text><circle cx=\"80\" cy=\"110\" r=\"10\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 4\"><animate attributeName=\"opacity\" values=\"1;1;0;0\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"80\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mito-DNA</text><g><path d=\"M150 50 l14 14 M164 50 l-14 14\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><circle cx=\"150\" cy=\"50\" r=\"4\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle><animateMotion path=\"M0 0 L-60 50 L0 0\" dur=\"4s\" repeatCount=\"indefinite\"/></g><text x=\"170\" y=\"45\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">Hotaru knipt</text><line x1=\"215\" y1=\"110\" x2=\"242.0\" y2=\"110.0\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M250 110 L242.0 114.0 L242.0 106.0 Z\" fill=\"#fff\"/><rect x=\"255\" y=\"85\" width=\"95\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"302.5\" y=\"114.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">embryo</text><text x=\"302\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alleen DNA</text><text x=\"302\" y=\"170\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">van moeder</text></svg>",
+   "quiz": {
+    "q": "Wat doet het eiwit Hotaru in zaadcellen van fruitvliegen?",
+    "o": [
+     "Het geeft de zaadcel extra energie",
+     "Het knipt het mitochondriaal DNA in stukken",
+     "Het kopieert het DNA van de moeder"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "News-Medical: Protein discovery maternal DNA",
+     "u": "https://www.news-medical.net/news/20261204/New-protein-discovery-helps-solve-maternal-DNA-inheritance-mystery.aspx"
+    },
+    {
+     "t": "EurekAlert: persbericht",
+     "u": "https://www.eurekalert.org/news-releases/1154194"
+    }
+   ],
+   "date": "2026-12-10T05:49:29Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Filmpjes over rauwe melk scoren meestal nul op juistheid",
+   "body": "Onderzoekers van Iowa State University bekeken 275 TikTok- en Instagramvideo's over rauwe melk en scoorden ze van 0 tot 4 tegen de richtlijnen van de Amerikaanse FDA en CDC. De mediaanscore was 0. Ongeveer 79 procent prees rauwe melk aan; die video's waren minder juist dan waarschuwende. Gepubliceerd op 3 december in PLOS Digital Health.",
+   "take": "Zie je een gezondheidsclaim op sociale media? Check wie het zegt: video's van zorgverleners scoorden in deze studie duidelijk beter.",
+   "deep": "## Hoe het werkt\n\nRauwe melk is melk die niet gepasteuriseerd is, dus niet kort verhit om ziekteverwekkers te doden. Pasteurisatie verwarmt melk bijvoorbeeld 15 seconden op ongeveer 72 °C. Daarbij sterven bacteriën zoals listeria, salmonella, E. coli en campylobacter grotendeels af, terwijl de voedingswaarde nauwelijks verandert. Influencers beweren vaak dat rauwe melk gezonder is, beter verteerbaar of goed tegen allergieën. De onderzoekers wilden weten hoe juist die boodschappen zijn.\n\n## Een voorbeeld\n\nJe scrolt door je feed en ziet een vrolijke boerin die een glas romige, ongepasteuriseerde melk drinkt en vertelt dat het 'vol levende enzymen' zit en haar kinderen nooit ziek zijn. Het beeld is sterk, de boodschap simpel. Wat je niet ziet: dat vooral jonge kinderen, zwangere vrouwen, ouderen en mensen met een zwakker immuunsysteem ernstig ziek kunnen worden van besmette rauwe melk.\n\n## Wat onderzoek zegt\n\nFilip Viskupič en collega's van Iowa State zochten in maart 2026 op 'raw milk' met nieuwe accounts, zodat het algoritme hen niet al kende. Van de 297 gevonden video's analyseerden ze er 275: 153 van Instagram en 122 van TikTok. Elke video kreeg een score van 0 tot 4 op basis van de informatie van de FDA en de CDC. De mediaan was 0 en het gemiddelde 0,54. Ongeveer 79 procent van de video's was positief over rauwe melk en 17 procent waarschuwde ervoor. Video's van lifestyle-influencers waren minder juist dan die van anderen; video's van zorgverleners waren juister. De studie verscheen op 3 december 2026 in PLOS Digital Health.\n\n## Nuance of misverstand\n\nDe studie keek alleen naar wat de video's beweren. Ze mat niet of kijkers die claims geloven of daarna rauwe melk drinken. Het is ook een momentopname met een Amerikaanse focus. Rauwe melk drinken is niet verboden en veel mensen doen het zonder problemen, maar het risico op infectie is reëel en hoger dan bij gepasteuriseerde melk.\n\n## Wat je ermee doet\n\nWees extra kritisch bij gezondheidsvideo's die vooral sfeer en persoonlijke verhalen tonen. Zoek de bron: een arts, een voedselagentschap, een wetenschappelijke organisatie? Wil je toch rauwe melk of rauwmelkse kaas, weet dan voor wie het afgeraden wordt, en kook rauwe melk voor kleine kinderen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"40\" width=\"70\" height=\"130\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M62 105 L62 135 L90 120 Z\" fill=\"#fff\"/><text x=\"75\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">275 video's</text><text x=\"275\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">juistheid (0 tot 4)</text><line x1=\"170\" y1=\"160\" x2=\"340\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"></line><text x=\"180\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">0</text><text x=\"220\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"260\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2</text><text x=\"300\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3</text><text x=\"340\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4</text><rect x=\"168\" y=\"60\" width=\"24\" height=\"100\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;100;100\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"160;60;60\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"208\" y=\"130\" width=\"24\" height=\"30\" fill=\"rgba(255,255,255,0.4)\"/><rect x=\"248\" y=\"145\" width=\"24\" height=\"15\" fill=\"rgba(255,255,255,0.4)\"/><rect x=\"288\" y=\"152\" width=\"24\" height=\"8\" fill=\"rgba(255,255,255,0.4)\"/><text x=\"180\" y=\"52\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mediaan 0</text><text x=\"250\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">79% prijst rauwe melk aan</text></svg>",
+   "quiz": {
+    "q": "Welke makers scoorden in de studie het juistst over rauwe melk?",
+    "o": [
+     "Lifestyle-influencers",
+     "Zorgverleners",
+     "Boeren"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "EurekAlert: PLOS Digital Health raw milk",
+     "u": "https://www.eurekalert.org/news-releases/1153029"
+    },
+    {
+     "t": "Food Safety News",
+     "u": "https://www.foodsafetynews.com/2026/12/research-shows-social-media-promotes-inaccurate-information-about-raw-milk/"
+    }
+   ],
+   "date": "2026-12-10T05:49:29Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Zes weken lopen verdubbelde de rustactiviteit van zenuwcellen",
+   "body": "Onderzoekers van UCL en Queen Mary University of London lieten muizen zes weken trainen. Daarna vuurden hersenstamcellen die de nervus vagus vormen in rust ongeveer twee keer zo vaak: 4,6 impulsen per seconde, tegenover 2,0 bij luie muizen. Lactaat, dat je bij inspanning aanmaakt, speelde mee. Gepubliceerd in Circulation Research.",
+   "take": "Wissel rustige wandelingen af met stevigere inspanning: de onderzoekers vermoeden dat matig tot intensief sporten nodig is voor het volle effect.",
+   "deep": "## Hoe het werkt\n\nDe nervus vagus is de langste hersenzenuw. Hij loopt van de hersenstam langs je hals naar hart, longen en buik. Hij hoort bij het parasympathische zenuwstelsel, het 'rust en vertering'-systeem: hij vertraagt je hartslag, helpt je spijsvertering en dempt ontstekingen. Mensen die regelmatig sporten, hebben vaak een lagere rusthartslag, wat erop wijst dat de vagus actiever is. Hoe dat precies komt, was niet duidelijk. Deze studie keek naar de bron: de zenuwcellen in de hersenstam die de signalen via de vagus versturen.\n\n## Een voorbeeld\n\nWie een paar maanden traint voor de 10 Miles van Antwerpen of een loopwedstrijd in de buurt, merkt vaak dat zijn rusthartslag zakt, soms met tien slagen per minuut of meer. Dat komt deels doordat het hart sterker wordt, maar ook door een hogere 'remwerking' van de vagus. Het nieuwe onderzoek suggereert dat de zenuwcellen zelf zich aanpassen aan training.\n\n## Wat onderzoek zegt\n\nHet team rond Alexander Gourine liet muizen zes weken trainen en mat daarna de activiteit van individuele zenuwcellen in de hersenstam. Bij de getrainde muizen vuurden die in rust ongeveer twee keer zo vaak: gemiddeld 4,6 impulsen per seconde tegenover 2,0 bij muizen die niet trainden. De onderzoekers vonden ook een rol voor lactaat, een stof die je lichaam bij inspanning aanmaakt, als aanjager van die verandering. De studie verscheen in Circulation Research; persberichten volgden begin december 2026. Gourine opperde dat sporten een betere vorm van vagusstimulatie kan zijn dan elektrische toestellen, maar dat is zijn interpretatie, geen geteste vergelijking.\n\n## Nuance of misverstand\n\nAlles gebeurde bij muizen. Of hetzelfde bij mensen zo werkt, toont deze studie niet aan. Ook populaire claims over 'je vagus hacken' met koude douches of ademhalingstrucjes worden hiermee niet bevestigd. Het lactaat-verhaal maakt bovendien komaf met een oud misverstand: lactaat is niet louter een afvalstof, maar ook een signaalmolecule.\n\n## Wat je ermee doet\n\nDe Wereldgezondheidsorganisatie raadt volwassenen 150 tot 300 minuten matige of 75 tot 150 minuten stevige beweging per week aan. Dit onderzoek geeft een extra mogelijke verklaring waarom dat goed is voor hart en brein. Bouw rustig op, combineer wandelen met stukken waarin je echt hijgt, en hou het een paar maanden vol: de aanpassingen in je lichaam vragen tijd.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"60\" cy=\"50\" r=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><text x=\"60\" y=\"55\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">brein</text><path d=\"M60 76 C60 110 90 120 90 150 C90 170 70 180 70 200\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 5\"><animate attributeName=\"stroke-dashoffset\" from=\"22\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><text x=\"95\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">nervus vagus</text><path d=\"M150 170 c-8 -14 -28 -6 -16 10 l16 16 l16 -16 c12 -16 -8 -24 -16 -10z\" fill=\"#ff6b9d\"/><text x=\"150\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hart</text><text x=\"250\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">impulsen per seconde in rust</text><rect x=\"200\" y=\"150\" width=\"50\" height=\"40\" fill=\"rgba(255,255,255,0.3)\"/><text x=\"225\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2,0</text><text x=\"225\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stil</text><rect x=\"280\" y=\"98\" width=\"50\" height=\"92\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"40;92;92;40\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"150;98;98;150\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"305\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">4,6</text><text x=\"305\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">getraind</text></svg>",
+   "quiz": {
+    "q": "Welke stof speelde volgens de onderzoekers een rol in de verandering?",
+    "o": [
+     "Lactaat",
+     "Cafeïne",
+     "Adrenaline"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "UCL News: Exercise trains the vagus nerve",
+     "u": "https://www.ucl.ac.uk/news/2026/dec/exercise-supports-health-training-vagus-nerve"
+    },
+    {
+     "t": "Queen Mary University of London",
+     "u": "https://www.qmul.ac.uk/whri/latest-news/2026/items/queen-mary-study-reveals-how-exercise-changes-nerve-activity-to-support-long-term-health.php"
+    },
+    {
+     "t": "Lifespan.io: Exercise stimulates vagus nerve",
+     "u": "https://lifespan.io/exercise-stimulates-vagus-nerve-activity-in-mice/"
+    }
+   ],
+   "date": "2026-12-10T05:49:29Z"
+  }
+ ],
+ "dives": []
+}
