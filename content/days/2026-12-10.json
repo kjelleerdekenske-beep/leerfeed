@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:10:37Z",
+ "updated": "2026-12-10T06:12:41Z",
  "cards": [
   {
    "cat": "gezondheid",
@@ -11,11 +11,11 @@
    "quiz": {
     "q": "Wat gebeurde er volgens Serrador vlak voor de hersenvriespijn begon?",
     "o": [
-     "De hersenen bevroren een beetje",
      "De voorste hersenslagader verwijdde plots",
+     "De hersenen bevroren een beetje",
      "Je hart stopte heel even"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -72,10 +72,10 @@
     "q": "Waarom heeft Uranus zulke extreme seizoenen?",
     "o": [
      "Zijn baan is heel langgerekt",
-     "Zijn draaias helt ongeveer 98 graden",
-     "Hij draait heel snel rond zijn as"
+     "Hij draait heel snel rond zijn as",
+     "Zijn draaias helt ongeveer 98 graden"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -136,10 +136,10 @@
     "q": "Waarover gingen de studies van Mehrabian echt?",
     "o": [
      "Over presentaties voor een groot publiek",
-     "Over sollicitatiegesprekken",
-     "Over gevoelens bij losse, tegenstrijdige woorden"
+     "Over gevoelens bij losse, tegenstrijdige woorden",
+     "Over sollicitatiegesprekken"
     ],
-    "a": 2
+    "a": 1
    },
    "src": [
     {
@@ -164,10 +164,10 @@
     "q": "Welke proef kozen de meeste deelnemers om te herhalen?",
     "o": [
      "De kortere van 60 seconden",
-     "De langere, met een minder koud einde",
-     "Geen van beide"
+     "Geen van beide",
+     "De langere, met een minder koud einde"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -256,10 +256,10 @@
     "q": "Welke makers scoorden in de studie het juistst over rauwe melk?",
     "o": [
      "Lifestyle-influencers",
-     "Zorgverleners",
-     "Boeren"
+     "Boeren",
+     "Zorgverleners"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -343,11 +343,11 @@
    "quiz": {
     "q": "Wat zeiden OpenAI en Anthropic over het gevaar van de gevonden zwaktes?",
     "o": [
-     "Er is geen onmiddellijk gevaar",
      "Alle banken moeten meteen sluiten",
-     "De zwaktes werden door AI zelf veroorzaakt"
+     "De zwaktes werden door AI zelf veroorzaakt",
+     "Er is geen onmiddellijk gevaar"
     ],
-    "a": 0
+    "a": 2
    },
    "src": [
     {
@@ -375,11 +375,11 @@
    "quiz": {
     "q": "Waar toont Lufthansa vanaf december 2026 de eerste campagnes van zijn reclamenetwerk?",
     "o": [
-     "Op de vleugels",
      "In de lounges",
+     "Op de vleugels",
      "Op de instapkaarten"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -436,10 +436,10 @@
     "q": "Hoe moest je bij de eerste Diners Club-kaart betalen?",
     "o": [
      "Met afbetaling over een jaar",
-     "Eén maandelijkse afrekening, volledig te betalen",
-     "Met punten die je spaarde"
+     "Met punten die je spaarde",
+     "Eén maandelijkse afrekening, volledig te betalen"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -467,11 +467,11 @@
    "quiz": {
     "q": "Hoe betrouwbaar is het citaat over 'de waanzin van mensen'?",
     "o": [
-     "Het staat in Newtons dagboek",
      "Het komt uit tweede hand, via een biograaf",
+     "Het staat in Newtons dagboek",
      "Newton zei het in het parlement"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -499,11 +499,11 @@
    "quiz": {
     "q": "Waar kwamen de meeste geldkauri's vandaan?",
     "o": [
-     "De Malediven",
      "De Noordzee",
+     "De Malediven",
      "Het Middellandse Zeegebied"
     ],
-    "a": 0
+    "a": 1
    },
    "src": [
     {
@@ -531,11 +531,11 @@
    "quiz": {
     "q": "Wat is er mis met het vaak geciteerde cijfer van 80 procent minder morsen?",
     "o": [
-     "Het werd nooit in een gepubliceerde studie getest",
      "Het was eigenlijk 800 procent",
-     "Het ging over vrouwentoiletten"
+     "Het ging over vrouwentoiletten",
+     "Het werd nooit in een gepubliceerde studie getest"
     ],
-    "a": 0
+    "a": 2
    },
    "src": [
     {
@@ -559,11 +559,11 @@
    "quiz": {
     "q": "Wat is de nulrisicobias?",
     "o": [
-     "We onderschatten altijd kleine risico's",
      "We kiezen liever één risico helemaal weg dan meer totaal risico weg",
+     "We onderschatten altijd kleine risico's",
      "We nemen nooit risico's"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -651,11 +651,11 @@
    "quiz": {
     "q": "Welke verklaring voor de dansplaag van 1518 is volgens Britannica het meest aanvaard?",
     "o": [
-     "Vergiftiging door moederkoren",
      "Een massale psychogene ziekte",
+     "Vergiftiging door moederkoren",
      "Een virusinfectie van de hersenen"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -683,11 +683,11 @@
    "quiz": {
     "q": "Waar werd Karel V geboren?",
     "o": [
-     "In het Prinsenhof in Gent",
      "In het Coudenbergpaleis in Brussel",
+     "In het Prinsenhof in Gent",
      "In Madrid"
     ],
-    "a": 0
+    "a": 1
    },
    "src": [
     {
@@ -716,10 +716,10 @@
     "q": "Waar komt de schuilnaam Hergé vandaan?",
     "o": [
      "Van zijn geboortedorp",
-     "Van de Franse uitspraak van zijn omgedraaide initialen R.G.",
-     "Van de naam van zijn hond"
+     "Van de naam van zijn hond",
+     "Van de Franse uitspraak van zijn omgedraaide initialen R.G."
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -747,11 +747,11 @@
    "quiz": {
     "q": "Welke verklaring voor een zijsteek is vandaag de populairste?",
     "o": [
-     "Te weinig zuurstof in je bloed",
      "Irritatie van het buikvlies tegen je buikwand",
+     "Te weinig zuurstof in je bloed",
      "Een verrekte rugspier"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -839,11 +839,11 @@
    "quiz": {
     "q": "Wie gaf het Klingon een volledige grammatica?",
     "o": [
-     "Acteur James Doohan",
      "Taalkundige Marc Okrand",
+     "Acteur James Doohan",
      "Schrijver J.R.R. Tolkien"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -895,11 +895,11 @@
    "quiz": {
     "q": "In welk boek staat de oudst bekende gedrukte puntkomma?",
     "o": [
-     "De Aetna van Pietro Bembo",
      "De Gutenbergbijbel",
-     "Don Quichot"
+     "Don Quichot",
+     "De Aetna van Pietro Bembo"
     ],
-    "a": 0
+    "a": 2
    },
    "src": [
     {
@@ -927,11 +927,11 @@
    "quiz": {
     "q": "Waarom bleven er op 1 januari 2000 weinig grote storingen?",
     "o": [
-     "Computers hadden toen nog geen datum",
      "Veel systemen waren vooraf hersteld en het risico werd soms overdreven",
+     "Computers hadden toen nog geen datum",
      "De jaarwisseling werd uitgesteld"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -991,11 +991,11 @@
    "quiz": {
     "q": "Welk probleem wilde Eiji Nakatsu oplossen met de ijsvogelneus?",
     "o": [
-     "De knal bij het uitrijden van tunnels",
      "Vogels die tegen de trein vlogen",
-     "Te veel wrijving op de rails"
+     "Te veel wrijving op de rails",
+     "De knal bij het uitrijden van tunnels"
     ],
-    "a": 0
+    "a": 2
    },
    "src": [
     {
@@ -1019,11 +1019,11 @@
    "quiz": {
     "q": "Waar komt de naam Biscoff van?",
     "o": [
-     "Van de familie Biscoffe",
      "Van 'biscuit' en 'coffee'",
+     "Van de familie Biscoffe",
      "Van een Nederlands dorp"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -1084,10 +1084,10 @@
     "q": "Hoe heette het eerste gombeertje van Haribo uit 1922?",
     "o": [
      "Goldbär",
-     "Tanzbär",
-     "Gummibär Bonn"
+     "Gummibär Bonn",
+     "Tanzbär"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -1111,11 +1111,11 @@
    "quiz": {
     "q": "Wat werkte volgens de meta-analyse van 2017 het best?",
     "o": [
-     "Een kant-en-klare kaart bestuderen",
      "Zelf een begrippenkaart bouwen",
+     "Een kant-en-klare kaart bestuderen",
      "Een samenvatting herlezen"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -1168,10 +1168,10 @@
     "q": "Wat gebeurde er met de stresssignalen als er pauzes tussen de vergaderingen zaten?",
     "o": [
      "Ze bouwden sneller op",
-     "Ze zakten telkens terug",
-     "Ze verdwenen helemaal voor de hele dag"
+     "Ze verdwenen helemaal voor de hele dag",
+     "Ze zakten telkens terug"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -1199,11 +1199,11 @@
    "quiz": {
     "q": "Wat brengt een belastingtarief van 100 procent volgens de Laffercurve op?",
     "o": [
+     "Niets",
      "Het maximum",
-     "Ongeveer de helft",
-     "Niets"
+     "Ongeveer de helft"
     ],
-    "a": 2
+    "a": 0
    },
    "src": [
     {
@@ -1231,11 +1231,11 @@
    "quiz": {
     "q": "Waarover ging het werk van Hall en Woodford vooral?",
     "o": [
-     "Hoe verwachtingen van gezinnen en bedrijven de economie sturen",
      "Hoe je bitcoin kunt reguleren",
+     "Hoe verwachtingen van gezinnen en bedrijven de economie sturen",
      "Waarom de beurs elke vrijdag zakt"
     ],
-    "a": 0
+    "a": 1
    },
    "src": [
     {
@@ -1263,11 +1263,11 @@
    "quiz": {
     "q": "Waarom zijn neutrino's zo moeilijk te vangen?",
     "o": [
-     "Ze reageren nauwelijks met materie",
      "Ze bestaan maar een fractie van een seconde",
-     "Ze komen alleen 's nachts aan"
+     "Ze komen alleen 's nachts aan",
+     "Ze reageren nauwelijks met materie"
     ],
-    "a": 0
+    "a": 2
    },
    "src": [
     {
@@ -1295,11 +1295,11 @@
    "quiz": {
     "q": "Welk type vulkaan is Olympus Mons?",
     "o": [
-     "Een stratovulkaan",
      "Een schildvulkaan",
+     "Een stratovulkaan",
      "Een modderkratervulkaan"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -1360,10 +1360,10 @@
     "q": "Wanneer vonden Doyen en collega's een vertraging bij het wandelen?",
     "o": [
      "Altijd, bij iedereen",
-     "Alleen als de proefleiders verwachtten dat deelnemers trager zouden lopen",
-     "Nooit, in geen enkele groep"
+     "Nooit, in geen enkele groep",
+     "Alleen als de proefleiders verwachtten dat deelnemers trager zouden lopen"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -1387,11 +1387,11 @@
    "quiz": {
     "q": "Hoe reed de allereerste kusttram in 1885?",
     "o": [
-     "Elektrisch",
      "Op stoom",
+     "Elektrisch",
      "Met paarden"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -1419,11 +1419,11 @@
    "quiz": {
     "q": "Hoe schrijf je de naam van het eiland in het noorden correct?",
     "o": [
-     "IJsland",
      "Ijsland",
+     "IJsland",
      "Yjsland"
     ],
-    "a": 0
+    "a": 1
    },
    "src": [
     {
@@ -1448,10 +1448,10 @@
     "q": "Aan wie schreef Eisenhower de uitspraak in 1954 zelf toe?",
     "o": [
      "Aan Winston Churchill",
-     "Aan een niet genoemde voormalige universiteitsvoorzitter",
-     "Aan Stephen Covey"
+     "Aan Stephen Covey",
+     "Aan een niet genoemde voormalige universiteitsvoorzitter"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -1475,11 +1475,11 @@
    "quiz": {
     "q": "Wat besluit Britannica over 'eekhoorns vergeten de helft van hun nootjes'?",
     "o": [
-     "Het klopt precies",
      "Het verdict is nog niet geveld",
+     "Het klopt precies",
      "Eekhoorns vergeten nooit iets"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -1526,5 +1526,91 @@
    "date": "2026-12-10T06:10:20Z"
   }
  ],
- "dives": []
+ "dives": [
+  {
+   "id": "2026-12-10",
+   "title": "Hoe wordt kaas gemaakt? Van melk tot rijpingskelder",
+   "emoji": "🧀",
+   "cat": "wetenschap",
+   "chapters": [
+    {
+     "h": "1. Melk en melkzuurbacteriën",
+     "text": "Kaas begint met vier basisingrediënten: melk, micro-organismen, stremsel en zout. Melk is voor het grootste deel water, met daarin vet, melksuiker (lactose) en eiwitten. De belangrijkste eiwitten voor de kaasmaker zijn de caseïnes. Die zweven in de melk in de vorm van minuscule bolletjes, micellen, die elkaar afstoten en daardoor netjes verdeeld blijven.\n\nDe kaasmaker voegt eerst een zuursel toe: een cultuur van melkzuurbacteriën. Die eten de lactose op en maken er melkzuur van. Daardoor wordt de melk langzaam zuurder. Dat heeft drie effecten. De zuurtegraad helpt straks bij het stremmen, ze remt ongewenste bacteriën, en de bacteriën en hun stoffen leggen al de basis voor de smaak.\n\n## Een voorbeeld\n\nBij een Vlaamse boerderijkaas wordt verse melk eerst lichtjes opgewarmd, vaak tot rond de dertig graden, zodat de bacteriën goed werken. Elke kaassoort heeft haar eigen mengsel van culturen, temperaturen en wachttijden. Volgens het handboek van de universiteit van Guelph verschillen die stappen sterk van kaas tot kaas. Daarom smaakt een jonge Goudse zo anders dan een Parmezaan, terwijl ze met dezelfde basisingrediënten beginnen.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"50\" width=\"120\" height=\"130\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">melk</text><circle cx=\"60\" cy=\"75\" r=\"5\" fill=\"#fff\"/><circle cx=\"80\" cy=\"75\" r=\"5\" fill=\"#fff\"/><circle cx=\"100\" cy=\"75\" r=\"5\" fill=\"#fff\"/><circle cx=\"120\" cy=\"75\" r=\"5\" fill=\"#fff\"/><circle cx=\"140\" cy=\"75\" r=\"5\" fill=\"#fff\"/><circle cx=\"60\" cy=\"100\" r=\"5\" fill=\"#fff\"/><circle cx=\"80\" cy=\"100\" r=\"5\" fill=\"#fff\"/><circle cx=\"100\" cy=\"100\" r=\"5\" fill=\"#fff\"/><circle cx=\"120\" cy=\"100\" r=\"5\" fill=\"#fff\"/><circle cx=\"140\" cy=\"100\" r=\"5\" fill=\"#fff\"/><circle cx=\"60\" cy=\"125\" r=\"5\" fill=\"#fff\"/><circle cx=\"80\" cy=\"125\" r=\"5\" fill=\"#fff\"/><circle cx=\"100\" cy=\"125\" r=\"5\" fill=\"#fff\"/><circle cx=\"120\" cy=\"125\" r=\"5\" fill=\"#fff\"/><circle cx=\"140\" cy=\"125\" r=\"5\" fill=\"#fff\"/><circle cx=\"60\" cy=\"150\" r=\"5\" fill=\"#fff\"/><circle cx=\"80\" cy=\"150\" r=\"5\" fill=\"#fff\"/><circle cx=\"100\" cy=\"150\" r=\"5\" fill=\"#fff\"/><circle cx=\"120\" cy=\"150\" r=\"5\" fill=\"#fff\"/><circle cx=\"140\" cy=\"150\" r=\"5\" fill=\"#fff\"/><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M55 170 Q80 100 60 80 T140 170\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M80 170 Q90 110 80 80 T125 170\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M105 170 Q100 120 100 80 T110 170\" dur=\"7s\" repeatCount=\"indefinite\"/></circle><text x=\"260\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lactose</text><line x1=\"260\" y1=\"80\" x2=\"260.0\" y2=\"107.0\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M260 115 L256.0 107.0 L264.0 107.0 Z\" fill=\"#fff\"/><text x=\"260\" y=\"135\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">melkzuur</text><text x=\"260\" y=\"170\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">melk wordt zuurder</text><text x=\"100\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">caseïne-bolletjes + bacteriën</text></svg>"
+    },
+    {
+     "h": "2. Stremsel: de schaar die melk doet stollen",
+     "text": "Daarna komt het stremsel. Het belangrijkste enzym daarin is chymosine. Het knipt een klein stukje van één caseïne-eiwit, het kappa-caseïne, af. Dat stukje hield de micellen uit elkaar. Zonder dat 'haartje' beginnen de bolletjes aan elkaar te kleven en vormen ze een netwerk. Binnen ongeveer een halfuur verandert vloeibare melk zo in een zachte, puddingachtige gel. Er is maar weinig stremsel nodig: volgens een vakhandboek ongeveer een gram per honderd liter melk.\n\nVroeger kwam stremsel uitsluitend uit de maag van jonge kalveren, die het enzym gebruiken om moedermelk te verteren. In de jaren zestig dreigde een tekort. Schimmelenzymen waren een alternatief, maar konden bittere smaken geven. De oplossing: micro-organismen die met genetische technieken chymosine aanmaken. Het enzym wordt na de fermentatie gezuiverd, zodat er geen genetisch gewijzigde cellen in de kaas zitten. Volgens de McGill Office for Science and Society keurde de Amerikaanse FDA het in 1990 goed, als eerste product van genetische technologie in onze voeding. Volgens schattingen werd in 2008 al 80 tot 90 procent van de kaas in de VS en Groot-Brittannië met zulk chymosine gemaakt. Voor sommige traditionele kazen met een beschermde naam blijft kalfsstremsel verplicht.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"60\" cy=\"70\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"100\" cy=\"70\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"140\" cy=\"70\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"60\" cy=\"110\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"100\" cy=\"110\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"140\" cy=\"110\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><line x1=\"60\" y1=\"58\" x2=\"60\" y2=\"50\" stroke=\"#ffd166\" stroke-width=\"2\"></line><line x1=\"100\" y1=\"58\" x2=\"100\" y2=\"50\" stroke=\"#ffd166\" stroke-width=\"2\"></line><line x1=\"140\" y1=\"58\" x2=\"140\" y2=\"50\" stroke=\"#ffd166\" stroke-width=\"2\"></line><line x1=\"60\" y1=\"98\" x2=\"60\" y2=\"90\" stroke=\"#ffd166\" stroke-width=\"2\"></line><line x1=\"100\" y1=\"98\" x2=\"100\" y2=\"90\" stroke=\"#ffd166\" stroke-width=\"2\"></line><line x1=\"140\" y1=\"98\" x2=\"140\" y2=\"90\" stroke=\"#ffd166\" stroke-width=\"2\"></line><text x=\"100\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">los: haartjes houden ze apart</text><g><path d=\"M200 60 l14 14 M214 60 l-14 14\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-110 10;0 0\" dur=\"5s\" repeatCount=\"indefinite\"/></g><text x=\"230\" y=\"50\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">chymosine</text><circle cx=\"230\" cy=\"130\" r=\"11\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><circle cx=\"254\" cy=\"130\" r=\"11\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><circle cx=\"278\" cy=\"130\" r=\"11\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><circle cx=\"230\" cy=\"154\" r=\"11\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><circle cx=\"254\" cy=\"154\" r=\"11\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><circle cx=\"278\" cy=\"154\" r=\"11\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><text x=\"255\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gel: bolletjes kleven</text><line x1=\"170\" y1=\"140\" x2=\"202.0\" y2=\"140.0\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M210 140 L202.0 144.0 L202.0 136.0 Z\" fill=\"#fff\"/></svg>"
+    },
+    {
+     "h": "3. Snijden, wrongel en wei",
+     "text": "De gestremde melk wordt nu gesneden met messen of een 'kaasharp', een frame met gespannen draden. Zo ontstaan blokjes, de wrongel. Uit die blokjes loopt een gelige vloeistof: de wei. Hoe kleiner de kaasmaker snijdt, hoe meer wei eruit loopt en hoe droger en harder de kaas wordt. Voor een zachte kaas snij je grove stukken, voor een harde kaas zoals Parmezaan bijna korrels.\n\nVaak wordt de wrongel daarna verwarmd en geroerd. Warmte en beweging duwen nog meer wei naar buiten en laten de korrels steviger worden. Bij sommige kazen wordt een deel van de wei vervangen door water, het 'wassen' van de wrongel, wat een mildere, zachtere kaas geeft, zoals bij Goudse.\n\n## Persen\n\nDaarna gaat de wrongel in vormen. Bij zachte kazen laat men de wei gewoon uitlekken; bij harde kazen wordt de wrongel geperst. Persen drijft de laatste wei uit en geeft de kaas haar vorm en textuur. De wei is trouwens geen afval: ze wordt gebruikt voor wei-eiwit in sportvoeding, voor diervoeding of voor ricotta, die letterlijk 'opnieuw gekookt' betekent.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"60\" width=\"130\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"46\" y1=\"60\" x2=\"46\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"72\" y1=\"60\" x2=\"72\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"98\" y1=\"60\" x2=\"98\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"124\" y1=\"60\" x2=\"124\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"20\" y1=\"87\" x2=\"150\" y2=\"87\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"20\" y1=\"114\" x2=\"150\" y2=\"114\" stroke=\"#fff\" stroke-width=\"2\"></line><line x1=\"20\" y1=\"141\" x2=\"150\" y2=\"141\" stroke=\"#fff\" stroke-width=\"2\"></line><text x=\"85\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">snijden</text><line x1=\"160\" y1=\"115\" x2=\"192.0\" y2=\"115.0\" stroke=\"#fff\" stroke-width=\"2\"></line><path d=\"M200 115 L192.0 119.0 L192.0 111.0 Z\" fill=\"#fff\"/><rect x=\"215\" y=\"70\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#ffd166\"/><rect x=\"243\" y=\"70\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#ffd166\"/><rect x=\"271\" y=\"70\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#ffd166\"/><rect x=\"299\" y=\"70\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#ffd166\"/><rect x=\"215\" y=\"98\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#ffd166\"/><rect x=\"243\" y=\"98\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#ffd166\"/><rect x=\"271\" y=\"98\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#ffd166\"/><rect x=\"299\" y=\"98\" width=\"20\" height=\"20\" rx=\"4\" fill=\"#ffd166\"/><text x=\"270\" y=\"45\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wrongel</text><circle r=\"3\" fill=\"#06d6a0\"><animateMotion path=\"M225 130 L225 200\" dur=\"2s\" begin=\"-0.0s\" repeatCount=\"indefinite\"/></circle><circle r=\"3\" fill=\"#06d6a0\"><animateMotion path=\"M250 130 L250 200\" dur=\"2s\" begin=\"-0.5s\" repeatCount=\"indefinite\"/></circle><circle r=\"3\" fill=\"#06d6a0\"><animateMotion path=\"M275 130 L275 200\" dur=\"2s\" begin=\"-1.0s\" repeatCount=\"indefinite\"/></circle><circle r=\"3\" fill=\"#06d6a0\"><animateMotion path=\"M300 130 L300 200\" dur=\"2s\" begin=\"-1.5s\" repeatCount=\"indefinite\"/></circle><text x=\"330\" y=\"195\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">wei</text><text x=\"85\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kleiner = harder</text></svg>"
+    },
+    {
+     "h": "4. Zout: smaak, korst en bewaking",
+     "text": "Zout is meer dan smaakmaker. Het trekt nog wat vocht uit de kaas, helpt een korst te vormen en remt de groei van ongewenste bacteriën en schimmels. Het stuurt ook welke goede micro-organismen tijdens het rijpen actief blijven.\n\nEr zijn twee manieren. Bij sommige kazen, zoals Cheddar, wordt de wrongel al voor het persen met droog zout vermengd. Bij andere, zoals Goudse, mozzarella of Zwitserse kazen, gaan de gevormde kazen na het persen een tijd in een pekelbad. Grote kazen liggen daar soms dagen in. Het zout dringt van buiten naar binnen, waardoor de buitenkant steviger wordt dan het hart.\n\n## Een voorbeeld\n\nBij een Goudse kaas zie je het verschil tussen korst en binnenkant goed: de buitenrand is iets steviger en zouter. Daarna krijgt zo'n kaas vaak een kunststof laagje, de bekende gele of rode coating, die uitdrogen en schimmel tegengaat terwijl de kaas verder rijpt. Een kaas met een natuurlijke korst daarentegen wordt regelmatig gedraaid, geborsteld of gewassen.\n\nOok de hoeveelheid zout verschilt sterk. Een feta of blauwe kaas is veel zouter dan een verse geitenkaas. Wie op zijn zoutinname let, kijkt dus beter naar het etiket dan naar het kaastype alleen.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"90\" width=\"280\" height=\"110\" rx=\"10\" fill=\"rgba(6,214,160,0.15)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"180\" y=\"215\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pekelbad</text><ellipse cx=\"180\" cy=\"130\" rx=\"80\" ry=\"30\" fill=\"#ffd166\" opacity=\"0.8\"/><ellipse cx=\"180\" cy=\"130\" rx=\"80\" ry=\"30\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" opacity=\"0.6\"><animate attributeName=\"stroke-width\" values=\"2;12;2\" dur=\"5s\" repeatCount=\"indefinite\"/></ellipse><rect x=\"80\" y=\"40\" width=\"6\" height=\"6\" fill=\"#fff\"><animate attributeName=\"y\" values=\"30;95\" dur=\"2.5s\" begin=\"-0.0s\" repeatCount=\"indefinite\"/></rect><rect x=\"130\" y=\"40\" width=\"6\" height=\"6\" fill=\"#fff\"><animate attributeName=\"y\" values=\"30;95\" dur=\"2.5s\" begin=\"-0.6s\" repeatCount=\"indefinite\"/></rect><rect x=\"180\" y=\"40\" width=\"6\" height=\"6\" fill=\"#fff\"><animate attributeName=\"y\" values=\"30;95\" dur=\"2.5s\" begin=\"-1.2s\" repeatCount=\"indefinite\"/></rect><rect x=\"230\" y=\"40\" width=\"6\" height=\"6\" fill=\"#fff\"><animate attributeName=\"y\" values=\"30;95\" dur=\"2.5s\" begin=\"-1.7999999999999998s\" repeatCount=\"indefinite\"/></rect><rect x=\"280\" y=\"40\" width=\"6\" height=\"6\" fill=\"#fff\"><animate attributeName=\"y\" values=\"30;95\" dur=\"2.5s\" begin=\"-2.4s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zout dringt van buiten naar binnen</text></svg>"
+    },
+    {
+     "h": "5. Rijpen: gaten, korsten en geuren",
+     "text": "In de rijpingskelder gebeurt de magie. Bij de juiste temperatuur en vochtigheid breken enzymen uit stremsel, melk en bacteriën eiwitten en vetten af tot kleinere stoffen met veel smaak. Een jonge kaas is mild en soepel, een oude kaas pittig en brokkelig.\n\n## Gaten in Zwitserse kaas\n\nDe gaten in Emmentaler ontstaan doordat propionzuurbacteriën koolzuurgas maken. Maar gas alleen is niet genoeg. Onderzoekers van het Zwitserse Agroscope volgden in 2015 kazen met CT-scans tijdens 130 dagen rijping. Microscopisch kleine hooideeltjes in de melk bleken de startpunten voor de gaten. Omdat moderne melkmachines de melk gefilterd in gesloten tanks pompen, kwamen er minder gaten. Agroscope benadrukte dat het om hooi gaat, niet om vuil.\n\n## Een Belgisch voorbeeld\n\nHerve, uit het Land van Herve bij Luik, is een kaas met een gewassen korst. Tijdens het rijpen wordt hij regelmatig gewassen en gekeerd, wat de groei van de oranjerode roodsmeerbacterie Brevibacterium linens bevordert: die zorgt voor de typische korst en de stevige geur. Sinds 1996 heeft Herve een Europese beschermde oorsprongsbenaming. Zo bepalen bacteriën, tijd en zorg samen wat er op je boterham ligt.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 180 L320 180 L320 80 L40 150 Z\" fill=\"rgba(255,209,102,0.35)\" stroke=\"#ffd166\" stroke-width=\"2\"></path><circle cx=\"120\" cy=\"160\" r=\"2\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"2;10;10\" dur=\"6s\" begin=\"-0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"200\" cy=\"150\" r=\"2\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"2;14;14\" dur=\"6s\" begin=\"-1s\" repeatCount=\"indefinite\"/></circle><circle cx=\"270\" cy=\"130\" r=\"2\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"2;11;11\" dur=\"6s\" begin=\"-2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"240\" cy=\"165\" r=\"2\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"2;8;8\" dur=\"6s\" begin=\"-3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"120\" cy=\"160\" r=\"1.5\" fill=\"#06d6a0\"/><circle cx=\"200\" cy=\"150\" r=\"1.5\" fill=\"#06d6a0\"/><circle cx=\"270\" cy=\"130\" r=\"1.5\" fill=\"#06d6a0\"/><circle cx=\"240\" cy=\"165\" r=\"1.5\" fill=\"#06d6a0\"/><text x=\"180\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Emmentaler: CO₂ + hooideeltje = gat</text><text x=\"80\" y=\"205\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hooideeltje = startpunt</text><text x=\"280\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">130 dagen CT-scan</text></svg>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Welk enzym laat melk stollen bij het kaasmaken?",
+     "o": [
+      "Chymosine",
+      "Lactase",
+      "Amylase"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Wat gebeurt er als je de wrongel kleiner snijdt?",
+     "o": [
+      "De kaas wordt zachter",
+      "Er loopt meer wei uit en de kaas wordt harder",
+      "De kaas krijgt meer gaten"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Wat ontdekte Agroscope in 2015 over de gaten in Zwitserse kaas?",
+     "o": [
+      "Ze komen van luchtbellen bij het roeren",
+      "Ze worden met machines geboord",
+      "Hooideeltjes zijn de startpunten waar het gas zich verzamelt"
+     ],
+     "a": 2
+    }
+   ],
+   "src": [
+    {
+     "t": "Tetra Pak Dairy Processing Handbook: Cheese",
+     "u": "https://dairyprocessinghandbook.tetrapak.com/chapter/cheese"
+    },
+    {
+     "t": "University of Guelph: Cheese making technology",
+     "u": "https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/chapter/1-introduction-to-cheese-making/"
+    },
+    {
+     "t": "McGill OSS: Say cheese",
+     "u": "https://www.mcgill.ca/oss/article/technology/say-cheese"
+    },
+    {
+     "t": "Swissinfo: Hay particles responsible for holes",
+     "u": "https://www.swissinfo.ch/eng/sci-tech/mystery-solved_hay-particles-responsible-for-holes-in-swiss-cheese/41457054"
+    },
+    {
+     "t": "Herve Société: Herve cheese PDO",
+     "u": "https://www.herve-societe.be/en/herve-cheese-pdo/"
+    }
+   ],
+   "date": "2026-12-10T06:12:41Z"
+  }
+ ]
 }
