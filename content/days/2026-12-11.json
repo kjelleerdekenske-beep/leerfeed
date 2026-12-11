@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:44:22Z",
+ "updated": "2026-12-11T05:46:43Z",
  "cards": [
   {
    "cat": "psychologie",
@@ -308,6 +308,862 @@
     }
    ],
    "date": "2026-12-11T05:44:22Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een bloeiende zonnebloem volgt de zon niet meer",
+   "body": "Jonge zonnebloemen draaien overdag mee van oost naar west en keren 's nachts terug naar het oosten. Maar zodra ze bloeien, stoppen ze en blijven ze naar het oosten kijken. Dat toonde een team van UC Davis in 2016 in Science. Oostgerichte bloemen warmen 's ochtends sneller op en kregen vijf keer zoveel bestuivers.",
+   "take": "Plant je zonnebloemen? Zet ze zo dat je er vanuit het oosten naar kijkt, dan zie je straks de bloemen van voren.",
+   "deep": "## Hoe het werkt\n\nEen jonge zonnebloem beweegt niet door spieren of gewrichten, maar door ongelijk te groeien. Overdag groeit de oostkant van de stengel sneller dan de westkant, waardoor de top langzaam naar het westen buigt en de zon volgt. 's Nachts draait het om: dan groeit de westkant harder en staat de plant bij zonsopgang alweer naar het oosten gericht. De onderzoekers beschrijven twee mechanismen: een basisgroei die op licht reageert, en een interne biologische klok die bepaalt welke kant op welk moment extra groeit. Zodra de plant volwassen is en de stengel nauwelijks nog groeit, valt die beweging stil. De bloem blijft dan naar het oosten wijzen.\n\n## Een voorbeeld\n\nRij in de zomer langs een veld zonnebloemen in Haspengouw of kijk naar een rij in je tuin. 's Ochtends staan de bloeiende hoofden allemaal naar het oosten. Kom je 's avonds terug, dan staan ze nog altijd zo, terwijl de zon intussen in het westen staat. Alleen de jonge, nog groene knoppen draaien echt mee.\n\n## Wat onderzoek zegt\n\nHagop Atamian, Stacey Harmer en collega's van de University of California, Davis publiceerden in augustus 2016 in Science een studie over de beweging van zonnebloemen. Ze bevestigden dat jonge planten de zon van oost naar west volgen en 's nachts terugdraaien, en dat volwassen planten stoppen met hun bloem naar het oosten. Planten die de zon mochten volgen, vormden meer blad- en stengelmassa. Oostgerichte bloemen warmden 's ochtends sneller op en trokken volgens de universiteit vijf keer zoveel bestuivende insecten aan. Toen de onderzoekers westgerichte bloemen opwarmden met een draagbare verwarming, kwamen er weer meer bestuivers op af.\n\n## Nuance of misverstand\n\nHet populaire beeld van een bloeiende zonnebloem die de hele dag met de zon meedraait, klopt dus niet. Dat geldt alleen voor de jonge plant. De naam is wel terecht: de plant is sterk op de zon afgestemd, alleen anders dan gedacht. Het getal vijf komt uit het persbericht van de universiteit; de exacte meting staat in het volledige artikel.\n\n## Wat je ermee doet\n\nWil je zonnebloemen mooi zien vanuit je raam of terras, plant ze dan ten westen van die plek, zodat de bloemen naar je toe kijken. En wie kinderen iets wil laten ontdekken: zet een stok naast een jonge plant en noteer 's ochtends en 's avonds de richting van de top. Zo zie je met eigen ogen hoe een plant beweegt door te groeien.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 200 L330 200\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">oost</text><text x=\"330\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">west</text><circle cx=\"40\" cy=\"60\" r=\"10\" fill=\"#ffd166\"><animateMotion path=\"M0 0 Q140 -40 280 0\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><g><path d=\"M110 200 L110 130\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"122\" r=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-25 110 200;25 110 200;-25 110 200\" keyTimes=\"0;0.5;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"110\" y=\"216\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jong: draait mee</text><path d=\"M250 200 L250 120\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"244\" cy=\"108\" r=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M226 108 L206 108\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M206 103 L198 108 L206 113 Z\" fill=\"#ffd166\"/><text x=\"250\" y=\"216\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bloeiend: kijkt oost</text></svg>",
+   "quiz": {
+    "q": "Welke kant kijkt een bloeiende zonnebloem de hele dag uit?",
+    "o": [
+     "Altijd naar de zon",
+     "Naar het oosten",
+     "Naar het westen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "UC Davis: Sunflowers move by the clock",
+     "u": "https://www.ucdavis.edu/news/sunflowers-move-clock"
+    },
+    {
+     "t": "Atamian et al., Science 2016 (abstract)",
+     "u": "https://ui.adsabs.harvard.edu/abs/2016Sci...353..587A"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Mayonaise is olie die eigeel in bolletjes houdt",
+   "body": "Mayonaise kan voor meer dan 74 procent uit olie bestaan en is toch geen vettige plas. Het geheim is lecithine uit eigeel: een molecule met een kop die van water houdt en een staart die van vet houdt. Die moleculen gaan rond piepkleine oliedruppeltjes staan en houden ze uit elkaar.",
+   "take": "Zelf mayonaise maken? Giet de olie in het begin druppel per druppel, zodat het eigeel elke nieuwe druppel kan omhullen.",
+   "deep": "## Hoe het werkt\n\nOlie en water mengen niet: laat je ze staan, dan drijft de olie bovenop. Mayonaise is een zogenaamde olie-in-wateremulsie. Miljoenen kleine oliedruppeltjes zweven in een dun laagje water, dat uit het eigeel en het azijn of citroensap komt. Door te kloppen breek je de olie in steeds kleinere druppels. Dat kost energie, want er ontstaat veel nieuw grensvlak tussen olie en water. Lecithine, een fosfolipide uit het eigeel, gaat precies op dat grensvlak zitten: de vetminnende staart steekt in de olie, de waterminnende kop in het water. Zo krijgt elke druppel een beschermend jasje en kunnen druppels niet samensmelten. Hoe meer druppels je in het weinige water perst, hoe moeilijker het geheel nog vloeit. Daarom wordt mayonaise dik.\n\n## Een voorbeeld\n\nBij een pak friet aan het frietkot krijg je een dikke klodder mayonaise die rechtop blijft staan, al is ze vooral olie. Maak je thuis mayonaise en giet je de olie er te snel bij, dan schift ze: je krijgt een dunne, glanzende saus met vette strepen. Dan zijn de druppels toch samengesmolten.\n\n## Wat onderzoek zegt\n\nHet Institute of Food Technologists legt uit dat olie meer dan 74 procent van een mayonaiserecept kan uitmaken. De doorlopende fase is dan niet meer dan een dun vliesje rond de vele druppels. Volgens America's Test Kitchen moet de olie traag toegevoegd worden zodat de lecithine de kleine druppels volledig kan omhullen. Onderzoekers van de Universiteit van Łódź wijzen erop dat ook eiwitten uit de dooier, zoals livetine en lipovitelline, de druppels stabiliseren, en dat dit beter lukt in een licht zuur milieu. Azijn of citroensap doet dus meer dan smaak geven.\n\n## Nuance of misverstand\n\nLecithine krijgt vaak alle eer, maar eigeel bevat een hele ploeg hulpstoffen. Het bevat ook cholesterol, dat juist de omgekeerde emulsie bevordert: water in olie. Daardoor kan een mayonaise bij slordig mengen omslaan. Schiften is dus geen mysterie, maar het moment waarop de beschermende laagjes het niet meer halen.\n\n## Wat je ermee doet\n\nBegin met eigeel, een scheutje azijn of citroensap en een beetje olie, en klop tot het bindt. Pas daarna mag de olie in een dun straaltje. Klop krachtig en blijf kloppen terwijl je giet. Schift het toch, dan begin je met een vers eigeel en klop je de mislukte saus er beetje bij beetje door, alsof het olie is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"10\" y=\"10\" width=\"340\" height=\"200\" rx=\"14\" fill=\"rgba(255,255,255,0.06)\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"180\" cy=\"110\" r=\"44\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"44;40;44\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">oliedruppel</text><g transform=\"rotate(0 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(30 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(60 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(90 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(120 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(150 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(180 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(210 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(240 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(270 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(300 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><g transform=\"rotate(330 180 110)\"><path d=\"M180 62 L180 50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"46\" r=\"4\" fill=\"#06d6a0\"/></g><circle cx=\"60\" cy=\"60\" r=\"14\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"160\" r=\"18\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"165\" r=\"11\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"60\" r=\"10\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"250\" y=\"30\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kop houdt van water</text><text x=\"250\" y=\"46\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">staart van olie</text><text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">water + azijn rondom</text></svg>",
+   "quiz": {
+    "q": "Wat houdt de oliedruppeltjes in mayonaise uit elkaar?",
+    "o": [
+     "Het zout lost de olie op",
+     "De koude olie bevriest",
+     "Lecithine en eiwitten uit het eigeel omhullen ze"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "IFT: Emulsions, when oil and water do mix",
+     "u": "https://www.ift.org/food-technology-magazine/emulsions-when-oil-and-water-do-mix"
+    },
+    {
+     "t": "America's Test Kitchen: How to make mayonnaise",
+     "u": "https://www.americastestkitchen.com/articles/7391-how-to-make-mayonnaise"
+    },
+    {
+     "t": "Universiteit van Łódź: laboratory-made mayonnaise",
+     "u": "https://www.uni.lodz.pl/en/news/details/the-most-festive-emulsion-in-the-world-laboratory-made-mayonnaise"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Gentse onderzoekers ontdekken hoe planten hun groeirem lossen",
+   "body": "Planten groeien pas als er genoeg suiker is. Onderzoekers van VIB en UGent tonen deze week in Science hoe ze dat meten: de signaalstof trehalose-6-fosfaat (T6P) werkt via TPS-II-eiwitten, die het rem-enzym SnRK1 vastklemmen. Bij veel suiker verandert dat complex van vorm en bereikt de rem zijn doelwitten niet meer.",
+   "take": "Een plant die stilstaat in de winter is niet lui: bij weinig suiker houdt een ingebouwde rem de groei bewust tegen.",
+   "deep": "## Hoe het werkt\n\nEen plant maakt suiker via fotosynthese. Maar groeien kost veel energie, dus moet ze voortdurend inschatten of er genoeg brandstof is. Het enzym SnRK1 werkt als een rem: bij suikertekort remt het groeiprocessen af, zodat de plant geen energie verspilt. De stof trehalose-6-fosfaat, kortweg T6P, stijgt mee met de hoeveelheid suiker en geldt als een soort suikermeter. Nu blijkt hoe die meter de rem lost. TPS-II-eiwitten voelen T6P en vormen een complex met SnRK1. Is er veel suiker, dan verandert T6P de vorm van dat complex, waardoor SnRK1 minder goed bij zijn doelwitten kan. De rem gaat los en de plant groeit.\n\n## Een voorbeeld\n\nDenk aan een groenteteelt in een Vlaamse serre op een donkere decemberdag. Er komt weinig licht binnen, dus er wordt weinig suiker gemaakt. Dan is het verstandig dat de plant haar groei afremt in plaats van haar reserves op te gebruiken. Op een zonnige dag draait het om. Dit voorbeeld is een vereenvoudiging, maar het toont welk probleem het mechanisme oplost.\n\n## Wat onderzoek zegt\n\nDe studie van Reis-Barata en collega's verscheen op 10 december 2026 in Science, met als titel 'Trehalose 6-phosphate-sensing proteins couple sucrose availability to plant growth'. Het werk kwam van VIB en de Universiteit Gent, samen met de University of Oxford, de NOVA-universiteit van Lissabon en het Max Planck Institute of Molecular Plant Physiology. Volgens VIB wist het lab al jaren dat TPS-II-eiwitten aan SnRK1 binden, maar niet waarom. Een betrokken onderzoeker wijst erop dat deze eiwitten tot een oude, wijdverspreide eiwitfamilie behoren.\n\n## Nuance of misverstand\n\nDit is fundamenteel onderzoek: er staat nog geen nieuwe tarwe- of maisvariëteit klaar. De auteurs zien wel een route naar gewassen die beter omgaan met de koolstof die ze vastleggen, en daardoor productiever en weerbaarder worden bij klimaatstress. Of dat in de praktijk lukt, moet nog blijken. Wat vaststaat: groei is voor een plant geen automatisch gevolg van licht, maar een beslissing die ze voortdurend bijstuurt.\n\n## Wat je ermee doet\n\nKijk anders naar je kamerplanten in de winter. Groeien ze nauwelijks, dan is dat vaak een gevolg van weinig licht en dus weinig suiker, niet van te weinig voeding. Extra mest geven helpt dan weinig. Meer licht wel, bijvoorbeeld een plekje dichter bij het raam.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"80\" width=\"80\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">suiker</text><text x=\"60\" y=\"118\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(T6P)</text><path d=\"M100 105 L150 105\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"12;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M150 100 L158 105 L150 110 Z\" fill=\"#ffd166\"/><rect x=\"160\" y=\"80\" width=\"80\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"200\" y=\"110\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">TPS-II</text><g><rect x=\"250\" y=\"80\" width=\"80\" height=\"50\" rx=\"8\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"290\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">rem</text><text x=\"290\" y=\"118\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">SnRK1</text><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-14 0;-14 0;0 0\" keyTimes=\"0;0.3;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/></g><path d=\"M290 140 L290 175\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M285 175 L290 183 L295 175 Z\" fill=\"#fff\"/><text x=\"290\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">groei<animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.3;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/></text><text x=\"180\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">veel suiker: de rem wordt vastgeklemd</text></svg>",
+   "quiz": {
+    "q": "Wat doet de suikersignaalstof T6P volgens het nieuwe onderzoek?",
+    "o": [
+     "Ze helpt de groeirem SnRK1 uitschakelen",
+     "Ze maakt bladeren groener",
+     "Ze zet suiker om in zetmeel"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "EurekAlert (VIB): How plants turn sugar into growth",
+     "u": "https://www.eurekalert.org/news-releases/1155230"
+    },
+    {
+     "t": "Phys.org: How plants match growth to sugar supply",
+     "u": "https://phys.org/news/2026-12-growth-sugar.html"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Snoozen maakt je 's ochtends niet suffer",
+   "body": "Onderzoekers van Stockholm University lieten 31 vaste snoozers twee nachten in een slaaplabo slapen: één keer met 30 minuten snoozen, één keer zonder. Met snoozen verloren ze maar zo'n 6 minuten slaap, werden ze niet uit diepe slaap gewekt en scoorden ze op denktests even goed of beter.",
+   "take": "Ben je een snoozer die makkelijk terug indommelt? Een halfuurtje snoozen hoeft niet slecht te zijn, zolang je totale nacht lang genoeg blijft.",
+   "deep": "## Hoe het werkt\n\nJe slaap verloopt in cycli van lichte en diepe slaap. Word je plots wakker uit diepe slaap, dan voel je je vaak suf en traag: slaapdronkenschap. Tegen de ochtend zit je meestal in lichtere slaap, maar een wekker kan je toch op een slecht moment wekken. Bij snoozen word je meerdere keren kort gewekt en dommel je telkens weer in. Daardoor verschuift je slaap naar lichtere stadia, en ben je bij het definitieve opstaan minder kans om uit diepe slaap gerukt te worden.\n\n## Een voorbeeld\n\nJe wekker gaat om 6.30 uur voor de trein naar Brussel. Je drukt op snooze, en nog eens, en staat om 7 uur op. Je voelt je schuldig, want overal lees je dat snoozen slecht is. Toch blijkt dat bij mensen zoals jij niet zo zwart-wit.\n\n## Wat onderzoek zegt\n\nTina Sundelin, Shane Landry en John Axelsson publiceerden in oktober 2023 in het Journal of Sleep Research de studie 'Is snoozing losing?'. In het tweede experiment sliepen 31 gewoontesnoozers twee nachten in een slaaplabo. De ene ochtend mochten ze 30 minuten snoozen, de andere moesten ze meteen opstaan. Met snoozen verloren ze gemiddeld ongeveer 6 minuten slaap, maar werden ze niet uit diepe slaap gewekt. Op cognitieve tests direct na het opstaan presteerden ze even goed of beter. Er waren geen duidelijke effecten op stresshormonen, slaperigheid, stemming of de opbouw van de nacht. Op één test was het voordeel na 40 minuten verdwenen.\n\n## Nuance of misverstand\n\nHet is een kleine studie, over één ochtend, met alleen mensen die al gewoon zijn te snoozen en makkelijk opnieuw inslapen. Sundelin zei zelf dat het om een vrij kleine studie gaat. Wie moeilijk terug inslaapt, of elke ochtend een uur snoozet, haalt er misschien geen voordeel uit. En snoozen lost geen slaaptekort op: dertig minuten onderbroken sluimeren is geen volwaardige slaap.\n\n## Wat je ermee doet\n\nZet je wekker niet absurd vroeg om daarna een uur te snoozen; dan steel je echte slaap. Snooze je graag een paar keer, beperk het dan tot ongeveer een halfuur. En voel je je elke ochtend kapot, kijk dan eerst naar je bedtijd en de lengte van je nacht, niet naar de snoozeknop.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 60 L340 60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 5\"/><text x=\"22\" y=\"52\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">wakker</text><path d=\"M20 170 L340 170\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 5\"/><text x=\"22\" y=\"188\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">diepe slaap</text><path d=\"M20 130 L120 130 L120 150 L170 150 L170 100 L200 100 L200 60 L215 60 L215 95 L250 95 L250 60 L265 60 L265 95 L300 95 L300 60 L340 60\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"520\" stroke-dashoffset=\"520\"><animate attributeName=\"stroke-dashoffset\" values=\"520;0;0\" keyTimes=\"0;0.7;1\" dur=\"7s\" repeatCount=\"indefinite\"/></path><path d=\"M200 30 L200 48\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"26\" r=\"5\" fill=\"#ffd166\"/><path d=\"M250 30 L250 48\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"26\" r=\"5\" fill=\"#ffd166\"/><path d=\"M300 30 L300 48\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"26\" r=\"5\" fill=\"#ffd166\"/><text x=\"250\" y=\"15\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wekker + 2x snooze</text><text x=\"130\" y=\"210\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lichtere slaap, ca. 6 min verlies</text></svg>",
+   "quiz": {
+    "q": "Hoeveel slaap verloren snoozers gemiddeld door 30 minuten te snoozen?",
+    "o": [
+     "Ongeveer een halfuur",
+     "Ongeveer een kwartier",
+     "Ongeveer 6 minuten"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Stockholm University: You don't lose if you snooze",
+     "u": "https://www.su.se/english/news/articles/2023-10-23-you-dont-lose-if-you-snooze"
+    },
+    {
+     "t": "Wiley: Is it ok to press the snooze button?",
+     "u": "https://newsroom.wiley.com/press-releases/press-release-details/2023/Is-it-ok-to-press-the-snooze-button/default.aspx"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Drie korte sprintjes per dag tellen echt mee",
+   "body": "Een team rond Emmanuel Stamatakis volgde 25.241 niet-sporters uit de UK Biobank met een polsmeter. Wie gemiddeld drie keer per dag één à twee minuten fel bewoog, zoals de trap oplopen of hard stappen, had in de bijna zeven jaar nadien 38 tot 40 procent minder kans om te overlijden.",
+   "take": "Neem vandaag drie keer de trap met flinke vaart, of stap een minuut stevig door naar de bus. Dat telt.",
+   "deep": "## Hoe het werkt\n\nBij fel bewegen werken je hart, longen en spieren dicht tegen hun grens. Onderzoekers noemen korte uitbarstingen tijdens het gewone leven 'vigorous intermittent lifestyle physical activity', kortweg VILPA. Het gaat om stukjes van hooguit één à twee minuten: de trap op lopen, met boodschappen een helling op stappen, de bus achterna lopen. Het idee is dat ook zulke korte pieken je conditie prikkelen, ook als je nooit sport.\n\n## Een voorbeeld\n\nJe werkt op de derde verdieping van een kantoor in Gent. Neem je 's ochtends, 's middags en na de lunch de trap in plaats van de lift, met flink tempo, dan zit je al aan drie van zulke momenten. Je hoeft er niet voor om te kleden en je komt niet bezweet aan.\n\n## Wat onderzoek zegt\n\nEmmanuel Stamatakis, Mark Hamer en collega's publiceerden in 2022 in Nature Medicine een analyse van 25.241 mensen uit de Britse UK Biobank, gemiddeld 61,8 jaar oud, die niet aan sport deden. Ze droegen een week lang een bewegingsmeter. Gemiddeld 6,9 jaar later waren er 852 overleden. Wie op de mediaan zat, drie korte felle momenten per dag, had 38 tot 40 procent minder risico op sterfte door alle oorzaken en kanker, en 48 tot 49 procent minder risico op sterfte door hart- en vaatziekten, vergeleken met wie zulke momenten niet had. Een mediane totale duur van 4,4 minuten per dag hing samen met 26 tot 30 procent minder risico op sterfte.\n\n## Nuance of misverstand\n\nDit is observationeel onderzoek: het toont een verband, geen bewezen oorzaak. Mensen die vaak fel bewegen, kunnen ook om andere redenen gezonder zijn, al probeerden de onderzoekers daarvoor te corrigeren. Het betekent ook niet dat vier minuten per dag de gewone beweegrichtlijnen vervangt. Het zegt wel dat kleine stukjes inspanning niet waardeloos zijn.\n\n## Wat je ermee doet\n\nBouw felle momenten in waar ze al passen: de trap, een stevige wandeling naar het station, fietsen tegen de wind in. Probeer een tempo waarbij praten moeilijk wordt, één à twee minuten lang. Heb je hartproblemen of ben je lang inactief geweest, overleg dan eerst met je huisarts.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 190 L80 190 L80 160 L120 160 L120 130 L160 130 L160 100 L200 100 L200 70 L240 70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle r=\"8\" fill=\"#ffd166\"><animateMotion path=\"M40 182 L80 182 L80 152 L120 152 L120 122 L160 122 L160 92 L200 92 L200 62 L240 62\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"140\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1-2 minuten fel bewegen</text><rect x=\"262\" y=\"150\" width=\"20\" height=\"40\" rx=\"4\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.2;0.8;1\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></rect><rect x=\"292\" y=\"150\" width=\"20\" height=\"40\" rx=\"4\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.2;0.8;1\" dur=\"6s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></rect><rect x=\"322\" y=\"150\" width=\"20\" height=\"40\" rx=\"4\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.2;0.8;1\" dur=\"6s\" begin=\"3.0s\" repeatCount=\"indefinite\"/></rect><text x=\"302\" y=\"212\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3 keer per dag</text><text x=\"300\" y=\"60\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">-38 à 40%</text><text x=\"300\" y=\"78\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sterfterisico</text></svg>",
+   "quiz": {
+    "q": "Hoe lang duurden de felle beweegmomenten in de VILPA-studie?",
+    "o": [
+     "Eén à twee minuten",
+     "Telkens een kwartier",
+     "Minstens een halfuur"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Stamatakis et al., Nature Medicine 2022 (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9800274/"
+    },
+    {
+     "t": "UK Biobank: VILPA and mortality",
+     "u": "https://www.ukbiobank.ac.uk/publications/association-of-wearable-device-measured-vigorous-intermittent-lifestyle-physical-activity-with-mortality/"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "147 DNA-plekken beïnvloeden je kans op slaapapneu",
+   "body": "De grootste genetische studie naar obstructieve slaapapneu, deze week in Nature Genetics, vergeleek DNA van ongeveer 1,5 miljoen mensen, onder wie meer dan 230.000 met apneu. Het team van QIMR Berghofer vond 147 risicoplekken, waarvan 141 nieuw. Na correctie voor gewicht bleven er 39 over die met slaapapneu samenhangen.",
+   "take": "Snurk je met adempauzes of ben je overdag doodmoe? Laat je testen, ook als je slank bent: gewicht is niet de enige risicofactor.",
+   "deep": "## Hoe het werkt\n\nBij obstructieve slaapapneu valt je keel tijdens de slaap telkens dicht. Je ademhaling stokt, het zuurstofgehalte daalt, en je hersenen wekken je even, meestal zonder dat je het merkt. Dat kan tientallen keren per uur gebeuren. Overgewicht is een bekende risicofactor, omdat extra weefsel de keel vernauwt. Maar het nieuwe onderzoek toont dat ook genen meespelen, en niet alleen via je gewicht. Veel van de gevonden plekken liggen in genen die te maken hebben met communicatie tussen zenuwcellen, wekreacties en de stabiliteit van de slaap.\n\n## Een voorbeeld\n\nJe partner zegt dat je 's nachts luid snurkt en soms even stopt met ademen. Overdag val je bijna in slaap bij een vergadering of in de zetel. Je bent niet zwaar, dus je denkt dat het geen apneu kan zijn. Toch kan het dat wel zijn.\n\n## Wat onderzoek zegt\n\nOnderzoekers van QIMR Berghofer in Australië publiceerden begin december 2026 in Nature Genetics de studie 'Genome-wide analyses identify 147 loci associated with obstructive sleep apnea'. Ze combineerden gegevens uit Australië, de Verenigde Staten, het Verenigd Koninkrijk, Canada en Finland, van ongeveer 1,5 miljoen mensen van Europese afkomst. Daarvan hadden er meer dan 230.000 slaapapneu. Ze vonden 147 genetische risicogebieden, 141 ervan nooit eerder beschreven. Na correctie voor genetische effecten van de BMI bleven 39 gebieden gelinkt aan apneu. Gewone genetische verschillen verklaren ongeveer 16 procent van de variatie in het onderliggende risico.\n\n## Nuance of misverstand\n\nZestien procent betekent ook dat het grootste deel van het risico níet door deze genen verklaard wordt: leeftijd, gewicht, de bouw van je keel en alcohol spelen mee. De studie ging alleen over mensen van Europese afkomst, dus de resultaten gelden niet zomaar voor iedereen. En er is geen gentest die je nu kan laten doen om je apneurisico te kennen. Snurken alleen is bovendien geen bewijs van apneu.\n\n## Wat je ermee doet\n\nLet op de signalen: adempauzes die iemand anders opmerkt, luid snurken en overdag zware slaperigheid. Bespreek ze met je huisarts, die je kan doorverwijzen naar een slaaponderzoek. Ook slanke mensen kunnen apneu hebben, en behandeling verbetert slaap en energie vaak sterk.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60 40 C40 80 40 140 60 180\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"d\" values=\"M60 40 C40 80 40 140 60 180;M60 40 C100 80 100 140 60 180;M60 40 C40 80 40 140 60 180\" dur=\"5s\" repeatCount=\"indefinite\"/></path><path d=\"M120 40 C140 80 140 140 120 180\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"d\" values=\"M120 40 C140 80 140 140 120 180;M120 40 C80 80 80 140 120 180;M120 40 C140 80 140 140 120 180\" dur=\"5s\" repeatCount=\"indefinite\"/></path><text x=\"90\" y=\"205\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">keel valt dicht</text><path d=\"M200 30 C240 60 260 60 300 30 M200 70 C240 40 260 40 300 70 M200 110 C240 140 260 140 300 110 M200 150 C240 120 260 120 300 150 M200 190 C240 210 260 210 300 190\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"230\" cy=\"52\" r=\"5\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.2;0.8;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"270\" cy=\"95\" r=\"5\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.2;0.8;1\" dur=\"6s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><circle cx=\"225\" cy=\"128\" r=\"5\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.2;0.8;1\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"275\" cy=\"170\" r=\"5\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.2;0.8;1\" dur=\"6s\" begin=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"330\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"end\">147</text><text x=\"330\" y=\"106\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">risico-</text><text x=\"330\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">plekken</text></svg>",
+   "quiz": {
+    "q": "Hoeveel van het onderliggende risico op slaapapneu verklaren gewone genetische verschillen ongeveer?",
+    "o": [
+     "Bijna alles",
+     "Ongeveer 16 procent",
+     "Minder dan 1 procent"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Medical Xpress: Large sleep apnea genetics study",
+     "u": "https://medicalxpress.com/news/2026-12-large-apnea-genetics-uncovers-factors.html"
+    },
+    {
+     "t": "Scimex: Largest sleep apnoea genetics study",
+     "u": "https://www.scimex.org/newsfeed/largest-sleep-apnoea-genetics-study-uncovers-risk-factors-beyond-body-weight"
+    },
+    {
+     "t": "Nature Genetics: 147 loci for obstructive sleep apnea",
+     "u": "https://www.nature.com/articles/s41588-026-02881-8"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Waarom de secondewijzer even lijkt stil te staan",
+   "body": "Kijk je plots naar een klok, dan lijkt de eerste seconde langer te duren dan de volgende. Britse onderzoekers rond Kielan Yarrow en Patrick Haggard toonden in 2001 in Nature waarom: je brein vult de korte blinde periode tijdens je oogsprong achteraf op met het beeld waarop je ogen landen.",
+   "take": "Lijkt de klok even te haperen als je ernaar kijkt? Niets kapot: tel gewoon vanaf de tweede tik.",
+   "deep": "## Hoe het werkt\n\nJe ogen bewegen niet vloeiend over de wereld, maar in snelle sprongetjes, saccades. Tijdens zo'n sprong is je beeld wazig en dempt je brein wat je ziet, anders zou de wereld voortdurend schokken. Toch ervaar je geen gaten in je zicht. Volgens Yarrow en collega's lost je brein dat op door het nieuwe beeld als het ware terug te dateren tot net voor de sprong begon. Kijk je naar een tikkende klok, dan telt die verborgen tijd mee bij de eerste seconde die je ziet. Die lijkt daardoor langer. Dat effect heet chronostase, letterlijk: tijd die stilstaat.\n\n## Een voorbeeld\n\nJe zit in een examenzaal en kijkt even op naar de grote klok aan de muur. Even lijkt het of de secondewijzer blijft hangen, alsof de klok stilvalt. Daarna tikt hij gewoon verder. Hetzelfde kan je ervaren met de digitale klok op je gsm.\n\n## Wat onderzoek zegt\n\nKielan Yarrow, Patrick Haggard, Ron Heal, Peter Brown en John Rothwell publiceerden in 2001 in Nature het artikel 'Illusory perceptions of space and time preserve cross-saccadic perceptual continuity'. Proefpersonen die met hun ogen naar een stil tikkende klok sprongen, zagen de secondewijzer langer dan normaal stilstaan. De illusie verdween als het doel tijdens de oogsprong onverwacht verplaatst werd. Ze leek niet af te hangen van de verschuiving van aandacht die bij een oogsprong hoort. Latere studies vonden dat de illusie groter wordt naarmate de oogsprong langer duurt.\n\n## Nuance of misverstand\n\nDe klok staat niet echt stil en je tijdsgevoel is niet kapot. Het is een slim bijeffect van een systeem dat je beeld stabiel en doorlopend houdt. Er is wel nog discussie over het precieze mechanisme. Een overzicht van David Eagleman uit 2008 beschrijft de verklaring als: het beeld waarop je ogen landen, vult de tijdsopening achteraf op.\n\n## Wat je ermee doet\n\nGebruik het als klein experiment: kijk weg van een analoge klok met secondewijzer en spring er dan met je ogen naar terug. Let op hoe lang die eerste seconde voelt. Het is een mooi bewijs dat wat je waarneemt een reconstructie van je brein is, geen rechtstreekse livestream.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"260\" cy=\"110\" r=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M260 110 L260 60\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 260 110;6 260 110;12 260 110;18 260 110\" keyTimes=\"0;0.45;0.75;1\" calcMode=\"discrete\" dur=\"4s\" repeatCount=\"indefinite\"/></path><circle cx=\"260\" cy=\"110\" r=\"4\" fill=\"#ffd166\"/><circle cx=\"60\" cy=\"110\" r=\"16\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"66\" cy=\"110\" r=\"6\" fill=\"#fff\"/><path d=\"M84 110 L190 110\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M190 105 L198 110 L190 115 Z\" fill=\"#06d6a0\"/><text x=\"140\" y=\"95\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oogsprong</text><text x=\"140\" y=\"135\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">beeld achteraf</text><text x=\"140\" y=\"150\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ingevuld</text><text x=\"260\" y=\"195\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">eerste tik duurt langer</text></svg>",
+   "quiz": {
+    "q": "Wanneer verdween de klokillusie in het onderzoek van Yarrow?",
+    "o": [
+     "Als het doel tijdens de oogsprong verplaatst werd",
+     "Als de kamer donker was",
+     "Als proefpersonen hardop telden"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "City, University of London: Yarrow et al. 2001 (Nature)",
+     "u": "https://openaccess.city.ac.uk/id/eprint/333/"
+    },
+    {
+     "t": "PMC: follow-up on saccadic chronostasis",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1266050"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Wanneer je herhaalt, bepaalt hoelang je het onthoudt",
+   "body": "Meer dan 1.350 mensen leerden een reeks feitjes, herhaalden die na een pauze tot 3,5 maanden en werden tot een jaar later getest. Cepeda en collega's vonden in 2008: hoe langer je iets wil onthouden, hoe langer de ideale pauze. Voor een toets na een week lag die op 20 tot 40 procent van die week.",
+   "take": "Examen over een week? Herhaal na één à twee dagen. Wil je het een jaar kennen, herhaal dan na enkele weken.",
+   "deep": "## Hoe het werkt\n\nNa het leren begin je te vergeten. Herhaal je meteen, dan voelt het makkelijk, maar je brein doet weinig moeite. Laat je wat tijd tussen, dan moet je de informatie echt terughalen, en dat versterkt het geheugenspoor. Dat heet het spreidingseffect. Er is wel een grens: wacht je te lang, dan ben je te veel vergeten en begin je bijna opnieuw. De kunst is de juiste pauze te kiezen voor hoelang je de kennis nodig hebt.\n\n## Een voorbeeld\n\nEen student in Leuven heeft in juni examens. Tijdens de blok herhaalt ze elk vak één keer vlak na het studeren en nog eens de avond voor het examen. Dat werkt voor het examen, maar in september is veel weg. Wie de leerstof ook na de zomer nodig heeft, plant beter een paar herhalingen met grotere tussenpozen.\n\n## Wat onderzoek zegt\n\nNicholas Cepeda, Edward Vul, Doug Rohrer, John Wixted en Hal Pashler publiceerden in 2008 in Psychological Science een studie met meer dan 1.350 deelnemers. Die leerden een reeks feiten en kregen na een pauze van tot 3,5 maanden een herhaling. De eindtoets volgde tot een jaar later. Een langere pauze verbeterde eerst de prestaties en deed ze daarna geleidelijk dalen. Hoe langer de tijd tot de toets, hoe langer de beste pauze. Uitgedrukt als deel van die tijd daalde de ideale pauze van ongeveer 20 tot 40 procent bij een toets na een week, naar ongeveer 5 tot 10 procent bij een toets na een jaar.\n\n## Nuance of misverstand\n\nEr bestaat geen magisch getal. De ideale pauze schuift mee met hoelang je iets wil onthouden, en het verband is niet rechtlijnig. Te lang wachten kost ook prestaties, al is dat verlies meestal kleiner dan te vroeg herhalen. De studie ging over feitenkennis; voor vaardigheden of begrip kunnen andere regels gelden.\n\n## Wat je ermee doet\n\nPlan herhalingen in je agenda in plaats van alles in één ruk te stampen. Voor een toets over een week: herhaal na een dag of twee. Voor kennis die een jaar moet blijven hangen: herhaal na drie à vijf weken. Herhaal door jezelf te bevragen, niet door enkel te herlezen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 190 L340 190 M30 190 L30 20\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"185\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tijd</text><text x=\"36\" y=\"18\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">onthouden</text><path d=\"M30 40 C60 120 80 140 100 150 L100 50 C140 100 170 115 200 120 L200 55 C250 80 300 90 340 95\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"600\" stroke-dashoffset=\"600\"><animate attributeName=\"stroke-dashoffset\" values=\"600;0;0\" keyTimes=\"0;0.75;1\" dur=\"7s\" repeatCount=\"indefinite\"/></path><path d=\"M30 40 C80 140 160 170 340 180\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 5\"/><text x=\"100\" y=\"42\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">herhaal</text><text x=\"200\" y=\"46\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">herhaal</text><text x=\"330\" y=\"85\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">gespreid</text><text x=\"330\" y=\"172\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">één keer</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er met de ideale herhaalpauze als je iets langer wil onthouden?",
+    "o": [
+     "Ze blijft altijd één dag",
+     "Ze wordt korter",
+     "Ze wordt langer"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "PubMed: Cepeda et al. 2008, Spacing effects in learning",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/19076480/"
+    },
+    {
+     "t": "eScholarship: volledige tekst Cepeda et al.",
+     "u": "https://escholarship.org/uc/item/1n15d7xr.pdf"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Je muur, venster en kelder spreken Latijn",
+   "body": "Woorden voor stenen bouw namen onze voorouders over uit het Latijn: muur komt van murus, venster van fenestra, kelder van cellarium, tegel van tegula en straat van strata uit via strata. Het eigen Germaanse woord wand hoort bij winden: het ging oorspronkelijk om gevlochten wanden.",
+   "take": "Zie je in Tongeren de Romeinse stadsmuur, denk dan even: ook het woord muur kwam met de Romeinen mee.",
+   "deep": "## Hoe het werkt\n\nAls twee culturen elkaar ontmoeten, lenen ze vooral woorden voor dingen die nieuw zijn. De Romeinen brachten steenbouw, dakpannen, kelders en verharde wegen naar onze streken. De woorden reisden mee. Muur gaat via het Middelnederlands terug op het Latijnse murus. Venster komt van fenestra, kelder van cellarium, een koele opslagruimte, en tegel van tegula. Bij kelder kwam er later een d bij: keller werd kelder, net zoals zolder uit solarium via soller ontstond. Het Germaanse woord wand bestond al. Het is verwant met winden in de zin van draaien en vlechten, en verwees naar wanden van gevlochten twijgen.\n\n## Een voorbeeld\n\nWandel door Tongeren, de oudste stad van België, en je ziet nog resten van de Romeinse stadsmuur. Thuis zit je dan tussen je muren, kijk je door je venster naar de straat en haal je iets uit de kelder. In die ene zin zitten vier woorden die ooit Latijn waren.\n\n## Wat onderzoek zegt\n\nHet oude etymologische woordenboek van Franck en Van Wijk zegt bij muur dat het uit Latijn murus ontleend is, en noemt meteen andere bouwwoorden: kamer, kelder, paal, poort, post, tegel, venster en zolder. Een artikel in het tijdschrift Taal en Tongval over Romeinse bouwkunst somt nog meer op, zoals kalk, mortel, pleister en molen. De Amerikaanse taalkundige Anatoly Liberman legt op de blog van Oxford University Press uit dat het Engelse street, ons straat en het Duitse Strasse allemaal teruggaan op Latijn strata, uit de uitdrukking via strata.\n\n## Nuance of misverstand\n\nNiet elk Latijns leenwoord kwam rechtstreeks van Romeinse soldaten of bouwers. Sommige woorden kwamen later binnen, bijvoorbeeld via de kerk of geleerden. Taalkundigen spreken daarom liever van Latijnse dan van Romeinse leenwoorden, tenzij de datering zeker is. Ook bij tegel is de precieze route niet helemaal duidelijk.\n\n## Wat je ermee doet\n\nKijk eens rond in je huis en zoek de Latijnse sporen: muur, venster, kelder, zolder, tegel, kamer. En let op het verschil tussen wand en muur: het ene is een oud Germaans woord voor een gevlochten scheiding, het andere een geleend woord voor stenen bouw.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"60\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"80\" y=\"60\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"120\" y=\"60\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"160\" y=\"60\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"85\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"180\" y=\"85\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"110\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"160\" y=\"110\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"135\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"135\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"140\" y=\"135\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"180\" y=\"135\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"40\" y=\"160\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"80\" y=\"160\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"120\" y=\"160\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"160\" y=\"160\" width=\"38\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"85\" width=\"80\" height=\"50\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"140\" y=\"115\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">venster</text><text x=\"140\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">muur</text><g><text x=\"290\" y=\"70\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">murus</text><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.15;0.85;1\" dur=\"8s\" repeatCount=\"indefinite\"/></g><g><text x=\"290\" y=\"110\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">fenestra</text><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.15;0.85;1\" dur=\"8s\" begin=\"1s\" repeatCount=\"indefinite\"/></g><g><text x=\"290\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tegula</text><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.15;0.85;1\" dur=\"8s\" begin=\"2s\" repeatCount=\"indefinite\"/></g><text x=\"290\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">cellarium</text><text x=\"290\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Latijn</text><path d=\"M240 110 L200 110\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M200 105 L192 110 L200 115 Z\" fill=\"#06d6a0\"/></svg>",
+   "quiz": {
+    "q": "Van welk Latijns woord komt ons 'venster'?",
+    "o": [
+     "Vestis",
+     "Fenestra",
+     "Ventus"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "DBNL: Franck-Van Wijk over muur en bouwwoorden",
+     "u": "https://dbnl.org/tekst/_ver016196701_01/_ver016196701_01_0027.php"
+    },
+    {
+     "t": "DBNL, Taal en Tongval: Romeinse bouwkunst",
+     "u": "https://dbnl.org/tekst/_taa014199801_01/_taa014199801_01_0057.php"
+    },
+    {
+     "t": "OUP blog (Anatoly Liberman): street",
+     "u": "https://blog.oup.com/?p=137744"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Gezellig begon gewoon bij de gezel",
+   "body": "Het woord waar anderstaligen op stuklopen, is eenvoudig gebouwd: gezel plus -ig. In het Middelnederlands schreef men gesellich. Een gezel was een metgezel, een kameraad, en later ook een vakman die zijn leertijd had afgerond. Het Duitse gesellig, dat 'graag in gezelschap' betekent, is er familie van.",
+   "take": "Wil je 'gezellig' uitleggen aan een anderstalige? Begin bij gezel: het gevoel dat je onder vrienden zit.",
+   "deep": "## Hoe het werkt\n\nNederlands maakt makkelijk bijvoeglijke naamwoorden door -ig achter een zelfstandig naamwoord te zetten: zon wordt zonnig, bloed wordt bloedig, gezel wordt gezellig. Gezel gaat via het Middelnederlandse geselle en het Oudnederlandse gisello terug op een Germaanse vorm. De kernbetekenis was metgezel of vriend. Uit dezelfde stam komen woorden die je dagelijks gebruikt: gezelschap, metgezel, gezellin. Gezellig betekent dus letterlijk iets als 'zoals onder gezellen', en daaruit groeide de betekenis die we nu kennen: knus, warm, prettig samen. Het woord beschrijft dus van oorsprong niet een plek of een ding, maar mensen die graag bij elkaar zijn.\n\n## Een voorbeeld\n\nJe zit met vrienden in een bruin café in Gent, het regent buiten, er brandt een kaars op tafel. Iemand zegt: 'Dit is gezellig.' Een Engelstalige collega zoekt naar een vertaling en vindt er geen enkele die helemaal past: cosy, nice, convivial, het is telkens maar een deel.\n\n## Wat onderzoek zegt\n\nWoordenboeken als Wiktionary geven gezellig als afleiding van gezel met het achtervoegsel -ig, uit Middelnederlands gesellich, en verwant met het Duitse gesellig. Gezel heeft als hoofdbetekenis metgezel of vriend, en als oudere betekenis gezel in de zin van vakman. In het gildesysteem van de middeleeuwen was een gezel iemand die zijn leertijd als leerling had afgerond, maar nog geen meester was. Gezellen vormden een groep rond een meester, wat het woord een sterke klank van erbij horen gaf.\n\n## Nuance of misverstand\n\nGezellig wordt vaak voorgesteld als typisch Nederlands, maar het wordt ook in Vlaanderen volop gebruikt, en het Duits heeft met gesellig een nauw verwant woord. Gezellig is ook niet hetzelfde als het Deense hygge, al worden ze vaak samen genoemd. Het gaat bij gezellig meer om samenzijn dan om het interieur.\n\n## Wat je ermee doet\n\nGebruik de woordfamilie bewust: gezelschap, metgezel, gezellig. Wie een anderstalige het woord wil uitleggen, kan het best beginnen bij de gezel: niet bij kaarsjes en dekentjes, maar bij het gevoel dat je je onder kameraden goed voelt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><g><text x=\"70\" y=\"110\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"16\" text-anchor=\"middle\">gezel</text></g><text x=\"150\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"16\" text-anchor=\"middle\">+</text><text x=\"200\" y=\"110\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"16\" text-anchor=\"middle\">-ig</text><path d=\"M230 105 L270 105\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M270 100 L278 105 L270 110 Z\" fill=\"#fff\"/><text x=\"320\" y=\"110\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">gezellig</text><circle cx=\"40\" cy=\"170\" r=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;20 0;0 0\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"100\" cy=\"170\" r=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-20 0;0 0\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"70\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">metgezellen</text><text x=\"200\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maakt bijvoeglijk</text><text x=\"200\" y=\"165\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">naamwoord</text><text x=\"180\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Middelnederlands: gesellich</text></svg>",
+   "quiz": {
+    "q": "Welk woord zit er verstopt in 'gezellig'?",
+    "o": [
+     "Gezel, een metgezel",
+     "Zeil, van een schip",
+     "Zeel, een touw"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Wiktionary (via Kaikki): gezellig",
+     "u": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/g/ge/gezellig.html"
+    },
+    {
+     "t": "Wiktionary (via Kaikki): gezel",
+     "u": "https://kaikki.org/dictionary/Dutch/meaning/g/ge/gezel.html"
+    },
+    {
+     "t": "Wikipedia: Gezelligheid",
+     "u": "https://en.wikipedia.org/wiki/Gezelligheid"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Amerikaanse centrale bank draait de rentekraan verder dicht",
+   "body": "Op 9 december 2026 verhoogde de Federal Reserve haar beleidsrente met 0,25 procentpunt, naar een vork van 4 tot 4,25 procent. Alle twaalf stemgerechtigden stemden voor. Het is de tweede verhoging dit jaar, na september. De reden: de inflatie blijft te hoog. De mediane prognose wijst op 4,6 procent eind 2027.",
+   "take": "Heb je dollarbeleggingen? Kijk na elke Fed-vergadering naar de 'dot plot': die toont waar beleidsmakers de rente zien gaan.",
+   "deep": "## Hoe het werkt\n\nDe Federal Reserve, de centrale bank van de Verenigde Staten, stuurt de economie vooral met één cijfer: de federal funds rate. Dat is de rente waartegen banken elkaar voor één nacht reserves lenen. De Fed legt daar een vork voor vast en duwt de marktrente erin, onder meer via de rente die ze zelf betaalt op reserves die banken bij haar aanhouden. Stijgt die basisrente, dan worden leningen voor bedrijven en gezinnen op termijn duurder. Er wordt minder geleend en uitgegeven, waardoor de prijsdruk afneemt. Dat werkt traag: het effect sijpelt pas na maanden door.\n\n## Een voorbeeld\n\nStel dat je in Vlaanderen een wereldwijd indexfonds hebt, waarvan een groot deel in Amerikaanse aandelen zit, of dat je een obligatiefonds in dollar bezit. Een hogere Amerikaanse rente maakt nieuwe dollarobligaties aantrekkelijker, maar bestaande obligaties zakken in waarde. Voor je spaarboekje of je hypotheek in euro beslist niet de Fed, maar de Europese Centrale Bank. Die volgt de Fed niet automatisch.\n\n## Wat onderzoek zegt\n\nHet rentecomité (FOMC) besliste op 9 december 2026 unaniem, met 12 stemmen tegen 0, om de vork te verhogen van 3,75 tot 4 procent naar 4 tot 4,25 procent. In de verklaring staat dat de inflatie hoog blijft en dat de stap moet helpen om ze terug naar het doel van 2 procent te brengen. Voorzitter Kevin Warsh zei volgens persverslagen dat 52 procent van de onderdelen van de PCE-prijsindex nog steeds sneller dan 3 procent per jaar stijgt. In de nieuwe prognoses verwachten de beleidsmakers 3,7 procent PCE-inflatie voor 2026 en 3,3 procent kerninflatie. De mediane verwachting voor de beleidsrente eind 2027 steeg naar 4,6 procent, tegenover 4,1 procent in september. De volgende beslissing valt op 27 januari 2027.\n\n## Nuance of misverstand\n\nDe 'dot plot', de grafiek met de renteverwachting van elk lid, is geen belofte. Tussen september en december schoof de mediaan voor 2027 al een halve procentpunt op. Verslagen verschillen ook over hoeveel extra verhogingen er precies in zitten. Behandel de prognose dus als een momentopname van wat beleidsmakers nu denken, niet als een plan.\n\n## Wat je ermee doet\n\nWeet welk deel van je beleggingen in dollar of in Amerikaanse obligaties zit. Verander niets op basis van één vergadering: de markt prijst zulke stappen vaak al vooraf in. Gebruik de beslissing vooral om te begrijpen waarom obligatiekoersen of de dollar bewegen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"180\" x2=\"200\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"70\" y=\"80\" width=\"40\" height=\"100\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"90\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sept: 3,75–4%</text><rect x=\"140\" y=\"80\" width=\"40\" height=\"100\" fill=\"rgba(255,209,102,0.35)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"y\" values=\"80;74;74;80\" keyTimes=\"0;0.3;0.8;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"height\" values=\"100;106;106;100\" keyTimes=\"0;0.3;0.8;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"160\" y=\"198\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dec: 4–4,25%</text><text x=\"125\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">beleidsrente +0,25</text><path d=\"M230 110 L330 110\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"8 8\"><animate attributeName=\"stroke-dashoffset\" values=\"0;-32\" dur=\"1s\" repeatCount=\"indefinite\"/><animate attributeName=\"stroke-opacity\" values=\"1;0.35;0.35;1\" keyTimes=\"0;0.3;0.8;1\" dur=\"5s\" repeatCount=\"indefinite\"/></path><path d=\"M330 104 L340 110 L330 116 Z\" fill=\"#06d6a0\"/><text x=\"285\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lenen en uitgeven</text><text x=\"285\" y=\"134\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">duurder, dus trager</text><text x=\"285\" y=\"165\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">doel: inflatie</text><text x=\"285\" y=\"180\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">terug naar 2%</text></svg>",
+   "quiz": {
+    "q": "Waarheen verhoogde de Fed haar beleidsrente op 9 december 2026?",
+    "o": [
+     "Naar een vork van 4 tot 4,25 procent",
+     "Naar precies 2 procent, het inflatiedoel",
+     "Naar 4,6 procent, in één keer"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Federal Reserve: persbericht 9 december 2026",
+     "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "t": "Federal Reserve: projecties december 2026",
+     "u": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf"
+    },
+    {
+     "t": "Central Banking: Fed delivers 25bp hike",
+     "u": "https://www.centralbanking.com/node/7978186"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Wie het vaakst handelt, houdt het minst over",
+   "body": "Brad Barber en Terrance Odean volgden 66.465 Amerikaanse gezinnen met een rekening bij een discountbroker, van 1991 tot 1996. Het gemiddelde gezin draaide 75 procent van zijn portefeuille per jaar om. Het vijfde dat het meest handelde, haalde netto 11,4 procent per jaar. De markt bracht toen 17,9 procent op.",
+   "take": "Tel hoeveel aan- en verkopen je dit jaar deed en wat die aan kosten en taks kostten. Kies daarna één vast koopmoment per maand.",
+   "deep": "## Hoe het werkt\n\nElke transactie kost geld, ook als de app 'gratis' zegt. Je betaalt een makelaarsloon, je koopt net iets duurder en verkoopt net iets goedkoper dan de middenkoers (de spread), en in België betaal je beurstaks. Wie zelden handelt, betaalt die kosten zelden. Wie vaak wisselt, moet telkens beter kiezen dan de markt om alleen al die kosten terug te verdienen. Barber en Odean zagen dat actieve beleggers vóór kosten ongeveer even goed presteerden als rustige. Het verschil zat in wat de transacties kostten.\n\n## Een voorbeeld\n\nEen Vlaamse belegger opent een brokerapp en volgt elke dag het nieuws. Hij verkoopt een aandeel na slecht nieuws en koopt een ander dat in de kranten staat. Na een jaar heeft hij veertig transacties gedaan. Zijn buurvrouw koopt maandelijks hetzelfde wereldwijde indexfonds en kijkt verder niet. Ook als hun aandelen gemiddeld evenveel stijgen, houdt zij meer over.\n\n## Wat onderzoek zegt\n\nHet onderzoek verscheen in 2000 in de Journal of Finance onder de veelzeggende titel 'Trading Is Hazardous to Your Wealth'. De auteurs bekeken de rekeningen van 66.465 huishoudens bij een grote Amerikaanse discountbroker tussen 1991 en 1996. Het gemiddelde huishouden haalde 16,4 procent per jaar en verving jaarlijks 75 procent van zijn aandelen. De huishoudens die het meest handelden, kwamen netto uit op 11,4 procent, terwijl de markt 17,9 procent opbracht. Barber en Odean wijzen overmoed aan als belangrijke verklaring: beleggers denken dat ze meer weten dan ze echt weten.\n\n## Nuance of misverstand\n\nDe studie dateert uit een tijd waarin transacties veel duurder waren dan nu, dus het exacte verschil geldt vandaag niet meer. Verschillende versies van het artikel geven ook iets andere cijfers. Sommige economen vinden dat een deel van het gedrag rationeel te verklaren is. Maar spread en beurstaks verdwijnen niet, en de les blijft: veel handelen moet zichzelf eerst terugverdienen.\n\n## Wat je ermee doet\n\nBekijk je overzicht van het afgelopen jaar en tel alle kosten samen. Spreek met jezelf af dat je alleen op vaste momenten koopt en niet verkoopt na één nieuwsbericht. Schrijf bij elke transactie op waarom je ze doet: dat remt impulsen af.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"60\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">rustig</text><text x=\"60\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">druk</text><line x1=\"95\" y1=\"55\" x2=\"320\" y2=\"55\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"2 6\"/><line x1=\"95\" y1=\"135\" x2=\"320\" y2=\"135\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"2 6\"/><circle cx=\"100\" cy=\"55\" r=\"9\" fill=\"#06d6a0\"><animate attributeName=\"cx\" values=\"100;310\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"100\" cy=\"135\" r=\"9\" fill=\"#ffd166\"><animate attributeName=\"cx\" values=\"100;250\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"150\" cy=\"140\" r=\"3\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"140;185\" dur=\"1.5s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"200\" cy=\"140\" r=\"3\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"140;185\" dur=\"1.5s\" begin=\"0.5s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"1.5s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"240\" cy=\"140\" r=\"3\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"140;185\" dur=\"1.5s\" begin=\"1s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"1.5s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><text x=\"200\" y=\"205\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kosten bij elke transactie</text><text x=\"320\" y=\"40\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">markt 17,9%</text><text x=\"320\" y=\"120\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">actiefste 11,4%</text></svg>",
+   "quiz": {
+    "q": "Waardoor bleven de actiefste beleggers bij Barber en Odean vooral achter?",
+    "o": [
+     "Ze kozen systematisch slechtere bedrijven",
+     "Hun transactiekosten aten het rendement op",
+     "Ze belegden alleen in obligaties"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Barber & Odean, The Common Stock Investment Performance of Individual Investors",
+     "u": "https://faculty.haas.berkeley.edu/odean/papers/returns/Returns.html"
+    },
+    {
+     "t": "Journal of Finance 2000 (RePEc)",
+     "u": "https://econpapers.repec.org/RePEc:bla:jfinan:v:55:y:2000:i:2:p:773-806"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Je eigen beurs is kleiner dan je gevoel zegt",
+   "body": "Volgens Vanguard (2017) staken Amerikanen 79 procent van hun aandelen in eigen land, terwijl de VS toen 50 procent van de wereldbeurs vormden. Canadezen hielden 59 procent thuis voor 3 procent wereldaandeel, Australiërs 67 procent voor 2 procent. België weegt in de brede MSCI-wereldindex ACWI IMI amper 0,27 procent.",
+   "take": "Bekijk welk deel van je aandelen Belgisch is en vergelijk het met de wereldindex. Is het veel meer, beslis dan bewust of je dat wilt.",
+   "deep": "## Hoe het werkt\n\nBeleggers kopen graag wat ze kennen. Bedrijven uit eigen land zie je in de winkel, in de krant en op de beurs van Brussel. Dat voelt veiliger, ook al is het risico niet kleiner. Economen noemen dat home bias: je eigen land zwaarder laten wegen dan zijn plaats in de wereldeconomie. Het gevolg is minder spreiding. Gaat het slecht met de economie van je land, dan krijg je meerdere klappen tegelijk.\n\n## Een voorbeeld\n\nEen Vlaamse spaarder heeft aandelen KBC, AB InBev en Proximus. Hij werkt in België, zijn huis staat in België en zijn pensioen hangt aan de Belgische economie. Een flink deel van zijn vermogen hangt zo aan één klein land. In de wereldindex is België maar een fractie: volgens MSCI ongeveer 0,27 procent van de brede index ACWI IMI in juni 2026.\n\n## Wat onderzoek zegt\n\nVanguard vergeleek in februari 2017 in de studie 'The global case for strategic asset allocation and an examination of home bias' het gewicht van landen op de wereldbeurs met wat beleggers er thuis aanhouden. De VS waren 50 procent van de wereldmarkt, maar Amerikanen hielden 79 procent in eigen land. Het VK was 7 procent van de markt, met 26 procent thuis. Japan: 7 procent markt, 55 procent thuis. Canada: 3 procent markt, 59 procent thuis. Australië: 2 procent markt, 67 procent thuis. Hoe kleiner het land, hoe groter de kloof. In later onderzoek voor Canada kwam Vanguard opnieuw op ongeveer de helft van de aandelen in eigen land uit.\n\n## Nuance of misverstand\n\nEen beetje voorkeur voor eigen land of eigen munt kan verstandig zijn. Je kosten zijn in euro, dus beleggingen in euro schommelen minder voor jou. Vanguard zelf raadt Canadezen niet 3 maar ongeveer 30 procent eigen aandelen aan. Ook een wereldindex is niet perfect gespreid: de VS wegen er heel zwaar in. Het gaat dus niet om nul procent België, maar om een bewuste keuze.\n\n## Wat je ermee doet\n\nZet je aandelen in een lijstje per land of regio. Vergelijk met een wereldindex. Wil je bewust meer Europa of België, prima, maar beslis het, in plaats van het te laten gebeuren omdat de namen vertrouwd klinken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">aandeel eigen land</text><text x=\"30\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">wereld</text><rect x=\"100\" y=\"60\" width=\"220\" height=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"60\" width=\"7\" height=\"18\" fill=\"#ffd166\"/><text x=\"320\" y=\"96\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">Canada: 3%</text><text x=\"30\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">Canadezen</text><rect x=\"100\" y=\"120\" width=\"220\" height=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"120\" width=\"7\" height=\"18\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"7;130;130;7\" keyTimes=\"0;0.4;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"320\" y=\"156\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">thuis: 59%</text><text x=\"180\" y=\"195\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">België in de wereldindex: 0,27%</text></svg>",
+   "quiz": {
+    "q": "Hoeveel procent van hun aandelen hielden Canadezen volgens Vanguard in eigen land?",
+    "o": [
+     "Ongeveer 3 procent, zoals hun wereldaandeel",
+     "Ongeveer 26 procent",
+     "Ongeveer 59 procent"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Alpha Architect: Global impact of investor home country bias",
+     "u": "https://alphaarchitect.com/2019/12/05/global-impact-of-investor-home-country-bias/"
+    },
+    {
+     "t": "Vanguard Canada: Are Canadians investing too close to home?",
+     "u": "https://vanguard.ca/en/investor/are_Canadians_investing_too_close_to_home"
+    },
+    {
+     "t": "MSCI: geographic breakdown of the ACWI IMI",
+     "u": "https://www.msci.com/downloads/web/msci-com/research-and-insights/video/acwi-imi-complete-geographic-breakdown/A%20Complete%20Geographic%20Breakdown%20of%20the%20MSCI%20ACWI%20IMI.pdf"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "AI-kerstspot van Coca-Cola wint, dankzij trucks uit 1995",
+   "body": "Testbureau System1 publiceerde op 9 december zijn eindklassement van Britse kerstreclames. Coca-Cola's met generatieve AI gemaakte 'Holidays Are Coming' won met 5,9 sterren en een Spike-score van 1,70, net voor Morrisons (1,68). Het was de enige AI-spot in de top tien. System1 schrijft de zege toe aan decennia consistente merkcodes, niet aan de techniek.",
+   "take": "Kies herkenbare merkelementen zoals een kleur, figuur of deuntje en hou ze jarenlang vast. Vernieuw de uitvoering, niet de codes.",
+   "deep": "## Hoe het werkt\n\nSystem1 toont reclamespots aan panels van gewone kijkers en meet hoe ze zich voelen. Daaruit volgen twee scores. De sterren (1 tot 6) voorspellen de groei van het merk op lange termijn, de Spike-score het verkoopeffect op korte termijn. Bij gelijke sterren beslist de Spike. Een spot scoort vooral goed als kijkers iets voelen en meteen weten van welk merk hij is. Dat laatste lukt het best met vaste merkcodes: elementen die je na jaren herkent zonder het logo te zien.\n\n## Een voorbeeld\n\nDe rode Coca-Cola-trucks met duizenden lichtjes en het deuntje 'Holidays are coming' zijn zulke codes. Het reclamebureau W.B. Doner maakte de eerste versie in 1995. Ook in Vlaanderen weten veel mensen bij de eerste noten al welk merk eraan komt. Sinds 2024 laat Coca-Cola de spot met AI maken, maar de trucks, de lichtjes en de muziek bleven.\n\n## Wat onderzoek zegt\n\nIn het eindklassement van 9 december 2026 kregen de top drie allemaal 5,9 sterren. Coca-Cola won met een Spike van 1,70, voor Morrisons met 'Made Just Right' (1,68) en Sainsbury's met 'Big Delivery' (1,64). In System1's eerste ranglijst van 12 november stond Coca-Cola nog negende, met 5,7 sterren. System1 noemt het de enige spot in de top tien die met generatieve AI is gemaakt. Andrew Tindall van System1 zegt dat de AI-uitvoering nieuw is, maar dat jaren investering in hetzelfde idee de kracht verklaren. Gemiddeld voelt ongeveer een op de drie kijkers niets bij kerstreclame; bij de top tien was dat 20 procent.\n\n## Nuance of misverstand\n\nDit is geen bewijs dat AI beter reclame maakt dan mensen. Het ging om één spot, die bovendien steunt op dertig jaar menselijk werk. De AI-versie kreeg in de reclamewereld en pers ook veel kritiek. System1 meet emotionele reacties en voorspelt daaruit effect; het meet geen echte verkoop. Het verschil met de nummer twee was 0,02 punt. Niet helemaal duidelijk is of de winnende versie dit jaar nieuw gemaakt is of die van 2025.\n\n## Wat je ermee doet\n\nMaak een lijstje van wat jouw merk, vereniging of zaak herkenbaar maakt: kleur, figuur, geluid, slogan. Hou die elementen jarenlang constant, ook als je de uitvoering, het kanaal of de techniek verandert.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"10\" y1=\"170\" x2=\"350\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><g><rect x=\"0\" y=\"120\" width=\"70\" height=\"40\" fill=\"rgba(255,107,157,0.5)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"72\" y=\"134\" width=\"24\" height=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"18\" cy=\"164\" r=\"7\" fill=\"#fff\"/><circle cx=\"80\" cy=\"164\" r=\"7\" fill=\"#fff\"/><circle cx=\"10\" cy=\"118\" r=\"2\" fill=\"#ffd166\"/><circle cx=\"25\" cy=\"118\" r=\"2\" fill=\"#ffd166\"/><circle cx=\"40\" cy=\"118\" r=\"2\" fill=\"#ffd166\"/><circle cx=\"55\" cy=\"118\" r=\"2\" fill=\"#ffd166\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"-100 0;360 0\" dur=\"7s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">zelfde codes sinds 1995</text><text x=\"70\" y=\"70\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rode trucks</text><text x=\"180\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lichtjes</text><text x=\"290\" y=\"70\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">deuntje</text><circle cx=\"180\" cy=\"95\" r=\"5\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2026: AI-uitvoering, 5,9 sterren</text></svg>",
+   "quiz": {
+    "q": "Waaraan schrijft System1 de zege van Coca-Cola's AI-spot vooral toe?",
+    "o": [
+     "Aan de lage productiekosten van AI",
+     "Aan decennia consistente merkcodes",
+     "Aan de lengte van precies 30 seconden"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Advanced Television: AI takes Christmas ad crown",
+     "u": "https://www.advanced-television.com/2026/12/09/analysis-ai-takes-christmas-ad-crown-but-human-creativity-dominates/"
+    },
+    {
+     "t": "PPC Land: Coca-Cola's AI-made ad wins on a tiebreak",
+     "u": "https://ppc.land/coca-colas-ai-made-ad-wins-system1s-christmas-ranking-on-a-tiebreak/"
+    },
+    {
+     "t": "Coca-Cola: The tale of the Christmas trucks",
+     "u": "https://www.coca-cola.com/ie/en/media-center/the-tale-of-the-christmas-trucks"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Waarom 395.425 euro kleiner lijkt dan 395.000",
+   "body": "Manoj Thomas, Daniel Simon en Vrinda Kadiyali publiceerden in 2010 vijf studies over het precisie-effect: mensen onderschatten precieze prijzen. Proefpersonen vonden 395.425 dollar kleiner dan 395.000 dollar. In echte huizenverkopen betaalden kopers meer naarmate de vraagprijs preciezer was.",
+   "take": "Verkoop je iets? Test een precieze vraagprijs, bijvoorbeeld 249.750 in plaats van 250.000, en vergelijk de reacties en biedingen.",
+   "deep": "## Hoe het werkt\n\nEen vraagprijs is een anker: kopers vertrekken ervan om in te schatten wat iets waard is en wat ze zelf bieden. Volgens dit onderzoek beïnvloedt ook de vorm van het getal dat anker. Een rond getal zoals 395.000 voelt groot en grof. Een precies getal zoals 395.425 lijkt kleiner, ook al is het meer.\n\n## Een voorbeeld\n\nJe verkoopt je rijwoning in een Vlaamse gemeente. De makelaar stelt 350.000 euro voor. Met een precisere vraagprijs zoals 348.750 euro schat een koper het bedrag als kleiner in en bewegen biedingen mogelijk dichter rond de vraagprijs. Hetzelfde geldt voor een tweedehandsfiets op een zoekertjessite: 485 euro kan anders landen dan 500 euro.\n\n## Wat onderzoek zegt\n\nHet artikel 'The Price Precision Effect' verscheen in 2010 in Marketing Science (jaargang 29, nummer 1). In het labo oordeelden deelnemers dat precieze prijzen kleiner waren dan ronde prijzen van ongeveer dezelfde grootte, zoals 395.425 dollar tegenover 395.000 dollar. In de vijfde studie analyseerden de onderzoekers echte vastgoedgegevens. Kopers betaalden hogere verkoopprijzen wanneer de vraagprijs preciezer was. Kadiyali vatte het tegenover de Amerikaanse openbare omroep NPR samen als: hoe preciezer de vraagprijs, hoe hoger de uiteindelijke verkoopprijs.\n\n## Nuance of misverstand\n\nHet effect is klein vergeleken met wat echt telt: ligging, staat en de markt. Een makelaar waarschuwde in dezelfde NPR-reportage dat het voordeel verdwijnt als iedereen precieze prijzen gebruikt, omdat kopers het dan doorhebben. De studies komen uit de Amerikaanse markt; in Vlaanderen werkt de verkoop vaak met biedingen vanaf een prijs, en daar is dit niet apart onderzocht. Een precieze prijs is ook geen vrijbrief om te veel te vragen.\n\n## Wat je ermee doet\n\nKies eerst een realistische prijs op basis van vergelijkbare verkopen in je buurt, bijvoorbeeld via recente verkoopprijzen of een schatting door een makelaar of notaris. Verfijn die dan naar een precieze vorm. Hou bij welke reacties en biedingen je krijgt, zodat je ziet of het iets uitmaakt. Als koper: laat je niet sussen door een 'krom' bedrag en reken met de echte waarde.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"95\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">€ 395.000</text><text x=\"265\" y=\"50\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">€ 395.425</text><rect x=\"45\" y=\"70\" width=\"100\" height=\"100\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"225\" y=\"80\" width=\"80\" height=\"80\" fill=\"rgba(255,209,102,0.3)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"width\" values=\"100;80;80;100\" keyTimes=\"0;0.35;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"height\" values=\"100;80;80;100\" keyTimes=\"0;0.35;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"x\" values=\"215;225;225;215\" keyTimes=\"0;0.35;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"70;80;80;70\" keyTimes=\"0;0.35;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"95\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rond: voelt groot</text><text x=\"265\" y=\"190\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">precies: voelt kleiner</text><text x=\"180\" y=\"210\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">terwijl het 425 euro méér is</text></svg>",
+   "quiz": {
+    "q": "Wat vonden Thomas, Simon en Kadiyali bij echte huizenverkopen?",
+    "o": [
+     "Preciezere vraagprijzen gingen samen met hogere verkoopprijzen",
+     "Ronde vraagprijzen verkochten altijd sneller",
+     "De vorm van de prijs maakte geen verschil"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Marketing Science: The Price Precision Effect",
+     "u": "https://pubsonline.informs.org/doi/epdf/10.1287/mksc.1090.0512"
+    },
+    {
+     "t": "NPR: precise home prices",
+     "u": "https://www.npr.org/transcripts/89140729"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Vier woorden maakten van diamant de norm voor verloving",
+   "body": "In 1947 schreef copywriter Frances Gerety van reclamebureau N.W. Ayer 'A Diamond Is Forever' voor De Beers. Vanaf 1948 stond de zin in elke advertentie. Kreeg rond 1939 zo'n 10 procent van de Amerikaanse bruiden een diamanten verlovingsring, dan was dat in 1990 80 procent. Advertising Age riep het in 1999 uit tot slogan van de eeuw.",
+   "take": "Kost een 'traditie' je veel geld? Vraag wie ze bedacht en wie eraan verdient, en bepaal dan zelf je budget.",
+   "deep": "## Hoe het werkt\n\nDe Beers verkocht geen stenen, maar een betekenis. De slogan koppelt de diamant aan eeuwige liefde: wat eeuwig duurt, past bij een huwelijk. Tegelijk geeft hij een tweede boodschap mee: een diamant verkoop je niet. Volgens journalist Edward Jay Epstein, die in 1982 in The Atlantic kritisch over de campagne schreef, hielp dat om een grote tweedehandsmarkt te vermijden, die de prijzen had kunnen drukken.\n\n## Een voorbeeld\n\nEen Vlaams koppel gaat een verlovingsring kopen. Bijna vanzelfsprekend kijken ze naar een ring met diamant, en de juwelier vraagt naar karaat en helderheid. Weinig mensen beseffen dat die vanzelfsprekendheid grotendeels het werk is van een Amerikaanse reclamecampagne uit de jaren veertig.\n\n## Wat onderzoek zegt\n\nDe Beers huurde in 1938 het reclamebureau N.W. Ayer uit Philadelphia in. De diamantverkoop zat na de crisis van de jaren dertig in het slop. In 1947 bedacht copywriter Frances Gerety de slogan, volgens de overlevering laat op de avond; haar mannelijke collega's waren eerst niet overtuigd. Vanaf 1948 kwam de zin in elke advertentie van De Beers. Volgens cijfers die Statista aan adviesbureau Bain toeschrijft, kreeg in 1939 ongeveer 10 procent van de Amerikaanse bruiden een diamanten verlovingsring en in 1990 80 procent. Het vakblad Advertising Age noemde 'A Diamond Is Forever' in 1999 de slogan van de twintigste eeuw.\n\n## Nuance of misverstand\n\nDiamanten verlovingsringen bestonden al lang bij de elite, De Beers vond die traditie niet uit. Wat de campagne deed, was ze massaal maken. Ook de cijfers verschillen licht per bron: sommige noemen 1940 in plaats van 1939. En de stijging kwam niet alleen door één slogan: films, sterren en de naoorlogse welvaart speelden mee. Onderzoekers wijzen er ook op dat de reclame rollenpatronen versterkte, met de man als kostwinner en de vrouw als ontvanger.\n\n## Wat je ermee doet\n\nGebruik dit voorbeeld als bril. Bij elke 'zo hoort het' rond geschenken, feesten of huwelijken: zoek uit waar de gewoonte vandaan komt en beslis zelf wat het je waard is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M90 70 L120 50 L150 70 L120 110 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-8 120 80;8 120 80;-8 120 80\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"120\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">A Diamond Is Forever</text><text x=\"120\" y=\"152\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">(1947)</text><line x1=\"200\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"215\" y=\"166\" width=\"40\" height=\"14\" fill=\"#ff6b9d\"/><rect x=\"285\" y=\"68\" width=\"40\" height=\"112\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"14;112;112;14\" keyTimes=\"0;0.4;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"166;68;68;166\" keyTimes=\"0;0.4;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"235\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1939</text><text x=\"305\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1990</text><text x=\"235\" y=\"158\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">10%</text><text x=\"305\" y=\"60\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">80%</text><text x=\"270\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bruiden met diamanten ring</text></svg>",
+   "quiz": {
+    "q": "Wie schreef de slogan 'A Diamond Is Forever'?",
+    "o": [
+     "Diamantmagnaat Ernest Oppenheimer zelf",
+     "Journalist Edward Jay Epstein",
+     "Copywriter Frances Gerety van N.W. Ayer"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Sotheby's: How De Beers changed the diamond market",
+     "u": "https://www.sothebys.com/en/articles/how-de-beers-changed-the-diamond-market-with-one-simple-tagline"
+    },
+    {
+     "t": "National Geographic: history of diamond engagement rings",
+     "u": "https://www.nationalgeographic.com/premium/article/diamond-engagement-rings-history-debeers-marketing"
+    },
+    {
+     "t": "Statista: share of US brides with a diamond ring",
+     "u": "https://statista.com/statistics/238115/share-of-brides-in-the-us-with-a-diamond-engagement-ring"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Stel je voor dat je project al mislukt is",
+   "body": "Psycholoog Gary Klein beschreef in 2007 in Harvard Business Review de premortem: vóór de start doet het team alsof het project al gefaald heeft, en iedereen schrijft op waarom. Hij steunt op onderzoek uit 1989 van Mitchell, Russo en Pennington: wie een uitkomst als voldongen feit beschouwt, benoemt de oorzaken 30 procent beter.",
+   "take": "Start je een verbouwing of project? Schrijf tien minuten op: 'Het is een jaar later en het is mislukt. Waarom?' Pak de top drie aan.",
+   "deep": "## Hoe het werkt\n\nBij een gewone planning vraag je: wat kan er misgaan? Dat levert vaak weinig op, want iedereen gelooft in het plan en niemand wil de spelbreker zijn. De premortem draait de vraag om. De leider zegt: stel dat het project is mislukt. Wat is er gebeurd? Omdat de mislukking als vaststaand feit wordt voorgesteld, wordt het veilig en zelfs slim om problemen te bedenken. Iedereen schrijft eerst alleen zijn redenen op, daarna overloopt de groep ze één voor één.\n\n## Een voorbeeld\n\nJe plant met vrienden een fietsweekend naar de Ardennen. In een premortem stel je je voor dat het weekend een fiasco werd. Redenen komen snel: niemand had de huurfietsen gereserveerd, de route was te lang voor de minst getrainde, en zondag bleek alles dicht. Drie problemen die je nu nog makkelijk oplost.\n\n## Wat onderzoek zegt\n\nGary Klein publiceerde 'Performing a Project Premortem' in het septembernummer van 2007 van Harvard Business Review. Hij verwijst naar onderzoek uit 1989 van Deborah Mitchell (Wharton School), Jay Russo (Cornell) en Nancy Pennington (University of Colorado) naar 'prospective hindsight': je inbeelden dat een gebeurtenis al heeft plaatsgevonden. Volgens Klein verhoogt dat het vermogen om de redenen voor toekomstige uitkomsten correct te benoemen met 30 procent. Klein beschrijft de methode uitgebreider in zijn boek The Power of Intuition.\n\n## Nuance of misverstand\n\nDie 30 procent komt uit laboratoriumonderzoek naar het bedenken van redenen, niet uit metingen van hoeveel projecten daardoor beter aflopen. Een premortem is ook geen vrijbrief voor doemdenken: het doel is niet het project afblazen, maar het sterker maken. Een lijst met risico's helpt alleen als iemand er daarna iets mee doet.\n\n## Wat je ermee doet\n\nPlan bij je volgende project een kwartier premortem. Laat iedereen apart drie redenen opschrijven, verzamel ze en kies de twee of drie die het waarschijnlijkst en het schadelijkst zijn. Koppel aan elk een concrete actie met een naam en een datum.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"110\" x2=\"320\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"110\" r=\"8\" fill=\"#06d6a0\"/><text x=\"50\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">start</text><path d=\"M300 98 L324 122 M324 98 L300 122\" stroke=\"#ff6b9d\" stroke-width=\"3\"/><text x=\"312\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">'mislukt'</text><path d=\"M300 90 C240 40 120 40 60 90\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"0;-24\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M66 80 L56 92 L71 92 Z\" fill=\"#ffd166\"/><text x=\"180\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">terugredeneren: waarom?</text><text x=\"110\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">reden 1</text><text x=\"180\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">reden 2</text><text x=\"250\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">reden 3</text><rect x=\"80\" y=\"164\" width=\"60\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"150\" y=\"164\" width=\"60\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><rect x=\"220\" y=\"164\" width=\"60\" height=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.2;0.9;1\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect></svg>",
+   "quiz": {
+    "q": "Wat is de kern van een premortem?",
+    "o": [
+     "Na afloop analyseren waarom een project mislukte",
+     "Vooraf doen alsof het project al mislukt is en zoeken waarom",
+     "Alleen de beste scenario's uitwerken"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Klein, Performing a Project Premortem (HBR 2007, kopie)",
+     "u": "https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf"
+    },
+    {
+     "t": "Wikipedia: Pre-mortem",
+     "u": "https://en.wikipedia.org/wiki/Premortem"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Halfweg je doel? Kijk dan naar wat overblijft",
+   "body": "Minjung Koo en Ayelet Fishbach testten in 2012 klantenkaarten in een koffiezaak en een bagelwinkel. Wie pas begon, bleef gemotiveerder als de kaart toonde wat al gedaan was. Wie dicht bij de beloning zat, werd net gemotiveerder door te zien wat nog restte. Ze noemen dat de kleine-oppervlaktehypothese.",
+   "take": "Net begonnen? Tel wat je al deed. Voorbij de helft? Tel af wat nog rest, zoals 'nog drie hoofdstukken'.",
+   "deep": "## Hoe het werkt\n\nJe kunt vooruitgang op twee manieren bekijken: wat je al gedaan hebt, of wat je nog moet doen. Volgens Koo en Fishbach motiveert telkens het kleinste van de twee. In het begin is wat je al deed klein, dus elke nieuwe stap lijkt een grote sprong: van één naar twee is een verdubbeling. Op het einde is wat overblijft klein, en dan voelt elke stap alsof je het resterende werk flink inkort. Kijk je naar het grote deel, dan lijkt één stap nauwelijks iets te veranderen.\n\n## Een voorbeeld\n\nJe volgt een Start to Run-schema van tien weken. In week twee helpt het om te zeggen: ik heb al twee weken achter de rug. In week acht werkt 'nog maar twee weken' beter dan 'al acht weken gedaan'. Hetzelfde geldt voor een thesis van tien hoofdstukken of een verbouwing in fases.\n\n## Wat onderzoek zegt\n\nHet artikel 'The Small-Area Hypothesis: Effects of Progress Monitoring on Goal Adherence' verscheen in 2012 in de Journal of Consumer Research (jaargang 39, nummer 3). Koo en Fishbach gebruikten onder meer echte klantenkaarten van een koffiezaak en een bagelwinkel. Sommige kaarten benadrukten de aankopen die al gebeurd waren, andere de aankopen die nog nodig waren. Bij klanten die nog ver van de beloning zaten, werkte de nadruk op wat al gedaan was beter. Bij klanten die dichtbij zaten, werkte de nadruk op wat nog restte beter.\n\n## Nuance of misverstand\n\nDit gaat over de focus op je vooruitgang, niet over de vraag of je vooruitgang moet bijhouden: dat helpt op zich al. De studies gingen vooral over klantenkaarten en eenvoudige doelen met duidelijke stappen. Bij doelen zonder vast eindpunt, zoals gezonder leven, is 'halfweg' moeilijk te bepalen. Verwar het ook niet met het doelgradiënteffect, waarbij mensen sneller gaan naarmate de finish nadert.\n\n## Wat je ermee doet\n\nSplits je doel op in tellen-bare stappen. Zet in je planning een omslagpunt halverwege. Daarvoor noteer je wat al klaar is, daarna noteer je wat nog rest. Werk je met een team, gebruik dan dezelfde wissel in je voortgangsrapporten.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"90\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"61\" y=\"90\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"92\" y=\"90\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"123\" y=\"90\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"154\" y=\"90\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"185\" y=\"90\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"216\" y=\"90\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"247\" y=\"90\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"278\" y=\"90\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"309\" y=\"90\" width=\"24\" height=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"90\" width=\"24\" height=\"24\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"24;303;303\" keyTimes=\"0;0.8;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">focus op het kleinste deel</text><text x=\"100\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\" opacity=\"1\">tel wat je al deed<animate attributeName=\"opacity\" values=\"1;1;0;0\" keyTimes=\"0;0.4;0.45;1\" dur=\"8s\" repeatCount=\"indefinite\"/></text><text x=\"260\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\" opacity=\"0\">tel wat nog rest<animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.45;0.5;1\" dur=\"8s\" repeatCount=\"indefinite\"/></text><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voor de helft  |  na de helft</text></svg>",
+   "quiz": {
+    "q": "Waarop focus je volgens de kleine-oppervlaktehypothese best als je bijna klaar bent?",
+    "o": [
+     "Op wat je al gedaan hebt",
+     "Op hoeveel tijd je al verloor",
+     "Op wat nog overblijft"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "EurekAlert: Sticking to our goals",
+     "u": "https://www.eurekalert.org/news-releases/791944"
+    },
+    {
+     "t": "Journal of Consumer Research 2012 (RePEc)",
+     "u": "https://ideas.repec.org/a/oup/jconrs/doi10.1086-663827.html"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Een Bostonse koopman verkocht vijverijs aan de tropen",
+   "body": "In 1806 stuurde Frederic Tudor zo'n 130 ton ijs uit een familievijver in Saugus naar Martinique. Veel ervan smolt: er waren geen ijskelders om het te bewaren. Tudor experimenteerde jaren met isolatie en koos zaagsel, een afvalproduct van zagerijen. In 1833 vertrok het schip Tuscany met zo'n 180 ton ijs naar Calcutta.",
+   "take": "Zie je ergens afval of overschot? Vraag je af of het jouw probleem goedkoop oplost, zoals zaagsel dat voor Tudor deed.",
+   "deep": "## Hoe het werkt\n\nIn de winter vriezen meren in New England dik dicht. Arbeiders zaagden er blokken uit en stapelden die in ijshuizen met dubbele wanden. Ijs smelt vanaf de buitenkant, dus grote, dicht gestapelde blokken met een dikke isolerende laag eromheen houden het lang vol. Zaagsel was daarvoor ideaal: het isoleert goed, het is licht, en zagerijen gaven het bijna weg. Zo kon ijs maandenlang bewaard en per schip verstuurd worden.\n\n## Een voorbeeld\n\nDenk aan een koelbox voor een dagje aan zee: hoe beter geïsoleerd en hoe voller met ijs, hoe langer je drank koud blijft. Tudor deed hetzelfde op scheepsschaal. Wie nu een ijsblokje in zijn glas laat vallen, staat er niet bij stil dat ijs ooit een exportproduct was dat de oceaan overstak.\n\n## Wat onderzoek zegt\n\nVolgens Smithsonian Magazine en andere bronnen was Tudors eerste lading naar Martinique in 1806 een mislukking: het ijs kwam aan, maar er was geen plek om het koel te bewaren. Tudor raakte meermaals in de schulden. In Havana liet hij een ijshuis met dubbele wanden bouwen dat ongeveer 150 ton kon bevatten, met zaagsel rond en boven het ijs. In 1833 vertrok de brik Tuscany uit Boston naar Calcutta met ongeveer 180 ton ijs, een reis van maanden die de evenaar twee keer overstak. Het Hagley Museum schrijft dat zijn verbeteringen de verliezen terugbrachten tot ongeveer tien procent.\n\n## Nuance of misverstand\n\nTudor deed het niet alleen. Nathaniel Wyeth maakte het ijs oogsten veel efficiënter met een snijtoestel dat door paarden werd getrokken. Historici aan Boston University vragen zich ook af hoe invloedrijk Tudor echt was en waar de bijnaam 'ijskoning' vandaan komt. Bronnen verschillen bovendien over de exacte tonnages en over wanneer de handel met Calcutta regelmatig werd.\n\n## Wat je ermee doet\n\nKijk bij een lastig probleem naar wat anderen weggooien. Tudors doorbraak kwam niet van een nieuwe uitvinding, maar van een goedkoop restproduct op de juiste plaats. Test klein, zoals hij met zijn ijshuizen deed, voor je groot inzet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"60\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Boston</text><text x=\"300\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Calcutta</text><text x=\"150\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Martinique</text><path d=\"M60 60 C120 120 220 80 300 175\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/><rect x=\"-9\" y=\"-9\" width=\"18\" height=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateMotion dur=\"7s\" repeatCount=\"indefinite\" path=\"M60 60 C120 120 220 80 300 175\"/><animate attributeName=\"opacity\" values=\"1;1;0.7\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"250\" y=\"40\" width=\"70\" height=\"50\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"262\" y=\"52\" width=\"46\" height=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"285\" y=\"108\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ijs in zaagsel</text><text x=\"150\" y=\"166\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1806: gesmolten</text><text x=\"300\" y=\"206\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1833: Tuscany</text></svg>",
+   "quiz": {
+    "q": "Welk materiaal gebruikte Frederic Tudor om zijn ijs te isoleren?",
+    "o": [
+     "Zaagsel van zagerijen",
+     "Kurk uit Portugal",
+     "Wol van schapen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Smithsonian Magazine: The Ice King Cometh",
+     "u": "https://www.smithsonianmag.com/arts-culture/the-ice-king-cometh-frederic-tudor-father-of-the-ice-industry-29955743/"
+    },
+    {
+     "t": "Boston University: Tracing the history of New England's ice trade",
+     "u": "https://www.bu.edu/articles/2022/tracing-the-history-of-new-england-ice-trade"
+    },
+    {
+     "t": "Hagley Museum: Chilling with the Ice King",
+     "u": "https://www.hagley.org/librarynews/patent=model-ice-harvesting"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Singer verkocht naaimachines al in 1856 op afbetaling",
+   "body": "Een naaimachine was in de jaren 1850 voor veel gezinnen te duur. In 1856 bedacht Edward Clark, zakenpartner van Isaac Singer, een huurkoopplan: klanten betaalden in kleine maandelijkse stukjes en werden zo eigenaar. Volgens de bibliotheek van Harvard Business School verdrievoudigde de verkoop binnen een jaar.",
+   "take": "Zie je 'betaal in drie keer'? Tel alle termijnen op en vraag je af of je het ook in één keer zou kopen.",
+   "deep": "## Hoe het werkt\n\nBij huurkoop betaal je eerst een klein bedrag en daarna vaste maandelijkse termijnen. Zolang je betaalt, gebruik je het toestel al. Na de laatste betaling ben je eigenaar. Voor de verkoper wordt een dure machine zo bereikbaar voor veel meer klanten. Voor de koper voelt een klein maandbedrag lichter dan één grote som, ook als de totale prijs hoger ligt.\n\n## Een voorbeeld\n\nVandaag kom je hetzelfde idee tegen bij 'koop nu, betaal later' in webwinkels, bij een smartphone met abonnement of bij een keuken in maandelijkse schijven. Het principe is meer dan 165 jaar oud: Singer bracht het naar de gewone huiskamer, met naaimachines die vrouwen thuis lieten naaien voor het gezin of voor een inkomen.\n\n## Wat onderzoek zegt\n\nVolgens Smithsonian Magazine bedacht Edward Clark het 'hire-purchase plan' voor klanten die de hoge prijs van de machine niet konden betalen. De Baker Library van Harvard Business School citeert de Gazette van I. M. Singer & Co. uit 1856: 'Why not rent a sewing machine to the housewife', waarom zou je de huisvrouw geen naaimachine verhuren. Volgens die bibliotheek kwam het idee van pianowinkels vlak bij het hoofdkantoor, en verdrievoudigde de verkoop binnen één jaar. Een Smithsonian-publicatie schrijft ook dat de naaimachine een voortrekker was van afbetaling en de confectie-industrie veranderde.\n\n## Nuance of misverstand\n\nHet Smithsonian Magazine noemt Singers plan het eerste afbetalingsplan van de Verenigde Staten, maar dat is te kort door de bocht: dezelfde HBS-bron zegt dat pianowinkels het al deden. Singer maakte de methode wel groot en bekend voor een massaproduct. Exacte bedragen voor prijs en termijnen verschillen per bron, daarom staan ze hier niet. En afbetaling maakt iets niet goedkoper: wie niet kan volgen, riskeert schulden.\n\n## Wat je ermee doet\n\nBereken bij elk afbetalingsvoorstel de totale prijs en de kosten bovenop de contante prijs. Koop alleen op afbetaling wat je ook echt nodig hebt en waarvan je de termijnen zeker kunt dragen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"35\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">huurkoop sinds 1856</text><path d=\"M130 120 L130 70 L230 70 L230 90 L215 90 L215 120\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/><rect x=\"110\" y=\"120\" width=\"140\" height=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"222\" y1=\"90\" x2=\"222\" y2=\"110\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"y2\" values=\"104;114;104\" dur=\"1s\" repeatCount=\"indefinite\"/></line><rect x=\"60\" y=\"150\" width=\"40\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"110\" y=\"150\" width=\"40\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"160\" y=\"150\" width=\"40\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"210\" y=\"150\" width=\"40\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"260\" y=\"150\" width=\"40\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"150\" width=\"40\" height=\"22\" fill=\"#ffd166\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.10;0.14;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"110\" y=\"150\" width=\"40\" height=\"22\" fill=\"#ffd166\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.28;0.32;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"160\" y=\"150\" width=\"40\" height=\"22\" fill=\"#ffd166\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.46;0.50;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"210\" y=\"150\" width=\"40\" height=\"22\" fill=\"#ffd166\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.64;0.68;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"260\" y=\"150\" width=\"40\" height=\"22\" fill=\"#ffd166\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.82;0.86;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"195\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kleine maandelijkse stukjes</text><text x=\"180\" y=\"212\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eigenaar na de laatste betaling</text></svg>",
+   "quiz": {
+    "q": "Waar haalde Singers bedrijf volgens Harvard Business School het idee voor afbetaling?",
+    "o": [
+     "Bij Britse spoorwegmaatschappijen",
+     "Bij pianowinkels vlak bij het hoofdkantoor",
+     "Bij de Amerikaanse overheid"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Harvard Business School Baker Library: Why not rent a sewing machine",
+     "u": "https://www.library.hbs.edu/hc/credit/credit4b.html"
+    },
+    {
+     "t": "Smithsonian Magazine: How Singer won the sewing machine war",
+     "u": "https://www.smithsonianmag.com/smithsonian-institution/how-singer-won-sewing-machine-war-180955919/"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Arabische herders brandden bijna 7.000 jaar geleden al wierook",
+   "body": "Op 9 december verscheen in PNAS een studie over een nis in een mustatil, een neolithisch stenen ritueel bouwwerk bij Jebel Dhaya in Noord-Saudi-Arabië. Onderzoekers van het Max Planck-instituut en Griffith University vonden er harsresten, verbrand op gloeiende kolen. Koolstofdatering: tussen 4938 en 4728 voor Christus. Het vorige record, uit het Egyptische Maadi, is zowat duizend jaar jonger.",
+   "take": "Ruik je wierook in een kerk? Dat gebaar is minstens zeven millennia oud en begon bij rondtrekkende herders.",
+   "deep": "## Hoe het werkt\n\nEen mustatil is een lange, rechthoekige constructie van opgestapelde stenen. In het noordwesten van Saudi-Arabië zijn er meer dan duizend bekend, verspreid over zowat 200.000 vierkante kilometer, en sommige zijn honderden meters lang. Ze dateren uit een vochtigere periode, toen veehoeders er met runderen, geiten en schapen rondtrokken. Archeologen zien ze als rituele plekken.\n\nIn een kleine nis in de kamer van de mustatil bij Jebel Dhaya lagen vijf kleine asresten, en de bovendorpel was zwart van het roet. Dat wijst op herhaald branden op dezelfde plek. Het team schraapte residu af en ontleedde de moleculen erin, een techniek die metabolische profilering heet. Zo herken je chemische vingerafdrukken van planten, ook na duizenden jaren.\n\n## Een voorbeeld\n\nDenk aan een zondagsmis in een Vlaamse parochiekerk, waar de misdienaar het wierookvat zwaait, of aan een kaarsje en geurstokje thuis. Wat daar brandt, is meestal hars die op gloeiende kolen langzaam smeult en geurige rook afgeeft. Bij Jebel Dhaya deden mensen in wezen hetzelfde, maar zonder vat: ze legden hars op gloeiende sintels in een nis van steen.\n\n## Wat onderzoek zegt\n\nDe studie van Maria Guagnin en collega's verscheen in de Proceedings of the National Academy of Sciences. Het Max Planck-instituut voor Geoantropologie, Griffith University, de Universiteit van Tübingen, de Universiteit van Sydney en de Saudische Heritage Commission werkten mee. De residuen wezen op pistachehars en materiaal van naaldbomen. Koolstofdatering plaatst het branden tussen 4938 en 4728 voor Christus, rond 4800 voor Christus dus.\n\nTot nu toe kwam het oudste bewijs van wierook uit Maadi in Egypte, rond 3900 voor Christus, waar residu in eenvoudige brandertjes zat. Volgens de onderzoekers begon het gebruik dus niet in steden of tempels, maar bij nomadische veehoeders.\n\n## Nuance of misverstand\n\nWierook doet je meteen denken aan olibanum en mirre, de beroemde handelsgoederen uit Zuid-Arabië. Maar het team zocht ook naar chemische merkers van die harsen en vond ze niet. De vroegste wierook was dus een mengsel van lokale geurige planten, lang voor de latere wierookhandel.\n\nHet gaat bovendien om één site. Een 'oudste ooit' blijft altijd voorlopig: elke nieuwe opgraving kan het record verschuiven. En wat de mensen precies met de geur wilden bereiken, blijft een interpretatie.\n\n## Wat je ermee doet\n\nKijk bij een volgende kerkbezoek of museum naar wierookvaten en olielampjes als het eind van een heel lange reeks. Wil je zelf ruiken hoe hars brandt, leg dan een korreltje hars op een houtskooltje, buiten en veilig. En lees koppen met 'oudste ooit' als: oudste tot nu toe gevonden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 175 L40 70 L160 70 L160 175\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"70\" y=\"120\" width=\"60\" height=\"55\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"66\" y1=\"120\" x2=\"134\" y2=\"120\" stroke=\"#ff6b9d\" stroke-width=\"3\"/><g transform=\"translate(100,165)\"><circle r=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"><animateMotion path=\"M0 0 C-12 -30 12 -55 -4 -95\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.9;0\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"><animateMotion path=\"M0 0 C-12 -30 12 -55 -4 -95\" dur=\"5s\" begin=\"1.7s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.9;0\" dur=\"5s\" begin=\"1.7s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"1\"><animateMotion path=\"M0 0 C-12 -30 12 -55 -4 -95\" dur=\"5s\" begin=\"3.3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.9;0\" dur=\"5s\" begin=\"3.3s\" repeatCount=\"indefinite\"/></circle></g><circle cx=\"92\" cy=\"168\" r=\"4\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"104\" cy=\"170\" r=\"3\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0.4;1;0.4\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"113\" cy=\"167\" r=\"3\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"1;0.5;1\" dur=\"2.5s\" repeatCount=\"indefinite\"/></circle><text x=\"100\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nis in een mustatil</text><text x=\"100\" y=\"60\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">roet op de latei</text><text x=\"165\" y=\"175\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">hars op gloed</text><line x1=\"200\" y1=\"110\" x2=\"340\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"215\" cy=\"110\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"5;9;5\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"320\" cy=\"110\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"215\" y=\"90\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">4800 v.C.</text><text x=\"215\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Jebel Dhaya</text><text x=\"320\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3900 v.C.</text><text x=\"320\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Maadi</text><text x=\"268\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">± 1.000 jaar ouder</text></svg>",
+   "quiz": {
+    "q": "Welke geurstoffen vonden onderzoekers in de oudste wierook van Jebel Dhaya?",
+    "o": [
+     "Olibanum en mirre uit Zuid-Arabië",
+     "Pistachehars en materiaal van naaldbomen",
+     "Sandelhout en kaneel uit India"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Max Planck-instituut voor Geoantropologie",
+     "u": "https://www.gea.mpg.de/258279/oldest-known-incense"
+    },
+    {
+     "t": "Griffith News (9 december 2026)",
+     "u": "https://news.griffith.edu.au/2026/12/09/worlds-oldest-known-incense-burned-nearly-7000-years-ago/"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Hoe zeewater de Duitse opmars aan de IJzer stopte",
+   "body": "Eind oktober 1914 dreigden Duitse troepen door te breken aan de IJzer. Op aanraden van Karel Cogge, toezichter bij de Noordwatering van Veurne, en met de hulp van schipper Hendrik Geeraert lieten Belgische soldaten bij vloed zeewater door de sluizen aan de Ganzepoot in Nieuwpoort lopen. De polder liep onder. Op 30 oktober beval de Duitse bevelhebber de terugtocht.",
+   "take": "In Nieuwpoort? Ga aan de Ganzepoot bij het Koning Albert I-monument staan en volg vanuit daar de waterlopen het binnenland in.",
+   "deep": "## Hoe het werkt\n\nDe IJzervlakte tussen Nieuwpoort en Diksmuide is polderland, gedeeltelijk lager dan het hoogwater op zee. Sluizen houden dat zeewater normaal buiten en laten bij eb het overtollige polderwater weg. Wie het systeem omkeert, kan het land laten onderlopen: open de sluizen bij vloed, zodat zeewater naar binnen stroomt, en sluit ze bij eb, zodat het water niet terug kan.\n\nDaarvoor moest je precies weten welke sluis, welke vaart en welk moment. Dat wisten geen generaals, maar mensen die er dagelijks mee werkten. Het water verspreidde zich tussen de IJzer en de spoorwegberm van de oude lijn Nieuwpoort-Diksmuide, die als een dijk werkte.\n\n## Een voorbeeld\n\nAan de Ganzepoot in Nieuwpoort komen meerdere waterlopen samen, met een reeks sluizen. Daar staat vandaag het Koning Albert I-monument. Wie er bij laag water staat, ziet hoe het peil binnen en buiten de sluizen verschilt. Dat verschil was in 1914 het wapen. Na de onderwaterzetting werd het front aan de IJzer een smalle strook achter een vlakte van water.\n\n## Wat onderzoek zegt\n\nVolgens een studie van Luc Vanacker, gepubliceerd via het Vlaams Instituut voor de Zee, mislukte een eerste poging via de Kattesas in de nacht van 26 op 27 oktober, met Cogge en kapitein Thys. De volgende nacht lukte het beter. Daarna werd ook via de Ganzepoot water binnengelaten, door Geeraert en kapitein Umé. Al op 21 en 22 oktober was een beperkte inundatie gebruikt om een buffer te maken.\n\nOp 30 oktober 1914 gaf hertog Albrecht von Württemberg, bevelhebber van het Duitse Vierde Leger, het bevel om terug te trekken achter de IJzer. De Duitse opmars naar de Kanaalhavens liep er vast.\n\n## Nuance of misverstand\n\nDe exacte nacht verschilt per bron: je leest 27 op 28, 28 op 29 en zelfs 29 op 30 oktober. Er waren ook meerdere pogingen via verschillende sluizen. En de rollen van Cogge en Geeraert zijn later soms opgeblazen of door elkaar gehaald: Cogge was geen dijkgraaf, en de heldenverhalen over één man kloppen niet. Het was een samenwerking tussen burgers met kennis van het water en officieren.\n\nWater alleen won de oorlog ook niet. Het stopte één opmars op één plek, en het front zou nog vier jaar blijven liggen.\n\n## Wat je ermee doet\n\nBezoek een sluizencomplex in je buurt en vraag je af wat er gebeurt als je het omgekeerd gebruikt. In de polders van de Westhoek leer je het landschap zo opnieuw lezen: elke vaart, berm en sluis vertelt hoe mensen water sturen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"10\" y=\"60\" width=\"70\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"45\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zee</text><text x=\"45\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vloed</text><rect x=\"80\" y=\"95\" width=\"14\" height=\"40\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"80\" y=\"95\" width=\"14\" height=\"40\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"40;0;0;40;40\" keyTimes=\"0;0.15;0.5;0.65;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><text x=\"87\" y=\"155\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sluis</text><rect x=\"94\" y=\"110\" width=\"0\" height=\"50\" fill=\"rgba(6,214,160,0.35)\"><animate attributeName=\"width\" values=\"0;0;180;180;0\" keyTimes=\"0;0.15;0.6;0.95;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><path d=\"M94 120 L270 120\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\" fill=\"none\"><animate attributeName=\"stroke-dashoffset\" values=\"12;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">IJzervlakte loopt onder</text><line x1=\"280\" y1=\"60\" x2=\"280\" y2=\"170\" stroke=\"#fff\" stroke-width=\"4\"/><text x=\"280\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">spoorwegberm</text><line x1=\"350\" y1=\"95\" x2=\"300\" y2=\"95\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M300 90 L292 95 L300 100 Z\" fill=\"#ff6b9d\"/><text x=\"330\" y=\"80\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Duitsers</text><text x=\"150\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">open bij vloed, dicht bij eb</text></svg>",
+   "quiz": {
+    "q": "Waarom openden de Belgen de sluizen net bij vloed?",
+    "o": [
+     "Omdat het dan donker was",
+     "Omdat de Duitsers dan sliepen",
+     "Omdat zeewater dan hoger staat en de polder in stroomt"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "VRT NWS: Inundatie van oktober 1914",
+     "u": "https://www.vrt.be/vrtnws/nl/2014/10/23/inundatie_van_oktober1914ijzervlakteonderwater-1-2127408/"
+    },
+    {
+     "t": "Luc Vanacker via VLIZ: De IJzer, oktober 1914",
+     "u": "https://www.vliz.be/imisdocs/publications/251515.pdf"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Marcinelle 1956: 262 mijnwerkers stierven, 136 kwamen uit Italië",
+   "body": "Op 8 augustus 1956 vertrok in de steenkoolmijn Bois du Cazier in Marcinelle, bij Charleroi, een liftkooi terwijl een kolenwagen nog uitstak. Een balk scheurde telefoonlijnen, hoogspanningskabels en olieleidingen open. Er brak brand uit en rook vulde de gangen. 262 mannen van twaalf nationaliteiten kwamen om, onder wie 136 Italianen. Sinds 2012 is de site Unesco-werelderfgoed.",
+   "take": "Heb je Italiaanse roots in Limburg of Henegouwen? Vraag thuis naar het steenkoolakkoord van 1946 en noteer de verhalen.",
+   "deep": "## Hoe het werkt\n\nEen steenkoolmijn is een netwerk van diepe schachten en lange horizontale gangen. In de schacht gaan kooien op en neer met mensen en wagens vol kolen. Langs diezelfde schacht lopen kabels voor stroom, leidingen voor olie en perslucht, en telefoonlijnen.\n\nIn Marcinelle werd een kooi in beweging gezet voor een kolenwagen helemaal binnen stond. De uitstekende wagen raakte een balk, en die balk sneed de leidingen door. Olie spoot op hoogspanningskabels en vatte vuur. Omdat delen van de schacht nog van hout waren, kon het vuur zich makkelijk uitbreiden. Rook drong door tot diep in de gangen, waar de meeste mannen geen uitweg meer hadden.\n\n## Een voorbeeld\n\nVeel Vlaamse en Waalse families kennen het verhaal van de Italiaanse mijnwerkers. Na de oorlog had België dringend kolen nodig en had Italië kolen tekort. Op 23 juni 1946 sloten beide landen een akkoord: Italië stuurde 50.000 arbeiders naar de Belgische mijnen, België leverde goedkope steenkool. Ook in de Limburgse mijnen in Genk, Beringen en Eisden werkten zo veel Italianen.\n\n## Wat onderzoek zegt\n\nHet Amsab-ISG beschrijft hoe de mijnwerkers in Marcinelle in uitzonderlijk onveilige omstandigheden werkten en hoe de veiligheidsregels er nauwelijks ontwikkeld waren. Eerste verslagen schoven de schuld vooral op een menselijke fout, latere analyses wezen op het systeem. Na de ramp eiste Italië betere werkomstandigheden, en het zette de migratie onder het akkoord stop.\n\nIn juli 2012 nam Unesco de vier grote mijnsites van Wallonië op als werelderfgoed: Grand-Hornu, Bois-du-Luc, Blegny-Mine en Bois du Cazier. Unesco noemt de ramp van 1956 uitdrukkelijk. Sinds 2002 is de site open als museum.\n\n## Nuance of misverstand\n\nJe leest soms 263 doden in plaats van 262, en de beschrijving van wat er precies misging bij het laden verschilt licht tussen bronnen. Het misverstand is vooral dat het om één ongelukkige handeling ging. De fout van één persoon had nooit zo'n ramp mogen veroorzaken: houten constructies, olieleidingen naast hoogspanning en ontbrekende vluchtwegen maakten het dodelijk.\n\nDe ramp versnelde in Europa de aandacht voor mijnveiligheid, ook binnen de Europese Gemeenschap voor Kolen en Staal.\n\n## Wat je ermee doet\n\nBezoek Bois du Cazier in Marcinelle, met de ruimte 8 augustus 1956 over de ramp en over migratie. En kijk op je eigen werk eens met een veiligheidsbril: waar kan één kleine fout een kettingreactie starten, en welke tweede barrière ontbreekt?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"60\" y=\"20\" width=\"40\" height=\"185\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"80\" y=\"14\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">schacht</text><rect x=\"66\" y=\"30\" width=\"28\" height=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"y\" values=\"30;120;120;30\" keyTimes=\"0;0.4;0.8;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><text x=\"30\" y=\"45\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kooi</text><line x1=\"60\" y1=\"150\" x2=\"100\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"130\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">kabels, olie, telefoon</text><path d=\"M100 165 L340 165\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><path d=\"M100 195 L340 195\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"85\" cy=\"155\" r=\"6\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"3;10;3\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><path d=\"M110 180 L330 180\" stroke=\"#ff6b9d\" stroke-width=\"6\" stroke-dasharray=\"14 10\" fill=\"none\" opacity=\"0.7\"><animate attributeName=\"stroke-dashoffset\" values=\"48;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"250\" y=\"215\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rook trekt door de gangen</text><text x=\"250\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">8 augustus 1956</text><text x=\"250\" y=\"82\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">262 doden</text><text x=\"250\" y=\"102\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">136 Italianen</text></svg>",
+   "quiz": {
+    "q": "Wat ruilde België in het akkoord van 1946 met Italië voor arbeiders?",
+    "o": [
+     "Goedkope steenkool",
+     "Staal voor de wederopbouw",
+     "Graan en melk"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Amsab-ISG: 70 jaar geleden, de mijnramp van Marcinelle",
+     "u": "https://www.amsab.be/en/themas/arbeid/70-jaar-geleden-de-mijnramp-van-marcinelle"
+    },
+    {
+     "t": "Unesco: Major Mining Sites of Wallonia",
+     "u": "https://whc.unesco.org/en/list/1344/"
+    },
+    {
+     "t": "Brussels Times: Coal Agreement turns 80",
+     "u": "https://www.brusselstimes.com/2204558/coal-agreement-which-led-to-wave-of-italian-immigration-to-belgium-turns-80"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Het eerste hartfilmpje: handen en voet in emmers zoutwater",
+   "body": "De Leidse fysioloog Willem Einthoven bouwde rond 1901 een snaargalvanometer: een flinterdunne, verzilverde kwartsdraad tussen sterke magneten, die meetrilt met de stroompjes van je hart. Het toestel woog zowat 270 kilo. Patiënten staken hun armen en een voet in emmers zoutwater. In 1905 ging een hartfilmpje zelfs 1,5 kilometer via een telefoonlijn. Nobelprijs: 1924.",
+   "take": "Krijg je een hartfilmpje? Vraag je arts om je de P-golf, het QRS-complex en de T-golf aan te wijzen.",
+   "deep": "## Hoe het werkt\n\nElke hartslag begint met een elektrisch signaal uit de sinusknoop, dat zich over de hartspier verspreidt. Die stroompjes zijn tot op je huid meetbaar, maar heel klein: in de orde van een duizendste volt. Einthoven spande een uiterst dunne, verzilverde kwartsdraad tussen de polen van een sterke elektromagneet. Stroomt er stroom door zo'n draad in een magneetveld, dan buigt hij een heel klein beetje uit.\n\nEen lichtbundel wierp de schaduw van de draad op een bewegende fotografische plaat. Zo ontstond een golvende lijn: het elektrocardiogram. Einthoven gaf de golven de letters P, Q, R, S en T, namen die artsen nog altijd gebruiken.\n\n## Een voorbeeld\n\nWie in Vlaanderen een sportkeuring doet of met hartkloppingen bij de huisarts komt, krijgt plakelektroden op borst, armen en benen. Na een minuut rolt er een strook papier of een beeld op het scherm uit met pieken en golven. Dat is in wezen nog altijd de lijn die Einthoven in Leiden vastlegde, alleen vervangen elektronica en plakkers nu de magneet en de emmers.\n\n## Wat onderzoek zegt\n\nEinthoven publiceerde zijn eerste artikel over de snaargalvanometer in 1901 en een uitgebreidere beschrijving met hartfilmpjes in 1903. Het toestel was zo zwaar, volgens bronnen ongeveer 600 pond of zowat 270 kilo, dat het niet naar het ziekenhuis kon. Daarom legde hij een telefoonlijn van ongeveer 1,5 kilometer tussen het academisch ziekenhuis en zijn lab. Op 22 maart 1905 lukte de eerste opname van een patiënt op afstand, volgens de geschiedenis van het IEEE.\n\nIn 1924 kreeg Einthoven de Nobelprijs voor Fysiologie of Geneeskunde, voor de ontdekking van het mechanisme van het elektrocardiogram. De drie meetpunten op armen en been vormen de zogenaamde driehoek van Einthoven.\n\n## Nuance of misverstand\n\nEinthoven maakte niet het allereerste menselijke hartfilmpje. De Britse fysioloog Augustus Waller registreerde al in 1887 hartstroom met een capillaire elektrometer, maar die meting was onnauwkeurig. Einthovens toestel maakte het hartfilmpje betrouwbaar en bruikbaar in de kliniek.\n\nEen normaal hartfilmpje in rust is bovendien geen garantie dat je hart gezond is. Het toont het elektrische ritme op dat moment, niet bijvoorbeeld een vernauwde kransslagader die pas bij inspanning klachten geeft.\n\n## Wat je ermee doet\n\nLaat bij een keuring of controle je hartfilmpje uitleggen en bewaar een kopie: bij latere klachten kan je arts vergelijken. Voel je hartkloppingen, noteer dan wanneer ze optreden, zodat een opname op het juiste moment iets kan tonen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 120 L70 120 Q80 105 90 120 L110 120 L116 130 L126 55 L134 140 L140 120 L170 120 Q190 95 210 120 L340 120\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"420\" stroke-dashoffset=\"420\"><animate attributeName=\"stroke-dashoffset\" values=\"420;0;0\" keyTimes=\"0;0.7;1\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"80\" y=\"98\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">P</text><text x=\"126\" y=\"45\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">R</text><text x=\"112\" y=\"148\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Q</text><text x=\"138\" y=\"158\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">S</text><text x=\"190\" y=\"92\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">T</text><line x1=\"20\" y1=\"175\" x2=\"340\" y2=\"175\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><text x=\"180\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kwartsdraad trilt mee met hartstroom</text><path d=\"M240 40 L330 40\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -6;0 4;0 0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><text x=\"285\" y=\"62\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">snaar in magneetveld</text><text x=\"285\" y=\"24\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1 mV</text></svg>",
+   "quiz": {
+    "q": "Waarom legde Einthoven in 1905 een telefoonlijn naar het ziekenhuis?",
+    "o": [
+     "Om artsen live te laten meeluisteren naar het hart",
+     "Omdat zijn toestel te zwaar was om te verplaatsen",
+     "Omdat telefoonstroom het hart versterkte"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nobelprize.org: Willem Einthoven",
+     "u": "https://www.nobelprize.org/prizes/medicine/1924/einthoven/facts/"
+    },
+    {
+     "t": "IEEE Spectrum: Forget electrodes",
+     "u": "https://spectrum.ieee.org/forget-electrodes-the-first-ekg-machine-used-buckets-of-saline-solution-and-telephone-wire"
+    },
+    {
+     "t": "ETHW: String Galvanometer, 1901-1905",
+     "u": "https://ethw.org/Milestones:String_Galvanometer,_1901-1905"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Zout, suiker en water redden miljoenen levens bij diarree",
+   "body": "Bij cholera of zware diarree verlies je liters vocht. Een infuus helpt, maar is er niet altijd. In 1968 toonden Richard Cash en David Nalin in Dhaka dat een drankje met glucose en zout werkt. The Lancet noemde het in 1978 mogelijk de belangrijkste medische vooruitgang van de twintigste eeuw. Our World in Data schat: zowat 70 miljoen levens gered.",
+   "take": "Heeft je kind buikgriep? Haal rehydratatiezouten bij de apotheker en geef met kleine slokjes, in plaats van frisdrank of fruitsap.",
+   "deep": "## Hoe het werkt\n\nBij diarree verliest je darm meer water en zouten dan hij opneemt. Gewoon water drinken helpt dan weinig, omdat de darm het niet snel genoeg terugpakt. De truc zit in een transporteiwit in de wand van de dunne darm, dat suiker en natrium samen naar binnen haalt. Water volgt die opgeloste stoffen vanzelf, door osmose.\n\nOnderzoek van onder meer Robert Crane toonde aan dat natrium in de darm onmisbaar is voor dat mechanisme. Het mooie is dat het bij cholera blijft werken: de gifstof van de bacterie laat de darm vocht uitpompen, maar het suiker-natriumkanaal blijft open. Daarom moet de verhouding tussen zout en suiker kloppen.\n\n## Een voorbeeld\n\nIn Vlaanderen zie je het vooral bij jonge kinderen met buikgriep, vaak door rotavirus of norovirus. Een peuter die blijft overgeven en diarree heeft, kan in een dag veel vocht verliezen. Artsen raden dan zakjes orale rehydratatiezouten aan, opgelost in de juiste hoeveelheid water en met kleine slokjes gegeven. Frisdrank, sportdrank of fruitsap bevatten veel meer suiker en te weinig zout en zijn geen goede vervanging.\n\n## Wat onderzoek zegt\n\nCash en Nalin testten hun oplossing in het Cholera Research Laboratory in Dhaka op 29 patiënten. Hun resultaten verschenen in augustus 1968 in The Lancet en toonden dat een drankje een groot deel van het infuus kon vervangen. In 1971, tijdens de onafhankelijkheidsoorlog van Bangladesh, raakten infusen op in de vluchtelingenkampen. Arts Dilip Mahalanabis gaf toen op grote schaal zout- en suikeroplossing. De sterfte in zijn kamp zakte van ongeveer 30 procent naar enkele procenten; de precieze cijfers verschillen tussen bronnen.\n\nOur World in Data schat dat orale rehydratie sinds de late jaren zeventig zowat 70 miljoen levens redde. Toch stierven in 2021 nog 1,2 miljoen mensen aan diarreeziekten, onder wie ongeveer 340.000 kinderen jonger dan vijf.\n\n## Nuance of misverstand\n\nRehydratatiezouten stoppen de diarree niet en maken ze ook niet korter. Ze vervangen wat je verliest, zodat je niet uitdroogt. Wie dus na een dag nog steeds diarree heeft, heeft het middel niet verkeerd gebruikt. Wel moet je bij tekenen van uitdroging, zoals suf zijn, nauwelijks plassen of bloed in de stoelgang, snel naar een arts.\n\n## Wat je ermee doet\n\nLeg een doosje rehydratatiezouten in je huisapotheek en zeker in je reisapotheek. Volg de dosering op de bijsluiter, los op in de aangegeven hoeveelheid water en geef bij kinderen elke paar minuten een slokje.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"95\" width=\"320\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"300\" y=\"88\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">darmwand</text><rect x=\"125\" y=\"95\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\"/><text x=\"140\" y=\"145\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">transporter</text><g transform=\"translate(140,45)\"><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M-10 0 L0 0 L0 90\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M10 0 L0 0 L0 90\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M-10 0 L0 0 L0 90\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M10 0 L0 0 L0 90\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M-10 0 L0 0 L0 90\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M10 0 L0 0 L0 90\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></circle><path d=\"M0 -6 Q5 2 0 5 Q-5 2 0 -6 Z\" fill=\"#fff\"><animateMotion path=\"M60 0 L60 90\" dur=\"6s\" begin=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M0 -6 Q5 2 0 5 Q-5 2 0 -6 Z\" fill=\"#fff\"><animateMotion path=\"M60 0 L60 90\" dur=\"6s\" begin=\"3s\" repeatCount=\"indefinite\"/></path><path d=\"M0 -6 Q5 2 0 5 Q-5 2 0 -6 Z\" fill=\"#fff\"><animateMotion path=\"M60 0 L60 90\" dur=\"6s\" begin=\"5s\" repeatCount=\"indefinite\"/></path></g><text x=\"70\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">suiker</text><text x=\"70\" y=\"50\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">+ natrium</text><text x=\"240\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">water volgt</text><text x=\"60\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">darm boven, bloed onder</text></svg>",
+   "quiz": {
+    "q": "Waarom werkt een drankje met suiker en zout beter dan water alleen?",
+    "o": [
+     "Suiker doodt de bacteriën in je darm",
+     "Zout stopt meteen de diarree",
+     "Suiker en natrium worden samen opgenomen en water volgt"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Our World in Data: Oral rehydration therapy",
+     "u": "https://ourworldindata.org/oral-rehydration-therapy"
+    },
+    {
+     "t": "PMC: Oral Rehydration Salts, Cholera, and the Unfinished Urban Health Agenda",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9143002/"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "De uitvinder van het overdekte winkelcentrum kreeg spijt",
+   "body": "Op 8 oktober 1956 opende Southdale in Edina, Minnesota, ontworpen door de Oostenrijkse architect Victor Gruen. Het was het eerste volledig overdekte winkelcentrum met klimaatregeling in de VS: 72 winkels, twee warenhuizen als trekkers, het hele jaar 24 graden en een binnentuin met vijver en volière. In 1978 nam Gruen publiek afstand van wat malls waren geworden.",
+   "take": "In een shoppingcenter? Kijk waar de grote trekkers staan en merk hoe je onderweg langs alle kleine winkels moet.",
+   "deep": "## Hoe het werkt\n\nEen klassiek winkelcentrum werkt met trekkers: grote warenhuizen of supermarkten die mensen naar binnen lokken. Zet je die aan de uiteinden, dan lopen bezoekers van de ene naar de andere en passeren ze onderweg alle kleinere winkels. Die kleinere winkels betalen graag huur voor die passanten.\n\nGruen voegde daar iets aan toe: hij keerde de etalages naar binnen, legde alles onder één dak en maakte van het midden een overdekt plein. In Minnesota, met zijn strenge winters, was dat een sterk argument: buiten vroor het, binnen was het altijd aangenaam.\n\n## Een voorbeeld\n\nDenk aan een groot Vlaams shoppingcenter langs een ring of snelweg, met een supermarkt aan de ene kant, een warenhuis aan de andere en ertussen gangen vol kleding- en schoenwinkels. Er zijn banken, planten en soms een fontein in het midden. Dat recept, met parking errond, komt grotendeels uit Edina.\n\n## Wat onderzoek zegt\n\nVolgens het Minnesota Historical Society opende Southdale met 72 winkels en twee trekkers, de warenhuizen Dayton's en Donaldson's. Dak en airconditioning moesten het hele jaar 75 graden Fahrenheit garanderen, zowat 24 graden Celsius. De centrale Garden Court had een vijver met goudvissen, een volière en een terrasje. De schattingen van het aantal bezoekers op de openingsdag lopen uiteen, van ruim 40.000 tot 75.000.\n\nNiet iedereen was enthousiast. Architect Frank Lloyd Wright moest er niets van hebben, en stadsdenker Jane Jacobs verweet Gruen dat hij verspreide bebouwing aanmoedigde. Gruen zelf zag hoe de malls die volgden vooral eilanden in parkings werden. In 1978 nam hij in een toespraak in Londen afstand van het Amerikaanse winkelcentrum.\n\n## Nuance of misverstand\n\nGruen wilde geen consumptiemachine bouwen, maar iets als een Europees stadsplein, een plek om te verblijven. Dat hij spijt kreeg, betekent niet dat het concept mislukte: commercieel was het een enorm succes. Zijn kritiek ging over wat erom heen gebeurde, met auto's, snelwegen en lege stadscentra.\n\n## Wat je ermee doet\n\nLet bij je volgende bezoek aan een winkelcentrum op de plattegrond: waar staan de trekkers, waar zijn de zitplekken, en hoe lang blijf je echt? Als ondernemer leer je eruit dat de route van je klant even belangrijk is als wat er in je rekken ligt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"15\" y=\"60\" width=\"60\" height=\"100\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"285\" y=\"60\" width=\"60\" height=\"100\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"45\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">warenhuis</text><text x=\"315\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">warenhuis</text><rect x=\"85\" y=\"62\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"85\" y=\"134\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"120\" y=\"62\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"120\" y=\"134\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"210\" y=\"62\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"210\" y=\"134\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"245\" y=\"62\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"245\" y=\"134\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"180\" cy=\"110\" r=\"22\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"180\" y=\"114\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tuin</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M75 110 L150 100 L210 100 L285 110 L210 120 L150 120 Z\" dur=\"7s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"185\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">klanten lopen langs elke kleine winkel</text><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">binnen altijd 24 °C</text></svg>",
+   "quiz": {
+    "q": "Waarom zet een winkelcentrum zijn grote warenhuizen vaak aan de uiteinden?",
+    "o": [
+     "Omdat die meer daglicht nodig hebben",
+     "Zodat bezoekers onderweg langs alle kleine winkels lopen",
+     "Omdat de wet dat voorschrijft"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "MNopedia (Minnesota Historical Society): Southdale Center",
+     "u": "https://www.mnhs.org/mnopedia/search/index/structure/southdale-center"
+    },
+    {
+     "t": "MinnPost: The life and death of malls",
+     "u": "https://www.minnpost.com/thirty-two-magazine/2014/07/life-and-death-malls/"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "geld",
+   "title": "België schrapte in 1944 twee derde van zijn geld",
+   "body": "Tijdens de bezetting verdrievoudigde de hoeveelheid bankbiljetten in België. Op 9 oktober 1944 verloren alle biljetten vanaf 100 frank hun wettige waarde. Elk gezinslid mocht 2.000 frank inruilen voor nieuwe, in Londen gedrukte biljetten. De rest werd geblokkeerd. Volgens de Nationale Bank kromp de geldhoeveelheid met twee derde. Dat werd de Gutt-operatie, naar minister van Financiën Camille Gutt.",
+   "take": "Lees je over geldhoeveelheid en inflatie? Vergelijk altijd hoeveel geld er is met hoeveel er te koop is.",
+   "deep": "## Hoe het werkt\n\nPrijzen hangen af van hoeveel geld er rondgaat tegenover hoeveel goederen er te koop zijn. Tijdens de oorlog verdrievoudigde het aantal biljetten in omloop, terwijl er steeds minder te koop was. Na de bevrijding dreigde dat geld in één keer de winkels in te stromen, met sterk stijgende prijzen tot gevolg.\n\nDe regering koos voor een radicale ingreep: oude grote biljetten werden ongeldig, iedereen moest zijn bezit aangeven, en slechts een beperkt bedrag kwam meteen terug in nieuwe biljetten. Het overschot ging naar een geblokkeerde rekening. Zo verdween in een paar dagen een groot deel van de koopkracht uit omloop.\n\n## Een voorbeeld\n\nVeel Belgische grootouders vertelden nog over die oktoberdagen. Wie zijn spaargeld onder de matras had liggen in biljetten van 1.000 frank, kon er plots niets meer mee kopen. Je moest aanschuiven om aan te geven wat je had. Biljetten van 20 en 50 frank bleven wel geldig, zodat kleine dagelijkse aankopen konden doorgaan.\n\n## Wat onderzoek zegt\n\nVolgens de Nationale Bank vond de omwisseling plaats tussen 9 en 13 oktober 1944. De Bank deed het meeste voorbereidende en uitvoerende werk. Het platform Belgium WWII beschrijft dat biljetten van 100, 500, 1.000 en 10.000 frank hun koopkracht verloren. Elk gezinslid kon eerst 2.000 frank omruilen, later in oktober tot 3.000 frank. Van het geblokkeerde geld werd 40 procent tijdelijk en 60 procent definitief geblokkeerd. De nieuwe biljetten kwamen uit Londen, en een tekort aan schepen zorgde voor vertraging.\n\nGutt legde de operatie op 12 oktober uit in een radiotoespraak. Naast het afremmen van inflatie wilde de regering ook oorlogswinsten en ontdoken belastingen opsporen.\n\n## Nuance of misverstand\n\nHoe groot de krimp precies was, verschilt per bron. De Nationale Bank spreekt van twee derde, Gaston Eyskens schreef in zijn memoires over een halvering van een geschatte 186 miljard frank. De operatie geldt als een onderdeel van het snelle Belgische herstel na de oorlog, maar ze was ook hard: wie eerlijk had gespaard, zag een deel van zijn geld lang of voorgoed vastzitten.\n\n## Wat je ermee doet\n\nOnthoud het principe: geld heeft maar waarde zolang er genoeg tegenover staat om te kopen. Als je leest dat een centrale bank geld uit de economie haalt of erin pompt, vraag je dan af wat er met de hoeveelheid goederen gebeurt. En spreid je spaargeld altijd over meer dan één vorm.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"78\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">geld</text><text x=\"282\" y=\"30\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">goederen</text><rect x=\"30\" y=\"50\" width=\"95\" height=\"120\" fill=\"#ffd166\" opacity=\"0.8\"><animate attributeName=\"height\" values=\"120;120;40;40;120\" keyTimes=\"0;0.25;0.55;0.9;1\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"50;50;130;130;50\" keyTimes=\"0;0.25;0.55;0.9;1\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><rect x=\"235\" y=\"130\" width=\"95\" height=\"40\" fill=\"#06d6a0\" opacity=\"0.8\"/><line x1=\"20\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"78\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">−2/3 in okt 1944</text><text x=\"282\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">schaars na de oorlog</text><text x=\"180\" y=\"90\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">te veel geld</text><text x=\"180\" y=\"106\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">= prijzen stijgen</text></svg>",
+   "quiz": {
+    "q": "Welke biljetten bleven geldig tijdens de Gutt-operatie?",
+    "o": [
+     "Alle biljetten tot 1.000 frank",
+     "Alleen biljetten van 10.000 frank",
+     "Biljetten van 20 en 50 frank"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Museum Nationale Bank: Operation Gutt",
+     "u": "https://museum.nbb.be/en/resources/operation-gutt-gamble-paid"
+    },
+    {
+     "t": "Belgium WWII: De Gutt-operatie",
+     "u": "https://www.belgiumwwii.be/nl/belgie-in-oorlog/artikels/gutt-operatie-de.html"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Vóór de euro deelde België al munten met Frankrijk",
+   "body": "In december 1865 sloten België, Frankrijk, Italië en Zwitserland de Latijnse Muntunie. Hun gouden en zilveren munten kregen hetzelfde gewicht en gehalte en waren in elk lidland bruikbaar. Goud en zilver hadden een vaste verhouding: 1 op 15,5. Toen zilver na 1873 goedkoper werd, stroomde het naar de munthuizen. In 1878 stopte het slaan van zilveren vijffrankstukken.",
+   "take": "Een vaste prijs tussen twee dingen waarvan de marktwaarde schuift? Verwacht dat mensen het goedkope inleveren en het dure houden.",
+   "deep": "## Hoe het werkt\n\nDe lidstaten behielden hun eigen munt, zoals de Belgische frank, de Franse frank en de Italiaanse lire. Maar munten werden volgens dezelfde normen geslagen, zodat een Belgisch zilverstuk in Parijs evenveel waard was als een Frans. Dat systeem heet bimetallisme: zowel goud als zilver is wettig geld, met een vaste wettelijke verhouding van 15,5 gewichtseenheden zilver voor één eenheid goud.\n\nZo'n vaste verhouding werkt zolang de marktprijs ongeveer gelijk blijft. Wordt zilver op de markt goedkoper, dan loont het om zilver te kopen, er munten van te laten slaan en die tegen goud te ruilen. Het slechte geld verdrijft het goede, zoals de wet van Gresham het samenvat: goud verdwijnt uit omloop, zilver blijft.\n\n## Een voorbeeld\n\nWie oude Belgische munten verzamelt of in de schuif van grootouders snuffelt, kan zilveren vijffrankstukken met Leopold I of Leopold II tegenkomen. Precies dat soort munten stond centraal in de muntunie. Ze waren ook in Frankrijk, Zwitserland of Italië bruikbaar.\n\n## Wat onderzoek zegt\n\nHistorici beschrijven hoe het systeem eerst vlot liep, zolang de marktprijs van zilver dicht bij de wettelijke verhouding lag. Na 1873 stapten Duitsland en Nederland over op goud, en de zilverprijs zakte. Zilver stroomde vooral Frankrijk en België binnen, goud vloeide weg.\n\nDaarom werd het slaan van zilveren vijffrankstukken in 1874 beperkt en in 1878 opgeschort. Met de Eerste Wereldoorlog lieten landen het goud los en hield de unie praktisch op te bestaan. Formeel volgde de ontbinding pas in de jaren 1920; bronnen geven 1925 tot 1927.\n\n## Nuance of misverstand\n\nDe Latijnse Muntunie wordt vaak de voorloper van de euro genoemd, maar dat klopt maar half. Er was geen gemeenschappelijke centrale bank en geen gemeenschappelijk biljet. Elk land kon zelf papiergeld uitgeven en zijn eigen beleid voeren, wat onderling spanningen gaf. Economen gebruiken haar daarom vooral als waarschuwing: een muntunie zonder gemeenschappelijke regels is kwetsbaar.\n\n## Wat je ermee doet\n\nLees de geschiedenis als een les over vaste prijzen. Of het nu om goud en zilver gaat of om een wisselkoers die een land koste wat kost vasthoudt: als de markt iets anders zegt, zoeken mensen de goedkoopste route, en dan moet de regel buigen of breken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><g><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 180 90;-8 180 90;-8 180 90;0 180 90\" keyTimes=\"0;0.4;0.8;1\" dur=\"7s\" repeatCount=\"indefinite\"/><line x1=\"80\" y1=\"90\" x2=\"280\" y2=\"90\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"110\" r=\"16\" fill=\"#ffd166\"/><circle cx=\"280\" cy=\"110\" r=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/></g><text x=\"80\" y=\"145\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1 goud</text><text x=\"280\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">15,5 zilver</text><text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wettelijke verhouding vast</text><circle r=\"4\" fill=\"#fff\"><animateMotion path=\"M330 200 L200 200\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M150 200 L20 200\" dur=\"3s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><rect x=\"155\" y=\"188\" width=\"50\" height=\"24\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"180\" y=\"204\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">munt</text><text x=\"290\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">goedkoop zilver in</text><text x=\"70\" y=\"182\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">goud eruit</text></svg>",
+   "quiz": {
+    "q": "Wat ging mis in de Latijnse Muntunie na 1873?",
+    "o": [
+     "Zilver werd goedkoper dan de vaste verhouding aangaf",
+     "Goud werd verboden in België",
+     "Italië weigerde nog munten te slaan"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Presses universitaires du Septentrion: The Failure of the Latin Monetary Union",
+     "u": "https://books.openedition.org/septentrion/7983?lang=en"
+    },
+    {
+     "t": "Wikipedia: Latin Monetary Union",
+     "u": "https://en.wikipedia.org/wiki/Latin_Monetary_Union"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
+  },
+  {
+   "cat": "tech",
+   "title": "BYD liet een natriumbatterij 22 uur branden zonder overslag",
+   "body": "Op 4 december meldde BYD dat zijn natriumion-opslagsysteem de grootschalige brandtest UL 9540A doorstond, als eerste natriumionsysteem. De kasten stonden aan drie kanten tegen elkaar, de blusinstallatie stond uit. Het vuur brandde 22 uur, boven 1.300 °C, maar sloeg niet over naar de buurkasten. Dat zijn wel claims van BYD zelf; een volledig testrapport is niet publiek.",
+   "take": "Lees je over een 'veilige' batterij? Vraag welke test, op welk niveau, en of het rapport openbaar is.",
+   "deep": "## Hoe het werkt\n\nBatterijcellen kunnen in thermal runaway gaan: een defecte cel warmt op, onderdelen ontbinden, er komen hete, brandbare gassen vrij en de temperatuur loopt vanzelf verder op. In een opslagsysteem met duizenden cellen is de grote vraag of zo'n vuur overslaat naar de cellen en kasten ernaast.\n\nNatriumionbatterijen werken zoals lithiumionbatterijen, met ionen die heen en weer pendelen, maar met natrium, een overvloedig en goedkoop element. BYD gebruikt cellen met een zogenaamde polyanionische kathode en zegt dat ze minder gas vrijgeven. Daarnaast spelen de bouw mee: aparte kasten, gecontroleerde ontluchting en brandscheiding tussen de kasten.\n\n## Een voorbeeld\n\nNaast zonneparken, windparken en fabrieksterreinen verschijnen ook in België steeds meer grote batterijcontainers die stroom bufferen voor het net. Brandweer en gemeenten willen bij een vergunning weten: als één container brandt, blijft het dan bij die ene? Precies dat soort vraag beantwoordt een grootschalige brandtest.\n\n## Wat onderzoek zegt\n\nVolgens CnEVPost en ESS News vond de test plaats op 26 november 2026 in BYD's eigen brandonderzoeksinstituut, met CSA Group en het China General Certification Center als getuigen. Het vuur in de ontstoken kast duurde 22 uur en de temperatuur liep op tot boven 1.300 graden, zonder dat de aanpalende kasten vuur vatten.\n\nEen analyse van Minmetals Securities, aangehaald in de berichtgeving, meldt dat polyanionische natriumcellen een maximale thermal-runawaytemperatuur van ongeveer 273 graden halen, tegenover zowat 485 graden voor gelaagde-oxidevarianten.\n\n## Nuance of misverstand\n\nUL 9540A was lang een testmethode die gegevens oplevert over brandgedrag, geen eenvoudig geslaagd of gezakt. De nieuwe zesde editie voegt wel meetbare criteria toe, met volgens UL een ingangsdatum op 1 januari 2027. Bovendien komen de details van BYD zelf: onafhankelijke verificatie of een volledig rapport is er nog niet.\n\nNatriumionbatterijen zijn ook geen wondermiddel. Ze slaan per kilo doorgaans minder energie op dan lithiumion, wat ze vooral geschikt maakt voor vaste opslag, waar gewicht minder telt.\n\n## Wat je ermee doet\n\nOverweeg je een thuisbatterij, vraag dan naar het type cellen en naar de veiligheidstests op module- en systeemniveau. Lees bij elk persbericht over een 'eerste ooit' of 'geslaagd' altijd wie testte, wie toekeek en of de cijfers openbaar zijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"50\" y=\"60\" width=\"80\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"140\" y=\"60\" width=\"80\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"230\" y=\"60\" width=\"80\" height=\"110\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M180 150 Q165 120 180 95 Q195 120 180 150 Z\" fill=\"#ff6b9d\"><animateTransform attributeName=\"transform\" type=\"scale\" values=\"1 1;1 1.08;1 1\" dur=\"2s\" additive=\"sum\" repeatCount=\"indefinite\"/></path><path d=\"M180 150 Q172 132 180 118 Q188 132 180 150 Z\" fill=\"#ffd166\"/><line x1=\"140\" y1=\"60\" x2=\"140\" y2=\"170\" stroke=\"#06d6a0\" stroke-width=\"4\"/><line x1=\"220\" y1=\"60\" x2=\"220\" y2=\"170\" stroke=\"#06d6a0\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"125\" r=\"30\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"20;40;20\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.9;0;0.9\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"115\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">buur ok</text><text x=\"270\" y=\"115\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">buur ok</text><text x=\"180\" y=\"45\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">22 uur vuur, boven 1.300 °C</text><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">brandscheiding houdt de hitte tegen</text></svg>",
+   "quiz": {
+    "q": "Wat moest de brandtest van BYD vooral aantonen?",
+    "o": [
+     "Dat de batterij niet kan ontbranden",
+     "Dat een brand in één kast niet overslaat naar de buren",
+     "Dat de batterij sneller laadt bij hitte"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "CnEVPost (4 december 2026)",
+     "u": "https://cnevpost.com/2026/12/04/byd-sodium-ion-energy-storage-fire-test/"
+    },
+    {
+     "t": "ESS News (7 december 2026)",
+     "u": "https://www.ess-news.com/2026/12/07/byd-sodium-ion-battery-storage-system-passes-ul-9540a-large-scale-fire-test/"
+    }
+   ],
+   "date": "2026-12-11T05:46:43Z"
   }
  ],
  "dives": [
