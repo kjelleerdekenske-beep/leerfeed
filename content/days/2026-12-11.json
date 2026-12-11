@@ -1,6 +1,315 @@
 {
- "updated": "2026-12-11T05:39:09Z",
- "cards": [],
+ "updated": "2026-12-11T05:44:22Z",
+ "cards": [
+  {
+   "cat": "psychologie",
+   "title": "Je angst benoemen dempt het alarm in je hoofd",
+   "body": "In 2007 legde Matthew Lieberman (UCLA) dertig mensen in een hersenscanner en toonde hun boze en bange gezichten. Wie de emotie in een woord benoemde, had minder activiteit in de amygdala, het alarmcentrum. Bij 88 mensen met spinnenangst gaf benoemen een week later minder zweetreactie bij een vogelspin.",
+   "take": "Voel je spanning opkomen? Zeg of schrijf in één zin wat je voelt: 'Ik ben zenuwachtig voor die presentatie.'",
+   "deep": "## Hoe het werkt\n\nJe amygdala is een kleine kern diep in je hersenen die bliksemsnel reageert op dreiging. Ze zet je lichaam in alarmstand: hartslag omhoog, zweet, gespannen spieren. Wanneer je een emotie in woorden vat, schakel je een ander gebied in: de rechter ventrolaterale prefrontale cortex, net achter je slaap. Die zone helpt reacties af te remmen. Onderzoekers noemen het benoemen van gevoelens affect labeling. Je doet geen moeite om je gevoel weg te duwen of anders te bekijken; je zet er alleen een etiket op.\n\n## Een voorbeeld\n\nJe zit in de wachtzaal voor je rijexamen in een examencentrum en je hart bonkt. In plaats van jezelf te zeggen dat je rustig moet blijven, zeg je zachtjes: 'Ik ben bang dat ik ga falen.' Dat voelt raar, alsof je de angst groter maakt. Toch wijst onderzoek erop dat het je lichaam net wat rustiger kan maken.\n\n## Wat onderzoek zegt\n\nMatthew Lieberman en collega's van de University of California, Los Angeles publiceerden in 2007 in Psychological Science een scannerstudie met dertig deelnemers, 18 vrouwen en 12 mannen. Ze zagen foto's van emotionele gezichten. Moesten ze de emotie benoemen met een woord als 'boos' of 'bang', dan reageerde de amygdala minder sterk dan wanneer ze bijvoorbeeld het geslacht van de persoon kozen. Tegelijk werd de rechter ventrolaterale prefrontale cortex actiever, en hoe actiever die zone, hoe stiller de amygdala. In 2012 testten Katharina Kircanski, Lieberman en Michelle Craske het bij 88 mensen met spinnenangst. Wie tijdens de blootstelling aan een vogelspin zijn angst in woorden uitsprak, had een week later minder zweetreactie op de huid dan de groepen die afleiding zochten of de situatie positief herformuleerden. Wie meer angstwoorden gebruikte, ging er meer op vooruit.\n\n## Nuance of misverstand\n\nBenoemen is niet hetzelfde als eindeloos piekeren of je boosheid uitschreeuwen. Het gaat om een korte, precieze naam. Ook opvallend: de spinnengroep zei zelf niet minder bang te zijn, alleen hun lichaam reageerde rustiger. Het is dus geen wondermiddel, wel een eenvoudig hulpmiddel. De meeste studies zijn labo-experimenten met kleine groepen.\n\n## Wat je ermee doet\n\nMaak er een gewoonte van om in gespannen momenten één zin te formuleren: 'Ik voel frustratie omdat...' Hoe preciezer het woord, hoe beter: 'teleurgesteld' zegt meer dan 'slecht'. Bij kinderen werkt het ook: help hen hun gevoel te benoemen in plaats van het meteen weg te praten.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"90\" cy=\"110\" r=\"46\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"90\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">amygdala</text><circle cx=\"90\" cy=\"110\" r=\"46\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\"><animate attributeName=\"r\" values=\"58;40;58\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0.3;1\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><rect x=\"210\" y=\"40\" width=\"120\" height=\"44\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"270\" y=\"60\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">&quot;Ik ben bang&quot;</text><text x=\"270\" y=\"76\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gevoel benoemen</text><rect x=\"210\" y=\"136\" width=\"120\" height=\"44\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"270\" y=\"156\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rem in de</text><text x=\"270\" y=\"172\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">prefrontale cortex</text><line x1=\"270\" y1=\"84\" x2=\"270\" y2=\"134\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M270 134 L265 126 L275 126 Z\" fill=\"#06d6a0\"/><path d=\"M210 158 L140 125\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"90\" y=\"190\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alarm zakt</text><text x=\"90\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">emotie</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er in Liebermans scanner als mensen de emotie op een gezicht benoemden?",
+    "o": [
+     "Hun amygdala werd juist actiever",
+     "Hun amygdala reageerde minder sterk",
+     "Ze herkenden de gezichten niet meer"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PubMed: Putting feelings into words (Lieberman e.a., 2007)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17576282/"
+    },
+    {
+     "t": "UCLA Health: Putting feelings into words",
+     "u": "https://www.uclahealth.org/news/release/putting-feelings-into-words-produces-therapeutic-effects-in-the-brain-ucla-neuroimaging-study-supports-ancient-buddhist-teachings"
+    },
+    {
+     "t": "PubMed: Feelings into words, exposure therapy (Kircanski e.a., 2012)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/22902568/"
+    }
+   ],
+   "date": "2026-12-11T05:44:22Z"
+  },
+  {
+   "cat": "taal",
+   "title": "'Door de mand vallen': niemand weet echt waarom",
+   "body": "Wie door de mand valt, wordt ontmaskerd. Maar waar komt dat beeld vandaan? Taalkundige F.A. Stoett vond een zestiende-eeuws gebruik het waarschijnlijkst: een meisje hees een ongewenste vrijer op in een mand met een zwakke bodem. Onze Taal wijst erop dat dit verhaal de betekenis 'ontmaskerd worden' niet verklaart. De herkomst blijft open.",
+   "take": "Hoor je een stellige herkomst van een spreekwoord? Zoek het na bij Onze Taal of in Stoett op DBNL voor je het doorvertelt.",
+   "deep": "## Hoe het werkt\n\n'Door de mand vallen' betekent doorzien worden, vooral als leugenaar of bedrieger. Je kent het van iemand die zich anders voordoet en dan betrapt wordt. Het beeld is een mand die je niet draagt: je valt erdoor en ligt in volle zicht op de grond. Maar welke mand er oorspronkelijk bedoeld was, weet niemand zeker. Er circuleren minstens drie verklaringen.\n\n## Een voorbeeld\n\nIn een quiz op televisie beweert een kandidaat alles over wijn te weten. Bij de eerste blinde proeverij haalt hij rood en wit door elkaar. Iedereen in de zaal lacht: hij is door de mand gevallen. Ook op het werk hoor je het: wie een cv opsmukt met een taal die hij niet spreekt, valt door de mand bij het eerste telefoontje.\n\n## Wat onderzoek zegt\n\nDe belangrijkste bron is het naslagwerk Nederlandsche spreekwoorden, spreekwijzen, uitdrukkingen en gezegden van F.A. Stoett, nu gratis te lezen op DBNL. Volgens Onze Taal vond Stoett het waarschijnlijk dat de uitdrukking teruggaat op een zestiende-eeuws gebruik. Een meisje dat de avances van een vrijer niet zag zitten, liet een mand met een zwakke bodem uit haar raam zakken. Klom hij erin en trok ze hem op, dan viel hij erdoor. Stoett vermeldt ook een ouder idee: een straf waarbij een veroordeelde in een mand boven het water hing en met vuil bekogeld werd. En hij oppert een derde mogelijkheid: iemand ontkent een beschuldiging, maar de bewijzen stapelen zich zo op dat de ontkenning bezwijkt. Onze Taal merkt op dat in de zeventiende en achttiende eeuw van een grote mand aan een touw al geen sprake meer was.\n\n## Nuance of misverstand\n\nHet verhaal van de vrijer is het populairst omdat het zo beeldend is, maar het heeft een gat: het verklaart een afwijzing, niet een ontmaskering. Onze Taal concludeert daarom dat de herkomst onduidelijk blijft. Dat is bij veel spreekwoorden zo. Leuke herkomstverhalen worden vaak achteraf bedacht en dan eindeloos herhaald, omdat ze zo goed klinken.\n\n## Wat je ermee doet\n\nGebruik de uitdrukking gerust, en vertel het mand-verhaal als een mogelijke verklaring, niet als feit. Wil je een herkomst checken, kijk dan bij Onze Taal, de Etymologiebank of Stoett op DBNL. Daar zie je ook meteen wanneer taalkundigen zelf twijfelen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"20\" width=\"70\" height=\"180\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"58\" y=\"40\" width=\"34\" height=\"30\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"75\" y=\"215\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">huis</text><line x1=\"110\" y1=\"45\" x2=\"200\" y2=\"45\" stroke=\"#fff\" stroke-width=\"2\"/><g><line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M180 110 L220 110 L214 140 L186 140 Z\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"100\" r=\"7\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"100;100;185;185\" keyTimes=\"0;0.4;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 40;0 0;0 0\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></g><line x1=\"170\" y1=\"195\" x2=\"230\" y2=\"195\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"290\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zwakke bodem</text><text x=\"290\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">in de mand</text><text x=\"290\" y=\"150\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vrijer valt</text><text x=\"290\" y=\"170\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">erdoor</text><text x=\"200\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">één van de verklaringen</text></svg>",
+   "quiz": {
+    "q": "Wat besluit Onze Taal over de herkomst van 'door de mand vallen'?",
+    "o": [
+     "Ze komt zeker van een Romeinse straf",
+     "Ze komt uit de mandenvlechterij",
+     "Ze blijft onduidelijk"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Onze Taal: Door de mand vallen",
+     "u": "https://onzetaal.nl/schatkamer/lezen/uitdrukkingen/door-de-mand-vallen"
+    },
+    {
+     "t": "DBNL: Stoett, Nederlandsche spreekwoorden",
+     "u": "https://dbnl.org/tekst/stoe002nede01_01/stoe002nede01_01_1515.php"
+    }
+   ],
+   "date": "2026-12-11T05:44:22Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Je kleine letters komen uit het rijk van Karel",
+   "body": "De Romeinen schreven hun mooiste teksten in hoofdletters. Onze kleine letters gaan terug op de Karolingische minuskel, een helder schrift dat rond 800 de standaard werd in het rijk van Karel de Grote. Alcuin van York verfijnde het. Italiaanse humanisten hielden het rond 1400 voor Romeins, en drukkers maakten er onze letters van.",
+   "take": "Kijk eens naar de 'a' en 'g' op je scherm: dat zijn, licht gemoderniseerd, vormen die monniken twaalf eeuwen geleden schreven.",
+   "deep": "## Hoe het werkt\n\nEen minuskel is een kleine letter, met stokken die boven of onder de regel uitsteken, zoals bij b, d, p en g. Majuskels zijn hoofdletters, die allemaal even hoog zijn. In de vroege middeleeuwen schreef elke streek in Europa zijn eigen, vaak moeilijk leesbare handschrift. Onder Karel de Grote groeide één helder schrift uit tot standaard: ronde, losstaande letters, met ruimte ertussen. Dat maakte teksten makkelijker te lezen en over te schrijven, wat belangrijk was voor een rijk dat wetten en bijbels wilde verspreiden.\n\n## Een voorbeeld\n\nTyp op je gsm het woord 'boek'. De ronde b met zijn hoge stok, de o en de k zijn in de kern dezelfde vormen die rond het jaar 800 in kloosters zoals Tours werden geschreven. Een monnik uit de negende eeuw zou je sms grotendeels kunnen lezen, al zou hij vreemd opkijken van de spelling.\n\n## Wat onderzoek zegt\n\nVolgens de Encyclopaedia Britannica nodigde Karel de Grote in 781 de Engelse geleerde Alcuin van York uit om de paleisschool in Aken te leiden. Andere bronnen noemen 782. Alcuin en de monniken in Aken en in de abdij van Sint-Maarten in Tours verfijnden het schrift. Het is wellicht niet door Alcuin bedacht: het zou al vóór 778 zijn ontstaan in het scriptorium van de abdij van Corbie, in het noorden van Frankrijk. Later raakte het verdrongen door het hoekige gotische schrift. Maar kort na 1400 namen Italiaanse humanisten de Karolingische handschriften voor oude Romeinse originelen en kopieerden ze het schrift. Toen de boekdrukkunst opkwam, werd het in de jaren 1460 het model voor de 'romein', de lettersoort waarop de meeste drukletters nog steeds gebaseerd zijn.\n\n## Nuance of misverstand\n\nKarel de Grote kon zelf maar moeizaam schrijven, en het schrift was geen uitvinding van één persoon. Het groeide over generaties in verschillende kloosters. Ook de combinatie van hoofdletters en kleine letters in één zin, zoals wij dat doen, kwam pas geleidelijk. De humanisten vergisten zich bovendien: ze dachten dat ze een Romeins schrift redden, maar het was een middeleeuws schrift.\n\n## Wat je ermee doet\n\nBekijk eens een gedigitaliseerd handschrift uit de negende eeuw, bijvoorbeeld via de online collecties van grote bibliotheken. Je zal merken dat je veel letters herkent. En kies je een lettertype voor een uitnodiging of affiche: de klassieke romeinletters zijn zo leesbaar omdat ze al twaalf eeuwen getest zijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><g opacity=\"0.2\"><rect x=\"20\" y=\"70\" width=\"90\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"105\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">ABC</text><text x=\"65\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Romeinen</text><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.15;0.85;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.2\"><rect x=\"135\" y=\"70\" width=\"90\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"105\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">abc</text><text x=\"180\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rond 800</text><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.15;0.85;1\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.2\"><rect x=\"250\" y=\"70\" width=\"90\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"105\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">abc</text><text x=\"295\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">drukpers</text><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" keyTimes=\"0;0.15;0.85;1\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></g><line x1=\"110\" y1=\"105\" x2=\"133\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M133 105 L125 100 L125 110 Z\" fill=\"#fff\"/><line x1=\"225\" y1=\"105\" x2=\"248\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M248 105 L240 100 L240 110 Z\" fill=\"#fff\"/><text x=\"180\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Van hoofdletters naar kleine letters</text><text x=\"65\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kapitalen</text><text x=\"180\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Karel de Grote</text><text x=\"295\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">humanisten</text><text x=\"180\" y=\"195\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jouw scherm = Karolingische vormen</text></svg>",
+   "quiz": {
+    "q": "Waarom kopieerden Italiaanse humanisten rond 1400 het Karolingische schrift?",
+    "o": [
+     "Ze dachten dat het een oud Romeins schrift was",
+     "Het was goedkoper om te drukken",
+     "De paus verplichtte het"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Britannica: Carolingian minuscule",
+     "u": "https://www.britannica.com/EBchecked/topic/96555/Carolingian-minuscule"
+    },
+    {
+     "t": "Britannica: Minuscule",
+     "u": "https://www.britannica.com/art/minuscule"
+    }
+   ],
+   "date": "2026-12-11T05:44:22Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Na een verhuis zijn je gewoontes even los",
+   "body": "Gewoontes hangen aan je omgeving. Bas Verplanken (University of Bath) gaf in 2016 aan 800 mensen tips voor duurzamer gedrag. Bij wie de voorbije maanden verhuisd was, werkten de tips beter, vooral in de eerste drie maanden. Een Britse studie bij 18.053 mensen vond hetzelfde: het effect vervaagt naarmate de verhuis langer geleden is.",
+   "take": "Verhuis je of start je een nieuwe job? Kies in de eerste weken bewust je nieuwe routines, zoals fietsen naar het werk.",
+   "deep": "## Hoe het werkt\n\nEen gewoonte is een handeling die je automatisch uitvoert zodra je een bekende prikkel tegenkomt: je stapt 's ochtends in de auto omdat die voor de deur staat, of je pakt chips omdat de kast op dezelfde plek zit. Zolang de omgeving gelijk blijft, draait het gedrag op automatische piloot en hebben goede voornemens weinig vat. Verandert je omgeving plots, dan vallen die prikkels weg. Je moet opnieuw nadenken over wat je doet. Psychologen noemen dit de habit discontinuity hypothesis: een breuk in je context opent een venster waarin nieuwe keuzes makkelijker blijven hangen.\n\n## Een voorbeeld\n\nJe verhuist van een rijhuis in de rand rond Gent naar een appartement vlak bij een tramhalte. De eerste weken zoek je nog alles: waar de bakker is, hoe je naar het werk geraakt. Net op dat moment is de keuze voor tram of fiets nog open. Pak je de eerste maand toch de auto, dan wordt dat snel je nieuwe vaste patroon.\n\n## Wat onderzoek zegt\n\nBas Verplanken en Deborah Roy publiceerden in 2016 in het Journal of Environmental Psychology een veldexperiment met 800 deelnemers. Een deel kreeg een interventie die duurzaam gedrag aanmoedigde, zoals energie en water besparen of anders reizen; de rest kreeg niets. Acht weken later werd het gedrag opnieuw gemeten. Ook na correctie voor vroeger gedrag, gewoontesterkte en intenties werkte de interventie beter bij wie recent verhuisd was. Het gunstige venster duurde ongeveer drie maanden na de verhuis. Een latere Britse studie van Gregory Thomas, Wouter Poortinga en Elena Sautkina, met 18.053 mensen, vond dat dit effect afneemt naarmate de verhuis langer geleden is.\n\n## Nuance of misverstand\n\nEen verhuis verandert je gedrag niet vanzelf. Het venster maakt je alleen ontvankelijker voor verandering; zonder plan glijd je even makkelijk in nieuwe slechte gewoontes. Het onderzoek ging bovendien vooral over duurzaam gedrag, niet over elke soort gewoonte. Drie maanden is een schatting, geen harde grens.\n\n## Wat je ermee doet\n\nGebruik elke grote overgang als startmoment: een verhuis, een nieuwe job, een nieuwe school. Bepaal vooraf welke routines je wil, en richt je nieuwe omgeving daarop in: fietsenrek bij de deur, fruit op het aanrecht, geen snoep in huis. Wacht er niet mee tot je 'gesetteld' bent, want dan is het venster al bijna dicht.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 120 L80 85 L120 120 L120 175 L40 175 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"80\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oud huis</text><path d=\"M240 120 L280 85 L320 120 L320 175 L240 175 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"280\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nieuw huis</text><path d=\"M125 150 L235 150\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M235 150 L227 145 L227 155 Z\" fill=\"#ffd166\"/><circle cx=\"80\" cy=\"140\" r=\"9\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"80\" y=\"70\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vaste gewoonte</text><rect x=\"250\" y=\"40\" width=\"60\" height=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><rect x=\"250\" y=\"40\" width=\"60\" height=\"10\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"60;0\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"280\" y=\"30\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">venster ±3 maanden</text><text x=\"180\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verhuis</text><text x=\"280\" y=\"145\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">nieuw?</text></svg>",
+   "quiz": {
+    "q": "Hoe lang duurde volgens Verplanken het gunstige venster na een verhuis ongeveer?",
+    "o": [
+     "Een week",
+     "Drie maanden",
+     "Vijf jaar"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "University of Bath: Capitalise on life transitions",
+     "u": "https://www.bath.ac.uk/announcements/capitalise-on-life-transitions-to-instil-change/"
+    },
+    {
+     "t": "Ulster University: Verplanken & Roy 2016 (pdf)",
+     "u": "https://pure.ulster.ac.uk/ws/files/112035328/1_s2.0_S0272494415300487_main.pdf"
+    },
+    {
+     "t": "Cardiff University: Habit discontinuity (Thomas e.a.)",
+     "u": "https://orca.cardiff.ac.uk/122188/1/Whitmarsh.%20Habit%20discontinuity.pdf"
+    }
+   ],
+   "date": "2026-12-11T05:44:22Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Je eigen gezicht maakt videovergaderen extra vermoeiend",
+   "body": "Stanford-onderzoekers bevroegen in 2021 10.591 mensen over vermoeidheid na videocalls. 13,8 procent van de vrouwen en 5,5 procent van de mannen voelde zich 'erg' tot 'extreem' moe. Een grote factor: spiegelangst, de hele tijd je eigen beeld zien. Vrouwen hadden ook langere vergaderingen met kortere pauzes.",
+   "take": "Zet in Teams of Zoom 'eigen weergave verbergen' aan zodra je camera goed staat, en plan vijf minuten pauze tussen calls.",
+   "deep": "## Hoe het werkt\n\nIn een gewoon gesprek kijk je niet constant in een spiegel. In een videocall wel: in een hoekje van je scherm zie je jezelf, urenlang. Dat trekt je aandacht naar je eigen uiterlijk en gedrag, wat psychologen zelffocus noemen. Langdurige zelffocus gaat samen met negatieve gevoelens en spanning. Daarnaast zit je vast voor je camera, staren er een rooster van gezichten van dichtbij naar je, en moet je harder werken om lichaamstaal te lezen en uit te zenden. Al die kleine inspanningen stapelen zich op.\n\n## Een voorbeeld\n\nJe werkt thuis in Hasselt en hebt van negen tot twaalf drie online vergaderingen na elkaar. Tijdens de eerste fix je je haar, tijdens de tweede let je op of je wel geïnteresseerd kijkt. Tegen de middag ben je uitgeput, terwijl je eigenlijk alleen maar zat te luisteren.\n\n## Wat onderzoek zegt\n\nCommunicatieprofessor Jeremy Bailenson van Stanford beschreef begin 2021 vier oorzaken van videovermoeidheid: te veel oogcontact van dichtbij, jezelf de hele tijd zien, minder bewegen en meer denkwerk voor non-verbale signalen. Daarna bevroegen Géraldine Fauville, Jeffrey Hancock, Bailenson en collega's 10.591 mensen met een eigen vragenlijst. Van de vrouwen voelde 13,8 procent zich 'erg' tot 'extreem' moe na videocalls, tegenover 5,5 procent van de mannen. Spiegelangst, gemeten met vragen en met een analyse van wat mensen zelf schreven, verklaarde dat verschil grotendeels. Vrouwen rapporteerden ook langere vergaderingen en kortere pauzes ertussen. Extraverte mensen waren minder moe dan introverte.\n\n## Nuance of misverstand\n\nHet ging om een gemakshalve verzamelde online steekproef, en de eerste resultaten verschenen voor ze door vakgenoten waren nagelezen. Het onderzoek toont verbanden, geen bewezen oorzaken. Videovergaderen is ook niet per se slechter dan reizen naar een fysieke vergadering; het gaat om de manier waarop je het organiseert.\n\n## Wat je ermee doet\n\nVerberg je eigen beeld zodra je hebt gecontroleerd dat je goed in beeld zit; Zoom en Teams hebben daar een knop voor. Zet bij lange vergaderingen af en toe je camera uit als dat kan, of maak er een telefoongesprek van waarbij je rondwandelt. Plan buffers van vijf tot tien minuten tussen calls, en vraag je bij elke uitnodiging af of video echt nodig is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"40\" width=\"60\" height=\"45\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"40\" width=\"60\" height=\"45\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"170\" y=\"40\" width=\"60\" height=\"45\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"95\" width=\"60\" height=\"45\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"95\" width=\"60\" height=\"45\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"170\" y=\"95\" width=\"60\" height=\"45\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"170\" y=\"95\" width=\"60\" height=\"45\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"3\"><animate attributeName=\"stroke-opacity\" values=\"1;0.2;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"200\" y=\"122\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">jij</text><text x=\"60\" y=\"67\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">collega</text><text x=\"130\" y=\"67\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">collega</text><text x=\"200\" y=\"67\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">collega</text><text x=\"60\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">collega</text><text x=\"130\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">collega</text><line x1=\"240\" y1=\"117\" x2=\"275\" y2=\"117\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"310\" y=\"105\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">spiegel-</text><text x=\"310\" y=\"121\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">angst</text><rect x=\"60\" y=\"165\" width=\"240\" height=\"14\" rx=\"7\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"165\" width=\"20\" height=\"14\" rx=\"7\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"20;240;20\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vermoeidheid stijgt per call</text></svg>",
+   "quiz": {
+    "q": "Welke factor verklaarde volgens de Stanford-studie vooral waarom vrouwen vermoeider waren?",
+    "o": [
+     "Slechtere internetverbindingen",
+     "Meer e-mails na de call",
+     "Spiegelangst door je eigen beeld"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Stanford News: Zoom fatigue worse for women",
+     "u": "https://news.stanford.edu/stories/2021/04/zoom-fatigue-worse-women"
+    },
+    {
+     "t": "CBS News: Zoom fatigue higher for women",
+     "u": "https://www.cbsnews.com/news/zoom-fatigue-women-higher-men"
+    }
+   ],
+   "date": "2026-12-11T05:44:22Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "23 mensen: al 50 procent kans op gedeelde verjaardag",
+   "body": "Met 23 mensen in een ruimte is de kans 50,7 procent dat twee van hen op dezelfde dag jarig zijn. Met 70 mensen is dat 99,9 procent. Het lijkt onmogelijk, tot je beseft dat 23 mensen samen 253 paren vormen. Elk paar is een kans op een match. Dit heet de verjaardagsparadox.",
+   "take": "Test het in je klas, team of op een familiefeest met 25 of meer mensen: grote kans dat je een gedeelde verjaardag vindt.",
+   "deep": "## Hoe het werkt\n\nOnze intuïtie vergelijkt 23 met 365 en denkt: dat is maar een fractie. Maar het gaat niet om één persoon die een match zoekt, het gaat om elk mogelijk paar. Persoon 1 kan matchen met 22 anderen, persoon 2 met 21, enzovoort. Samen zijn dat 23 x 22 / 2 = 253 paren. Wiskundigen rekenen het handig uit via het omgekeerde: wat is de kans dat níemand dezelfde verjaardag heeft? De tweede persoon moet een andere dag hebben dan de eerste (364 op 365), de derde een andere dan de eerste twee (363 op 365), en zo verder. Vermenigvuldig je die breuken voor 23 mensen, dan kom je op 49,3 procent. De kans op minstens één gedeelde verjaardag is dus 50,7 procent.\n\n## Een voorbeeld\n\nEen voetbalploeg met 26 geselecteerde spelers heeft volgens dezelfde berekening ongeveer 60 procent kans dat twee spelers dezelfde verjaardag hebben. In een schoolklas van 30 leerlingen is dat al ruim 70 procent. Wie op een trouwfeest met 70 gasten rondvraagt, vindt bijna zeker een gedeelde verjaardag.\n\n## Wat onderzoek zegt\n\nDit is zuivere kansrekening, geen experiment. Scientific American beschrijft hoe je het zelf kan testen: in een willekeurige groep van 23 mensen is er ongeveer 50 procent kans op een gedeelde verjaardag. Voor 30 mensen is de kans 70,6 procent, voor 50 mensen 97 procent en voor 70 mensen 99,9 procent. De berekening gaat uit van een jaar van 365 dagen, zonder 29 februari, waarbij elke dag even waarschijnlijk is.\n\n## Nuance of misverstand\n\nDe paradox gaat over twee willekeurige mensen, niet over jou. De kans dat iemand van 22 anderen precies op jóuw verjaardag jarig is, bedraagt maar ongeveer 6 procent. In het echt zijn geboortes niet helemaal gelijk over het jaar verspreid, maar dat maakt een gedeelde verjaardag eerder iets waarschijnlijker dan minder.\n\n## Wat je ermee doet\n\nOnthoud de les achter de paradox: als er veel combinaties mogelijk zijn, worden 'toevalligheden' heel gewoon. Dat helpt je om opvallende samenlopen nuchter te bekijken, of het nu gaat om twee collega's met dezelfde naam of om een cluster ziektegevallen in een straat. Tel eerst hoeveel kansen er waren voor je verbaasd bent.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"250\" y1=\"110\" x2=\"128\" y2=\"157\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></line><line x1=\"238\" y1=\"150\" x2=\"146\" y2=\"49\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"6s\" begin=\"1s\" repeatCount=\"indefinite\"/></line><line x1=\"205\" y1=\"175\" x2=\"117\" y2=\"79\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"164\" y1=\"178\" x2=\"186\" y2=\"40\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"6s\" begin=\"3s\" repeatCount=\"indefinite\"/></line><line x1=\"111\" y1=\"120\" x2=\"224\" y2=\"56\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></line><line x1=\"250\" y1=\"110\" x2=\"117\" y2=\"79\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"6s\" begin=\"5s\" repeatCount=\"indefinite\"/></line><circle cx=\"250\" cy=\"110\" r=\"5\" fill=\"#fff\"/><circle cx=\"238\" cy=\"150\" r=\"5\" fill=\"#fff\"/><circle cx=\"205\" cy=\"175\" r=\"5\" fill=\"#fff\"/><circle cx=\"164\" cy=\"178\" r=\"5\" fill=\"#fff\"/><circle cx=\"128\" cy=\"157\" r=\"5\" fill=\"#fff\"/><circle cx=\"111\" cy=\"120\" r=\"5\" fill=\"#fff\"/><circle cx=\"117\" cy=\"79\" r=\"5\" fill=\"#fff\"/><circle cx=\"146\" cy=\"49\" r=\"5\" fill=\"#fff\"/><circle cx=\"186\" cy=\"40\" r=\"5\" fill=\"#fff\"/><circle cx=\"224\" cy=\"56\" r=\"5\" fill=\"#fff\"/><text x=\"180\" y=\"114\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">paren</text><text x=\"60\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">23 mensen</text><text x=\"60\" y=\"46\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">253 paren</text><text x=\"300\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kans op match</text><text x=\"300\" y=\"48\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">50,7 %</text><text x=\"300\" y=\"195\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">70 mensen: 99,9 %</text></svg>",
+   "quiz": {
+    "q": "Hoeveel paren vormen 23 mensen samen?",
+    "o": [
+     "253",
+     "23",
+     "365"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Scientific American: Probability and the birthday paradox",
+     "u": "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/"
+    },
+    {
+     "t": "Live Science: What is the birthday paradox?",
+     "u": "https://www.livescience.com/what-is-birthday-paradox"
+    }
+   ],
+   "date": "2026-12-11T05:44:22Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Microsoft dicht ruim 1.300 lekken, één blijft open",
+   "body": "Op Patch Tuesday, dinsdag 8 december, bracht Microsoft updates uit voor meer dan 1.300 kwetsbaarheden, waarvan zo'n 105 kritiek. Twee zero-days werden al actief misbruikt: één in Azure API Management en één in Exchange Server. Dat Exchange-lek in Outlook op het web kreeg nog geen definitieve oplossing, enkel een tijdelijke beveiliging.",
+   "take": "Installeer deze week je Windows-updates en herstart echt. Werkt je bedrijf met een eigen Exchange-server? Vraag IT of de mitigatie aanstaat.",
+   "deep": "## Hoe het werkt\n\nSinds oktober 2003 bundelt Microsoft zijn beveiligingsupdates op de tweede dinsdag van de maand: Patch Tuesday. Zo kunnen systeembeheerders hun werk plannen. Elke kwetsbaarheid krijgt een CVE-nummer en een ernstscore. Een zero-day is een lek dat aanvallers al kennen of misbruiken voor er een oplossing beschikbaar is; de verdedigers hebben dus 'nul dagen' voorsprong gehad. Een mitigatie is een tijdelijke maatregel die misbruik bemoeilijkt zonder het lek zelf te repareren.\n\n## Een voorbeeld\n\nWoensdagochtend vraagt je laptop om opnieuw op te starten om updates af te ronden. Wie dat telkens uitstelt, blijft open voor lekken waarvan de details intussen publiek zijn. Aanvallers bestuderen de updates net om te zien waar ze nog niet-bijgewerkte toestellen kunnen raken.\n\n## Wat onderzoek zegt\n\nVolgens SecurityWeek dichtte Microsoft op 8 december 2026 meer dan 1.300 kwetsbaarheden in zijn producten; meerdere vakmedia noemen 1.329. BleepingComputer telde 1.541, omdat het ook fixes meetelt die anders gerapporteerd worden, zoals Linux-kernelfixes. De meeste verslagen noemen ongeveer 105 kritieke lekken. Twee zero-days werden al misbruikt. Het lek in Azure API Management kreeg een oplossing. Het andere, CVE-2026-145693, is een spoofinglek in Outlook Web Access van Exchange Server, dat Microsoft op 6 december bekendmaakte. Dat werd nog niet gerepareerd: Microsoft zet een eerdere mitigatie weer aan via zijn automatische Exchange-noodmitigatiedienst. Die schakelt enkele functies uit, zoals agenda's afdrukken. Volgens SecurityWeek werkte Microsoft op 9 december nog aan een echte update, zonder datum.\n\n## Nuance of misverstand\n\nEen recordaantal lekken betekent niet dat je pc plots onveiliger is dan vorige maand. Veel lekken zitten in bedrijfssoftware en clouddiensten die thuisgebruikers niet zelf beheren, en het totaal hangt sterk af van hoe je telt. Het Exchange-lek treft organisaties met een eigen mailserver, niet wie Outlook.com of Microsoft 365 gebruikt via de cloud.\n\n## Wat je ermee doet\n\nZet automatische updates aan op al je toestellen en herstart binnen een paar dagen na een update. Beheer je zelf servers voor een vzw, school of kmo, volg dan de maandelijkse Patch Tuesday-overzichten en controleer of tijdelijke mitigaties actief zijn tot de echte patch verschijnt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"40\" width=\"110\" height=\"130\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"75\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">8 december</text><text x=\"75\" y=\"95\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1.300+</text><text x=\"75\" y=\"113\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lekken gedicht</text><circle cx=\"75\" cy=\"140\" r=\"6\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"4;9;4\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><path d=\"M135 105 L215 105\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M223 105 L215 100 L215 110 Z\" fill=\"#06d6a0\"/><rect x=\"230\" y=\"40\" width=\"110\" height=\"60\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"285\" y=\"65\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Azure</text><text x=\"285\" y=\"85\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zero-day: gedicht</text><rect x=\"230\" y=\"115\" width=\"110\" height=\"60\" rx=\"10\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"285\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Exchange</text><text x=\"285\" y=\"160\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nog open</text><rect x=\"230\" y=\"115\" width=\"110\" height=\"60\" rx=\"10\" fill=\"#ff6b9d\" opacity=\"0.1\"><animate attributeName=\"opacity\" values=\"0.05;0.35;0.05\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tweede dinsdag van de maand</text></svg>",
+   "quiz": {
+    "q": "Wat is een zero-day?",
+    "o": [
+     "Een update die op zondag verschijnt",
+     "Een lek dat al misbruikt of bekend is voor er een oplossing is",
+     "Een virus dat na nul dagen verdwijnt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "SecurityWeek: December patches fix 1,300 flaws but not the Exchange zero-day",
+     "u": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+    },
+    {
+     "t": "BleepingComputer: December 2026 Patch Tuesday",
+     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+    },
+    {
+     "t": "Forbes: Exchange and Azure under active attack",
+     "u": "https://www.forbes.com/sites/daveywinder/2026/12/09/microsoft-exchange-and-azure-under-active-attack-from-2-zero-days/"
+    },
+    {
+     "t": "Microsoft MSRC: 20 years of Patch Tuesday",
+     "u": "https://msrc.microsoft.com/blog/2023/11/reflecting-on-20-years-of-patch-tuesday"
+    }
+   ],
+   "date": "2026-12-11T05:44:22Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een lekcheck die je wachtwoord nooit te zien krijgt",
+   "body": "Have I Been Pwned kan nagaan of je wachtwoord in een datalek zit, zonder het te kennen. Je toestel maakt een SHA-1-hash en stuurt enkel de eerste 5 tekens. De dienst stuurt alle gelekte hashes met dat begin terug, en jouw toestel vergelijkt zelf. Dat principe, k-anonimiteit, staat sinds februari 2018 online, mee ontwikkeld met Cloudflare.",
+   "take": "Controleer je wachtwoorden via een wachtwoordmanager of haveibeenpwned.com/Passwords, en vervang elk wachtwoord dat in een lek opduikt.",
+   "deep": "## Hoe het werkt\n\nEen hashfunctie zoals SHA-1 zet je wachtwoord om in een vaste reeks van 40 tekens. Uit die reeks kan je het wachtwoord niet zomaar terugrekenen, en hetzelfde wachtwoord geeft altijd dezelfde hash. Bij Pwned Passwords berekent jouw browser of app die hash, maar stuurt alleen de eerste vijf tekens naar de server. Er bestaan 16 tot de vijfde macht, dus 1.048.576 mogelijke beginstukken. De server antwoordt met de rest van alle gelekte hashes die met dat beginstuk starten, elk met hoe vaak ze in lekken voorkwamen. Jouw toestel zoekt dan zelf of jouw volledige hash in dat lijstje staat. De server ziet dus alleen een bakje waarin jouw wachtwoord tussen vele andere zit: dat heet k-anonimiteit.\n\n## Een voorbeeld\n\nStel dat je jarenlang 'Brugge2015!' gebruikte voor je webshops. Een wachtwoordchecker stuurt enkel het begin van de hash door, krijgt een lijst terug en meldt: dit wachtwoord kwam al voor in gelekte databanken. Niemand onderweg heeft je wachtwoord gezien.\n\n## Wat onderzoek zegt\n\nBeveiligingsonderzoeker Troy Hunt lanceerde versie 2 van Pwned Passwords op 21 februari 2018, met het k-anonimiteitsmodel dat Junade Ali van Cloudflare uitwerkte. Cloudflare beschreef de methode dezelfde dag op zijn blog. Mozilla gebruikte later in 2018 een gelijkaardig principe om gebruikers te waarschuwen voor gelekte accounts. Er bleek nog een zwakke plek: aan de grootte van een antwoord kon een meekijker raden welk bakje werd opgevraagd. Daarom voegde Hunt later opvulling toe, zodat antwoorden even groot ogen.\n\n## Nuance of misverstand\n\nDe dienst bewijst alleen dat een wachtwoord ooit gelekt is, niet dat jouw account gehackt werd. Omgekeerd betekent 'niet gevonden' niet dat een wachtwoord sterk is. En k-anonimiteit beschermt de vraag, niet je wachtwoord op andere sites: een website moet je wachtwoord zelf nog altijd veilig opslaan.\n\n## Wat je ermee doet\n\nLaat je wachtwoordmanager of browser gelekte wachtwoorden opsporen, of test er een via de officiële pagina van Have I Been Pwned. Vervang elk gelekt wachtwoord meteen, overal waar je het gebruikte. Kies daarna per site een uniek wachtwoord of, waar het kan, een passkey.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"70\" width=\"100\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jouw toestel</text><text x=\"70\" y=\"118\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hash: 21BD1...</text><rect x=\"240\" y=\"70\" width=\"100\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"290\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lekdatabank</text><text x=\"290\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">±1 mln bakjes</text><line x1=\"120\" y1=\"85\" x2=\"240\" y2=\"85\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"120\" y1=\"125\" x2=\"240\" y2=\"125\" stroke=\"#fff\" stroke-width=\"1\"/><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M125 85 L235 85\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"75\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">enkel 5 tekens</text><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M235 125 L125 125\" dur=\"4s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"145\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">honderden kandidaten</text><text x=\"70\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vergelijkt lokaal</text><text x=\"180\" y=\"35\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Je wachtwoord checken zonder het te tonen</text><text x=\"180\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de server weet niet welk wachtwoord</text></svg>",
+   "quiz": {
+    "q": "Wat stuurt je toestel naar Pwned Passwords bij een controle?",
+    "o": [
+     "Je volledige wachtwoord, versleuteld",
+     "Je e-mailadres en wachtwoord",
+     "Enkel de eerste vijf tekens van de hash"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Cloudflare: Validating leaked passwords with k-anonymity",
+     "u": "https://blog.cloudflare.com/validating-leaked-passwords-with-k-anonymity/"
+    },
+    {
+     "t": "Troy Hunt: Enhancing Pwned Passwords privacy with padding",
+     "u": "https://www.troyhunt.com/enhancing-pwned-passwords-privacy-with-padding/"
+    },
+    {
+     "t": "Mozilla Security: Scanning breached accounts with k-anonymity",
+     "u": "https://blog.mozilla.org/security/2018/06/25/scanning-breached-accounts-k-anonymity/"
+    }
+   ],
+   "date": "2026-12-11T05:44:22Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Angstdiagnoses bij jongvolwassenen stegen op vier jaar sterk",
+   "body": "Een studie in het American Journal of Public Health, deze week in de kijker gezet, volgde 10.953 Amerikanen van 18 tot 25. Wie ooit een angststoornis vastgesteld kreeg, steeg van 17,9 procent in 2020 naar 23,4 procent in 2024. Angstmedicatie ging van 9,8 naar 13,3 procent. Vrouwen en seksuele minderheden scoorden het hoogst.",
+   "take": "Merk je dat angst al weken je slaap, studie of werk verstoort? Praat met je huisarts of bel anoniem Tele-Onthaal op 106.",
+   "deep": "## Hoe het werkt\n\nAngst is op zich een nuttig alarmsignaal. Van een angststoornis spreken artsen pas als de angst zo sterk, frequent of langdurig is dat ze je dagelijks leven verstoort: je vermijdt situaties, slaapt slecht of krijgt paniekaanvallen. Een diagnose wordt gesteld door een arts of psycholoog. Onderzoekers kunnen dus kijken naar verschillende dingen: hoeveel mensen ooit een diagnose kregen, hoeveel medicatie nemen en hoe vaak mensen zelf angst voelen. Die cijfers vertellen niet allemaal hetzelfde verhaal.\n\n## Een voorbeeld\n\nEen student van 21 in Leuven merkt dat ze voor elke les hartkloppingen krijgt en colleges begint over te slaan. Na een paar maanden stapt ze naar de huisarts, die een angststoornis vaststelt en haar doorverwijst. In een enquête telt zij mee als 'ooit een diagnose gekregen', ook als ze intussen beter is.\n\n## Wat onderzoek zegt\n\nDe vereniging achter het American Journal of Public Health zette de studie op 9 december 2026 met een persbericht in de kijker. De onderzoekers gebruikten de National Health Interview Survey, een grote Amerikaanse gezondheidsenquête, en analyseerden 10.953 jongvolwassenen van 18 tot 25 jaar. Het aandeel dat ooit een angststoornis vastgesteld kreeg, steeg van 17,9 procent in 2020 naar 23,4 procent in 2024. Het gebruik van medicatie tegen angst steeg van 9,8 naar 13,3 procent. Ook hoe vaak jongeren angst voelden, nam toe. Vrouwen, seksuele minderheden en witte respondenten hadden op alle vier de gemeten uitkomsten hogere kansen dan hun leeftijdsgenoten. Opvallend: zwarte jongeren kregen veel minder vaak een diagnose, terwijl ze niet significant minder intense angst rapporteerden.\n\n## Nuance of misverstand\n\nMeer diagnoses betekent niet automatisch dat er evenveel meer angst is. Een deel van de stijging kan komen doordat jongeren sneller hulp zoeken en artsen alerter zijn. De auteurs denken aan langetermijneffecten van de pandemie, maar dat hebben ze niet rechtstreeks getest. Het gaat om zelfgerapporteerde enquêtegegevens uit de Verenigde Staten; je kan de cijfers niet zomaar op Vlaanderen plakken.\n\n## Wat je ermee doet\n\nNeem aanhoudende angst ernstig, bij jezelf en bij anderen. Wacht niet tot het onhoudbaar wordt: een huisarts kan je doorverwijzen naar een psycholoog. Wil je eerst anoniem praten, dan kan je dag en nacht terecht bij Tele-Onthaal op het nummer 106. En vraag aan een vriend die zich terugtrekt gewoon eens hoe het echt gaat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"50\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"30\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"90\" y=\"180\" width=\"60\" height=\"0\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;107;107;0\" keyTimes=\"0;0.3;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;73;73;180\" keyTimes=\"0;0.3;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"210\" y=\"180\" width=\"60\" height=\"0\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"0;140;140;0\" keyTimes=\"0;0.3;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;40;40;180\" keyTimes=\"0;0.3;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"120\" y=\"65\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">17,9 %</text><text x=\"240\" y=\"32\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">23,4 %</text><text x=\"120\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2020</text><text x=\"240\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2024</text><text x=\"300\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">18-25</text><text x=\"300\" y=\"126\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">jaar</text><text x=\"180\" y=\"215\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ooit angststoornis vastgesteld (VS)</text></svg>",
+   "quiz": {
+    "q": "Hoeveel jongvolwassenen hadden in 2024 ooit een angstdiagnose gekregen volgens de studie?",
+    "o": [
+     "23,4 procent",
+     "5 procent",
+     "50 procent"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "American Journal of Public Health: Trends in anxiety among young adults 2020-2024",
+     "u": "https://ajph.aphapublications.org/doi/10.2105/AJPH.2026.308632"
+    },
+    {
+     "t": "EurekAlert: AJPH highlights rising anxiety among U.S. young adults",
+     "u": "https://www.eurekalert.org/news-releases/1154660"
+    },
+    {
+     "t": "News-Medical: Widening anxiety disparities among young American adults",
+     "u": "https://news-medical.net/news/20261209/Study-reveals-widening-anxiety-disparities-among-young-American-adults.aspx"
+    }
+   ],
+   "date": "2026-12-11T05:44:22Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Je bankkaart uitlenen voor snel geld maakt jou strafbaar",
+   "body": "Criminelen zoeken 'geldezels': mensen die hun rekening uitlenen om gestolen geld door te sluizen. Volgens een Febelfin-bevraging zou 14 procent van de Belgen van 16 tot 30 hun bankkaart en pincode uitlenen voor geld, tegenover 2 procent van de volwassenen. In 2022 was 1 op 10 jongeren al eens benaderd. Het is witwassen.",
+   "take": "Krijg je een aanbod om 'snel geld' te verdienen met je rekening of kaart? Weiger, blokkeer het contact en meld het bij de politie.",
+   "deep": "## Hoe het werkt\n\nBij phishing of andere fraude belandt gestolen geld eerst op een rekening. Criminelen willen niet dat dat hun eigen rekening is, dus zoeken ze tussenpersonen: geldezels. Die laten het geld op hun rekening storten en halen het meteen cash af, kopen er crypto mee of schrijven het door. Soms geven ze gewoon hun bankkaart en pincode af. In ruil krijgen ze een klein bedrag. Zo raakt het spoor van het gestolen geld verloren, en dat is witwassen. Het spoor dat wél overblijft, leidt naar de rekening van de geldezel.\n\n## Een voorbeeld\n\nEen zestienjarige krijgt via sociale media een bericht: 'Wil je 200 euro verdienen? Je moet alleen even je bankkaart uitlenen, je krijgt hem morgen terug.' Het klinkt onschuldig. Maar het geld op die rekening komt van iemand die via een valse bankmail werd opgelicht, en de politie komt eerst aankloppen bij de rekeninghouder.\n\n## Wat onderzoek zegt\n\nDe Belgische bankenfederatie Febelfin liet het onderzoeksbureau IndiVille jongeren bevragen. Daaruit bleek dat 14 procent van de 16- tot 30-jarigen hun bankkaart en pincode zou uitlenen in ruil voor geld, tegenover 2 procent van de volwassenen. Bij een campagne in november 2022 meldde Febelfin dat 1 op de 10 jongeren al eens benaderd was om geldezel te worden, en dat 8 op de 10 jongeren niet wisten wat een geldezel is. Volgens Febelfin en de politie is het strafbaar: je kan vervolgd worden, je bank kan je rekening afsluiten en je kan het gestolen geld moeten terugbetalen. Bovendien eisen criminelen na een eerste keer vaak dat je het opnieuw doet, soms met bedreigingen.\n\n## Nuance of misverstand\n\nVeel geldezels beseffen niet dat ze meewerken aan criminaliteit; ze denken aan een bijverdienste of een gunst voor een kennis. Maar 'ik wist het niet' beschermt je niet automatisch. Het 14 procent-cijfer is een bereidheid in een bevraging, geen aantal echte gevallen.\n\n## Wat je ermee doet\n\nGeef nooit je bankkaart, pincode, kaartlezer of inloggegevens aan iemand anders, ook niet aan vrienden. Wantrouw elk aanbod waarbij je alleen je rekening moet 'gebruiken'. Ben je al betrokken geraakt, contacteer dan meteen je bank en doe aangifte bij de politie. Praat er als ouder ook over met je tieners: zij worden het vaakst benaderd.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"15\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">slachtoffer</text><text x=\"60\" y=\"118\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gestolen geld</text><rect x=\"135\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"102\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jouw rekening</text><text x=\"180\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geldezel</text><rect x=\"255\" y=\"80\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"300\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">criminelen</text><text x=\"300\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">cash / crypto</text><line x1=\"105\" y1=\"105\" x2=\"135\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"225\" y1=\"105\" x2=\"255\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M60 140 L60 155 L300 155 L300 140\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geld wordt witgewassen</text><path d=\"M180 60 L180 40\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"180\" y=\"32\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">jij bent strafbaar</text><circle cx=\"180\" cy=\"70\" r=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"3;7;3\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">14 % van 16-30-jarigen zou kaart uitlenen</text></svg>",
+   "quiz": {
+    "q": "Wat doet een geldezel?",
+    "o": [
+     "Hij leent geld aan vrienden zonder rente",
+     "Hij laat criminelen zijn rekening gebruiken om gestolen geld door te sluizen",
+     "Hij verzekert zijn bankkaart tegen diefstal"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Febelfin: 14% van de jongeren bereid hun bankkaart uit te lenen",
+     "u": "https://febelfin.be/en/press-room/fraude-veiligheid/geldezels-14-van-de-jongeren-bereid-om-hun-bankkaart-uit-te-lenen-in-ruil-voor-geld"
+    },
+    {
+     "t": "VRT NWS: Febelfin-campagne over geldezels (2022)",
+     "u": "https://www.vrt.be/vrtnws/nl/2022/11/28/febelfin-campagne-geldezels/"
+    },
+    {
+     "t": "Politie: brochure geldezels voor begeleiders",
+     "u": "https://www.politie.be/5364/sites/5364/files/downloads/Brochure_geldezels_begeleiders%20NL.pdf"
+    }
+   ],
+   "date": "2026-12-11T05:44:22Z"
+  }
+ ],
  "dives": [
   {
    "id": "2026-12-11",
