@@ -995,3 +995,877 @@ Wees streng en concreet.`},
 terms: [['AI Max','Optielaag op Search: zoektermmatching, tekstaanpassing en URL-uitbreiding.'],['Performance Max','Eén campagne over alle Google-kanalen met assetgroepen.'],['Demand Gen','Visuele campagnes op YouTube, Discover, Gmail en Display.'],['Ad Rank','Bepaalt positie en kost per veiling.'],['Kwaliteitsscore','Diagnose per zoekwoord (1-10), geen veilingfactor.'],['Exact / woordgroep / breed','Matchtypes die nu op betekenis werken.'],['Uitsluitingszoekwoord','Blokkeert zoekopdrachten; matcht niet op synoniemen of meervouden.'],['RSA','Responsieve zoekadvertentie: max. 15 koppen (30) en 4 beschrijvingen (90).'],['Consent Mode v2','Geeft cookiekeuzes door met vier signalen.'],['Enhanced conversions','Gehashte klantgegevens voor betere koppeling.'],['Offline conversion import','CRM-fases terugsturen naar Google Ads.'],['GCLID','Klik-ID van Google Ads in de URL.'],['Doel-CPA','Biedstrategie die stuurt op kost per conversie.'],['Vertoningsaandeel','Deel van de vertoningen dat je kreeg van wat mogelijk was.'],['Break-even CPL','Brutomarge per klant × conversie lead → klant.'],['Optimalisatiescore','Google\'s inrichtingsscore; telt niet in de veiling.']]
 });
 
+(window.CP_MODULES = window.CP_MODULES || []).push({
+id: 7, short: 'Meta', title: 'Meta advertising', badge: 'Scrollstopper',
+time: '± 4,5 uur',
+lead: 'Hoe Meta leert, Advantage+ in 2026, Pixel en Conversions API, doelgroepen, creatie als targeting, instant forms, structuur per budget, diagnose en de EU-regels.',
+lessons: [
+{t: 'Hoe het systeem leert: total value en learning phase', b: `
+<p>Meta kiest per veiling de advertentie met de hoogste <b>total value</b>: vereenvoudigd <b>bod × geschatte actieratio + advertentiekwaliteit</b>. Een advertentie die twee keer zo waarschijnlijk converteert, wint met de helft van het bod. Een betere advertentie is bijna altijd goedkoper dan een hoger bod.</p>
+<p>Sinds 2024-2025 (systeem "Andromeda") evalueert Meta veel meer varianten per persoon. Meta zegt zelf: de focus verschoof van niche-targeting naar <b>creatieve diversificatie</b>. Je creatie bepaalt mee bij wie je terechtkomt.</p>
+<h3>De learning phase</h3>
+<p>Na lancering of een ingrijpende wijziging verkent het systeem; prestaties schommelen. Vuistregel: <b>± 50 optimalisatie-events in 7 dagen</b>. Haal je dat niet: "Learning limited". Ingrijpend zijn: doelgroep, plaatsingen, event of biedstrategie wijzigen, een nieuwe advertentie toevoegen, langer dan 7 dagen pauzeren, budgetsprongen van meer dan 20-30%.</p>
+<div class="ex"><b class="l">Vaas & Co (illustratief)</b><p>€400 per maand, kost per aankoop ± €27: ± 15 aankopen per maand, of 3-4 per week. 50 per week zou ± €1.350 per <b>week</b> vragen. Learning limited is dus de normale toestand voor een kleine webshop. Gevolg: één campagne, één ad set, geen versnippering, en beoordelen over 7 tot 14 dagen in plaats van per dag.</p></div>
+<p>Formule: benodigd weekbudget per ad set = 50 × verwachte CPA. Onhaalbaar? Minder ad sets, een event hoger in de funnel (als het nog voorspellend is), of bewust Learning limited aanvaarden. Het is geen ramp, wel een signaal.</p>`},
+{t: 'Business Portfolio en eigendom', b: `
+<p>Wat vroeger Business Manager heette, is nu het <b>Business Portfolio</b>. Wie eigendom slecht regelt, zit vroeg of laat vast: een bureau dat "de pagina heeft", een advertentieaccount op een persoonlijk profiel, een Pixel van het webbureau.</p>
+<div class="tw"><table><tr><th>Bedrijfsmiddel</th><th>Eigenaar</th></tr>
+<tr><td>Business Portfolio</td><td>De klant, met minstens 2 admins (bv. zaakvoerder + jij)</td></tr>
+<tr><td>Facebookpagina en Instagram</td><td>Portfolio van de klant; jij als partner</td></tr>
+<tr><td>Advertentieaccount</td><td>Portfolio van de klant, facturatie op de klant met btw-nummer</td></tr>
+<tr><td>Dataset (Pixel + CAPI)</td><td>Portfolio van de klant, gedeeld met jou</td></tr>
+<tr><td>Domein</td><td>Geverifieerd in het portfolio van de klant</td></tr>
+<tr><td>Klantenlijsten</td><td>Nooit in het portfolio van een bureau</td></tr></table></div>
+<div class="ex cp"><b class="l">Zo werkt Click Performance</b><p>Je vraagt bij de start in één keer de juiste toegang: partnertoegang tot het portfolio van de klant voor advertentieaccount, pagina en dataset. Geen wachtwoorden, geen bureau-accounts. Stopt de samenwerking, dan trekt de klant met één klik je toegang in en behoudt hij alles. Tweestapsverificatie voor iedereen.</p></div>
+<p><b>Auditchecklist:</b> alles in het portfolio van de klant? Minstens 2 admins met 2FA? Ex-medewerkers of oude bureaus met toegang? Domein geverifieerd? Betaalmethode met juist btw-nummer? Pagina met juiste categorie, adres en telefoon? Accountbrede doelgroepcontroles correct?</p>`},
+{t: 'Campagnedoelen en Advantage+ in 2026', b: `
+<p>Zes doelen (ODAX): Bekendheid, Verkeer, Interactie, Leads, App-promotie, Verkoop. "Verkoop" is niet enkel voor webshops: het betekent optimaliseren op een conversie-event op je site.</p>
+<p>In 2025 voegde Meta Advantage+ Shopping en App samen in één opzet. Je start met Advantage+ aan en wijkt per hefboom af. Een campagne heeft de status Advantage+ zolang drie hefbomen aan staan:</p>
+<ol><li><b>Advantage+ campagnebudget</b> (vroeger CBO).</li><li><b>Advantage+ doelgroep</b>: jouw input als suggestie.</li><li><b>Advantage+ plaatsingen</b>.</li></ol>
+<p><b>Advantage+ creative</b> (helderheid, muziek, tekstvarianten, AI-achtergronden) staat daar los van: zet het per verbetering bewust aan of uit.</p>
+<ul><li>Bij Verkoop- en Leads-campagnes staat "beperkte uitgaven aan uitgesloten plaatsingen toestaan" standaard aan (tot 5%). Wil je echt uitsluiten, vink het uit.</li><li>Het plafond op budget naar bestaande klanten bestaat niet meer: werk met uitsluitingen.</li></ul>
+<div class="ex"><b class="l">Wanneer afwijken?</b><p><b>Doelgroep uit</b> bij een juridische reden of als brede levering bewezen slechte leads geeft die je niet via CRM-data kan bijsturen. <b>Plaatsingen</b> uitsluiten als een plaatsing bewezen enkel junk geeft (vaak Audience Network bij leadformulieren). <b>Creative-verbeteringen</b> uit als ze beloftes verdraaien: voor Dakdec nooit een AI-gegenereerd dak dat niet bestaat; voor Vaas & Co nooit een AI-achtergrond die het product anders toont dan het is.</p></div>`},
+{t: 'Pixel, Conversions API en Event Match Quality', b: `
+<ol><li><b>Pixel (browser)</b>: PageView, ViewContent, AddToCart, Lead, Purchase. Verliest events door adblockers, cookieweigering en Apple.</li>
+<li><b>Conversions API (server)</b>: dezelfde events rechtstreeks naar Meta. Een redundante opzet. <b>Deduplicatie</b> werkt als beide dezelfde <code>event_name</code> en <code>event_id</code> hebben; vergeet je de event_id, dan telt alles dubbel.</li>
+<li><b>Offline/CRM-events</b>: gekwalificeerd, offerte, getekend. Voor leadgeneratie de grootste hefboom.</li></ol>
+<p><b>Event Match Quality</b> (0-10) toont hoe goed Meta een server-event aan een account koppelt. Verhoog met gehashte e-mail, telefoon (met landcode 32...), naam, external_id, fbp/fbc, IP en user agent. Mik op 6+, 8+ is uitstekend.</p>
+<div class="ex"><b class="l">Vaas & Co (praktijk)</b><p>De winkel heeft een Meta Pixel plus Conversions API via Lightspeed, met CookieYes en Consent Mode. Check in Events Manager: worden Purchase-events gededupliceerd (browser- en servertelling samen ongeveer gelijk aan het aantal bestellingen in Lightspeed, niet het dubbele)? Wordt de waarde en valuta meegestuurd? Is de EMQ van Purchase 6 of hoger?</p></div>
+<p><b>GDPR:</b> hashing is geen anonimisering. Je hebt een rechtsgrond nodig en een vermelding in je privacyverklaring. Stuur in België niets via CAPI van wie marketingcookies weigert, tenzij juridisch advies het anders zegt.</p>
+<h3>Welk event optimaliseren?</h3>
+<p>Kies het <b>diepste event waarvan je ± 50 per week haalt</b>, of zo dicht mogelijk. Stuur diepere events toch door voor leren en eerlijke rapportage. Waarde-optimalisatie pas bij stabiel volume.</p>`},
+{t: 'Doelgroepen: controles, suggesties en uitsluitingen', b: `
+<div class="tw"><table><tr><th>Type input</th><th>Wat Meta ermee doet</th><th>Voorbeelden</th></tr>
+<tr><td>Controles (hard)</td><td>Altijd gerespecteerd</td><td>Locatie, uitgesloten custom audiences, minimumleeftijd, taal</td></tr>
+<tr><td>Suggesties (zacht)</td><td>Startpunt, Meta mag breder</td><td>Leeftijdsbereik, geslacht, interesses, lookalikes</td></tr>
+<tr><td>Beperkingen</td><td>Hard, als Advantage+ doelgroep uit staat</td><td>Max. leeftijd, custom audience als enige doelgroep</td></tr></table></div>
+<p><b>Breed</b> (regio, leeftijd) is met een goede Pixel meestal de beste start: de creatie doet het targetingwerk. Interesses zijn onbetrouwbaar breed. <b>Custom audiences</b>: websitebezoekers, videokijkers, formulieropeners, klantenlijsten. <b>Lookalikes</b> werken bij de meeste doelen enkel als suggestie en bestaan op landniveau: een Limburgse lookalike bestaat niet. Interesses uitsluiten kan sinds 2025 niet meer; custom audiences uitsluiten wel.</p>
+<div class="ex"><b class="l">Dakdec</b><p>Accountbrede locatiecontrole: Limburg plus Geel, Meerhout en Westerlo. Minimumleeftijd 28. Uitsluiting: klantenlijst van de laatste 3 jaar (behalve in een campagne "isolatie of dakraam voor vroegere klanten"). Geen interesses. Kies "mensen die op deze locatie wonen" waar die optie bestaat.</p></div>
+<h3>GDPR en klantenlijsten</h3>
+<ol><li>Rechtsgrond documenteren (gerechtvaardigd belang bij bestaande klanten met belangenafweging; toestemming voor prospects).</li><li>Vermelden in de privacyverklaring.</li><li>Uitschrijvingen automatisch uit de lijst.</li><li>Enkel e-mail en telefoon, geen bedragen of notities.</li><li>Meta's voorwaarden aanvaarden en opnemen in het register.</li></ol>`},
+{t: 'Creatie als targeting', b: `
+<p>Echte diversiteit, geen varianten. Drie dimensies:</p>
+<ul><li><b>Persona/situatie</b>: wie spreek je aan?</li><li><b>Hoek</b>: welke motivatie of welk probleem?</li><li><b>Formaat</b>: Reel 9:16, statisch 4:5, carrousel, UGC, demo.</li></ul>
+<p>Een andere achtergrondkleur is een variant, geen nieuw concept.</p>
+<div class="tw"><table><tr><th>Hoek</th><th>Dakdec</th><th>Vaas & Co</th></tr>
+<tr><td>Probleem</td><td>Emmer onder het plat dak na elke bui</td><td>Een kale tafel als er volk komt</td></tr>
+<tr><td>Demonstratie</td><td>Timelapse: oud plat dak eraf, nieuw erop in 2 dagen</td><td>Eén vaas, drie manieren styled</td></tr>
+<tr><td>Sociaal bewijs</td><td>Klant uit Lommel vertelt</td><td>"Gekocht voor mezelf, teruggekomen voor een cadeau"</td></tr>
+<tr><td>Bezwaar wegnemen</td><td>"Rommel rond het huis?" Ploeg die opruimt</td><td>"Breekbaar verzenden?" Zo pakken we in</td></tr>
+<tr><td>Achter de schermen</td><td>Een dag met de ploeg</td><td>Neve kiest de nieuwe collectie</td></tr>
+<tr><td>Seizoen/event</td><td>"Voor de winter nog dicht?" (enkel als er plaats is)</td><td>Interior Days eind oktober</td></tr></table></div>
+<h3>Hooks</h3>
+<p>De eerste 1-3 seconden beslissen. Types: een vraag die pijn raakt, een onverwacht beeld, een cijfer, een tegenspraak, een openingszin van een klant. Dezelfde body met drie openingen is de goedkoopste test die bestaat.</p>
+<p><b>UGC</b> hoeft geen dure creator te zijn: een klant die 30 seconden filmt, met schriftelijke toestemming. <b>Partnership ads</b> laten een advertentie via het account van een klant of creator lopen.</p>
+<h3>Testen</h3>
+<p>Klein budget: 6-15 concepten in de hoofd-ad set, Meta verdeelt. Groter budget: 10-20% naar een testcampagne, winnaars verhuizen met dezelfde post-ID. Vuistregels: geef elk concept 1-2× je doel-CPA aan uitgaven; stop bij een hook rate onder 20% na 2.000 impressies; een winnaar is 20-30% beter over minstens 10 conversies. Leer per hoek, niet per advertentie.</p>`},
+{t: 'Instant forms versus website', b: `
+<p>Een instant form opent binnen Facebook of Instagram, vooraf ingevuld. Meestal 30-60% goedkoper per lead, maar vaak van lagere kwaliteit (per ongeluk ingevuld, verkeerd nummer).</p>
+<div class="ex"><b class="l">Dakdec (illustratief, €500 per maand)</b><div class="tw"><table><tr><th></th><th>Instant form</th><th>Website</th></tr>
+<tr><td>Kost per lead</td><td>€25</td><td>€45</td></tr>
+<tr><td>Leads</td><td>20</td><td>11</td></tr>
+<tr><td>% gekwalificeerd</td><td>40%</td><td>65%</td></tr>
+<tr><td>Gekwalificeerde aanvragen</td><td>8</td><td>7,2</td></tr>
+<tr><td>Kost per gekwalificeerde aanvraag</td><td>€62,50</td><td>€69</td></tr>
+<tr><td>Opvolging (15 min × €60/u)</td><td>20 × €15 = €300</td><td>11 × €15 = €165</td></tr>
+<tr><td>Totaal per gekwalificeerde aanvraag</td><td>(500 + 300) / 8 = €100</td><td>(500 + 165) / 7,2 = €92</td></tr></table></div>
+<p>De kost per lead zegt niets. Inclusief de tijd van de zaakvoerder aan de telefoon wint de website licht. Een middenweg: een formulier met <b>hogere intentie</b> en drie kwalificatievragen (postcode, type dak, wat moet er gebeuren), en Audience Network uitgesloten.</p></div>
+<p><b>Conversieleads</b> (CRM-status terugsturen met de lead-ID) vragen volgens Meta onder meer ± 200 leads per maand en dagelijkse uploads. Dat haalt een kmo zelden, maar stuur de status toch terug voor eerlijke rapportage. Opvolging moet snel: binnen 5 à 15 minuten via een koppeling met de offertelijst of mail.</p>`},
+{t: 'Structuur per budget en biedstrategie', b: `
+<p><b>Zo weinig campagnes en ad sets als nodig, zo veel concepten als je kan onderhouden.</b></p>
+<div class="tw"><table><tr><th>Maandbudget</th><th>Structuur</th></tr>
+<tr><td>Klein (€300-2.000)</td><td>1 conversiecampagne, 1 brede ad set, 6-10 concepten. Geen aparte retargeting.</td></tr>
+<tr><td>Middel (€2.000-10.000)</td><td>1 hoofdcampagne, 1 testcampagne (10-20%), eventueel retargeting met eigen boodschap.</td></tr>
+<tr><td>Groot (€10.000+)</td><td>Per markt of product, vaste testcampagne, waarde-optimalisatie, incrementaliteitstests.</td></tr></table></div>
+<div class="ex"><b class="l">Vaas & Co (illustratief: €400, in oktober €600)</b><ul>
+<li><b>Campagne Verkoop</b>, Advantage+ aan, event Purchase met waarde. Eén ad set, Limburg en de Kempen breed, 25+. Uitsluiting: kopers van de laatste 30 dagen.</li>
+<li>8 concepten over vijf hoeken; elke twee weken drie nieuwe.</li>
+<li>In oktober +€200 voor Interior Days, opgebouwd in stappen van ± 20%.</li>
+<li>Beoordeeld op omzet in Lightspeed en GA4 per bron, niet enkel op Meta's ROAS.</li></ul></div>
+<p><b>Biedstrategie</b>: start met hoogste volume; kosten-per-resultaatdoel bij voldoende volume, rond de huidige CPA; hoogste waarde of ROAS-doel als je waarden meestuurt. Dagbudget per ad set liefst 2-5× je CPA. Opschalen: +15-25% om de 3-4 dagen. Meta mag op een dag tot 75% boven het dagbudget, maar blijft over de week binnen het gemiddelde.</p>`},
+{t: 'Metrics, diagnose en attributie', b: `
+<p><b>De CPA-ketting:</b> CPA = CPM / (1.000 × CTR × CVR). Bij CPM €10, CTR 1%, CVR 2,2%: €45. Stijgt de CVR naar 3% door een betere landingspagina: €33. Dezelfde winst via CPM zou €7,30 vergen.</p>
+<div class="tw"><table><tr><th>Metric</th><th>Vuistregel</th></tr>
+<tr><td>CPM België</td><td>vaak €6-15</td></tr><tr><td>Hook rate (3-s weergaven / impressies)</td><td>25-35% is goed</td></tr><tr><td>Hold rate (ThruPlay / 3-s)</td><td>15-30%</td></tr><tr><td>Link-CTR</td><td>0,8-1,5%</td></tr><tr><td>Frequentie prospectie</td><td>let op boven 3 per week</td></tr></table></div>
+<h3>Diagnoseboom</h3>
+<ol><li>Weinig levering → budget te laag of doel te streng.</li><li>CPM hoog → te smal publiek, negatieve feedback, seizoen.</li><li>Hook rate laag → test drie nieuwe openingen.</li><li>Hold rate laag → korter, sneller naar het punt.</li><li>CTR laag → aanbod of CTA onduidelijk.</li><li>CVR laag → landingspagina of tracking.</li><li>Veel slechte leads → hogere intentie, kwalificatievragen, Audience Network uit.</li><li>CPA stijgt met frequentie → creatieve moeheid: nieuwe concepten.</li><li>Dagelijkse schommelingen → consolideren, op 7 dagen beoordelen.</li></ol>
+<h3>Attributie (stand 2026)</h3>
+<p>Standaard 7 dagen klik, 1 dag engage-through, 1 dag weergave. Sinds maart 2026 tellen voor click-through enkel <b>linkkliks</b>; 28 dagen is niet meer instelbaar voor optimalisatie. Rapporteer altijd naast Meta's cijfer de leads of omzet in je eigen systeem (UTM, offertelijst, Lightspeed). GA4 toont meestal minder dan Meta: geen views, minder modellering.</p>`},
+{t: 'Meta in de EU: politiek, DMA en speciale categorieën', b: `
+<p><b>Politieke en maatschappelijke advertenties</b>: door de TTPA-verordening levert Meta sinds 6 oktober 2025 geen politieke, verkiezings- en maatschappelijke advertenties meer in de EU. "Maatschappelijk" is breed: energie, klimaat en economie kunnen eronder vallen als je een debat of beleid aankaart. Formuleer over je product en het voordeel voor de klant, niet over beleid.</p>
+<div class="ex"><b class="l">Dakdec</b><p>Riskant: "De overheid laat renoveerders in de steek, wij niet." Veilig: "Je dak geïsoleerd en waterdicht, met 10 jaar garantie. Gratis inspectie in Limburg en de Kempen." Premiebedragen enkel als ze actueel en juist zijn.</p></div>
+<p><b>Speciale categorieën</b>: krediet, werkgelegenheid en huisvesting, met beperkte targeting. Een vacature voor dakwerkers bij Dakdec valt onder werkgelegenheid; een financieringsaanbod mogelijk onder financiële diensten.</p>
+<p><b>DMA</b>: sinds januari 2026 kunnen EU-gebruikers kiezen voor minder gepersonaliseerde advertenties. Daar werken retargeting en interesses minder; creatie en context worden belangrijker en meting meer gemodelleerd. Bouw je eigen meting op.</p>
+<p><b>DSA</b>: al je advertenties staan in de Meta Ad Library, ook commerciële. Concurrenten zien de jouwe, jij de hunne. Targeting op gevoelige gegevens en geprofileerde advertenties aan minderjarigen zijn verboden.</p>`}
+],
+quiz: [
+{q: 'Wat zijn de drie componenten van Meta\'s total value?', o: ['Bod, budget en bereik', 'Bod, geschatte actieratio en advertentiekwaliteit', 'CPM, CTR en CVR', 'Doelgroep, plaatsing en creatie'], a: 1, e: 'Verdubbel je de kans op actie met een betere advertentie, dan levert de helft van het bod dezelfde verwachte waarde.'},
+{q: 'Welke drie hefbomen geven een campagne de status Advantage+?', o: ['Creative, doelgroep, plaatsingen', 'Campagnebudget, doelgroep en plaatsingen', 'Pixel, CAPI en EMQ', 'Budget, bod en frequentie'], a: 1, e: 'Advantage+ creative staat er los van en zet je per verbetering aan of uit.'},
+{q: 'CPM €12, link-CTR 0,8%, conversie 6%. Wat is de CPA, en bij een CTR van 1,2%?', o: ['€25 → €16,67', '€15 → €10', '€50 → €33', '€12 → €8'], a: 0, e: '12 / (1.000 × 0,008 × 0,06) = 12 / 0,48 = €25. Met 1,2%: 12 / 0,72 = € 16,67.'},
+{q: 'Een ad set heeft een CPA van €60. Welk weekbudget haalt de vuistregel van 50 events?', o: ['€600', '€3.000', '€300', '€6.000'], a: 1, e: '50 × 60 = €3.000 per week. Met €2.000 per maand: één ad set en Learning limited aanvaarden, of een hoger event.'},
+{q: 'Events Manager toont 82 Lead-events via browser en 79 via server, de offertelijst telt 41 aanvragen. Wat is er mis?', o: ['Spam', 'Geen deduplicatie: event_id ontbreekt of event_name verschilt', 'De EMQ is te hoog', 'Normaal'], a: 1, e: 'Genereer bij verzending één event_id en stuur die mee naar Pixel en CAPI; controleer via testevents.'},
+{q: 'Hook rate 34%, hold rate 25%, CTR 0,4%, CPM normaal. Wat test je eerst?', o: ['Nieuwe hooks', 'Een duidelijker aanbod en CTA, en het product vroeger in beeld', 'Een andere doelgroep', 'Een hoger budget'], a: 1, e: 'De video houdt aandacht vast maar zet niet aan tot klikken.'},
+{q: 'Instant form €20 per lead met 30% kwalificatie, website €45 met 70%. Welke is goedkoper per gekwalificeerde lead?', o: ['Instant form', 'Website, en het verschil groeit als je opvolgtijd meerekent', 'Ze zijn gelijk', 'Kan je niet berekenen'], a: 1, e: '20 / 0,3 = €66,67 tegenover 45 / 0,7 = €64,29. Meer leads bellen kost bovendien meer tijd.'},
+{q: 'Wat veranderde er in maart 2026 aan de attributie?', o: ['28 dagen klik werd standaard', 'Voor click-through tellen enkel nog linkkliks; 28 dagen is niet meer instelbaar voor optimalisatie', 'View-through verdween', 'Er is geen attributie meer'], a: 1, e: 'Andere interacties vallen onder engage-through (1 dag).'},
+{q: 'Wat is het risico van "De overheid laat renoveerders in de kou staan" als advertentie?', o: ['Geen', 'Het kan als maatschappelijke advertentie gelden, en die levert Meta sinds oktober 2025 niet meer in de EU', 'Te lange tekst', 'Lage CTR'], a: 1, e: 'Herformuleer naar product en klantvoordeel.'}
+],
+exercises: [
+{t: 'CPA-ketting voor Vaas & Co', kind: 'Rekenen', q: `<p>De Meta-campagne van Vaas & Co heeft CPM €9, link-CTR 1,1% en 1,8% conversie naar aankoop. Gemiddelde bestelling €70, brutomarge 45%. Bereken de kost per aankoop en de ROAS op omzet en op marge. Wat levert een betere productpagina op die de conversie naar 2,5% brengt?</p>`,
+model: `<p>CPA = 9 / (1.000 × 0,011 × 0,018) = 9 / 0,198 = <b>± €45</b>. ROAS op omzet = 70 / 45 = <b>1,55</b>; op marge = 31,50 / 45 = <b>0,70</b>: elke euro levert 70 cent marge op, dus verlies op de eerste aankoop.</p><p>Bij 2,5%: 9 / (1.000 × 0,011 × 0,025) = 9 / 0,275 = <b>± €33</b>; marge-ROAS 31,50 / 33 = 0,95. Nog net niet rendabel op de eerste aankoop. Conclusie: rendabiliteit komt hier van herhaalaankopen (e-mail, week 9) en een hogere orderwaarde, niet enkel van advertentie-optimalisatie. Zeg dat eerlijk tegen de klant.</p>`},
+{t: 'Twintig concepten in een matrix', kind: 'Creatie', q: `<p>Maak voor Dakdec (of Vaas & Co) een matrix van acht concepten: persona of situatie, hoek, hook (eerste 3 seconden), formaat, bewijs en CTA. Zorg voor minstens 3 situaties, 5 hoeken en 3 formaten. Kies de drie die je eerst produceert en waarom.</p>`,
+model: `<p>Voorbeeld Dakdec: (1) koper oudere woning · renovatieverplichting · "Net een huis gekocht? Dit moet je dak eerst" · carrousel · checklist · Lees de checklist. (2) Lek na storm · probleem · emmer onder plat dak · Reel · voor/na · Plan inspectie. (3) Plat dak eind levensduur · demonstratie · timelapse 2 dagen · Reel · werfvideo · Bekijk prijzen. (4) Twijfelaar · bezwaar rommel · "Wat laten we achter? Niets." · Reel · ploeg die opruimt. (5) Ouder koppel · sociaal bewijs · klant uit Lommel · UGC · getuigenis. (6) Isolatie · financieel · "Zo voel je het verschil in je zolder" · statisch · thermische foto. (7) Asbestdak · regelgeving · "Golfplaten met asbest?" · carrousel · uitleg OVAM. (8) Achter de schermen · een dag met de ploeg · Reel.</p><p>Eerst: 2, 3 en 5: sterkste koopintentie, bestaand beeldmateriaal en bewijs.</p>`},
+{t: 'Instant form of website?', kind: 'Rekenen', q: `<p>Vaas & Co wil leads voor een gratis stylingadvies in de winkel. Instant form: €4 per lead, 25% komt opdagen. Website-formulier: €9 per lead, 55% komt. Wie komt, koopt in 60% van de gevallen voor gemiddeld €120 aan 45% marge. Welke optie levert de meeste marge per €300?</p>`,
+model: `<p><b>Instant form:</b> 300 / 4 = 75 leads × 25% = 18,75 bezoeken × 60% = 11,25 kopers × €54 marge = <b>± €607</b>.</p><p><b>Website:</b> 300 / 9 = 33 leads × 55% = 18,3 bezoeken × 60% = 11 kopers × €54 = <b>± €594</b>.</p><p>Bijna gelijk. Neem nu de tijd mee om 75 tegenover 33 mensen te bevestigen en de no-shows: dan wint de website of een instant form met hogere intentie. Test met een vooraf afgesproken periode en meet op bezoeken in de winkel, niet op leads.</p>`}
+],
+assignment: {t: 'Campagnestructuur en 3 advertentieconcepten', time: '± 3 uur',
+intro: `<p>Werk een Meta-plan uit voor Vaas & Co (of Dakdec), van eigendom en meting tot creatie. Gebruik de echte opzet van de klant waar je die kent.</p>`,
+steps: [
+{t: 'Portfolio-audit', d: 'Eigendom, admins, partnertoegang, domein, betaalmethode, accountbrede controles.'},
+{t: 'Meting', d: 'Pixel + CAPI, deduplicatie, EMQ per kernevent, consent; keuze van het optimalisatie-event met volumeberekening.'},
+{t: 'Structuur en budget', d: 'Campagnes en ad sets met motivatie (50 × CPA-check), uitsluitingen, biedstrategie, seizoensplan.'},
+{t: 'Conceptmatrix', d: 'Minstens 12 concepten over situaties, hoeken en formaten; prioriteit gescoord.'},
+{t: 'Drie concepten uitgewerkt', d: 'Hook, script of beeld, primaire tekst (± 125 tekens voor de kern), kop, CTA, bewijs, toestemming.'},
+{t: 'Rapportage en diagnose', d: 'Kolomweergave met hook en hold rate; drie lagen rapport; welke beslisregels je hanteert.'}],
+prompt: `Je bent mijn senior Meta-adverteerder. Ik volg week 7 van mijn opleiding: Meta advertising.
+Context: ik ben zelfstandig digital marketeer met Click Performance. Dit plan gaat over [klant, budget, event, huidige CPA].
+Hier is mijn plan met conceptmatrix: [plak]
+
+1. Is mijn structuur realistisch voor het budget (learning phase)?
+2. Zijn mijn concepten echt verschillend, of varianten van hetzelfde?
+3. Welke claim of beeld kan in de EU problemen geven of is niet bewijsbaar?
+Wees streng en concreet.`},
+terms: [['Total value','Bod × geschatte actieratio + advertentiekwaliteit.'],['Learning phase','Leerfase na lancering of ingrijpende wijziging; ± 50 events in 7 dagen.'],['Learning limited','Status als een ad set te weinig events haalt.'],['Business Portfolio','De container die eigenaar is van pagina, account, dataset.'],['Advantage+','Campagnebudget, doelgroep en plaatsingen aan.'],['Conversions API','Server-events naar Meta, naast de Pixel.'],['Deduplicatie','Zelfde event_name en event_id voor Pixel en CAPI.'],['Event Match Quality','Score 0-10 voor de koppeling van server-events.'],['Controle versus suggestie','Harde grens tegenover startpunt dat Meta mag verbreden.'],['Hook rate','3-secondenweergaven gedeeld door impressies.'],['Hold rate','ThruPlays gedeeld door 3-secondenweergaven.'],['Instant form','Leadformulier binnen Facebook of Instagram.'],['Conversieleads','Optimalisatie op CRM-fases via de CAPI.'],['Partnership ad','Advertentie via het account van een klant of creator.'],['TTPA','EU-verordening waardoor Meta geen politieke of maatschappelijke advertenties meer levert.']]
+});
+
+(window.CP_MODULES = window.CP_MODULES || []).push({
+id: 8, short: 'LinkedIn', title: 'LinkedIn en B2B social', badge: 'Netwerker',
+time: '± 4 uur',
+lead: 'Je persoonlijke merk als kanaal: hoe de feed in 2026 werkt, profiel en posts, een contentplan, partners en klanten als ambassadeurs, social selling, en wanneer LinkedIn Ads (niet) loont.',
+lessons: [
+{t: 'De rol van social in B2B', b: `
+<p>De meeste marketeers beoordelen LinkedIn zoals Google Ads: hoeveel leads, tegen welke prijs. Verkeerde lens. Volgens de <b>95:5-regel</b> (John Dawes, Ehrenberg-Bass) is op elk moment maar ± 5% van de B2B-kopers in-market. De rest koopt later.</p>
+<div class="ex cp"><b class="l">Click Performance</b><p>Een zaakvoerder die vandaag tevreden is, of nog nooit adverteerde, klikt niet op je "gratis kennismaking". Maar wanneer zijn webbouwer zegt "je Google Ads lopen niet goed" of zijn omzet in GA4 op €0 staat, moet <b>jouw naam</b> als eerste opkomen. Dat is mentale beschikbaarheid, en LinkedIn is daar voor jou het beste kanaal voor.</p></div>
+<p><b>Het buying committee</b> rond een prospect: de zaakvoerder (wat levert het op, zit ik vast?), de partner die de administratie doet, de boekhouder (verstandige uitgave?) en de webbouwer (komt er iemand aan mijn site?). Je content bedient die rollen.</p>
+<p><b>Dark social:</b> een zaakvoerder leest jouw post over een webshop die maandenlang €0 omzet toonde in GA4, stuurt een screenshot via WhatsApp naar haar webbouwer, en drie weken later googelt iemand "Click Performance" en boekt een kennismaking. In GA4 staat dat als organisch of direct.</p>
+<ul><li>Meet <b>bereik binnen je doelgroep</b>, niet enkel impressies.</li><li>Volg <b>merkzoekvolume</b> en direct verkeer.</li><li>Zet een verplicht open veld <b>"Hoe heb je me leren kennen?"</b> op je boekingsformulier.</li></ul>`},
+{t: 'Hoe de feed in 2026 werkt (en wat mythes zijn)', b: `
+<p>LinkedIn beschreef op 12 maart 2026 de nieuwe feed in twee stappen:</p>
+<ol><li><b>Retrieval</b>: een taalmodel zet profielen en posts om in embeddings. Posts die inhoudelijk dicht bij iemands profiel en interesses liggen, worden kandidaat, ook buiten het netwerk.</li>
+<li><b>Ranking</b>: een sequentieel model bekijkt de reeks recente interacties en voorspelt per post de kans op lang lezen, reageren en delen.</li></ol>
+<p>Gevolgen: <b>thematische consistentie</b> loont (posts over meting, Google Ads en kmo-cijfers, niet morgen over je marathon), <b>leestijd</b> telt, <b>commentaren met inhoud</b> wegen zwaarder dan likes, en <b>je profiel is deel van de distributie</b>.</p>
+<div class="tw"><table><tr><th>Bewering</th><th>Wat we weten</th></tr>
+<tr><td>"Een link kost 60% bereik"</td><td>Geen vaste straf bevestigd; links leveren vaak minder leestijd. Zet de waarde in de post zelf.</td></tr>
+<tr><td>"Link in de eerste comment"</td><td>Helpt in 2026 nauwelijks nog en irriteert.</td></tr>
+<tr><td>"Engagement pods helpen"</td><td>Tegen de voorwaarden, en het leert het model dat je post bij de verkeerde mensen past.</td></tr>
+<tr><td>"Elke dag posten"</td><td>2-4 keer per week is houdbaar en effectief.</td></tr>
+<tr><td>"Hashtags zijn essentieel"</td><td>Het model begrijpt je tekst; hashtags voegen weinig toe.</td></tr></table></div>
+<p>Exacte gewichten die je in blogs leest ("een save is vijf likes") komen niet van LinkedIn zelf: hypotheses, geen feiten. En de les uit alle cijfers over bedrijfspagina's: <b>mensen volgen mensen</b>. Voor een solo-consultant is je persoonlijke profiel je kanaal; een bedrijfspagina is etalage en advertentie-afzender.</p>`},
+{t: 'Profiel en bedrijfspagina optimaliseren', b: `
+<p>Je profiel moet in drie seconden duidelijk maken: wie ben je, voor wie ben je interessant, waarom zou ik je volgen. Omdat profielgegevens meespelen bij het matchen, kost een vage headline letterlijk bereik.</p>
+<div class="ex cp"><b class="l">Profiel Kjell, voor en na</b><p><b>Voor:</b> "Digital Marketing | Google Ads | Meta | SEO | Passionate about growth"</p><p><b>Na:</b> "Ik help Limburgse kmo's weten wat hun advertenties opleveren | Eerst meting, dan Google Ads en Meta | Click Performance"</p></div>
+<div class="tw"><table><tr><th>Onderdeel</th><th>Richtlijn</th></tr>
+<tr><td>Foto en banner</td><td>Recent portret; banner met één belofte, leesbaar op gsm</td></tr>
+<tr><td>Info (eerste regels)</td><td>Het probleem dat je oplost, voor wie, met bewijs</td></tr>
+<tr><td>Uitgelicht</td><td>Beste post, de checklist "is je meting in orde?", een geanonimiseerde case</td></tr>
+<tr><td>Ervaring</td><td>Resultaten, niet taken</td></tr>
+<tr><td>Vaardigheden</td><td>Top 5 rond je thema</td></tr>
+<tr><td>Creator-instellingen</td><td>Volgknop als je volgers wil naast connecties</td></tr></table></div>
+<p><b>Bedrijfspagina</b>: tagline met wat, voor wie en voordeel; info-sectie met doelgroep en bewijs; een knop met UTM-link naar je boekingspagina; minstens twee admins. Het tabblad "Mijn bedrijf" en de ingebouwde advocacy-functie verdwenen eind 2024.</p>
+<div class="ex"><b class="l">Ook voor je klanten</b><p>Voor Dakdec is LinkedIn geen verkoopkanaal (gezinnen kopen daken niet via functietitels), maar wel nuttig voor <b>rekrutering</b> van dakwerkers en voor samenwerking met aannemers en architecten. Een verzorgde bedrijfspagina met werffoto's en vacatures helpt daar.</p></div>`},
+{t: 'Posts schrijven: hooks, structuren en formaten', b: `
+<p>De eerste twee à drie regels beslissen of iemand stopt; de rest of hij blijft lezen en reageert.</p>
+<h3>Hooks voor Click Performance</h3>
+<ul><li><b>Cijfer uit eigen werk</b>: "Ik keek dit jaar in 14 Google Ads-accounts van kmo's. In 9 telde Google iets als conversie dat geen aanvraag was."</li>
+<li><b>Tegenintuïtief</b>: "De goedkoopste klik is vaak de duurste aanvraag."</li>
+<li><b>Herkenbaar moment</b>: "Maandagochtend. Je bureau mailt het rapport: 312 conversies. Jij telde er 11 aan de telefoon."</li>
+<li><b>Eigen fout</b>: "Ik zette een campagne live zonder de meting te testen. Dit kostte het."</li>
+<li><b>Voor/na</b>: "Omzet in GA4: €0. Na twee weken: hetzelfde als de kassa. Wat er mis was:"</li>
+<li><b>Mythe</b>: "'Slimme campagnes zijn goed genoeg voor een kleine zaak.' Waarom ik dat zelden zie kloppen."</li></ul>
+<p>Cijfers enkel als ze kloppen, en cases geanonimiseerd of met toestemming. Een hook die overdrijft levert snelle afhakers op, en dat leert het model ook.</p>
+<h3>Structuren</h3>
+<ol><li><b>PAS+</b>: probleem, gevolg, aanpak in 3-5 stappen, open vraag.</li><li><b>Les uit ervaring</b>: situatie, wat misliep, wat je deed, wat de lezer ermee kan.</li><li><b>Lijstpost</b>: 5-7 punten van 1-2 zinnen.</li><li><b>Standpunt</b>: stelling, drie argumenten, één eerlijk tegenargument, vraag.</li></ol>
+<h3>Formaten en ritme</h3>
+<p><b>Tekst</b> (150-250 woorden) voor verhalen en standpunten; <b>document/carrousel</b> (6-12 slides) voor stappen en checklists, sterk voor leestijd; <b>video</b> met ondertitels voor schermopnames ("zo check je je conversies in 60 seconden"); <b>newsletter</b> maandelijks als vaste bereikbasis. Ritme als solo: 2 posts per week en elke werkdag 10-15 minuten inhoudelijk reageren bij zaakvoerders, webbouwers en boekhouders. Consistentie wint van het perfecte uur.</p>`},
+{t: 'Een contentplan voor LinkedIn', b: `
+<p>Begin met pijlers die aansluiten bij de aanleidingen van je kopers en bij wat jij weet.</p>
+<div class="ex cp"><b class="l">Pijlers Click Performance</b><div class="tw"><table><tr><th>Pijler</th><th>Aandeel</th><th>Voorbeeld</th></tr>
+<tr><td>Meten zonder jargon</td><td>35%</td><td>"5 tekenen dat je conversies niet kloppen"</td></tr>
+<tr><td>Lessen uit accounts (geanonimiseerd)</td><td>25%</td><td>"Wat €239 aan Slimme campagnes opleverde"</td></tr>
+<tr><td>Cijfers voor zaakvoerders</td><td>20%</td><td>"Wat mag een offerteaanvraag jou kosten?"</td></tr>
+<tr><td>Achter de schermen</td><td>10%</td><td>"Zo ziet mijn maandrapport eruit"</td></tr>
+<tr><td>Aanbod</td><td>10%</td><td>Lunchsessie, gratis kennismaking</td></tr></table></div></div>
+<p><b>70/20/10</b>: 70% waarde zonder product, 20% bewijs (cases, cijfers), 10% directe promotie.</p>
+<div class="ex cp"><b class="l">Vier weken (illustratief)</b><ul>
+<li><b>Week 1, meting:</b> document "Is je meting in orde? 7 checks" + tekstpost "Maandagochtend, 312 conversies".</li>
+<li><b>Week 2, case:</b> carrousel "Van €0 naar een kloppend omzetcijfer" (met toestemming) + post over de les voor webbouwers.</li>
+<li><b>Week 3, cijfers:</b> post "Wat mag een aanvraag kosten?" met een rekenvoorbeeld + poll "Weet jij je kost per aanvraag?".</li>
+<li><b>Week 4, achter de schermen:</b> korte video door je maandrapport + uitnodiging lunchsessie.</li></ul></div>
+<p><b>Hergebruik:</b> één case levert een document, twee tekstposts, een video en een newsletter-editie (week 3).</p>`},
+{t: 'Ambassadeurs: klanten, partners en het team van je klant', b: `
+<p>Employee advocacy betekent dat mensen vrijwillig en in eigen stem inhoud delen. Als solo heb je geen werknemers, maar wel drie groepen die dezelfde rol kunnen spelen.</p>
+<div class="tw"><table><tr><th>Groep</th><th>Wat ze kunnen doen</th><th>Wat jij levert</th></tr>
+<tr><td>Tevreden klanten</td><td>Een aanbeveling op je profiel, een review, een uitspraak voor een case</td><td>Een concreet resultaat en een makkelijke vraag op het juiste moment</td></tr>
+<tr><td>Partners (webbouwers, boekhouders)</td><td>Je naam noemen, je post delen met hun eigen duiding, een gezamenlijke lunchsessie</td><td>Content die hen helpt bij hun klanten, nooit concurrentie op hun terrein</td></tr>
+<tr><td>Team van een klant</td><td>Bij Dakdec: dakwerkers die werffoto's en vacatures delen</td><td>Eenvoudige spelregels, foto-afspraken, toestemming van de zaakvoerder</td></tr></table></div>
+<div class="ex"><b class="l">Dakdec: rekrutering via de eigen ploeg</b><p>Een ervaren dakwerker vinden is voor Dakdec moeilijker dan een klant vinden. Twee ploegleiders posten maandelijks een werffoto met een korte zin ("Vandaag in Geel: 140 m² EPDM, morgen opgeleverd"), en de vacature komt van hun profiel, niet enkel van de bedrijfspagina. Mensen volgen mensen, ook in de bouw. Spelregels: geen adressen of klanten herkenbaar zonder toestemming, vrijwillig, geen targets.</p></div>
+<p>Geef ingrediënten, geen kant-en-klare teksten: wie allemaal dezelfde tekst post, klinkt als marketing. Meet: actieve ambassadeurs, bereik, commentaren, en gesprekken met "via [naam]" in je boekingsformulier.</p>`},
+{t: 'Social selling en partnerselectie (ABM light)', b: `
+<p>Social selling is niet "connectieverzoek en meteen een pitch". Het is zichtbaar zijn als expert, signalen opvangen en een relevant gesprek beginnen op het juiste moment.</p>
+<h3>Ritme van 20 minuten per dag</h3>
+<ol><li><b>Luisteren</b> (5 min): posts van zaakvoerders en webbouwers in je netwerk, functiewissels, nieuwe vestigingen.</li><li><b>Waarde geven</b> (10 min): drie inhoudelijke commentaren. Geen "Mooi!", wel een aanvulling of vraag.</li><li><b>Connecteren</b> (3 min): met een persoonlijke reden, zonder pitch.</li><li><b>Gesprek</b> (2 min): bij een duidelijk signaal een kort bericht met een vraag.</li></ol>
+<div class="ex cp"><b class="l">Voorbeeldbericht aan een webbouwer</b><p>"Dag Tom, ik zag je post over de nieuwe site voor die schrijnwerker in Diest. Mooi werk. Vraag uit nieuwsgierigheid: hoe regelen jullie de meting van aanvragen na de lancering? Ik zie vaak dat dat tussen twee stoelen valt. Als het helpt, stuur ik je de checklist die ik daarvoor gebruik."</p></div>
+<h3>Account-based, maar dan voor partners</h3>
+<p>Klassieke ABM richt advertenties op lijsten van doelbedrijven. Voor Click Performance werkt een lichte variant beter, gericht op <b>partners</b>: een lijst van 30 webbouwers en 20 boekhoudkantoren in Limburg en de Kempen. Tier 1 (10): persoonlijk contact, koffie, een gezamenlijke lunchsessie. Tier 2 (20): volgen, reageren, je checklist sturen. Tier 3 (20): zichtbaar blijven met je posts. Meet op partnerniveau: wie reageerde, wie verwees door.</p>
+<p><b>Sales Navigator</b> (vanaf ± $100 per maand) is handig maar niet nodig met 50 doelpartners. <b>GDPR</b>: geen profielen scrapen naar spreadsheets; werk binnen LinkedIn.</p>`},
+{t: 'LinkedIn Ads: wanneer wel, wanneer niet', b: `
+<p>LinkedIn is duur per klik maar precies per persoon. Benchmarks (ZenABM 2026, uitgever verkoopt ABM-software, dus kritisch lezen): mediaan CTR van Thought Leader Ads 2,68% bij ± $2,29 CPC, single image 0,42% bij ± $13. Voor Belgische Nederlandstalige doelgroepen als vuistregel € 5-12 per klik.</p>
+<ul><li><b>Minimaal dagbudget</b> $10 per advertentieset, minimaal 300 leden in de doelgroep (gematchte leden, niet rijen in je lijst).</li>
+<li><b>Thought Leader Ads</b>: een gesponsorde post van een persoon (ook een extern lid met toestemming). Ondersteunt beeld, video, events en artikels; geen documenten of tekstposts. Je kan de tekst niet aanpassen.</li>
+<li><b>Message/conversation ads</b> worden sinds januari 2022 niet meer getoond aan EU-leden.</li>
+<li><b>Doelgroepuitbreiding</b> staat vaak aan: zet ze uit bij strakke targeting.</li>
+<li><b>Insight Tag</b> pas na toestemming; Conversions API voor offline fases.</li></ul>
+<div class="ex cp"><b class="l">Click Performance: één kleine test</b><p>Met €200 per maand voor al je advertenties is LinkedIn Ads geen kanaal om leads te kopen. Wel zinvol als <b>afgebakende test</b>: je best presterende organische post als Thought Leader Ad, €100 totaal, gericht op eigenaars en zaakvoerders van bedrijven met 2-50 medewerkers in Limburg. Doel: bereik bij de juiste mensen en een paar profielbezoeken, beoordeeld op gesprekken met "LinkedIn" in het boekingsformulier. Rekenvoorbeeld: bij een CPC van €2,50 zijn dat 40 klikken; verwacht hooguit één gesprek. Is dat de moeite? Als experiment, ja; als kanaal, nee.</p></div>`},
+{t: 'Meten: van impressies naar gesprekken', b: `
+<div class="tw"><table><tr><th>Laag</th><th>Wat</th><th>Bron</th></tr>
+<tr><td>Platform</td><td>Bereik in doelgroep, volgers uit je ICP, commentaren per post, profielbezoeken</td><td>Profiel- en pagina-analyses</td></tr>
+<tr><td>Website</td><td>Bezoeken met UTM, geboekte gesprekken per bron</td><td>GA4, boekingstool</td></tr>
+<tr><td>Zelfgerapporteerd en merk</td><td>"Hoe heb je me leren kennen?", merkzoekvolume, vermeldingen in gesprekken</td><td>Formulier, Search Console, je sheet</td></tr></table></div>
+<p>UTM-conventie: <code>utm_source=linkedin&amp;utm_medium=organic_social&amp;utm_campaign=2026-11_meting</code>; voor partners <code>utm_content=partnernaam</code>.</p>
+<div class="ex cp"><b class="l">Maanddashboard (illustratief doel na drie maanden)</b><ul><li>Volgers/connecties uit je doelgroep: +60</li><li>Gemiddeld 6 inhoudelijke commentaren per post</li><li>Profielbezoeken: 250 per maand</li><li>Gesprekken met LinkedIn of een partner als bron: 3 per maand</li><li>Merkzoekopdrachten "click performance": stijgende trend</li></ul></div>
+<h3>B2C-klanten: waar dan wel?</h3>
+<p>Voor Dakdec en Vaas & Co zijn Instagram, Facebook en YouTube relevanter dan LinkedIn. Dakdec: YouTube voor overwegingsvragen ("plat dak vervangen: zo gaat het"), Meta voor lokaal bereik. Vaas & Co: Instagram voor de collectie en Interior Days. De principes blijven: mensen volgen mensen, hooks die stoppen, een vast ritme en meten tot op aanvraag of aankoop.</p>`}
+],
+quiz: [
+{q: 'Wat betekent de 95:5-regel voor hoe je LinkedIn beoordeelt?', o: ['Enkel op directe leads beoordelen', 'Ook op mentale beschikbaarheid: bereik in de doelgroep, merkzoekvolume en zelfgerapporteerde bron', '95% van je posts moet promotie zijn', 'Je moet 95 posts per jaar maken'], a: 1, e: 'Op elk moment is maar ± 5% in-market. Leadcampagnes beoordeel je op pipeline, niet op kost per formulier.'},
+{q: 'Waarom helpt een scherpe headline je bereik?', o: ['Omdat ze in hoofdletters staat', 'Omdat profielinformatie meespeelt bij het matchen van posts aan lezers', 'Omdat LinkedIn headlines publiceert', 'Dat doet ze niet'], a: 1, e: 'Retrieval matcht inhoud met profielen en interesses. Een vage headline verdunt je signaal.'},
+{q: 'Waarom kan je geen conversation ads inzetten voor een Belgische doelgroep?', o: ['Te duur', 'Ze worden sinds januari 2022 niet meer getoond aan EU-leden', 'Enkel voor grote bedrijven', 'Enkel in het Engels'], a: 1, e: 'Alternatieven: Thought Leader Ads, document ads, persoonlijke social selling.'},
+{q: 'Je wil een Thought Leader Ad maken van een documentpost. Kan dat?', o: ['Ja', 'Nee, documentposts worden niet ondersteund; beeld, video, events en artikels wel', 'Enkel met een bedrijfspagina', 'Enkel met lead gen form'], a: 1, e: 'De adverteerder kan bovendien de tekst niet aanpassen; de auteur moet akkoord geven.'},
+{q: 'Je upload 400 contacten als doelgroep. Waarom kan de set toch niet lopen?', o: ['Te veel contacten', 'Het minimum is 300 gematchte leden; bij 60-70% match zit je eronder', 'LinkedIn aanvaardt geen lijsten', 'Lijsten moeten 10.000 rijen tellen'], a: 1, e: 'Het aantal gematchte leden telt, en locatietargeting verkleint verder.'},
+{q: 'Wat is de beste rol van LinkedIn voor Dakdec?', o: ['Leads van gezinnen', 'Rekrutering van dakwerkers en samenwerking met aannemers en architecten', 'Webshopverkoop', 'Geen enkele'], a: 1, e: 'Gezinnen zoeken een dakwerker via Google, YouTube en Meta, niet via functietitels.'},
+{q: 'Welke bewering over links in LinkedIn-posts klopt?', o: ['Een link kost altijd exact 60% bereik', 'Er is geen bevestigde vaste straf; zet de waarde in de post zelf en de link als extra', 'De link in de eerste comment lost alles op', 'Links zijn verboden'], a: 1, e: 'Links halen mensen weg en leveren vaak minder leestijd op, maar de grootte van het effect varieert.'},
+{q: 'Je advertentieset kost €100 en levert 40 klikken. Hoe beoordeel je of de test geslaagd is?', o: ['Op CTR', 'Op gesprekken met LinkedIn als bron in je boekingsformulier en bereik bij je doelgroep', 'Op likes', 'Op impressies'], a: 1, e: 'Een hoge CTR betekent niet automatisch pipeline. Leg vooraf vast wat succes is.'}
+],
+exercises: [
+{t: 'Herschrijf je headline en info-sectie', kind: 'Profiel', q: `<p>Schrijf een nieuwe headline (max. 220 tekens) en de eerste drie regels van je info-sectie. Wat doe je, voor wie, met welk resultaat? Leg uit welke woorden helpen om bij de juiste lezers te belanden.</p>`,
+model: `<p><b>Headline:</b> "Ik help Limburgse kmo's weten wat hun advertenties opleveren | Eerst meting (GA4, GTM), dan Google Ads en Meta | Click Performance".</p><p><b>Info:</b> "Veel zaakvoerders betalen elke maand voor Google Ads of Facebook zonder te weten welke klanten het oplevert. Ik zet eerst de meting juist en stuur daarna de campagnes op echte aanvragen of verkopen. Voor lokale vakbedrijven en kleine webshops in Limburg en de Kempen."</p><p>Woorden als "kmo", "Limburg", "meting", "Google Ads", "aanvragen" maken je thema duidelijk voor het matchmodel en voor de lezer. Geen "passionate", geen "growth hacker".</p>`},
+{t: 'Schrijf een post met PAS+', kind: 'Copy', q: `<p>Schrijf een LinkedIn-post van 150-200 woorden voor zaakvoerders over een veelvoorkomend meetprobleem, met een hook van max. twee regels, de PAS+-structuur, geen link en een open vraag.</p>`,
+model: `<p>"Maandagochtend. Je bureau mailt: 312 conversies vorige maand. Jij telde 11 telefoontjes en 4 mails.</p><p>Bij de meeste kmo-accounts die ik nakijk, zit het verschil in wat Google als 'conversie' telt: een klik op je telefoonnummer, een bezoek aan de contactpagina, soms elke pagina.</p><p>Gevolg: Google stuurt je budget naar mensen die klikken, niet naar mensen die klant worden.</p><p>Drie checks die je zelf kan doen:<br>1. Open Doelen in Google Ads: welke acties staan op 'primair'?<br>2. Vergelijk het aantal conversies van vorige maand met je echte aanvragen.<br>3. Vraag je bureau welke conversie de biedstrategie gebruikt.</p><p>Hoeveel scheelt het bij jou? Ik ben benieuwd."</p>`},
+{t: 'Partnerlijst in drie lagen', kind: 'Strategie', q: `<p>Maak een lijst van 15 potentiële partners (webbouwers, boekhouders, netwerken) in je regio en verdeel ze in tier 1, 2 en 3. Wat doe je per laag de komende 90 dagen, en hoe meet je of het werkt?</p>`,
+model: `<p>Tier 1 (3-5): partners met veel klanten in je ICP en een goede klik. Actie: koffie, uitleg van je werkwijze, een gezamenlijke lunchsessie, de partnerkit. Meting: doorverwijzingen per partner.</p><p>Tier 2 (5): volgen, wekelijks inhoudelijk reageren, de checklist sturen bij een relevante post. Meting: reacties, een eerste gesprek.</p><p>Tier 3 (5): zichtbaar blijven met je posts. Meting: profielbezoeken, connectie aanvaard.</p><p>Sterk antwoord: zegt ook wat je partners níet doet (geen websites bouwen voor hun klanten) en hoe je terugkoppelt na een doorverwijzing.</p>`}
+],
+assignment: {t: 'LinkedIn-plan + 4 posts', time: '± 2,5 uur',
+intro: `<p>Bouw je LinkedIn-aanpak als solo-consultant: profiel, pijlers, vier posts, een partnerlijst en een meetplan. Optioneel: een kleine Thought Leader Ad-test.</p>`,
+steps: [
+{t: 'Profiel', d: 'Foto, banner, headline, info, uitgelicht, ervaring met resultaten, vaardigheden.'},
+{t: 'Pijlers en ritme', d: '4-5 pijlers met aandeel; 70/20/10; een haalbaar ritme met reactietijd per dag.'},
+{t: 'Vier posts', d: 'Verschillende hooks en structuren, minstens één document of video; geen onbewijsbare cijfers.'},
+{t: 'Ambassadeurs', d: 'Wie (klanten, partners, team van een klant), wat je hen vraagt, en wanneer.'},
+{t: 'Partnerlijst', d: '15-50 partners in drie lagen met acties voor 90 dagen.'},
+{t: 'Meetplan', d: 'UTM-conventie, veld "Hoe heb je me leren kennen?", maanddashboard.'}],
+prompt: `Je bent mijn coach voor LinkedIn en B2B social. Ik volg week 8 van mijn opleiding.
+Context: ik ben zelfstandig digital marketeer met Click Performance (solo, Limburg, kmo's). Ik heb weinig advertentiebudget; mijn profiel is mijn kanaal.
+Hier is mijn profieltekst, mijn contentplan en vier posts: [plak]
+
+1. Is mijn thema consistent genoeg voor het matchmodel van de feed?
+2. Scoor mijn vier hooks en herschrijf de zwakste.
+3. Welke post zou het meest geschikt zijn als Thought Leader Ad, en waarom?
+Wees streng en concreet.`},
+terms: [['95:5-regel','Op elk moment is ± 5% van de B2B-kopers in-market.'],['Mentale beschikbaarheid','De kans dat je merk opkomt wanneer de koper een aanleiding heeft.'],['Dark social','Delen via kanalen die je niet meet, zoals WhatsApp.'],['Retrieval en ranking','De twee stappen van de LinkedIn-feed in 2026.'],['Dwell time','Leestijd; een signaal voor het rankingmodel.'],['Thought Leader Ad','Gesponsorde post van een persoon.'],['Lead gen form','Formulier binnen LinkedIn, vooraf ingevuld.'],['Insight Tag','LinkedIn-tag voor conversies en retargeting.'],['Matched audience','Doelgroep uit eigen data: bezoekers, lijsten, kijkers.'],['ABM','Account-based marketing: gericht op een lijst van doelbedrijven.'],['Social selling','Zichtbaar zijn, signalen opvangen en een relevant gesprek beginnen.'],['Employee advocacy','Mensen die vrijwillig en in eigen stem inhoud delen.'],['Zelfgerapporteerde attributie','De klant zegt zelf hoe hij je leerde kennen.']]
+});
+
+(window.CP_MODULES = window.CP_MODULES || []).push({
+id: 9, short: 'E-mail', title: 'E-mailmarketing en marketing automation', badge: 'Flowbouwer',
+time: '± 4,5 uur',
+lead: 'De rekensom achter e-mail, de Belgische regels, lijstopbouw, deliverability, segmentatie, flows die rond beslissingen draaien, lead scoring light en testen zonder opens.',
+lessons: [
+{t: 'Waarom e-mail: owned channel en de rekensom', b: `
+<p>E-mail is het sterkste <b>owned</b> kanaal omdat het push is: jij bepaalt wanneer iemand iets hoort. Marginale kosten bijna nul, geen algoritme, en de lijst is een bedrijfsasset. Cijfers als "€36 per euro" komen uit enquêtes bij webshops: reken liever zelf.</p>
+<div class="ex"><b class="l">Dakdec: wat is een offerte-opvolgflow waard? (illustratief)</b><p>± 21 plaatsbezoeken met offerte per maand, 35% tekent (± 7,5 opdrachten). Stel dat een opvolgflow de slaagkans met 3 procentpunt verhoogt: 0,63 extra opdrachten per maand, ± 7,5 per jaar × €3.080 = <b>± €23.000 marge per jaar</b>. Kost: een tool van enkele tientallen euro per maand en een dag opzet. Zelfs bij de helft van het effect verdient het zich in weken terug, en het kost geen extra ploegcapaciteit om te verkopen wat je toch al offreerde.</p></div>
+<div class="ex"><b class="l">Vaas & Co: herhaalaankopen</b><p>± 55 bestellingen per maand aan €70. Als een flow na de eerste aankoop 5% extra kopers binnen 90 dagen laat terugkomen: ± 2,75 extra bestellingen per maand, ± €2.300 omzet per jaar. Klein, maar het is precies de marge die de eerste aankoop via Meta niet opleverde (week 7).</p></div>
+<p>De les: de waarde van e-mail zit zelden in de nieuwsbrief, maar in <b>geautomatiseerde momenten rond een beslissing</b>.</p>`},
+{t: 'Het juridisch kader in België', b: `
+<p>Twee regelsets: de <b>GDPR</b> (elke verwerking; toezicht GBA) en het <b>Wetboek van economisch recht, art. XII.13</b> met het KB van 4 april 2003 (reclame via e-mail en sms).</p>
+<p><b>Principe:</b> voorafgaande, vrije, specifieke en geïnformeerde toestemming, die je kan bewijzen. Reclame is ruim: een "informatieve" nieuwsbrief met tips en een link naar je aanbod is direct marketing. Geldige toestemming: een niet vooraf aangevinkt vakje, los van de voorwaarden, met een duidelijk doel.</p>
+<h3>Soft opt-in voor bestaande klanten</h3>
+<ol><li>Adres rechtstreeks van de klant gekregen,</li><li>in het kader van een verkoop,</li><li>je mailt enkel over eigen, gelijkaardige producten of diensten,</li><li>je bood bij het verzamelen een kosteloze weigeroptie,</li><li>en elke mail bevat een uitschrijfmogelijkheid.</li></ol>
+<p>Het Hof van Justitie oordeelde op 13 november 2025 (<b>Inteligo Media</b>) dat je bij een geldige soft opt-in geen bijkomende GDPR-rechtsgrond nodig hebt, en las "verkoop" ruim. De andere GDPR-verplichtingen blijven.</p>
+<div class="tw"><table><tr><th>Situatie</th><th>Mag het?</th></tr>
+<tr><td>Dakdec mailt een klant over dakinspectie of isolatie</td><td>Ja, soft opt-in (eigen, gelijkaardige dienst)</td></tr>
+<tr><td>Dakdec mailt een aanvrager die nooit tekende</td><td>Grijze zone: vraag toestemming in het offerteformulier</td></tr>
+<tr><td>Vaas & Co mailt een koper over de nieuwe collectie</td><td>Ja, soft opt-in, met uitschrijflink</td></tr>
+<tr><td>Click Performance mailt iemand die enkel je checklist downloadde</td><td>Enkel met toestemming voor de nieuwsbrief</td></tr>
+<tr><td>Info@ van een eenmanszaak</td><td>Feitelijk een persoonlijk adres: gewone regels</td></tr></table></div>
+<p>In elke reclamemail: herkenbare afzender (naam, adres, ondernemingsnummer) en een uitschrijflink die met één klik werkt. Bewaar per contact het bewijs (datum, bron, tekst bij het vinkje, rechtsgrond) en uitgeschreven adressen op een onderdrukkingslijst. Gekochte lijsten: nooit. Dit is geen juridisch advies; check de actuele GBA-aanbeveling.</p>`},
+{t: 'Lijstopbouw: lead magnets en double opt-in', b: `
+<p>Mensen geven hun adres in ruil voor iets dat nu waarde heeft. Hoe specifieker het probleem, hoe beter de inschrijvers. Elke lead magnet is ook een segmentatiebron.</p>
+<div class="tw"><table><tr><th>Lead magnet</th><th>Voor</th><th>Wat je leert</th></tr>
+<tr><td>Checklist "Is je meting in orde?"</td><td>Click Performance</td><td>Heeft ads, twijfelt aan cijfers</td></tr>
+<tr><td>Calculator "Wat mag een aanvraag kosten?"</td><td>Click Performance</td><td>Opdrachtwaarde, sector</td></tr>
+<tr><td>Checklist "Dak na aankoop: wat moet eerst?"</td><td>Dakdec</td><td>Recente koper, renovatiefase</td></tr>
+<tr><td>Prijsgids plat dak per m²</td><td>Dakdec</td><td>Concreet project</td></tr>
+<tr><td>Uitnodiging Interior Days met voorrang</td><td>Vaas & Co</td><td>Lokale klant, interesse in collectie</td></tr>
+<tr><td>Stylinggids per seizoen</td><td>Vaas & Co</td><td>Stijlvoorkeur</td></tr></table></div>
+<p><b>Formulieren</b>: zo weinig velden als mogelijk (e-mail en voornaam), een concrete belofte ("1× per maand één tip om je meting te checken, uitschrijven met één klik"), levering en marketing gescheiden met een apart, leeg vakje.</p>
+<p><b>Double opt-in</b> is in België niet verplicht, maar het sterkste bewijs en de beste bescherming tegen typfouten, bots en spamtraps. Je verliest 10-30% die niet bevestigt. Maak de bevestigingsmail goed: duidelijke onderwerpregel, één knop, de lead magnet pas na bevestiging, en een bedankpagina die zegt "check ook je map Promoties".</p>`},
+{t: 'Deliverability: van verzonden naar inbox', b: `
+<div class="tw"><table><tr><th>Protocol</th><th>Wat</th><th>Typische fout</th></tr>
+<tr><td>SPF</td><td>Welke servers namens je domein mogen mailen</td><td>Twee SPF-records of te veel lookups</td></tr>
+<tr><td>DKIM</td><td>Digitale handtekening per mail</td><td>Tool tekent met zijn eigen domein</td></tr>
+<tr><td>DMARC</td><td>Beleid als SPF/DKIM niet slagen én niet aligned zijn, plus rapporten</td><td>Eeuwig op p=none zonder rapporten te lezen</td></tr>
+<tr><td>BIMI</td><td>Logo naast je mail</td><td>Proberen zonder DMARC-enforcement</td></tr></table></div>
+<p>Het sleutelwoord is <b>alignment</b>: het domein in je From-adres moet overeenkomen met het domein dat SPF of DKIM doorstaat.</p>
+<div class="ex"><b class="l">Vaas & Co (praktijk)</b><p>De winkel mailt vanaf een adres op het eigen domein, maar Mailchimp tekende met een Mailchimp-domein. DKIM slaagt dan wel, maar is <b>niet aligned</b>. Oplossing: het eigen domein authenticeren in Mailchimp (CNAME-records voor DKIM), DMARC op p=none met rapporten, alle verzendbronnen in kaart (Lightspeed-orderbevestigingen, Microsoft 365, Mailchimp), dan stapsgewijs naar quarantine en reject.</p></div>
+<p><b>Gmail, Yahoo en Microsoft</b> eisen van bulkverzenders (5.000+ per dag) SPF, DKIM, DMARC (min. p=none, aligned), one-click unsubscribe en spamklachten onder 0,1% (nooit 0,3%). Doe alles alsof je erboven zit: het is gewoon goede praktijk.</p>
+<p><b>Opwarmen</b>: een nieuw domein of tool bouwt volume op over enkele weken, beginnend bij de meest betrokken contacten. <b>Hygiëne</b>: hard bounces meteen weg, soft na 3-5 keer, inactieven via een heractivatieflow, rolgebaseerde adressen apart, captcha of honeypot op formulieren.</p>`},
+{t: 'Segmentatie, personalisatie en een nieuwsbrief die gelezen wordt', b: `
+<p>Personalisatie is niet "Beste {voornaam}", maar inhoud die verschilt omdat mensen in een andere situatie zitten. Segmenteer op <b>profiel</b>, <b>gedrag</b>, <b>lifecycle</b> en <b>engagement</b>. Begin met lifecycle × interesse, en maak geen segment dat je niet anders gaat behandelen.</p>
+<p>Drie niveaus: velden (met terugvalwaarde), dynamische blokken per segment, en gedragsgestuurde inhoud (de basis van automation).</p>
+<div class="ex"><b class="l">Vaas & Co: segmenten in Mailchimp (± 1.900 contacten)</b><ul><li>Klanten met een aankoop in de laatste 90 dagen</li><li>Klanten zonder aankoop in 12 maanden</li><li>Inschrijvers zonder aankoop</li><li>Lokaal (postcode in de regio) versus verder weg: lokaal krijgt Interior Days, verder weg de webshopactie</li></ul></div>
+<h3>De nieuwsbrief</h3>
+<p>Test: zou iemand hem missen als hij niet kwam? <b>Eén belofte</b> consequent nagekomen, vast ritme, één hoofdonderwerp, een mens als afzender met een antwoordadres dat gelezen wordt, en drie à vier waardevolle mails per verkopende.</p>
+<div class="tw"><table><tr><th>Voor</th><th>Na</th></tr>
+<tr><td>Nieuwsbrief Click Performance november</td><td>Kloppen je Google Ads-conversies? 3 checks in 5 minuten</td></tr>
+<tr><td>Nieuws van Dakdec</td><td>Je plat dak na een storm: wat je zelf kan nakijken</td></tr>
+<tr><td>LAATSTE KANS!!! 20% korting</td><td>Nog drie dagen Interior Days: dit zijn de nieuwe stukken</td></tr></table></div>`},
+{t: 'Automationflows tot in detail', b: `
+<p>Beschrijf elke flow vooraf: <b>trigger</b>, <b>instapvoorwaarden</b>, <b>uitstapvoorwaarden</b> (de meest vergeten instelling), <b>timing</b>, <b>vertakkingen</b>, inhoud per mail en het <b>meetpunt</b>.</p>
+<p><b>Dienstmail of marketing?</b> Bevestigingen, uitleg over je dienst en "je offerte staat klaar" zijn geen reclame zolang er geen promotie in staat. Steek er een korting of upsell in en het wordt marketing.</p>
+<div class="ex"><b class="l">Flow: opvolging van een offerte (Dakdec)</b><p>Trigger: status "offerte verstuurd" in de offertelijst. Instap: toestemming in het offerteformulier. Uitstap: getekend, verloren of de klant antwoordt.</p><ol>
+<li><b>+2 werkdagen</b>, persoonlijke opmaak van de zaakvoerder: "Heb je de offerte goed ontvangen? Dit zijn de drie posten waar mensen het vaakst naar vragen."</li>
+<li><b>+5</b>: hoe het werk verloopt (planning, opruimen, garantiebewijs).</li>
+<li><b>+10</b>: een project in de buurt met foto's.</li>
+<li><b>+15</b>: geen mail, wel een belherinnering voor de zaakvoerder.</li>
+<li><b>+25</b>: "Is de timing nu niet goed?" met keuzeknoppen: later dit jaar / volgend jaar / andere keuze gemaakt. Elk antwoord vult een veld en stuurt een vervolg.</li></ol></div>
+<div class="ex"><b class="l">Flow: na de eerste aankoop (Vaas & Co, Mailchimp)</b><ol><li><b>Dag 0</b>: bedankmail van Neve met verzorgingstips voor het product (dienst).</li><li><b>Dag 7</b>: reviewverzoek voor Google, aan iedereen.</li><li><b>Dag 21</b>: "Zo combineer je het" met twee passende stukken.</li><li><b>Dag 45</b>: uitnodiging voor de volgende winkelactie of Interior Days (lokaal) of nieuwe collectie (verder weg).</li></ol><p>Uitstap: tweede aankoop. Meetpunt: % herhaalaankoop binnen 90 dagen, met een kleine controlegroep.</p></div>
+<div class="ex"><b class="l">Flow: reviewverzoek (Dakdec)</b><p>Trigger: werf opgeleverd. Dag 10: een score van 1 tot 10. Iedereen krijgt de reviewlink (geen review gating); bij een score onder 8 belt de zaakvoerder daarnaast binnen 2 werkdagen.</p></div>
+<p><b>Heractivatie</b> na 180-270 dagen zonder klik, bezoek of aankoop: "Wil je nog van ons horen?", beste inhoud, laatste mail, dan onderdrukken. Het doel is een gezonde lijst, niet omzet.</p>`},
+{t: 'Lead scoring en afspraken, maar dan light', b: `
+<p>In B2B ligt het grootste lek tussen marketing en sales. Lifecycle stages, lead scoring en een SLA beantwoorden: wanneer is een lead klaar, wie doet wat, binnen welke termijn.</p>
+<p>Splits een score altijd in <b>fit</b> (wie is het?) en <b>engagement</b> (wat doet hij nu?). Eén totaalscore laat een student die alles leest even hoog scoren als een geschikte zaakvoerder die één keer je prijspagina bekeek.</p>
+<div class="ex cp"><b class="l">Scoring light voor Click Performance (in je sheet)</b><div class="tw"><table><tr><th>Fit</th><th>Punten</th><th>Engagement</th><th>Punten</th></tr>
+<tr><td>Zaakvoerder kmo 3-20 mw</td><td>+15</td><td>Prijspagina 2× bezocht</td><td>+15</td></tr>
+<tr><td>Limburg of Kempen</td><td>+5</td><td>Checklist gedownload</td><td>+10</td></tr>
+<tr><td>Adverteert al</td><td>+10</td><td>Klik op nurturingmail</td><td>+3 (max 9)</td></tr>
+<tr><td>Starter zonder budget</td><td>−20</td><td>Lunchsessie bijgewoond</td><td>+10</td></tr></table></div>
+<p>Fit ≥ 20 én engagement ≥ 20: persoonlijk mailen of bellen. Een handopsteker (boeking, contactformulier) wacht nooit op punten. Gebruik geen opens: door Apple Mail Privacy Protection krijgt iemand punten voor een mail die hij nooit zag.</p></div>
+<p><b>SLA met jezelf</b> (week 12 komt erop terug): elke boeking binnen 1 werkdag bevestigd, een voorstel binnen 3 werkdagen, elke lead binnen 10 werkdagen een status met reden. Bij een klant zoals Dakdec is de SLA tussen jou (aanvragen leveren met bron) en de zaakvoerder (binnen 1 werkdag terugbellen, status in de offertelijst).</p>
+<p>Rekenvoorbeeld terugrekenen: 1 nieuwe beheerklant per maand, 60% opstart → beheer, 30% gesprek → opstart: ± 5,5 gesprekken per maand. Bij 50% van gekwalificeerde leads naar een gesprek: ± 11 gekwalificeerde leads.</p>`},
+{t: 'Design, toegankelijkheid en testen zonder opens', b: `
+<p><b>Design</b>: één kolom van ± 600 px, broodtekst ≥ 16 px, knoppen als echte HTML-tekst van ≥ 44 px, geen tekst in afbeeldingen, test donkere modus, blijf onder ± 102 kB (anders knipt Gmail af en verdwijnt vaak je uitschrijflink), vul de preheader zelf in.</p>
+<p><b>Toegankelijkheid</b>: lang="nl-BE", alt-teksten, contrast 4,5:1, linkteksten die zeggen waar ze heen gaan, echte koppen.</p>
+<h3>Testen</h3>
+<p>Sinds Apple Mail Privacy Protection zijn opens onbetrouwbaar: beoordeel tests op <b>kliks</b> of beter nog op het resultaat (aankoop, aanvraag). Voor flows werkt een <b>controlegroep</b> het best: een deel van de instromers krijgt de flow niet.</p>
+<div class="ex"><b class="l">Rekenvoorbeeld controlegroep (Vaas & Co)</b><p>Flowgroep: 270 eerste kopers, 38 kopen opnieuw binnen 90 dagen (14%). Controlegroep: 30 kopers, 3 opnieuw (10%). Effect: ± 4 procentpunt, of ± 11 extra herhaalaankopen per 270 kopers. Met een controlegroep van 30 is de onzekerheid groot: laat het enkele maanden lopen voor je conclusies trekt.</p></div>
+<p>Brevo adviseert zelf minstens 5.000 ontvangers voor statistisch relevante A/B-tests op onderwerpregels. Met kleinere lijsten: test grote verschillen en beoordeel op kliks, als richting.</p>`}
+],
+quiz: [
+{q: 'Welke voorwaarde hoort NIET bij de soft opt-in?', o: ['Adres rechtstreeks van de klant', 'In het kader van een verkoop', 'Je mag ook mailen over producten van partners', 'Elke mail bevat een uitschrijfmogelijkheid'], a: 2, e: 'Enkel eigen, gelijkaardige producten of diensten. Alle voorwaarden moeten tegelijk vervuld zijn.'},
+{q: 'Wat veranderde het arrest Inteligo Media (13 november 2025)?', o: ['E-mailmarketing werd verboden', 'Bij een geldige soft opt-in heb je geen bijkomende GDPR-rechtsgrond nodig, en "verkoop" wordt ruim gelezen', 'Double opt-in werd verplicht', 'B2B-adressen vallen buiten de regels'], a: 1, e: 'Transparantie, bewaartermijn en bezwaarrecht blijven wel gelden.'},
+{q: 'Vaas & Co verzamelde 200 adressen via een wedstrijd zonder nieuwsbriefvakje. Mag ze die de nieuwsbrief sturen?', o: ['Ja, soft opt-in', 'Nee: geen toestemming en een wedstrijd is geen verkoop', 'Ja, als het lokaal is', 'Enkel één keer'], a: 1, e: 'Ze mag de deelnemers informeren over de uitslag. Volgende keer: een apart, leeg vakje voor de nieuwsbrief.'},
+{q: 'Waarom volstaat een geslaagde DKIM-check niet voor DMARC?', o: ['DKIM is verouderd', 'Het domein dat tekent moet aligned zijn met je From-domein', 'DMARC vraagt BIMI', 'DKIM werkt enkel met Gmail'], a: 1, e: 'Tekent je tool met zijn eigen domein, dan faalt DMARC. Authenticeer je eigen domein in de tool.'},
+{q: '6.000 mails landen in Gmail-inboxen. Hoeveel klachten mag je maximaal om onder 0,1% te blijven?', o: ['60', '6', '18', '0'], a: 1, e: '0,1% van 6.000 = 6. Vanaf 18 zit je op 0,3%.'},
+{q: 'Waarom is "niet geopend in 6 maanden" een slechte definitie van inactief?', o: ['Te kort', 'Door Apple Mail Privacy Protection lijken veel mensen actief die nooit lezen', 'Opens bestaan niet meer', 'Te lang'], a: 1, e: 'Gebruik kliks, websitebezoek, login of aankoop over een periode die bij je cyclus past.'},
+{q: 'Waarom splits je een leadscore in fit en engagement?', o: ['Omdat HubSpot het eist', 'Zodat veel activiteit van iemand buiten je doelgroep niet de score van een geschikte prospect evenaart', 'Om meer punten te geven', 'Omdat het mooier oogt'], a: 1, e: 'Een student die alles leest, haalt anders een hoge totaalscore zonder ooit klant te kunnen worden.'},
+{q: 'Wat gebeurt er als je in een dienstmail ("je offerte staat klaar") een kortingsblok zet?', o: ['Niets', 'De mail wordt reclame en vraagt een marketinggrond en uitschrijfmogelijkheid', 'Ze wordt automatisch spam', 'Enkel de onderwerpregel telt'], a: 1, e: 'Houd dienstmails zuiver en stuur promoties apart naar wie een marketinggrond heeft.'},
+{q: 'Wat is de meest vergeten instelling van een flow?', o: ['De afzender', 'De uitstapvoorwaarde', 'De kleur van de knop', 'De preheader'], a: 1, e: 'Zonder uitstap krijgt iemand die al tekende of kocht nog de verkoopmails.'}
+],
+exercises: [
+{t: 'Ontwerp de flow na aankoop voor Vaas & Co', kind: 'Automation', q: `<p>Beschrijf een flow van 4 mails na de eerste aankoop: trigger, instap, uitstap, timing, onderwerpregel per mail, inhoud, CTA, en of het dienst- of marketingmail is. Hoe meet je of de flow werkt?</p>`,
+model: `<p><b>Trigger</b>: eerste bestelling (Lightspeed → Mailchimp). <b>Instap</b>: soft opt-in correct opgezet (weigeroptie in de checkout). <b>Uitstap</b>: tweede bestelling of uitschrijving.</p><ol><li>Dag 0 (dienst): "Zo blijft je [product] mooi" met verzorgingstips. Geen promotie.</li><li>Dag 7 (marketing-light): "Hoe bevalt het?" met reviewlink voor iedereen.</li><li>Dag 21 (marketing): "Zo combineer je het" met twee passende stukken.</li><li>Dag 45 (marketing): lokaal: uitnodiging Interior Days of winkelmoment; verder weg: nieuwe collectie online.</li></ol><p><b>Meting</b>: % tweede aankoop binnen 90 dagen tegenover een controlegroep van 10%, plus kliks per mail. Geen opens.</p>`},
+{t: 'DMARC-groeipad', kind: 'Techniek', q: `<p>Een klant mailt via Microsoft 365, Mailchimp en orderbevestigingen uit Lightspeed, en heeft geen DMARC. Schrijf het stappenplan naar p=reject, met wat je per stap controleert.</p>`,
+model: `<ol><li>DMARC-record <code>v=DMARC1; p=none; rua=mailto:...</code> en rapporten verzamelen via een DMARC-dienst (2-4 weken).</li><li>Alle bronnen in de rapporten identificeren: M365, Mailchimp, Lightspeed, eventueel een boekhoudpakket dat facturen mailt.</li><li>Elke legitieme bron authenticeren: SPF-include (max. 10 lookups), DKIM met het eigen domein in Mailchimp en Lightspeed.</li><li>Controleren dat alle bronnen aligned slagen.</li><li>p=quarantine, eventueel met pct=25, en opvolgen.</li><li>p=reject als de rapporten een maand schoon zijn.</li></ol><p>Waarom stap voor stap: wie meteen op reject gaat, blokkeert zijn eigen orderbevestigingen.</p>`},
+{t: 'Waarde van een offerteflow berekenen', kind: 'Rekenen', q: `<p>Een klant (dakwerker) verstuurt 18 offertes per maand en tekent er 30% van, aan €3.080 marge per opdracht. Een opvolgflow verhoogt de slaagkans naar 34%. Wat levert dat per jaar op? Hoeveel zou je eenmalig mogen vragen voor de opzet als de klant hem binnen 3 maanden terugverdiend wil zien?</p>`,
+model: `<p>Extra opdrachten: 18 × 0,04 = 0,72 per maand, ± 8,6 per jaar × €3.080 = <b>± €26.600 marge per jaar</b>, of ± €2.220 per maand.</p><p>Terugverdiend in 3 maanden: tot ± €6.650 aan opzetkosten zou het halen. In de praktijk kost een opzet 1-2 dagen werk; je prijs ligt dus ruim onder die grens. Wees eerlijk dat +4 pp een aanname is: meet met de offertelijst voor en na, en spreek de evaluatie af.</p>`}
+],
+assignment: {t: 'Een flow van 4 mails die echt draait', time: '± 3 uur',
+intro: `<p>Bouw één flow die geld oplevert: de offerte-opvolging voor Dakdec, de flow na aankoop voor Vaas & Co, of een nurturingflow na je checklist voor Click Performance. Inclusief juridische en technische basis.</p>`,
+steps: [
+{t: 'Rechtsgrond en formulier', d: 'Per contacttype de rechtsgrond; formuliertekst met apart, leeg vakje; bewijs van toestemming.'},
+{t: 'Deliverability-check', d: 'SPF, DKIM, DMARC en alignment voor het verzenddomein; one-click unsubscribe.'},
+{t: 'Flow op papier', d: 'Trigger, instap, uitstap, timing, vertakkingen, meetpunt.'},
+{t: 'Vier mails schrijven', d: 'Onderwerpregel, preheader, inhoud, CTA; dienst of marketing aangeduid.'},
+{t: 'Bouwen en testen', d: 'In Mailchimp, Brevo of HubSpot; testmails op gsm en in donkere modus.'},
+{t: 'Meetplan', d: 'Controlegroep of voor/na, kliks en resultaat, geen opens.'}],
+prompt: `Je bent mijn senior e-mail- en automationspecialist. Ik volg week 9 van mijn opleiding.
+Context: ik ben zelfstandig digital marketeer met Click Performance. De flow is voor [klant, tool, lijstgrootte].
+Hier is mijn flowontwerp, de vier mails en de rechtsgrond per contacttype: [plak]
+
+1. Klopt mijn juridische basis (soft opt-in, toestemming, dienst versus reclame)?
+2. Waar lekt de flow (ontbrekende uitstap, verkeerde timing, te veel verkoop)?
+3. Herschrijf mijn zwakste onderwerpregel.
+Wees streng en concreet. Ik weet dat dit geen juridisch advies is.`},
+terms: [['Owned channel','Kanaal dat je zelf bezit, zoals je lijst.'],['Soft opt-in','Uitzondering voor bestaande klanten onder vijf voorwaarden.'],['Inteligo Media','Arrest van 13/11/2025 over soft opt-in en GDPR-rechtsgrond.'],['Double opt-in','Inschrijving pas geldig na bevestiging via mail.'],['Lead magnet','Iets waardevols in ruil voor een e-mailadres.'],['SPF','Welke servers namens je domein mogen mailen.'],['DKIM','Digitale handtekening op elke mail.'],['DMARC','Beleid en rapportering bij mislukte, niet-aligned authenticatie.'],['Alignment','From-domein komt overeen met het domein dat SPF of DKIM doorstaat.'],['One-click unsubscribe','Uitschrijven via header, verplicht voor bulkverzenders.'],['Dienstmail','Transactionele mail zonder promotie; geen reclame.'],['Uitstapvoorwaarde','Wanneer iemand een flow automatisch verlaat.'],['Fit- en engagementscore','Wie iemand is versus wat hij nu doet.'],['Apple MPP','Mail Privacy Protection; maakt opens onbetrouwbaar.'],['Controlegroep','Deel dat een flow niet krijgt, om het effect te meten.']]
+});
+
+(window.CP_MODULES = window.CP_MODULES || []).push({
+id: 10, short: 'Data', title: 'Data: GA4, tracking, consent en rapportering', badge: 'Datadetective',
+time: '± 5 uur',
+lead: 'Een meetplan vanuit het bedrijfsdoel, het GA4-datamodel, Tag Manager met dataLayer, consent volgens de GBA, UTM\'s, waarom platformcijfers niet optellen, incrementaliteit en CRM-koppeling.',
+lessons: [
+{t: 'Het meetplan: van bedrijfsdoel naar event', b: `
+<p>De meeste GA4-properties in Vlaamse kmo's zijn "van onderen naar boven" ingericht: tag plakken, enhanced measurement aan, hopen. Een meetplan draait dat om, in vijf lagen: <b>bedrijfsdoel → marketingdoel → KPI met streefwaarde → metingen (events, parameters) → eigenaar en bron</b>.</p>
+<p>Een metriek is alles wat je kan tellen. Een <b>KPI</b> is een metriek met een streefwaarde en een beslissing. Doet niemand iets anders als het cijfer daalt, dan is het geen KPI.</p>
+<div class="ex"><b class="l">Meetplan Dakdec (illustratief)</b><div class="tw"><table><tr><th>Doel</th><th>KPI</th><th>Event</th><th>Key event?</th><th>Bron van waarheid</th></tr>
+<tr><td>Meer gekwalificeerde aanvragen</td><td>40 per maand</td><td>generate_lead (form_name, dak_type, postcode_zone)</td><td>Ja, €230</td><td>Offertelijst + GA4 (bron)</td></tr>
+<tr><td>Telefoon zichtbaar maken</td><td>Aandeel telefoon in aanvragen</td><td>click_to_call (link_url)</td><td>Ja, €150</td><td>GA4 + gesprekslog</td></tr>
+<tr><td>Kwaliteit naar Google Ads</td><td>Kost per plaatsbezoek</td><td>qualify_lead (offline)</td><td>Ja, in Ads</td><td>Offertelijst</td></tr>
+<tr><td>Omzet</td><td>Getekende opdrachten</td><td>close_convert_lead (value)</td><td>Ja</td><td>Offertelijst / boekhouding</td></tr>
+<tr><td>Vertrouwen</td><td>% bezoekers dat projecten bekijkt</td><td>view_project</td><td>Nee</td><td>GA4</td></tr></table></div>
+<p>Waarom €230 en niet de theoretische €700 per aanvraag (week 6)? Bewust conservatief: niet elke opdracht komt door marketing en de marge bevat nog kosten. Belangrijker dan het exacte bedrag is de verhouding tussen goede en slechte aanvragen.</p></div>
+<p><b>Naamgeving</b>: kleine letters, snake_case, en Googles aanbevolen namen waar ze bestaan (generate_lead, purchase, qualify_lead, close_convert_lead).</p>`},
+{t: 'Het GA4-datamodel', b: `
+<p>GA4 kent één type hit: het <b>event</b>, met tot 25 <b>parameters</b>. Een <b>user property</b> beschrijft de gebruiker. Een parameter verschijnt pas in rapporten als je hem registreert als <b>custom dimension</b> (50 met eventbereik, 25 gebruikers, 10 items, 50 metrics in een standaardproperty). Registreer enkel wat in je meetplan staat.</p>
+<ul><li><b>Sessie</b>: stopt na 30 minuten inactiviteit; GA4 start geen nieuwe sessie om middernacht of bij een andere bron.</li>
+<li><b>Engaged session</b>: langer dan 10 s, een key event of 2+ pagina's.</li>
+<li><b>Key events</b>: wat vroeger conversies heette; met standaardwaarde, importeerbaar in Google Ads.</li>
+<li><b>Attributie</b>: nog drie modellen (datagedreven, paid and organic last click, Google paid channels last click). Terugblik 90 dagen voor key events: laat dat staan bij een lange beslissing. Direct krijgt nooit krediet als er een ander kanaal in het pad zit. Sinds 2026 is er een kanaal "AI Assistant".</li>
+<li><b>Data retention</b>: standaard 2 maanden, zet het op dag één op <b>14 maanden</b>. Het raakt Explorations, niet de standaardrapporten.</li>
+<li><b>Thresholding</b> verbergt rijen met weinig gebruikers (bij kleine sites vaak); <b>sampling</b> pas boven 10 miljoen events per query.</li></ul>`},
+{t: 'GA4 inrichten en auditen', b: `
+<p>Enhanced measurement meet page_view, scroll, uitgaande klikken, site search, video en downloads automatisch. <b>form_submit</b> vuurt op elk formulier, ook nieuwsbrief, zoekveld en mislukte verzendingen: <b>nooit als key event</b> gebruiken.</p>
+<p><b>Cross-domain</b> voor andere domeinen (externe boekingstool, betaalpagina); subdomeinen gaan standaard goed. <b>Intern verkeer</b> uitsluiten via IP of een cookie via een geheime URL, filter eerst op Testen. <b>Hostnamefilters</b> (2026) tegen spam en staging. <b>Koppelingen</b>: Google Ads, Search Console (collectie publiceren), BigQuery (werkt niet met terugwerkende kracht: zet hem vroeg aan), Google Bedrijfsprofiel (sinds juni 2026).</p>
+<div class="ex tip"><b class="l">Audit in 12 punten</b><ol><li>Tag op alle pagina's, één keer</li><li>Tijdzone Brussel, valuta EUR</li><li>Retention 14 maanden</li><li>Intern verkeer gefilterd</li><li>Ongewenste verwijzingen (betaalprovider) ingesteld</li><li>Cross-domain waar nodig</li><li>form_submit geen key event</li><li>Key events volgens meetplan, met waarde</li><li>Google Ads gekoppeld, auto-tagging aan</li><li>Search Console gekoppeld</li><li>Consent Mode correct</li><li>Geen persoonsgegevens in URL's (/bedankt?email=...)</li></ol></div>`},
+{t: 'Praktijkcase: €0 omzet in GA4 bij Vaas & Co', b: `
+<div class="ex"><b class="l">Uit de praktijk</b>
+<p><b>Symptoom:</b> de Lightspeed-webshop verkocht elke week, maar GA4 toonde maandenlang <b>€0 omzet</b>.</p>
+<p><b>Diagnose in de juiste volgorde:</b></p><ol>
+<li><b>Laadt de tag?</b> De GTM-snippet stond als <em>script-in-script</em> in een Lightspeed-veld geplakt: de container laadde onbetrouwbaar.</li>
+<li><b>Is de property betrouwbaar?</b> De oude property had historisch rommel (dubbele tags, onduidelijke instellingen). Beslissing: een <b>nieuwe GA4-property</b> met een propere start, in plaats van eindeloos repareren.</li>
+<li><b>Komt purchase binnen?</b> In Tag Assistant vuurde het aankoopevent wel, maar de aankoopdata stond in de datalaag onder <code>eventModel</code> in plaats van onder <code>ecommerce</code>. De GA4-tag zocht op de standaardplaats en vond niets: event zonder waarde, dus €0.</li></ol>
+<p><b>Oplossing:</b> datalaagvariabelen in GTM die de juiste velden lezen: <code>eventModel.transaction_id</code>, <code>eventModel.value</code>, <code>eventModel.currency</code> en <code>eventModel.items</code>, gekoppeld aan het GA4-purchase-event. Daarna in DebugView controleren en de omzet per dag vergelijken met Lightspeed.</p>
+<p><b>Les:</b> een tag die "vuurt" is niet hetzelfde als een tag die de juiste data stuurt. Controleer altijd de parameters, niet enkel of het event er is. En: zolang de meting niet klopt, is elke analyse en elke ROAS-discussie waardeloos.</p></div>
+<h3>Controle met BigQuery</h3>
+<p>Met de BigQuery-export kan je GA4 en de kassa per dag naast elkaar leggen:</p>
+<pre><code>SELECT
+  event_date,
+  COUNT(DISTINCT ecommerce.transaction_id) AS bestellingen,
+  ROUND(SUM(ecommerce.purchase_revenue), 2) AS omzet
+FROM \`project.analytics_XXXX.events_*\`
+WHERE event_name = 'purchase'
+  AND _TABLE_SUFFIX BETWEEN '20261001' AND '20261031'
+GROUP BY event_date
+ORDER BY event_date;</code></pre>
+<p>Leg dat naast de Lightspeed-export van dezelfde dagen. Een verschil van 10-30% is normaal (consent, adblockers); 100% verschil is een meetfout.</p>`},
+{t: 'Google Tag Manager grondig', b: `
+<p>Drie bouwstenen: <b>tag</b> (wat), <b>trigger</b> (wanneer), <b>variabele</b> (welke waarde). De <b>dataLayer</b> is de betrouwbaarste manier om te meten, omdat je niet afhangt van CSS-klassen of knopteksten.</p>
+<pre><code>window.dataLayer = window.dataLayer || [];
+window.dataLayer.push({
+  event: 'lead_submitted',
+  form_name: 'offerte_plat_dak',
+  dak_type: 'plat',
+  postcode_zone: '3580-3599',
+  lead_value: 230
+});</code></pre>
+<p>Geen naam, e-mail of telefoon in de dataLayer, tenzij bewust gehasht met toestemming voor enhanced conversions.</p>
+<h3>Formulieren meten: vier methoden</h3>
+<ol><li><b>Bedankpagina</b>: goed als ze enkel na verzending bereikbaar is.</li><li><b>GTM-formuliertrigger</b> met "Validatie controleren" en "Wachten op tags": werkt niet bij AJAX.</li><li><b>Elementzichtbaarheid</b> van de succesmelding: breekt bij een nieuwe tekst.</li><li><b>dataLayer-event</b> na succesvolle verzending: <b>best</b>.</li></ol>
+<p><b>Klik-naar-bellen</b>: trigger op Click URL begint met <code>tel:</code> → event click_to_call. Meet intentie, niet het gesprek.</p>
+<p><b>Preview</b>: Tag Assistant, formulier invullen, per event kijken welke tags vuurden en welke variabelen doorkwamen, parallel DebugView. In 80% van de gevallen is het een trigger met een te strenge of verkeerd gespelde voorwaarde (hoofdlettergevoelig) of consent die blokkeert.</p>
+<p><b>Werkwijze</b>: elke versie een naam en beschrijving, naamgeving <code>GA4 – Event – generate_lead</code>, <code>CE – lead_submitted</code>, <code>DLV – form_name</code>. Als bureau: jij bewerkt, de klant is eigenaar van de container.</p>`},
+{t: 'Consent: GDPR, de GBA en Consent Mode v2', b: `
+<p>ePrivacy vraagt voorafgaande toestemming voor niet-strikt-noodzakelijke cookies; de GDPR bepaalt hoe die toestemming eruitziet. De <b>GBA</b> stelt dat bezoekersmeting in principe <b>niet</b> strikt noodzakelijk is: ook voor GA4 heb je in België toestemming nodig.</p>
+<div class="tw"><table><tr><th>Eis GBA</th><th>Concreet</th></tr>
+<tr><td>Vrij</td><td>"Alles weigeren" op dezelfde laag als "Alles accepteren"; geen cookiewall</td></tr>
+<tr><td>Geen misleidend ontwerp</td><td>Even zichtbaar, geen kleur die naar accepteren duwt</td></tr>
+<tr><td>Specifiek en geïnformeerd</td><td>Keuze per doel, partners en gevolgen vermeld</td></tr>
+<tr><td>Actief</td><td>Geen toestemming door verder surfen, geen aangevinkte vakjes</td></tr>
+<tr><td>Intrekken</td><td>Even makkelijk, vaste link in de footer; keuze max. 6 maanden bewaren</td></tr></table></div>
+<p>Met een conforme banner aanvaardt als vuistregel 50-75% de analytische cookies.</p>
+<h3>Consent Mode v2</h3>
+<p>Vier signalen: <code>analytics_storage</code>, <code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code>. Standaard alles op denied vóór de Google-tag laadt; de banner (CookieYes, Cookiebot, Complianz) stuurt een update. <b>Basic</b>: tags laden pas na toestemming. <b>Advanced</b>: tags laden met denied en sturen cookieloze pings. Juridisch is advanced omstreden (ook een ping stuurt IP en user agent); documenteer je keuze met de DPO of jurist.</p>
+<div class="ex"><b class="l">Waarom modellering bij kmo's weinig oplevert</b><p>Gedragsmodellering in GA4 vraagt minstens 1.000 gebruikers per dag mét toestemming op 7 van de laatste 28 dagen. Dakdec (illustratief ± 130 bezoekers per dag) en Vaas & Co halen dat nooit. Het voordeel van advanced zit dan vooral in de conversiemodellering van Google Ads. Belangrijker: een correcte basis en CRM-data terugsturen, die niet van cookies afhangen.</p></div>`},
+{t: 'UTM\'s en waarom platformcijfers niet optellen', b: `
+<div class="tw"><table><tr><th>Parameter</th><th>Regel</th><th>Voorbeeld</th></tr>
+<tr><td>utm_source</td><td>Platform, kleine letters</td><td>facebook, mailchimp, flyer</td></tr>
+<tr><td>utm_medium</td><td>Een type dat GA4 herkent</td><td>paid_social, email, organic_social, qr, referral</td></tr>
+<tr><td>utm_campaign</td><td>jaar-maand_doel_thema</td><td>2026-10_sales_interior-days</td></tr>
+<tr><td>utm_content</td><td>Variant</td><td>reel-15s, carrousel-a</td></tr></table></div>
+<p>Alles in kleine letters, geen spaties, nooit UTM's op interne links. Leg de conventie vast in een gedeelde sheet met een URL-formule. Google Ads heeft auto-tagging.</p>
+<div class="ex"><b class="l">"Welk bureau liegt?"</b><p>Google Ads zegt 24 aanvragen, Meta 14, GA4 26, de offertelijst 33 (inclusief telefoon). Niemand liegt: elk platform claimt de conversie volledig voor zichzelf, Meta telt ook view-through (1 dag), platformen modelleren ontbrekende conversies, Google Ads boekt op klikdatum, en telefoontjes zitten niet in GA4.</p></div>
+<div class="tw"><table><tr><th>Beslissing</th><th>Bron van waarheid</th></tr>
+<tr><td>Hoeveel aanvragen of omzet?</td><td>Offertelijst / CRM / kassa</td></tr>
+<tr><td>Budget tussen kanalen?</td><td>GA4 + kwaliteit per kanaal uit het CRM + incrementaliteitstests</td></tr>
+<tr><td>Welke advertentie werkt binnen een platform?</td><td>Het platform zelf</td></tr></table></div>
+<p>Last click beloont het merkzoekwoord dat vraag oogst die elders gecreëerd werd. Wie op basis van last click Meta schrapt, ziet maanden later het merkzoekvolume dalen.</p>`},
+{t: 'Incrementaliteit en marketing mix modelling', b: `
+<p>Attributie zegt wie krediet kreeg. <b>Incrementaliteit</b> zegt wat er gebeurd zou zijn zonder de campagne. Drie manieren: een <b>geo-test</b> (campagne uit in vergelijkbare regio's), een <b>conversion lift-studie</b> van het platform (grotere budgetten), een <b>aan/uit-test</b> in de tijd (gevoelig voor seizoen).</p>
+<div class="ex"><b class="l">Geo-test Dakdec, Meta (illustratief)</b><p>Groep A (postcodes rond Beringen en Lommel) krijgt 6 weken Meta (€500), groep B (Tessenderlo, Geel, Westerlo) niet. Voor de test: A 14 aanvragen per 6 weken, B 12. Tijdens: A 21, B 13.</p><p>Verwacht A zonder campagne: 13 × (14/12) = 15,2. Incrementeel: 21 − 15,2 = <b>± 6 aanvragen</b>. Incrementele kost: €500 / 6 = <b>± €83 per extra aanvraag</b>, terwijl Meta Ads Manager €35 per lead rapporteerde. Met zulke kleine aantallen is het ruw: herhaal of verleng voor je grote beslissingen neemt.</p></div>
+<p><b>MMM</b> (Meridian van Google, Robyn van Meta) schat met weekdata over 2-3 jaar hoeveel elk kanaal bijdraagt, met vertraagde effecten en verzadiging. Eerlijk: voor kmo's met twee kanalen en een paar honderd euro per maand te zwaar en te mager. Een geo-test per kwartaal en een goede offertelijst leveren meer op.</p>`},
+{t: 'CRM-data koppelen: van aanvraag tot omzet', b: `
+<p>Voor een leadgenererend bedrijf de belangrijkste stap. GA4 eindigt bij het formulier; de omzet gebeurt weken later.</p>
+<ol><li><b>Bron vastleggen bij de lead</b>: verborgen velden met gclid, UTM's en landingspagina (bewaard in een cookie).</li>
+<li><b>Statussen bijhouden</b>: Nieuw → Gekwalificeerd → Plaatsbezoek → Offerte → Gewonnen/Verloren, met verplichte reden. Een Google Sheet volstaat (zoals de offertelijst van Dakdec).</li>
+<li><b>Terugsturen naar Google Ads</b>: offline conversies (gclid) of enhanced conversions for leads (gehashte e-mail). Sinds juni 2026 via de Data Manager.</li>
+<li><b>Optioneel naar GA4</b>: qualify_lead en close_convert_lead via Measurement Protocol of Data Manager API.</li></ol>
+<div class="ex"><b class="l">Voor en na (illustratief)</b><div class="tw"><table><tr><th></th><th>Optimalisatie op generate_lead</th><th>Op qualify_lead met waarde</th></tr>
+<tr><td>Aanvragen per maand</td><td>24</td><td>21</td></tr><tr><td>Gekwalificeerd</td><td>14 (58%)</td><td>17 (81%)</td></tr><tr><td>Kost per aanvraag</td><td>€38</td><td>€43</td></tr><tr><td>Kost per gekwalificeerde aanvraag</td><td>€64</td><td>€53</td></tr></table></div>
+<p>Minder aanvragen, maar betere. Een zaakvoerder die enkel naar "aantal" kijkt, denkt dat het slechter gaat. Daarom gaat je rapport over gekwalificeerde aanvragen en opdrachten.</p></div>
+<p>GDPR: gehashte e-mails uploaden is een verwerking. Vermeld het in de privacyverklaring en stuur enkel als ad_user_data granted was.</p>`},
+{t: 'Dashboards en rapporteren met so what', b: `
+<p>GA4 heeft sinds september 2026 eenvoudige dashboards met KPI-kaarten. Voor een rapport naar een zaakvoerder met offertelijst- of kassadata blijft <b>Data Studio</b> (vroeger Looker Studio) sterker: koppel GA4, Google Ads, Search Console en een Google Sheet.</p>
+<ul><li><b>Pagina 1</b>: de KPI's tegenover doel (aanvragen, gekwalificeerd, opdrachten, kost per opdracht).</li><li><b>Pagina 2</b>: de funnel.</li><li><b>Pagina 3</b>: kanalen en campagnes.</li></ul>
+<h3>De so-what-structuur</h3>
+<p>Elk inzicht in vier stappen: <b>Wat</b> (het feit met cijfer), <b>Waarom</b> (de verklaring), <b>So what</b> (wat betekent het voor het bedrijf), <b>Now what</b> (de actie).</p>
+<div class="ex"><b class="l">Voorbeeld</b><p><b>Wat:</b> sinds de nieuwe cookiebanner toont GA4 35% minder gebruikers, terwijl de aanvragen in de offertelijst gelijk bleven. <b>Waarom:</b> de banner heeft nu een weigerknop zoals de GBA vraagt; wie weigert, wordt niet gemeten. <b>So what:</b> het is een meetbreuk, geen verlies aan bezoekers. <b>Now what:</b> SEO-budget behouden, trends beoordelen met aanvragen per bron en klikken in Search Console, en de breuk 12 maanden vermelden in elk rapport.</p></div>
+<p>Een automatisch rapport zonder drie zinnen interpretatie wordt na twee maanden niet meer gelezen.</p>`}
+],
+quiz: [
+{q: 'Wat is het verschil tussen een eventparameter en een custom dimension?', o: ['Geen verschil', 'Een parameter is context bij een event; een custom dimension is de registratie ervan zodat je hem in rapporten ziet', 'Een custom dimension is een user property', 'Parameters zie je altijd in rapporten'], a: 1, e: 'Zonder registratie zie je de parameter enkel in DebugView en BigQuery.'},
+{q: 'Waarop heeft data retention invloed?', o: ['Op alle rapporten', 'Op Explorations en trechterrapporten, niet op de standaardrapporten', 'Enkel op Google Ads', 'Op niets'], a: 1, e: 'Zet het op dag één op 14 maanden.'},
+{q: 'Waarom gebruik je form_submit niet als key event?', o: ['Het vuurt nooit', 'Het vuurt op elke formulierverzending, ook nieuwsbrief, zoekveld en mislukte pogingen', 'Het is betalend', 'Het werkt enkel op desktop'], a: 1, e: 'Meet leads met een eigen generate_lead via de dataLayer of een betrouwbare bedankpagina.'},
+{q: 'Bij Vaas & Co vuurde het purchase-event, maar GA4 toonde €0. Wat was de kern van het probleem?', o: ['GA4 telt geen omzet', 'De aankoopdata stond onder eventModel in plaats van ecommerce, dus de tag vond geen waarde', 'Lightspeed verkoopt niets', 'De valuta stond op dollar'], a: 1, e: 'Datalaagvariabelen die eventModel.transaction_id, value, currency en items lezen, losten het op, samen met een nieuwe property en een correct geplaatste GTM-snippet.'},
+{q: 'Een installateur heeft €9.000 per opdracht aan 30% marge; 50% van de aanvragen is gekwalificeerd en 30% daarvan tekent. Wat is de theoretische waarde per aanvraag?', o: ['€2.700', '€405', '€1.350', '€810'], a: 1, e: '€2.700 marge × 15% = €405. In de praktijk neem je conservatiever.'},
+{q: 'Geo-test: A had 30 leads, B 25 voor de test; tijdens: A 42, B 26; kost €2.400. Wat is de incrementele kost per lead?', o: ['€57', '± €222', '€150', '€92'], a: 1, e: 'Verwacht A = 26 × 1,2 = 31,2; incrementeel 10,8; €2.400 / 10,8 = ± €222.'},
+{q: 'Wat loopt er mis met utm_source=Nieuwsbrief&utm_medium=Mail Oktober?', o: ['Niets', 'Hoofdletters maken aparte bronnen, "Mail Oktober" is geen herkend medium (Unassigned)', 'UTM\'s werken niet in mails', 'Te kort'], a: 1, e: 'Correct: utm_source=mailchimp&utm_medium=email&utm_campaign=2026-10_nieuwsbrief.'},
+{q: 'Komt Dakdec met ± 130 bezoekers per dag in aanmerking voor gedragsmodellering in GA4?', o: ['Ja', 'Nee, daarvoor zijn minstens 1.000 gebruikers per dag met toestemming nodig', 'Enkel met advanced', 'Enkel in het weekend'], a: 1, e: 'Het voordeel van advanced zit voor kleine sites vooral in de conversiemodellering van Google Ads.'},
+{q: 'Mag je in België GA4 laden zonder toestemming?', o: ['Ja, meting is strikt noodzakelijk', 'Nee, volgens de GBA valt bezoekersmeting in principe niet onder de uitzondering', 'Ja, als je IP anonimiseert', 'Enkel voor kmo\'s'], a: 1, e: 'Anders dan in Frankrijk is er geen vrijstelling voor meetcookies.'}
+],
+exercises: [
+{t: 'Meetplan voor Click Performance', kind: 'Meetplan', q: `<p>Stel een meetplan op voor clickperformance.be: bedrijfsdoel, marketingdoel, 3-4 KPI's met streefwaarde, events met parameters, key events met waarde, bron van waarheid en eigenaar. Gebruik de cijfers uit week 1.</p>`,
+model: `<p><b>Bedrijfsdoel:</b> 12 beheerklanten eind 2027. <b>Marketingdoel:</b> ± 4,5 kennismakingen per maand, waarvan ± 2 via de website.</p><div class="tw"><table><tr><th>KPI</th><th>Event</th><th>Key event</th><th>Bron</th></tr><tr><td>Geboekte kennismakingen (2/mnd online)</td><td>book_meeting (bron, pagina)</td><td>Ja, waarde ± €970 (12% × €8.100)</td><td>Boekingstool + sheet</td></tr><tr><td>Checklistdownloads</td><td>generate_lead (form_name=checklist)</td><td>Ja, laag (€20)</td><td>GA4 + Mailchimp/Brevo</td></tr><tr><td>Kost per online gesprek (< €100)</td><td>Google Ads-conversie book_meeting</td><td>Ja</td><td>Ads + sheet</td></tr><tr><td>Gesprek → beheer (12% online)</td><td>offline status in de sheet</td><td>–</td><td>Sheet</td></tr></table></div><p>Plus: retention 14 maanden, intern verkeer (jij!) uitgesloten via cookie, cross-domain naar de boekingstool, veld "Hoe heb je me leren kennen?".</p>`},
+{t: 'Debug een lead die niet binnenkomt', kind: 'Techniek', q: `<p>Bij Dakdec verschijnt generate_lead niet in GA4, terwijl het formulier mails verstuurt. De GTM-trigger is "Custom Event = Lead_submitted". Beschrijf stap voor stap hoe je het probleem vindt en oplost.</p>`,
+model: `<ol><li>GTM Preview openen en het formulier invullen.</li><li>In Tag Assistant zien of er een dataLayer-event verschijnt en hoe het heet: vermoedelijk <code>lead_submitted</code> in kleine letters, terwijl de trigger "Lead_submitted" verwacht (hoofdlettergevoelig).</li><li>Komt er helemaal geen event: de site pusht niets; controleer de hook van de formulierplug-in of gebruik tijdelijk de bedankpagina.</li><li>Vuurt de tag maar komt niets in GA4: consentstatus (analytics_storage denied in je testbrowser?), juiste meet-ID, DebugView.</li><li>Na de fix: versie met naam publiceren, 48 uur later key events en de offertelijst vergelijken.</li></ol>`},
+{t: 'Geo-test opzetten en lezen', kind: 'Rekenen', q: `<p>Vaas & Co wil weten of Meta extra omzet oplevert. Webshopomzet uit postcodes in groep A (met Meta, €600 in 6 weken) was voor de test €4.200, groep B €3.500. Tijdens de test: A €5.600, B €3.600. Marge 45%. Wat is de incrementele omzet, marge en het rendement? Welke kanttekeningen maak je?</p>`,
+model: `<p>Verhouding voor de test: 4.200 / 3.500 = 1,2. Verwacht A zonder Meta: 3.600 × 1,2 = €4.320. Incrementele omzet: 5.600 − 4.320 = <b>€1.280</b>. Marge: × 0,45 = <b>€576</b>. Rendement op marge: 576 / 600 = <b>0,96</b>, net niet terugverdiend op de eerste aankopen.</p><p>Kanttekeningen: kleine bedragen, dus veel toeval; winkelbezoeken (fysiek) niet meegeteld; herhaalaankopen later niet meegeteld; seizoen (Interior Days) kan groepen anders raken. Herhaal of verleng, en meet ook winkelkassa per regio als dat kan.</p>`}
+],
+assignment: {t: 'Meetplan + KPI-dashboardschets', time: '± 3 uur',
+intro: `<p>Maak een volledig meetplan voor Dakdec of Vaas & Co (of je eigen site), audit de GA4-property en schets het dashboard dat je maandelijks met de zaakvoerder bespreekt.</p>`,
+steps: [
+{t: 'Meetplan', d: 'Vijf lagen, events met parameters, key events met onderbouwde waarde, bron van waarheid per KPI.'},
+{t: 'GA4-audit', d: 'De 12 punten, met wat je aanpast.'},
+{t: 'GTM en dataLayer', d: 'Hoe elk key event gemeten wordt (methode), naamgeving, test in Preview en DebugView.'},
+{t: 'Consent', d: 'Banner tegen de GBA-checklist, Consent Mode v2 basic of advanced met motivatie.'},
+{t: 'UTM-conventie', d: 'Een sheet met URL-builder voor mail, social, QR en partners.'},
+{t: 'Dashboard en so what', d: 'Schets van drie pagina\'s en één voorbeeldinzicht in de vier stappen.'}],
+prompt: `Je bent mijn senior analytics-specialist. Ik volg week 10 van mijn opleiding: data, GA4, tracking en consent.
+Context: ik ben zelfstandig digital marketeer met Click Performance. Dit meetplan gaat over [klant, type site, platform, aantal bezoekers en conversies].
+Hier is mijn meetplan, de audit en de dashboardschets: [plak]
+
+1. Volgen mijn KPI's en events uit het bedrijfsdoel, of meet ik wat makkelijk is?
+2. Waar kan de meting stilletjes fout zitten (consent, dubbele tags, verkeerde datalaag)?
+3. Is mijn leadwaarde verdedigbaar?
+Wees streng en concreet.`},
+terms: [['Meetplan','Van bedrijfsdoel naar KPI, event, parameter, bron en eigenaar.'],['KPI','Metriek met streefwaarde en gekoppelde beslissing.'],['Event','Het enige type hit in GA4.'],['Custom dimension','Geregistreerde parameter of user property, zichtbaar in rapporten.'],['Key event','Belangrijk event in GA4, vroeger conversie genoemd.'],['Data retention','Bewaartermijn van gebruikers- en eventdata: zet op 14 maanden.'],['dataLayer','JavaScript-array waarmee de site gestructureerde data aan GTM geeft.'],['Consent Mode v2','Vier signalen die cookiekeuzes doorgeven aan Google.'],['UTM','Parameters die bron, medium en campagne aangeven.'],['Bron van waarheid','Afgesproken systeem per beslissing.'],['Incrementaliteit','Wat een campagne extra opleverde tegenover niets doen.'],['Geo-test','Campagne uit in vergelijkbare regio\'s om het effect te meten.'],['MMM','Marketing mix modelling met geaggregeerde weekdata.'],['Offline conversie','CRM-fase die terug naar het advertentieplatform gaat.'],['So what','Wat, waarom, so what, now what: structuur voor inzichten.']]
+});
+
+(window.CP_MODULES = window.CP_MODULES || []).push({
+id: 11, short: 'AI', title: 'AI in marketing', badge: 'AI-regisseur',
+time: '± 4 uur',
+lead: 'Hoe een taalmodel fouten maakt, prompts als briefing, één project per klant, workflows met een mens in de lus, een automatisering met een AI-stap, risico\'s, de AI Act en je eigen businesscase.',
+lessons: [
+{t: 'Hoe een taalmodel werkt, op marketeersniveau', b: `
+<p>Een taalmodel voorspelt telkens het meest waarschijnlijke volgende stukje tekst (token). Het heeft geen databank met feiten. Wat vaak en consistent in de trainingsdata stond, reproduceert het betrouwbaar; wat specifiek, lokaal of recent is, niet.</p>
+<p><b>Hallucinatie</b>: een overtuigend antwoord dat niet klopt. Training beloont gokken boven "ik weet het niet". Vlotheid is geen bewijs van juistheid.</p>
+<ol><li><b>Hoe specifieker en recenter, hoe groter het risico</b>: premiebedragen, wetsartikelen, prijzen van concurrenten, statistieken.</li><li><b>Bronnen die het model noemt, zijn verdacht</b> tot je ze geopend hebt.</li><li><b>Transformeren is veiliger dan genereren</b>: inkorten, herstructureren of analyseren van jouw tekst is veel betrouwbaarder.</li></ol>
+<div class="ex"><b class="l">Dakdec</b><p>"Schrijf een blog over de premie voor dakisolatie" levert een vlotte tekst met bedragen die deels niet meer kloppen. Beter: plak de actuele tekst van de officiële pagina in de prompt en vraag een uitleg voor huiseigenaars <em>enkel op basis van die bron</em>, met de regel "verzin geen bedragen of voorwaarden; markeer ontbrekende info met [CHECK]".</p></div>
+<div class="tw"><table><tr><th>Eigenschap</th><th>Gevolg</th></tr>
+<tr><td>Niet-deterministisch</td><td>Varianten makkelijk; voor vaste taken een vaste prompt met voorbeelden</td></tr>
+<tr><td>Kennisgrens</td><td>Vraag of webzoeken aan staat bij alles wat recent is</td></tr>
+<tr><td>Meegaandheid</td><td>Vraag expliciet om tegenargumenten</td></tr>
+<tr><td>Gemiddelde smaak</td><td>Clichés verbieden en voorbeelden geven</td></tr>
+<tr><td>Rekenen in het hoofd</td><td>Laat code of een spreadsheet rekenen</td></tr></table></div>
+<p>Het contextvenster is groot, maar informatie in het midden van een heel lange context wordt minder goed gebruikt, en lange gesprekken vergeten vroege afspraken. Het grootste verschil tussen slechte en goede output is bijna nooit het model, maar de input.</p>`},
+{t: 'Het AI-landschap in categorieën', b: `
+<p>Toollijsten verouderen binnen zes maanden: denk in categorieën.</p>
+<div class="tw"><table><tr><th>Categorie</th><th>Voorbeelden (okt. 2026)</th><th>Let op</th></tr>
+<tr><td>Chatassistenten</td><td>Claude, ChatGPT, Gemini, Copilot, Le Chat</td><td>Zakelijk abonnement, projecten</td></tr>
+<tr><td>Beeld en video</td><td>Ingebouwd, Firefly, Veo, Sora, Runway</td><td>Auteursrecht, herkenbare personen, labeling</td></tr>
+<tr><td>Audio</td><td>Transcriptie, voice-over</td><td>Toestemming, stemrechten</td></tr>
+<tr><td>AI-zoek</td><td>AI Overviews en AI Mode, Perplexity, ChatGPT search</td><td>Kanaal waar je merk wel of niet in voorkomt (week 4)</td></tr>
+<tr><td>In platformen</td><td>AI Max, Advantage+, LinkedIn Accelerate, HubSpot Breeze</td><td>Jij levert input en grenzen</td></tr>
+<tr><td>Agents en automatisering</td><td>Agentmodi, Zapier, Make, n8n</td><td>Rechten beperken, goedkeuring bij externe acties</td></tr></table></div>
+<p>Drie trends: <b>agents</b> (zelf stappen plannen en tools aanroepen), <b>AI in elk platform</b> (je klant gebruikt AI ook zonder ooit een tool te kopen) en <b>context als product</b> (projecten, kennisbanken, merkrichtlijnen).</p>
+<p><b>Keuzevragen voor een nieuwe tool:</b> welke taak lost het op en doet een bestaande tool dat al? Waar worden data verwerkt en gebruikt voor training? Is er een verwerkersovereenkomst? Kan je de output controleren? Wat kost het tegenover de tijdwinst?</p>`},
+{t: 'Prompts als briefing: zes bouwstenen', b: `
+<p>Prompten is briefen, zoals je een slimme freelancer zou briefen die niets over je klant weet.</p>
+<div class="tw"><table><tr><th>Bouwsteen</th><th>Voorbeeld</th></tr>
+<tr><td>Rol</td><td>"Je bent een SEA-copywriter voor Vlaamse kmo's."</td></tr>
+<tr><td>Taak</td><td>"Schrijf 15 koppen (max. 30 tekens) en 4 beschrijvingen (max. 90)."</td></tr>
+<tr><td>Context</td><td>Aanbod, doelgroep, regio, sterktes, fase in de funnel</td></tr>
+<tr><td>Voorbeelden</td><td>2-3 teksten die goed presteerden</td></tr>
+<tr><td>Formaat</td><td>Tabel, lengte, Vlaams Nederlands, je-vorm</td></tr>
+<tr><td>Criteria</td><td>Geen superlatieven, geen verzonnen cijfers, markeer twijfel met [CHECK]</td></tr></table></div>
+<p><b>Gevorderd</b>: bron en voorbeelden in afgebakende blokken (<code>&lt;bron&gt;...&lt;/bron&gt;</code>), "stel me eerst maximaal 5 vragen", eerst analyse dan conclusie, zelfkritiek op criteria, ketenen (outline → akkoord → sectie per sectie), en verboden woorden plus een goed voorbeeld in plaats van "schrijf zonder clichés".</p>
+<div class="ex"><b class="l">Voor en na: zoektermenrapport van Dakdec</b><p><b>Voor:</b> "Analyseer dit bestand."</p><p><b>Na:</b> "Bijlage: zoektermenrapport van Dakdec, 90 dagen (zoekterm, matchtype, klikken, kosten, conversies). Conversie = aanvraag, doel ≤ €55. Gebruik Python en toon de code. 1. Controleer eerst totalen tegen wat ik in Google Ads zie. 2. Groepeer in clusters (plat dak, hellend dak, isolatie, asbest, lekkage, doe-het-zelf, vacatures, andere). 3. Per cluster kosten, conversies, CPA. 4. Kandidaat-uitsluitingen: kosten > €20 en 0 conversies, met reden. 5. Clusters met minder dan 30 klikken: markeer als 'te weinig data'."</p></div>
+<div class="ex tip"><b class="l">Herbruikbaar sjabloon</b><p>ROL · TAAK (werkwoord + output + aantal, voor welk doel) · CONTEXT · BRON · VOORBEELDEN · FORMAAT · CRITERIA (moet / mag niet / bij twijfel [CHECK]) · WERKWIJZE (eerst vragen, structuur of analyse).</p></div>`},
+{t: 'Context vastleggen: één project per klant', b: `
+<p>Wie elke keer zijn bedrijf opnieuw uitlegt, verliest tijd en krijgt wisselende kwaliteit. Drie niveaus:</p>
+<ul><li><b>Persoonlijke instructies</b>: hoe jij wil werken ("Vlaams Nederlands, kort, vraag door bij twijfel").</li>
+<li><b>Project</b>: één domein met instructies en bestanden, bv. project "Dakdec – content" met merkstem, dienstfiches en bewijsbank.</li>
+<li><b>Platformcontext</b>: merkinstellingen in HubSpot, Canva, Meta, Google Ads.</li></ul>
+<div class="ex cp"><b class="l">De belangrijkste regel voor een freelancer</b><p><b>Eén project per klant.</b> Zo lopen merkstem en gegevens van klanten nooit door elkaar, en kan je per klant exact zeggen welke informatie waar staat. Plus één project voor Click Performance zelf.</p></div>
+<p><b>Contextpakket</b> (compact: 8 scherpe pagina's werken beter dan 200): merkstem, positionering en aanbod, persona's, bewijsbank met datum, woordenlijst, 3-5 gouden voorbeelden.</p>
+<div class="ex cp"><b class="l">Merkstem Click Performance (uittreksel)</b><ul>
+<li><em>Nuchter</em>: wel "Je weet elke maand wat een klant je kost." / niet "Explodeer je groei met online marketing!"</li>
+<li><em>Eerlijk over wat werkt</em>: wel "Met 150 euro per maand haal je geen wonderen, wel deze twee dingen." / niet beloftes over posities of verdubbelingen.</li>
+<li><em>Concreet en lokaal</em>: wel een voorbeeld van een dakwerker of een winkel in Limburg / niet "bedrijven van elke omvang".</li>
+<li>Verboden woorden: ontdek, revolutionair, naadloos, game-changer, in de snel veranderende wereld van, ontgrendel, next level, explodeer.</li>
+<li>Claims: resultaten van klanten enkel met toestemming of geanonimiseerd, met de echte cijfers.</li></ul></div>
+<p><b>Test</b>: geef dezelfde opdracht twee keer in nieuwe gesprekken binnen hetzelfde project. Klinkt het herkenbaar en consistent, dan werkt het. Voeg elk kwartaal toe welke correcties je telkens opnieuw maakt: dat is ontbrekende context.</p>`},
+{t: 'Workflows met een mens in de lus', b: `
+<p>Een losse prompt is een experiment; een workflow is een herhaalbaar proces met vaste prompts en controlepunten. Het model doet volume, structuur en varianten; de mens beslist waar oordeel, feiten of verantwoordelijkheid meetellen.</p>
+<h3>Research</h3>
+<p>Mens verzamelt bronnen (reviews, gesprekken zonder persoonsgegevens) → model classificeert en telt met code, met letterlijke citaten → mens controleert een steekproef van 20 → model formuleert hypotheses → mens kiest. Bij Dakdec leverde zo'n analyse (illustratief) op dat klanten vaker spreken over "proper achtergelaten" en "deden wat ze zeiden" dan over "kwaliteit". Een copyinzicht dat je uit intuïtie zelden haalt.</p>
+<h3>Content</h3>
+<p>Brief (mens) → bronnen, elk geopend → outline (model, akkoord mens) → eerste versie → <b>eigen ervaring en data toevoegen</b> (mens, de belangrijkste stap) → feitencheck → redactie in merkstem. Een tekst zonder eigen inbreng is inwisselbaar met die van elke concurrent met dezelfde tool.</p>
+<h3>Advertentievarianten</h3>
+<p>Werk met een testmatrix: 3 invalshoeken (voor Dakdec: zekerheid, kosten op lange termijn, vertrouwen in de vakman) × 2 formaten. Dan weet je na afloop welke invalshoek won, niet enkel welke advertentie.</p>
+<h3>Data-analyse en persona's</h3>
+<p>Data: eerst totalen tegen het platform, nooit persoonsgegevens uploaden, elke conclusie met tabel. Gesimuleerde persona's: nuttig om jargon en bezwaren te vinden en interviewvragen te testen; <b>niet</b> om koopbereidheid of prijsgevoeligheid te bepalen. Ze zijn te rationeel, te positief en kennen de Vlaamse context slechter dan je denkt.</p>`},
+{t: 'AI in advertentieplatformen: wat jij nog stuurt', b: `
+<p>Biedingen, doelgroepen en steeds vaker creatie zijn geautomatiseerd. Het platform optimaliseert naar het doel en de signalen die jij aanlevert.</p>
+<div class="tw"><table><tr><th>Jij stuurt</th><th>Dakdec-voorbeeld</th></tr>
+<tr><td>Het conversiedoel en de waarde</td><td>Niet elke formulierinzending, maar aanvragen met plaatsbezoek via offline conversies</td></tr>
+<tr><td>De kwaliteit van signalen</td><td>Consent Mode en enhanced conversions correct (week 10)</td></tr>
+<tr><td>De grenzen</td><td>Uitsluitingen voor "vacature", "zelf leggen"; merkuitsluitingen; locatie</td></tr>
+<tr><td>De creatieve input</td><td>Echte werffoto's, geen stockbeelden</td></tr>
+<tr><td>Gegenereerde assets</td><td>Tekstaanpassing nalezen of uitzetten als ze premies verzint</td></tr>
+<tr><td>De evaluatie</td><td>Incrementaliteit testen, vergelijken met de offertelijst</td></tr></table></div>
+<p>Vuistregel: zet een nieuwe AI-functie aan als <b>experiment</b> in één campagne, niet in het hele account, en lees de eerste weken wekelijks de gegenereerde assets en zoektermen.</p>
+<p><b>AI-zoek en je merk</b>: test elk kwartaal een vaste set vragen (bv. "Welke dakwerker in Limburg vernieuwt platte daken?" of "Wie kan mijn Google Ads beheren in Limburg?") in de belangrijkste AI-zoekmachines. Klopt iets niet, corrigeer dan de bron (je site, reviews, vermeldingen), niet het model.</p>`},
+{t: 'Automatisering met een AI-stap', b: `
+<p>Zapier (snel, veel koppelingen), Make (visueel, goedkoper per handeling) of n8n (open source, zelf te hosten). Bouwprincipes voor een AI-stap:</p>
+<ol><li><b>Gestructureerde output</b> (JSON met vaste velden).</li><li><b>Vaste categorieën</b>, geen vrije namen.</li><li>Een <b>"onbekend"-uitweg</b> naar een mens.</li><li><b>Geen externe acties</b> zonder goedkeuring in de eerste maanden: concepten mag, versturen niet.</li><li><b>Logging</b> in een sheet.</li><li><b>Minimale data</b> naar het model.</li></ol>
+<div class="ex"><b class="l">Uitgewerkt voor Dakdec: aanvragen sorteren en voorbereiden</b>
+<p>Probleem (illustratief): ± 25 aanvragen per maand. De zaakvoerder leest ze 's avonds; per aanvraag ± 10 minuten, en een dringende lekkage blijft soms een dag liggen.</p>
+<ol><li><b>Trigger</b>: nieuw offerteformulier (voornaam, postcode, type dak, "Wat moet er gebeuren?", telefoon, e-mail).</li>
+<li><b>Regel zonder AI</b>: postcode binnen het werkgebied? Zo niet: pad "buiten werkgebied" met een vriendelijke standaardmail als concept.</li>
+<li><b>AI-stap classificeren</b>: enkel het vrije veld, het type dak en de postcodezone, geen naam of telefoon.</li></ol>
+<pre><code>Je classificeert offerteaanvragen voor Dakdec (dakwerker in Limburg en de Kempen).
+Input: type_dak={{type_dak}}, vraag="{{vrij_veld}}".
+Geef UITSLUITEND JSON terug:
+{"projecttype": "plat_dak_vernieuwen" | "hellend_dak" | "isolatie" |
+  "herstelling_lekkage" | "asbest" | "andere" | "onbekend",
+ "urgentie": "hoog" | "normaal",
+ "samenvatting": "max. 20 woorden in het Nederlands",
+ "reden": "waarom je deze keuzes maakte, max. 20 woorden"}
+Regels: urgentie=hoog enkel bij een lek of schade die nu water binnenlaat.
+Twijfel je over het projecttype, kies "onbekend". Verzin niets.</code></pre>
+<ol start="4"><li><b>Paden</b>: hoog → meteen een melding op de gsm ("Lekkage in [gemeente], bel vandaag"); normaal → één overzicht om 17u; onbekend → "zelf lezen".</li>
+<li><b>Conceptantwoord</b> in de stem van de zaakvoerder met de vraag om twee foto's: als <b>concept</b> in de mailbox, niet verstuurd.</li>
+<li><b>Offertelijst</b>: nieuwe rij met projecttype, urgentie, samenvatting, bron.</li>
+<li><b>Logging</b>: kolom waarin de zaakvoerder aanduidt of het type klopte.</li></ol>
+<p><b>Kost en baten:</b> van 25 × 10 min (± 4 u) naar 25 × 4 min (± 1,7 u): ± 2,5 u tijdwinst per maand, aan €60/u ± €150. Platform en model € 25-40 per maand. Het grootste voordeel staat er niet in: een lekkage wordt dezelfde dag teruggebeld, en zulke klanten tekenen vaker. Eerlijk: bij 25 aanvragen is dit klein. Het wordt pas echt interessant als je dezelfde opzet bij meerdere klanten hergebruikt.</p>
+<p><b>Foutafhandeling</b>: geen geldige JSON → pad "onbekend". Een automatisering mag nooit een lead laten verdwijnen.</p></div>`},
+{t: 'Risico\'s: privacy, vertrouwelijkheid, auteursrecht, merk en bias', b: `
+<p><b>Privacy</b>: persoonsgegevens in een AI-tool zijn een verwerking. Enkel tools met zakelijk contract en verwerkersovereenkomst, check of input voor training gebruikt wordt, geen klantenlijsten of CRM-exports met namen, let op doorgifte buiten de EU, neem AI-tools op in je verwerkingsregister. De GBA publiceerde een brochure over AI en de AVG.</p>
+<p><b>Vertrouwelijkheid</b>: ook marges, offertes en strategie van je klanten. Spreek af wat in welke tool mag.</p>
+<p><b>Auteursrecht</b>: volledig automatische output is in de EU vaak niet of zwak beschermd; vraag niet "in de stijl van [levende illustrator]"; lees de voorwaarden (indemnificatie) voor je AI-beelden in campagnes gebruikt.</p>
+<p><b>Merkveiligheid</b>: fouten in naam van je klant, beloftes die niet waar te maken zijn, inwisselbare tekst, beelden die "AI" uitstralen. Waar het om vertrouwen draait: echte mensen, echte werven.</p>
+<p><b>Bias</b>: stereotiepe beelden ("dakwerker" = man, "interieurstylist" = vrouw), persona's met clichés, tekst die Vlaams Nederlands als Nederlands-Nederlands behandelt. Vraag bewust om variatie en laat iemand uit de doelgroep nalezen.</p>
+<div class="ex"><b class="l">Fout om te vermijden</b><p>Een klantenlijst van Dakdec (naam, adres, telefoon, type werk) in een gratis chatassistent plakken "om segmenten te maken". Doe segmentatie in de sheet, of geef enkel geaggregeerde, gepseudonimiseerde data (gemeente, type dak, jaar) in een zakelijke omgeving.</p></div>`},
+{t: 'De EU AI Act voor marketeers', b: `
+<p>In werking sinds 1 augustus 2024, gefaseerd van toepassing, en in 2026 gewijzigd door de <b>Digital Omnibus on AI</b> (gepubliceerd 24 juli 2026, in werking 27 juli 2026). Als marketeer of bureau ben je bijna altijd <b>gebruiksverantwoordelijke</b> (deployer). Bouw je een chatbot onder eigen naam, dan kan je voor dat systeem ook aanbieder worden.</p>
+<div class="tw"><table><tr><th>Datum</th><th>Wat</th><th>Voor jou</th></tr>
+<tr><td>2 februari 2025</td><td>Verboden praktijken en AI-geletterdheid</td><td>Geen manipulatieve dark patterns met AI</td></tr>
+<tr><td>2 augustus 2025</td><td>Regels voor general-purpose modellen</td><td>Vooral voor de aanbieders</td></tr>
+<tr><td>27 juli 2026</td><td>Omnibus in werking</td><td>AI-geletterdheid wordt een inspanningsverplichting</td></tr>
+<tr><td>2 augustus 2026</td><td>Transparantie (art. 50)</td><td>Chatbots melden dat je met AI praat; deepfakes labelen</td></tr>
+<tr><td>2 december 2027</td><td>Hoog-risico uit bijlage III (o.a. werving, kredietwaardigheid)</td><td>Uitgesteld; relevant als een klant AI gebruikt voor selectie</td></tr></table></div>
+<div class="ex cp"><b class="l">Concreet voor Click Performance</b><ul><li>Bouw je ooit een chatbot op de site van een klant: meld duidelijk dat het AI is, beperk antwoorden tot een gecontroleerde kennisbank, voorzie doorverwijzing naar een mens en GDPR-info.</li><li>AI-beelden van mensen of plaatsen die echt lijken: label ze, of gebruik echte foto's.</li><li>Leg in je werkwijze vast hoe je zelf AI-geletterd blijft en welke tools je voor welke data gebruikt: dat is meteen een verkoopargument.</li></ul></div>`},
+{t: 'AI-beleid en de businesscase', adv: true, b: `
+<p>Een team heeft een AI-beleid nodig; als solo heb je een <b>AI-werkwijze</b> nodig die je aan klanten kan uitleggen. Kernpunten: welke tools (zakelijk, met verwerkersovereenkomst), welke dataklassen in welke tool (publiek / intern / vertrouwelijk / persoonsgegevens), één project per klant, menselijke controle op elke publicatie, labeling waar nodig, en wat je nooit doet.</p>
+<h3>De businesscase: reken eerlijk, inclusief controle</h3>
+<div class="ex cp"><b class="l">Click Performance, per klant per maand (illustratief)</b><div class="tw"><table><tr><th>Taak</th><th>Voor</th><th>Na (incl. controle)</th><th>Winst</th></tr>
+<tr><td>Zoektermenanalyse en uitsluitingen</td><td>60 min</td><td>25 min</td><td>35 min</td></tr>
+<tr><td>Advertentievarianten</td><td>60 min</td><td>25 min</td><td>35 min</td></tr>
+<tr><td>Maandrapport</td><td>120 min</td><td>50 min</td><td>70 min</td></tr>
+<tr><td>2 social posts of nieuwsbriefblok</td><td>90 min</td><td>40 min</td><td>50 min</td></tr>
+<tr><td>Opvolgmails en sjablonen</td><td>45 min</td><td>15 min</td><td>30 min</td></tr>
+<tr><td><b>Totaal per klant</b></td><td></td><td></td><td><b>220 min ≈ 3,7 u</b></td></tr></table></div>
+<p>Bij 5 beheerklanten: ± 18 u per maand; aan een interne waarde van €50/u (week 1) is dat <b>± €900 per maand</b>, voor € 30-40 aan abonnementen en een paar avonden opzet. Netto ± €870, terugverdiend in de eerste maand.</p>
+<p>De echte businesscase zit in wat je met die 18 uur doet. Gebruik je ze om twee extra beheerklanten even goed te bedienen, dan is dat bij ± €300 marge per klant ± €600 extra marge per maand, of ± €16.000 klantwaarde over hun levensduur. Presenteer beide: de directe tijdwinst (zeker) en de herinvestering (hypothese, met meetplan).</p></div>
+<p>Let op: wie de controletijd weglaat, overschat de winst. In het rekenvoorbeeld van de zelftest kost controle meer dan genereren.</p>`}
+],
+quiz: [
+{q: 'Wat verkleint het risico op een verzonnen premiebedrag het sterkst?', o: ['Een duurder model', 'Van genereren naar transformeren: de officiële bron in de prompt en enkel daarop laten schrijven', 'Langere prompts', 'Meer emoji'], a: 1, e: 'Laat ontbrekende info markeren met [CHECK] en controleer elk bedrag.'},
+{q: 'Waarom werken voorbeelden vaak beter dan extra instructies?', o: ['Ze zijn korter', 'Het model bootst patronen na: één goed voorbeeld legt toon, lengte en woordkeuze tegelijk vast', 'Instructies worden genegeerd', 'Voorbeelden zijn verplicht'], a: 1, e: 'Geef liefst 2-3 verschillende voorbeelden, anders kopieert het model te letterlijk.'},
+{q: 'Wat is de belangrijkste regel voor projecten als freelancer?', o: ['Eén groot project voor alles', 'Eén project per klant, zodat merkstem en gegevens niet vermengen', 'Geen projecten gebruiken', 'Projecten delen met alle klanten'], a: 1, e: 'Plus één project voor je eigen zaak.'},
+{q: 'Een taak kost 90 minuten, 10 keer per maand. Met AI: 15 min genereren + 25 min controle. Loonkost €42/u. Wat is de tijdwinst?', o: ['± 12,5 u, €525', '± 8,3 u, ± €350', '± 15 u, €630', '± 4 u, €170'], a: 1, e: '900 − 400 = 500 min = 8,33 u × €42 = ± €350. Wie de controle weglaat, overschat de winst met 250 minuten.'},
+{q: 'Een klant wil een AI-chatbot op zijn site. Welke AI Act-verplichting geldt al?', o: ['Geen', 'Transparantie (art. 50): melden dat men met AI praat, sinds 2 augustus 2026', 'Hoog-risicocertificering', 'Een AI-vergunning'], a: 1, e: 'Plus: gecontroleerde kennisbank, doorverwijzing naar een mens, logging en GDPR-info.'},
+{q: 'Wat veranderde de Digital Omnibus aan hoog-risicosystemen uit bijlage III?', o: ['Afgeschaft', 'Uitgesteld tot 2 december 2027', 'Vervroegd naar 2025', 'Niets'], a: 1, e: 'En AI-geletterdheid werd een inspanningsverplichting.'},
+{q: 'Na drie weken AI Max in alle campagnes ziet de marketeer koppen met "tot €5.000 premie" en verkeer naar de vacaturepagina. Wat ging er mis?', o: ['Te weinig budget', 'AI-functie in het hele account zonder grenzen of controle aangezet', 'Verkeerde biedstrategie', 'Niets'], a: 1, e: 'Testen in één campagne als experiment, URL-uitsluitingen, assets wekelijks nalezen, tekstaanpassing bijsturen, negatieve zoekwoorden.'},
+{q: 'Kan je gesimuleerde persona-interviews gebruiken in plaats van klantonderzoek?', o: ['Ja, ze zijn goedkoper en even goed', 'Nee: ze zijn nuttig om vragen en pagina\'s voor te bereiden, niet om koopbereidheid of cijfers te bepalen', 'Ja, als je GPT gebruikt', 'Enkel voor B2C'], a: 1, e: 'Ze zijn te rationeel en te positief en kennen de lokale context slecht.'},
+{q: 'Een automatisering bespaart 20 u per maand aan €45/u, kost €150 per maand en vroeg 24 u opbouw. Wanneer is ze terugverdiend?', o: ['Na 6 maanden', 'In de loop van de tweede maand (± 1,4 maanden)', 'Nooit', 'Na 1 week'], a: 1, e: 'Netto €750 per maand; opbouw €1.080; 1.080 / 750 = 1,44.'}
+],
+exercises: [
+{t: 'Herschrijf een zwakke prompt', kind: 'Prompting', q: `<p>Herschrijf deze prompt met de zes bouwstenen: "Schrijf een nieuwsbrief voor Vaas & Co over de nieuwe collectie." Gebruik afgebakende blokken voor bron en merkstem, en criteria die verzonnen claims voorkomen.</p>`,
+model: `<p>"ROL: je bent copywriter voor een Limburgse interieur- en decowinkel met webshop. TAAK: schrijf 2 varianten van een nieuwsbrief (max. 180 woorden) die lokale klanten uitnodigt om de nieuwe collectie te bekijken, online of in de winkel. CONTEXT: doelgroep: bestaande klanten en inschrijvers; tone: warm, persoonlijk, van Neve; Interior Days eind oktober. BRON: &lt;bron&gt;[productnamen, merken en prijzen die ik aanlever]&lt;/bron&gt; MERKSTEM: &lt;merkstem&gt;[document]&lt;/merkstem&gt; VOORBEELDEN: &lt;voorbeeld&gt;[vorige goede mail]&lt;/voorbeeld&gt; FORMAAT: onderwerpregel (max. 40 tekens), preheader, tekst, één knop. CRITERIA: enkel producten en prijzen uit de bron; geen kortingen of datums die niet in de bron staan; geen 'ontdek' of uitroeptekens; markeer twijfel met [CHECK]. WERKWIJZE: stel eerst maximaal 3 vragen als iets ontbreekt."</p>`},
+{t: 'Ontwerp een automatisering met AI-stap', kind: 'Automation', q: `<p>Ontwerp voor Click Performance een automatisering die geboekte kennismakingen voorbereidt: trigger, regels zonder AI, AI-stap met JSON-output en vaste categorieën, paden, wat als concept blijft, logging en foutafhandeling. Welke data gaat wel en niet naar het model?</p>`,
+model: `<p><b>Trigger</b>: nieuwe boeking (boekingstool) met bedrijfsnaam, website, sector, "Waarmee wil je hulp?". <b>Regel</b>: regio binnen Limburg/Kempen? Zo niet, label "buiten regio". <b>Opzoeken</b>: publieke info van de website (titel, Google Ads-tag aanwezig?, GA4 aanwezig?) via een eenvoudige check, geen persoonsgegevens. <b>AI-stap</b> met enkel het vrije veld en sector: JSON {segment: vakbedrijf | webshop | starter | andere | onbekend, behoefte: meting | google_ads | meta | seo | website | onbekend, samenvatting, drie vragen voor het gesprek}. <b>Paden</b>: starter → stuur checklist als concept; vakbedrijf/webshop → voorbereidingsnotitie in je sheet en agenda. <b>Concept</b>: bevestigingsmail met de drie vragen, niet automatisch verstuurd. <b>Logging</b>: input, output, en na het gesprek of het segment klopte. <b>Fout</b>: geen geldige JSON → "onbekend", jij leest zelf. Naam, e-mail en telefoon gaan niet naar het model.</p>`},
+{t: 'Businesscase met controletijd', kind: 'Rekenen', q: `<p>Je maandrapport per klant kost 120 minuten. Met AI: 20 minuten om het concept te laten maken en 35 minuten om cijfers en tekst te controleren. Bij 6 beheerklanten en een interne waarde van €50/u: wat is de maandelijkse tijdwinst in uren en euro? En wat als je de controle zou overslaan: welke "winst" zou je dan claimen, en waarom is dat misleidend?</p>`,
+model: `<p>Per klant: 120 − (20 + 35) = 65 min. × 6 = 390 min = <b>6,5 u</b> × €50 = <b>€325 per maand</b>.</p><p>Zonder controle: 120 − 20 = 100 min × 6 = 10 u = €500. Dat overschat de winst met 3,5 u, en het risico is een rapport met een fout cijfer bij een klant: precies het vertrouwen dat je met je rapport "in gewone taal" verkoopt. De controle is geen kost, maar je kwaliteitsgarantie.</p>`}
+],
+assignment: {t: 'Promptbibliotheek + 1 geautomatiseerde taak', time: '± 3 uur',
+intro: `<p>Bouw je AI-werkwijze als solo-consultant: projecten per klant, een promptbibliotheek voor je terugkerende taken, één automatisering die echt draait, en je businesscase.</p>`,
+steps: [
+{t: 'Projecten en context', d: 'Eén project voor Click Performance en één per actieve klant, met een compact contextpakket en merkstem.'},
+{t: 'Promptbibliotheek', d: 'Minstens 6 prompts voor terugkerende taken (zoektermen, advertentievarianten, maandrapport, reviewanalyse, content, opvolgmail), elk met de zes bouwstenen.'},
+{t: 'Kwaliteitstest', d: 'Elke prompt twee keer draaien; consistentie en fouten noteren; prompt bijsturen.'},
+{t: 'Automatisering', d: 'Eén flow met AI-stap (bv. aanvragen sorteren voor een klant of boekingen voorbereiden), met JSON, onbekend-pad, concept in plaats van versturen, en logging.'},
+{t: 'AI-werkwijze op papier', d: 'Welke tools, welke dataklassen waar, controle, labeling, wat nooit; klaar om aan klanten te tonen.'},
+{t: 'Businesscase', d: 'Tijdwinst per taak inclusief controle, kosten, en de herinvesteringshypothese met meetplan.'}],
+prompt: `Je bent mijn coach voor AI in marketing. Ik volg week 11 van mijn opleiding.
+Context: ik ben zelfstandig digital marketeer met Click Performance (solo, kmo's in Limburg). Ik werk met één AI-project per klant.
+Hier zijn mijn promptbibliotheek, mijn automatisering en mijn businesscase: [plak]
+
+1. Welke prompt is het zwakst en waarom? Herschrijf hem.
+2. Waar kan mijn automatisering een lead laten verdwijnen of iets versturen dat niet mag?
+3. Is mijn businesscase eerlijk (controletijd, kosten, aannames)?
+Wees streng en concreet.`},
+terms: [['Token','Stukje tekst dat een taalmodel voorspelt.'],['Hallucinatie','Overtuigend geformuleerd antwoord dat niet klopt.'],['Contextvenster','Alles wat het model in één gesprek ziet.'],['Transformeren vs genereren','Bestaande tekst bewerken is veiliger dan iets uit het niets laten weten.'],['Prompt chaining','Een grote taak opsplitsen in controleerbare stappen.'],['Project','Werkruimte met eigen instructies en bestanden; één per klant.'],['Mens in de lus','De mens beslist en controleert waar oordeel of feiten meetellen.'],['Agent','Systeem dat zelf stappen plant en tools aanroept.'],['AI-stap','Stap in een automatisering die een model aanroept.'],['Gestructureerde output','Vaste velden, bv. JSON, zodat volgende stappen betrouwbaar werken.'],['Deployer','Gebruiksverantwoordelijke onder de AI Act.'],['Artikel 50','Transparantieplicht: chatbots en deepfakes melden.'],['Digital Omnibus on AI','Wijziging van de AI Act, in werking sinds 27 juli 2026.'],['AI-geletterdheid','Sinds de Omnibus een inspanningsverplichting.']]
+});
+
+(window.CP_MODULES = window.CP_MODULES || []).push({
+id: 12, short: 'Plan', title: 'Marketingplan, budget en eindproject', badge: 'Click-kampioen',
+time: '± 5 uur',
+lead: 'Alles samen: van analyse naar plan, kanaalkeuze met een matrix, een budget dat top-down en bottom-up klopt, scenario\'s, een 90-dagenplan, afspraken met sales en een plan dat de zaakvoerder echt goedkeurt. Twee keer uitgewerkt: voor Dakdec en voor Click Performance zelf.',
+lessons: [
+{t: 'Van analyse naar plan: SOSTAC', b: `
+<p>Een plan is geen opsomming van kanalen. Het is een reeks keuzes die logisch volgen uit je analyse. SOSTAC houdt die volgorde vast:</p>
+<div class="tw"><table><tr><th>Stap</th><th>Vraag</th><th>Dakdec</th></tr>
+<tr><td><b>S</b>ituation</td><td>Waar staan we?</td><td>90 opdrachten per jaar, 33 aanvragen per maand, twee ploegen, Google Ads €900 per maand</td></tr>
+<tr><td><b>O</b>bjectives</td><td>Waar willen we naartoe?</td><td>110 opdrachten in 2027 (+20), binnen de capaciteit</td></tr>
+<tr><td><b>S</b>trategy</td><td>Hoe, in grote keuzes?</td><td>Focus op plat dak en vernieuwing in een vaste regio; zichtbaar in zoeken, vertrouwen via echte werven</td></tr>
+<tr><td><b>T</b>actics</td><td>Met welke middelen?</td><td>Google Ads, lokale SEO, Meta remarketing, reviewflow, offerteflow</td></tr>
+<tr><td><b>A</b>ction</td><td>Wie doet wat, wanneer?</td><td>90-dagenplan, RACI</td></tr>
+<tr><td><b>C</b>ontrol</td><td>Hoe meten en bijsturen?</td><td>KPI-boom, maandrapport, beslisregels</td></tr></table></div>
+<p>Strategy en tactics worden vaak door elkaar gehaald. Strategy is de keuze ("we winnen op vertrouwen in een vaste regio, niet op prijs"); tactics zijn de middelen ("echte werffoto's in de advertenties, reviewverzoek na elke opdracht").</p>
+<div class="ex cp"><b class="l">Click Performance</b><p>S: 2 klanten, vooral via netwerk. O: 12 beheerklanten eind 2027. S: kmo's in Limburg en de Kempen die al adverteren of willen beginnen, positionering "je weet elke maand wat een klant je kost". T: netwerk en partners, LinkedIn, eigen site met cases, beperkte eigen ads. A: 90 dagen, met een vast aantal uren acquisitie per week. C: gesprekken, opstarts, beheer, CAC.</p></div>`},
+{t: 'Kanaalkeuze met een gewogen matrix', b: `
+<p>Kies niet het kanaal dat je het liefst doet, maar onderbouw. Vijf criteria, met gewichten die passen bij je situatie:</p>
+<ol><li><b>Doelgroepfit</b>: zit je doelgroep daar en kan je ze nauwkeurig bereiken?</li><li><b>Funnelfase</b>: past het bij je grootste gat (See, Think, Do, Care)?</li><li><b>Snelheid</b>: betaald zoeken levert in dagen, SEO pas na 4 tot 9 maanden.</li><li><b>Kost</b>: kost per resultaat en minimale investering (budget plus tijd). Goedkoper scoort hoger.</li><li><b>Schaalbaarheid</b>: meer resultaat met meer investering, zonder dat de kost per resultaat ontploft?</li></ol>
+<div class="ex"><b class="l">Dakdec (gewichten 30 / 20 / 20 / 15 / 15)</b><div class="tw"><table><tr><th>Kanaal</th><th>Doelgr.</th><th>Funnel</th><th>Snelh.</th><th>Kost</th><th>Schaal</th><th>Score</th></tr>
+<tr><td>Google Search</td><td>5</td><td>5</td><td>5</td><td>3</td><td>3</td><td><b>4,40</b></td></tr>
+<tr><td>Lokale SEO + GBP</td><td>5</td><td>4</td><td>2</td><td>5</td><td>3</td><td><b>3,90</b></td></tr>
+<tr><td>Reviews en doorverwijzing</td><td>4</td><td>4</td><td>3</td><td>5</td><td>2</td><td><b>3,65</b></td></tr>
+<tr><td>Meta</td><td>3</td><td>3</td><td>4</td><td>3</td><td>4</td><td><b>3,35</b></td></tr>
+<tr><td>Huis-aan-huisfolder</td><td>2</td><td>2</td><td>3</td><td>2</td><td>2</td><td><b>2,20</b></td></tr></table></div>
+<p>Google Search: 5×0,3 + 5×0,2 + 5×0,2 + 3×0,15 + 3×0,15 = 4,40. De matrix vervangt je oordeel niet, maar maakt het bespreekbaar: de zaakvoerder kan een score betwisten in plaats van het hele plan.</p></div>`},
+{t: 'Budget bottom-up: terugrekenen vanaf opdrachten', b: `
+<p>Begin bij het doel en reken terug door de funnel. Dan zie je hoeveel aanvragen je nodig hebt en wat die mogen kosten.</p>
+<div class="ex"><b class="l">Dakdec 2027: 110 opdrachten</b>
+<div class="tw"><table><tr><th>Stap</th><th>Ratio</th><th>Aantal</th></tr>
+<tr><td>Opdrachten</td><td></td><td>110</td></tr>
+<tr><td>Plaatsbezoeken</td><td>35% tekent</td><td>315</td></tr>
+<tr><td>Gekwalificeerde aanvragen</td><td>65% krijgt plaatsbezoek</td><td>485</td></tr>
+<tr><td>Alle aanvragen</td><td>85% gekwalificeerd</td><td>571</td></tr></table></div>
+<p>Van elke aanvraag wordt 0,85 × 0,65 × 0,35 = 19,3% een opdracht. Herkomst van de 571 aanvragen:</p>
+<div class="tw"><table><tr><th>Bron</th><th>Budget</th><th>Kost per aanvraag</th><th>Aanvragen</th></tr>
+<tr><td>Google Ads</td><td>€12.600</td><td>€48</td><td>262</td></tr>
+<tr><td>Meta</td><td>€3.600</td><td>€45</td><td>80</td></tr>
+<tr><td>Testbudget (Demand Gen)</td><td>€1.800</td><td>niet ingerekend</td><td>–</td></tr>
+<tr><td>Organisch, reviews, doorverwijzing</td><td>–</td><td>–</td><td>229</td></tr>
+<tr><td><b>Totaal media</b></td><td><b>€18.000</b></td><td></td><td><b>571</b></td></tr></table></div>
+<p>De kost per aanvraag ligt hoger dan vandaag (€40): extra volume kost marginaal meer. Plan daarom nooit met je huidige gemiddelde.</p></div>
+<p><b>Volledig budget</b>: media €18.000 + content €1.200 + fotograaf €900 + tools €1.200 + beheer Click Performance €3.840 + reserve €1.260 = <b>€26.400</b>.</p>`},
+{t: 'Budget top-down: klopt het met de marge?', b: `
+<p>Bottom-up zegt wat het kost. Top-down zegt wat het mag kosten. Beide moeten kloppen.</p>
+<ul><li><b>Kost per opdracht</b>: €26.400 / 110 = <b>€240</b>.</li>
+<li><b>Plafond</b>: de zaakvoerder wil maximaal een kwart van de brutomarge per opdracht uitgeven: 25% × €3.080 = <b>€770</b>. Ruim eronder.</li>
+<li><b>Incrementeel</b>: vandaag kost marketing €15.840 per jaar (Google €10.800, beheer €3.840, tools €1.200). Extra: €10.560 voor 20 extra opdrachten = €61.600 extra marge. Incrementele ROI = (61.600 − 10.560) / 10.560 ≈ <b>480%</b>.</li></ul>
+<div class="ex tip"><b class="l">Waarom incrementeel rekenen</b><p>Een gemiddelde ROI over het hele budget ziet er altijd mooi uit, omdat de goedkope, bestaande opdrachten (merkzoekers, doorverwijzingen) erin zitten. De vraag van een zaakvoerder is: wat levert de <em>extra</em> euro op? Dat is de cijferlijn die overtuigt.</p></div>
+<p>Kanttekening: Dakdec zit aan zijn capaciteit (110 met twee ploegen). Meer budget levert dan geen extra opdrachten op, wel meer keuze: je kan grotere of beter renderende projecten kiezen. Dat staat expliciet in het plan.</p>`},
+{t: '70-20-10, scenario\'s en gevoeligheid', b: `
+<p><b>70-20-10</b>: 70% naar wat bewezen werkt, 20% naar uitbreiding van wat werkt, 10% naar echte tests. Een testbudget moet groot genoeg zijn om iets te leren: €2.000 aan €80 per lead = 25 leads; wil je er 40 om te besluiten, dan heb je €3.200 nodig, of je test op een goedkoper tussensignaal.</p>
+<h3>Scenario's: wat als alles samen tegen- of meezit?</h3>
+<div class="tw"><table><tr><th></th><th>Pessimistisch</th><th>Basis</th><th>Optimistisch</th></tr>
+<tr><td>Opdrachten Dakdec</td><td>76</td><td>110</td><td>141 → begrensd op 110</td></tr>
+<tr><td>Wat doe je dan?</td><td>Beslisregel na Q1, besteding bijsturen</td><td>Plan volgen</td><td>Selecteren op marge, prijzen herzien, derde ploeg overwegen</td></tr></table></div>
+<h3>Gevoeligheid: welke aanname weegt het zwaarst?</h3>
+<p>Verander telkens één aanname met 10% en kijk naar de opdrachten:</p>
+<div class="tw"><table><tr><th>Aanname 10% slechter</th><th>Effect</th></tr>
+<tr><td>Kost per aanvraag Google (€48 → €53)</td><td>−5 opdrachten</td></tr>
+<tr><td>Organische aanvragen (229 → 206)</td><td>−4</td></tr>
+<tr><td>Aandeel plaatsbezoeken (65% → 58,5%)</td><td>−11</td></tr>
+<tr><td>Tekenratio (35% → 31,5%)</td><td>−11</td></tr></table></div>
+<div class="ex"><b class="l">De les</b><p>De opvolging (snel terugbellen, goede offerte) weegt twee keer zwaarder dan de mediaprijs. Een plan voor Dakdec gaat dus niet enkel over advertenties, maar ook over de offerteflow uit week 9 en afspraken met de zaakvoerder.</p></div>`},
+{t: '90 dagen, roadmap en RACI', b: `
+<p>Drie principes voor de eerste 90 dagen:</p>
+<ol><li><b>Fundamenten eerst</b>, ook als het saai is: meting, offertelijst met bron, afspraken over opvolging.</li><li><b>Eén vroeg zichtbaar resultaat</b> binnen 30 dagen, zodat de zaakvoerder vertrouwen krijgt.</li><li><b>Capaciteit eerlijk inschatten</b>. Als solo heb je na beheer, administratie en verkoop zelden meer dan 50 à 60% van je tijd voor projecten.</li></ol>
+<div class="ex"><b class="l">Dakdec, 90 dagen</b><div class="tw"><table><tr><th>Periode</th><th>Wat</th></tr>
+<tr><td>Week 1-4</td><td>Meetplan live, offertelijst met bron en status, reviewverzoek na elke opdracht. Quick win: zoektermen opkuisen en uitsluitingen (lagere kost per aanvraag zichtbaar in maand 1).</td></tr>
+<tr><td>Week 5-8</td><td>Landingspagina plat dak (CRO-test I-01), werffoto's, Meta remarketing opstarten</td></tr>
+<tr><td>Week 9-13</td><td>Offline conversies (plaatsbezoek) terugsturen naar Google, eerste kwartaalrapport en beslissing over Demand Gen-test</td></tr></table></div></div>
+<p><b>RACI</b>: Responsible (doet het), Accountable (eindverantwoordelijk, één persoon), Consulted, Informed. Staat de zaakvoerder overal als Accountable, dan wordt hij de flessenhals. Leg per activiteit één eigenaar vast en laat de zaakvoerder enkel beslissen over budget, prijs en capaciteit.</p>`},
+{t: 'In-house, bureau of freelancer', b: `
+<p>Elke kmo staat voor deze keuze, en als freelancer moet je er eerlijk over zijn.</p>
+<div class="tw"><table><tr><th></th><th>Sterk</th><th>Zwak</th></tr>
+<tr><td>In-house</td><td>Kent het bedrijf, snel, continu</td><td>Duur bij weinig volume, smalle expertise</td></tr>
+<tr><td>Bureau</td><td>Breed team, capaciteit</td><td>Duurder, wisselende contactpersonen, minder lokaal</td></tr>
+<tr><td>Freelancer</td><td>Senior op het dossier, flexibel, betaalbaar</td><td>Beperkte capaciteit, afhankelijk van één persoon</td></tr></table></div>
+<div class="ex cp"><b class="l">Hoe Click Performance dat eerlijk verkoopt</b><ul><li>Benoem wanneer je <em>niet</em> de juiste keuze bent: een klant met €40.000 per maand aan media en tien kanalen heeft een team nodig.</li><li>Maak je zwakte klein met afspraken: vaste reactietermijn, documentatie van elk account, toegangen altijd op naam van de klant.</li><li>Werk samen met partners (webbouwer, fotograaf, copywriter) voor wat je zelf niet doet, en zeg dat vooraf.</li></ul></div>`},
+{t: 'Marketing en sales: SLA en gedeelde definities', b: `
+<p>"De leads zijn slecht" tegenover "ze bellen niet terug" is het oudste conflict in marketing. De oplossing zijn drie afspraken op papier:</p>
+<ol><li><b>Gedeelde definities</b>: wat is een gekwalificeerde aanvraag? Bij Dakdec: binnen het werkgebied, een dak (geen gevelwerk of goot alleen), eigenaar of met akkoord van de eigenaar.</li><li><b>Een service level agreement</b> in twee richtingen. Marketing levert ± 40 gekwalificeerde aanvragen per maand. De zaakvoerder belt elke aanvraag terug binnen 1 werkdag (lekkage: dezelfde dag) en vult de status in de offertelijst in.</li><li><b>Een vast terugkoppelmoment</b>: maandelijks 30 minuten met de offertelijst. Welke aanvragen waren slecht en waarom? Dat wordt een uitsluiting of een betere formuliervraag.</li></ol>
+<div class="ex cp"><b class="l">Voor een solo-consultant</b><p>Bij de meeste kmo-klanten bén jij marketing en is de zaakvoerder sales. Zet de SLA dus in je beheerafspraak: zonder status in de offertelijst kan je niet optimaliseren op opdrachten, enkel op formulieren.</p></div>`},
+{t: 'KPI-boom, risico\'s en beslisregels', b: `
+<p><b>KPI-boom</b>: bovenaan het bedrijfsdoel, daaronder de drijvers. Dakdec: marge uit opdrachten → opdrachten → plaatsbezoeken × tekenratio → gekwalificeerde aanvragen × kost per aanvraag. De zaakvoerder ziet de bovenste twee lagen maandelijks; jij stuurt wekelijks op de onderste.</p>
+<p><b>Aannames</b> schrijf je expliciet op, met hoe je ze controleert. <b>Beslisregels</b> spreek je vooraf af, zodat bijsturen geen discussie wordt:</p>
+<ul><li>Kost per gekwalificeerde aanvraag drie maanden boven €65 → campagnestructuur herzien, budget niet verhogen.</li><li>Na Q1 minder dan 22 opdrachten uit marketing → tekenratio en opvolging analyseren vóór extra budget.</li><li>Planning vol tot meer dan 10 weken vooruit → Meta-budget halveren, focus op hogere marges.</li><li>Demand Gen-test: na €1.800 minder dan 15 aanvragen → stoppen.</li></ul>
+<p><b>Risico's</b>: een concurrent die agressief gaat bieden, een strengere winter met veel lekkages (meer vraag, minder capaciteit), een wijziging in premies, uitval van een ploeg. Per risico: kans, impact, wat je dan doet.</p>`},
+{t: 'Presenteren en je plan erdoor krijgen', b: `
+<p>Een zaakvoerder leest geen plan van 30 pagina's. Bouw je presentatie zo op:</p>
+<ol><li><b>De beslissing die je vraagt</b>: "Ik stel €26.400 voor in 2027 voor 110 opdrachten, aan €240 per opdracht."</li><li>Het probleem in zijn taal: "We zijn afhankelijk van één kanaal en bellen niet elke aanvraag even snel terug."</li><li>Het doel in euro's en opdrachten, niet in klikken.</li><li>De aanpak: drie keuzes en wat je <em>niet</em> doet.</li><li>De cijfers: budget, kost per opdracht, incrementele ROI, scenario's.</li><li>Risico's en beslisregels.</li><li>De eerste 90 dagen.</li><li>Hoe je rapporteert.</li><li>De beslissing herhalen, met de volgende stap.</li></ol>
+<p><b>De vraag die altijd komt</b>: "Hoe weet je dat die opdrachten door marketing komen?" Antwoord met je meetplan (bron per aanvraag in de offertelijst), offline conversies, en waar nodig een geo- of pauzetest (week 10). Eerlijk zeggen wat je níet kan bewijzen, maakt de rest geloofwaardiger.</p>
+<p><b>Erdoor krijgen</b>: geen verrassingen (vooraf één op één bespreken), maak het van hen (laat de zaakvoerder de leaddefinitie mee schrijven), begin klein als het vertrouwen ontbreekt, en vertaal naar wat het voor hen betekent: een volle planning met betere opdrachten.</p>`},
+{t: 'Het plan voor Click Performance zelf', adv: true, b: `
+<p>Dezelfde methode op je eigen zaak. Doel: van 2 naar 12 beheerklanten eind 2027, dus 11 nieuwe (rekening houdend met verloop).</p>
+<div class="ex cp"><b class="l">Bottom-up per kanaal (illustratief)</b><div class="tw"><table><tr><th>Bron</th><th>Gesprekken</th><th>Gesprek → beheer</th><th>Nieuwe klanten</th></tr>
+<tr><td>Netwerk en partners</td><td>22</td><td>45% × 60% = 27%</td><td>6</td></tr>
+<tr><td>Online (18 betaald aan ≤ €100, 24 organisch)</td><td>42</td><td>20% × 60% = 12%</td><td>5</td></tr>
+<tr><td><b>Totaal</b></td><td><b>64</b> (± 5,3 per maand)</td><td></td><td><b>11</b></td></tr></table></div>
+<p><b>Programmabudget €7.200</b>: eigen ads €2.400 (max. €200 per maand), site en cases €1.800, tools €1.200, netwerkevents €1.000, test €800.</p>
+<p><b>Acquisitietijd</b>: ± 230 uur × €50 = €11.500. <b>Volledige CAC</b> = (€7.200 + €11.500) / 11 ≈ <b>€1.700</b>, onder je doel van €1.800 en ruim onder het plafond van €2.700 (een derde van de CLV van €8.100).</p>
+<p><b>Omzet 2027</b> ± €42.000: beheer ± €27.000 (gemiddeld ± 7 klanten × €320 × 12) en ± 18 opstartprojecten (illustratief ± €850).</p>
+<p><b>Terugverdientijd van een cohort</b>: 10 klanten kosten ± €17.000 om te winnen en brengen samen ± €3.000 marge per maand op, met 4% verloop. Na 6 maanden ± €16.300 terug, na 7 maanden ± €18.600: break-even in maand 7.</p>
+<div class="tw"><table><tr><th>Scenario</th><th>Nieuw</th><th>Eind 2027</th><th>CAC</th></tr>
+<tr><td>Pessimistisch</td><td>6</td><td>± 8</td><td>€3.120 (boven plafond)</td></tr>
+<tr><td>Basis</td><td>11</td><td>12</td><td>€1.700</td></tr>
+<tr><td>Optimistisch</td><td>16</td><td>± 17</td><td>€1.170</td></tr></table></div>
+<p>Beslisregel: na Q2 minder dan 3 nieuwe beheerklanten → betaalde online acquisitie stoppen, alle uren naar netwerk en partners.</p></div>
+<p><b>KMO-portefeuille</b>: Click Performance is geen erkende dienstverlener, en sinds 1 februari 2026 wordt marketingadvies niet meer gesubsidieerd. Bouw je prijs en je verkoopargument dus niet op subsidie.</p>`}
+],
+quiz: [
+{q: 'Wat is het verschil tussen Strategy en Tactics in SOSTAC?', o: ['Er is geen verschil', 'Strategy is de grote keuze (segment, positionering, mix); tactics zijn de concrete middelen', 'Tactics komen eerst', 'Strategy gaat over budget'], a: 1, e: 'Dakdec: "winnen op vertrouwen in een vaste regio" is strategie; reviewverzoek na elke opdracht is tactiek.'},
+{q: 'Scores 4, 3, 5, 2, 3 met gewichten 30%, 20%, 20%, 15%, 15%. Wat is de gewogen score?', o: ['3,40', '3,55', '3,80', '3,20'], a: 1, e: '1,2 + 0,6 + 1,0 + 0,3 + 0,45 = 3,55.'},
+{q: 'Dakdec wil 110 opdrachten. 35% van de plaatsbezoeken tekent, 65% van de gekwalificeerde aanvragen krijgt een bezoek. Hoeveel gekwalificeerde aanvragen heb je nodig?', o: ['± 250', '± 485', '± 315', '± 571'], a: 1, e: '110 / 0,35 = 315 bezoeken; 315 / 0,65 = ± 485 aanvragen.'},
+{q: 'Waarom plan je niet met je huidige gemiddelde kost per aanvraag?', o: ['Omdat Google zijn prijzen verlaagt', 'Omdat extra volume marginaal duurder is: je moet verder en breder bieden', 'Omdat gemiddelden altijd te hoog zijn', 'Dat mag gewoon'], a: 1, e: 'Daarom €48 in het plan tegenover €40 vandaag.'},
+{q: '€2.000 testbudget, verwacht €80 per lead, minstens 40 leads nodig. Volstaat het?', o: ['Ja', 'Nee: 25 leads; je hebt €3.200 nodig of een goedkoper tussensignaal', 'Ja, met wat geluk', 'Nee, je hebt €8.000 nodig'], a: 1, e: '€2.000 / €80 = 25.'},
+{q: 'Extra uitgaven €10.560 leveren 20 extra opdrachten aan €3.080 marge op. Wat is de incrementele ROI?', o: ['± 100%', '± 480%', '± 580%', '± 290%'], a: 1, e: '(61.600 − 10.560) / 10.560 ≈ 483%.'},
+{q: 'Wat leer je uit een gevoeligheidsanalyse dat een scenario-analyse je niet vertelt?', o: ['Niets', 'Welke afzonderlijke aanname het resultaat het sterkst beïnvloedt', 'Het beste scenario', 'De totale kost'], a: 1, e: 'Bij Dakdec wegen plaatsbezoeken en tekenratio (−11) zwaarder dan de mediaprijs (−5).'},
+{q: 'In een RACI staat de zaakvoerder bij elke activiteit als Accountable. Probleem?', o: ['Geen', 'Hij wordt de flessenhals; per activiteit één eigenaar, hij beslist enkel over budget, prijs en capaciteit', 'Te weinig mensen Informed', 'RACI is verouderd'], a: 1, e: 'Accountable betekent eindverantwoordelijk, niet "moet alles goedkeuren".'},
+{q: 'Sales en marketing verwijten elkaar slechte leads en slechte opvolging. Welke drie afspraken?', o: ['Meer budget, nieuwe CRM, teambuilding', 'Gedeelde leaddefinitie, SLA in twee richtingen, vast terugkoppelmoment', 'Sales ontslaan', 'Enkel nog telefonische leads'], a: 1, e: 'Bij Dakdec: 40 gekwalificeerde aanvragen ↔ terugbellen binnen 1 werkdag, status in de offertelijst.'},
+{q: 'De volledige CAC van Click Performance is (€7.200 + €11.500) / 11. Waarom tel je de uren mee?', o: ['Dat hoeft niet', 'Omdat je tijd als solo je duurste en schaarste middel is; zonder uren onderschat je de CAC met twee derde', 'Voor de belastingen', 'Omdat de klant dat vraagt'], a: 1, e: 'Programma-CAC €655 tegenover volledige CAC ± €1.700.'}
+],
+exercises: [
+{t: 'Gevoeligheid van je eigen plan', kind: 'Rekenen', q: `<p>Neem het Click Performance-plan: 22 netwerkgesprekken aan 27% en 42 online gesprekken aan 12% naar beheer. Wat gebeurt er met het aantal nieuwe klanten als (a) opstart → beheer daalt van 60% naar 50%, en (b) je 30% minder online gesprekken haalt? Welke aanname bewaak je het scherpst, en hoe?</p>`,
+model: `<p>(a) Netwerk 22 × 45% × 50% = 4,95; online 42 × 20% × 50% = 4,2. Totaal ± 9 in plaats van 11 (−2).</p><p>(b) Online 29 gesprekken × 12% = 3,5 in plaats van 5 (−1,5). Totaal ± 9,5.</p><p>De omzetting opstart → beheer weegt het zwaarst, want ze raakt <em>alle</em> klanten, en ze ligt in je eigen handen: een opstartproject dat duidelijk resultaat en een helder voorstel voor beheer oplevert. Bewaak ze per klant met een vaste evaluatie in week 6 van de opstart en een beheervoorstel dat al in de offerte van de opstart staat.</p>`},
+{t: 'De CFO-vraag', kind: 'Pitch', q: `<p>De zaakvoerder van Dakdec vraagt: "Hoe weet je dat die extra 20 opdrachten door jouw marketing komen en niet door een natte winter?" Schrijf je antwoord in maximaal 6 zinnen.</p>`,
+model: `<p>"Terechte vraag, en ik ga niet beweren dat ik alles kan bewijzen. Elke aanvraag krijgt een bron in de offertelijst, en de plaatsbezoeken sturen we terug naar Google, zodat we per kanaal zien wat tot een opdracht leidt. Het weer zien we ook: we vergelijken met vorig jaar per maand en noteren lekkage-aanvragen apart. Voor Meta doen we in het voorjaar een geotest: twee maanden enkel in een deel van de regio, dan zien we wat er extra binnenkomt. En we spreken vooraf af wanneer we bijsturen of stoppen, zodat je niet op mijn woord moet vertrouwen."</p>`},
+{t: 'Beslisregels formuleren', kind: 'Plan', q: `<p>Formuleer voor Vaas & Co drie beslisregels voor 2027 (Meta-budget €400 per maand, €600 in oktober; 55 bestellingen per maand aan €70; marge 45%). Elke regel: meetbaar signaal, termijn, actie.</p>`,
+model: `<ul><li>Marge per bestelling is €31,50. Als de kost per Meta-aankoop (gemeten na de €0-fix) twee maanden boven €25 ligt → prospecting halveren, budget naar remarketing en e-mail.</li><li>Als de post-purchase flow na 3 maanden minder dan 8% herhaalaankopen binnen 90 dagen oplevert → kortingsmail vervangen door een stylingtip met nieuwe collectie, opnieuw meten.</li><li>Oktober (Interior Days): als de eerste twee weken minder dan 1,5 × de normale bestellingen per week opleveren → het extra budget niet verder uitgeven en lokale winkelbezoeken promoten.</li></ul><p>Bijkomend: zonder kloppende aankoopwaarde in GA4 en Meta geen budgetverhoging. Dat is de regel die alle andere mogelijk maakt.</p>`}
+],
+assignment: {t: 'Eindproject: het marketingplan 2027', time: '± 6 uur',
+intro: `<p>Maak een volledig plan voor Click Performance of voor één klant (Dakdec of Vaas & Co). Gebruik alles uit de vorige elf weken. Het eindresultaat: een plan van maximaal 10 pagina's en een presentatie van 10 slides die je echt kan voorleggen.</p>`,
+steps: [
+{t: 'Situatie en doel', d: 'Samenvatting van je analyse (week 1-10) en één SMART-doel in klanten of opdrachten en euro.'},
+{t: 'Strategie en kanaalmatrix', d: 'Positionering, segment, en een gewogen matrix met minstens 5 kanalen; ook wat je niet doet.'},
+{t: 'Budget bottom-up en top-down', d: 'Terugrekenen door de funnel, kost per resultaat, plafond, incrementele ROI.'},
+{t: 'Scenario\'s en gevoeligheid', d: 'Drie scenario\'s en een gevoeligheidstabel met minstens 4 aannames.'},
+{t: '90-dagenplan en RACI', d: 'Fundamenten, één quick win binnen 30 dagen, eerlijke capaciteit.'},
+{t: 'SLA en KPI-boom', d: 'Leaddefinitie, afspraken in twee richtingen, rapporteringsritme.'},
+{t: 'Beslisregels en risico\'s', d: 'Minstens 4 beslisregels en 4 risico\'s met kans, impact en actie.'},
+{t: 'Presentatie', d: '10 slides volgens de 9-stappenstructuur; oefen het antwoord op "hoe weet je dat het door marketing komt?".'}],
+prompt: `Je bent een kritische zaakvoerder en tegelijk een ervaren marketingstrateeg. Ik presenteer mijn marketingplan 2027.
+Context: ik ben zelfstandig digital marketeer met Click Performance (solo, kmo's in Limburg). Het plan gaat over: [Click Performance / Dakdec / Vaas & Co].
+Hier is mijn plan: [plak]
+
+1. Stel de 5 moeilijkste vragen die een zaakvoerder of boekhouder zou stellen.
+2. Welke aanname is het zwakst onderbouwd?
+3. Klopt de rekensom van budget, kost per resultaat en ROI? Reken na.
+4. Wat ontbreekt om dit morgen te kunnen goedkeuren?
+Wees streng, concreet en eerlijk.`},
+terms: [['SOSTAC','Situation, Objectives, Strategy, Tactics, Action, Control.'],['Kanaalmatrix','Gewogen score van kanalen op vaste criteria.'],['Bottom-up budget','Terugrekenen vanaf het doel door de funnel.'],['Top-down budget','Wat het mag kosten, vanuit marge of omzet.'],['Incrementele ROI','Extra opbrengst van extra investering.'],['70-20-10','Verdeling bewezen / uitbreiding / test.'],['Scenario-analyse','Wat als meerdere aannames samen tegen- of meezitten.'],['Gevoeligheidsanalyse','Effect van één aanname tegelijk.'],['RACI','Responsible, Accountable, Consulted, Informed.'],['SLA','Service level agreement tussen marketing en sales.'],['KPI-boom','Bedrijfsdoel opgesplitst in meetbare drijvers.'],['Beslisregel','Vooraf afgesproken signaal + termijn + actie.'],['Volledige CAC','Acquisitiekost inclusief eigen tijd.'],['Cohort-terugverdientijd','Wanneer een groep nieuwe klanten zijn acquisitiekost terugbetaalt.']]
+});
+
