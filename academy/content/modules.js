@@ -540,3 +540,458 @@ Wees eerlijk en concreet.`},
 terms: [['TOFU / MOFU / BOFU','Top, middle en bottom of funnel: bewustwording, overweging, beslissing.'],['Contentstrategie','Waarom, voor wie en wat je bewust niet doet; de kalender volgt eruit.'],['Contentmissie','Eén zin: voor wie, over wat, met welk voordeel voor de lezer.'],['Contentpijler','Breed thema op het snijpunt van klantvragen, eigen expertise en aanbod.'],['Topic cluster','Pillar page plus clusterartikels die naar elkaar linken.'],['Kannibalisatie','Eigen pagina\'s die elkaar beconcurreren op dezelfde zoekintentie.'],['Hub-hero-hygiene','Model voor de mix: terugkerend, groot en altijd vindbaar.'],['Big 5','Prijs, problemen, vergelijkingen, reviews en beste-van (They Ask You Answer).'],['Assignment selling','Content sturen vóór een verkoopgesprek.'],['E-E-A-T','Experience, expertise, authoritativeness, trust; vertrouwen weegt het zwaarst.'],['YMYL','Your Money or Your Life: onderwerpen waar vertrouwen extra zwaar weegt.'],['Repurposing','Eén kernstuk herschrijven tot vele stukken per kanaal.'],['Content audit','Per URL beslissen: behouden, updaten, samenvoegen of verwijderen.'],['301-redirect','Permanente doorverwijzing die de waarde van een oude URL meeneemt.'],['Key event','Wat GA4 sinds 2024 noemt wat vroeger een conversie heette.']]
 });
 
+(window.CP_MODULES = window.CP_MODULES || []).push({
+id: 4, short: 'SEO', title: 'SEO', badge: 'Vindbaar',
+time: '± 4,5 uur',
+lead: 'Hoe Google crawlt, indexeert en rangschikt, zoekwoorden in een kleine Vlaamse markt, on-page, techniek, lokale SEO en zichtbaarheid in AI-antwoorden.',
+lessons: [
+{t: 'Hoe Google werkt: crawlen, indexeren, rangschikken', b: `
+<div class="tw"><table><tr><th>Fase</th><th>Wat gebeurt er</th><th>Wat kan mislopen</th></tr>
+<tr><td>Crawlen</td><td>Googlebot ontdekt URL's via links en sitemaps en rendert ze, ook JavaScript</td><td>Blokkade in robots.txt, serverfouten, pagina nergens gelinkt</td></tr>
+<tr><td>Indexeren</td><td>Google analyseert de inhoud; duplicaten worden gegroepeerd, één versie wordt canoniek</td><td>noindex, Google kiest een andere canonical, "Gecrawld, momenteel niet geïndexeerd"</td></tr>
+<tr><td>Rangschikken</td><td>Passende pagina's worden geordend op relevantie en kwaliteit, per locatie, taal en toestel</td><td>De pagina beantwoordt de intentie slecht of mist autoriteit</td></tr></table></div>
+<p>Je kan niet betalen om vaker gecrawld of hoger gerangschikt te worden: een Google Ads-budget helpt je organische positie niet. En zelfs een perfecte pagina heeft geen garantie op indexering.</p>
+<h3>Diagnose in de juiste volgorde</h3>
+<ol><li>Kent Google de URL? (sitemap, interne links)</li><li>Mag Google ze ophalen? (robots.txt, login, serverfouten)</li><li>Mag Google ze indexeren? (noindex, canonical)</li><li>Wil Google ze indexeren? (uniek en nuttig genoeg?)</li><li>Rangschikt ze voor de juiste term? (intentie, concurrentie, autoriteit)</li></ol>
+<div class="ex"><b class="l">Vaas & Co (praktijk)</b><p>Bij een Lightspeed-webshop staan honderden filter- en sorteer-URL's. Google besteedt zijn aandacht dan aan varianten in plaats van aan nieuwe productpagina's, die op "Ontdekt, momenteel niet geïndexeerd" blijven staan. Aanpak: interne links vanuit categorieën en de homepage naar nieuwe producten, filter-URL's met canonical naar de hoofdcategorie, en de sitemap controleren op enkel indexeerbare URL's.</p></div>
+<h3>Nuttige content en E-E-A-T</h3>
+<p>Google wil content die mensen helpt, zonder voorkeur voor een aantal woorden. Signalen van "zoekmachine-eerst": massaal pagina's maken, samenvatten zonder iets toe te voegen, datums kunstmatig verversen. AI-content is niet verboden; grote volumes ongecontroleerde AI-tekst om rankings te manipuleren vallen wel onder "scaled content abuse". Dakdec heeft het voordeel van ervaring: echte werffoto's, uitleg van de eigen dakwerkers.</p>`},
+{t: 'Zoekintentie en SERP-analyse', b: `
+<p>Een zoekterm is pas waardevol als je pagina past bij wat de zoeker wil. De zoekresultatenpagina toont gratis wat Google denkt dat de intentie is.</p>
+<div class="tw"><table><tr><th>Intentie</th><th>Dakdec</th><th>Click Performance</th><th>Paginatype</th></tr>
+<tr><td>Informatief</td><td>"waarom lekt een plat dak"</td><td>"wat is consent mode"</td><td>Gids, uitleg</td></tr>
+<tr><td>Commercieel onderzoek</td><td>"roofing of epdm"</td><td>"freelancer of bureau google ads"</td><td>Vergelijking, koopgids</td></tr>
+<tr><td>Transactioneel</td><td>"plat dak vernieuwen offerte"</td><td>"google ads beheer prijs"</td><td>Dienst- of prijspagina</td></tr>
+<tr><td>Lokaal</td><td>"dakwerker beringen"</td><td>"online marketing bureau limburg"</td><td>Bedrijfsprofiel + lokale pagina</td></tr></table></div>
+<h3>SERP-analyse in 10 minuten</h3>
+<ol><li>Zoek incognito op google.be in het Nederlands.</li><li>Noteer de onderdelen: AI Overview, advertenties, Local Pack, "Mensen vragen ook", video.</li><li>Bekijk de top 5: welk paginatype, formaat en invalshoek?</li><li>Wie rankt: grote sites of andere kmo's?</li><li>Herhaal op je gsm.</li></ol>
+<div class="ex"><b class="l">Dakdec</b><p>Op "plat dak vernieuwen prijs" staan een AI Overview met prijsvorken, twee offertesites en dakwerkers met uitgebreide prijspagina's. Een korte dienstpagina met "vraag een offerte" maakt geen kans. Nodig: een prijsgids met vorken per m² per systeem, wat de prijs bepaalt, een rekenvoorbeeld en pas dan de offerte-oproep.</p></div>
+<p>Bij gemengde intentie kies je de intentie die bij je doel past en dek je de andere af met een blok op dezelfde pagina. Maak geen twee pagina's voor dezelfde term.</p>`},
+{t: 'Zoekwoordonderzoek in een kleine markt', b: `
+<p>De tools zijn gebouwd voor grote markten en tonen voor Vlaamse termen vaak "0". Net die kleine termen zijn vaak het meest koopklaar.</p>
+<ol><li><b>Startlijst uit eigen bronnen</b>: woorden uit aanvragen, telefoontjes, reviews.</li>
+<li><b>Search Console</b>: echte zoekopdrachten van de laatste 16 maanden; filter op veel vertoningen en positie 8-30.</li>
+<li><b>Keyword Planner</b> (België, Nederlands): zonder actieve uitgaven enkel brede vorken.</li>
+<li><b>Semrush of Ahrefs</b> (Belgische database): keyword gap, moeilijkheid. Volumes zijn modellen.</li>
+<li><b>Vragen</b>: "Mensen vragen ook", autosuggestie, fora.</li>
+<li><b>Vlaams versus Nederlands</b>: gsm en niet mobiel, kmo en niet mkb, zaakvoerder, offerte, Mijn VerbouwPremie.</li>
+<li><b>Frans</b>: niet vertalen maar opnieuw onderzoeken.</li>
+<li><b>Clusteren en prioriteren</b>.</li></ol>
+<div class="ex"><b class="l">Rekenvoorbeeld Dakdec: kleine volumes, grote waarde</b><p>"dakwerker geel": stel 30 zoekopdrachten per maand. Positie 1-3 met een Local Pack erboven: ± 15% CTR = 4,5 bezoeken. 8% conversie naar aanvraag = 0,36 per maand, ± 4 per jaar. Aanvraag → opdracht 22,75%: ± 1 opdracht, ± €3.080 marge per jaar. Met 15 vergelijkbare gemeenten in het werkgebied wordt dat ± €45.000 marge per jaar. In België bouw je SEO op een long tail van kleine termen.</p></div>
+<p><b>Prioriteren</b> per cluster op bedrijfswaarde, haalbaarheid (wie staat in de top 10?), huidige positie en volume. Volume telt bewust maar voor een kwart: een transactioneel cluster met een haalbare SERP verslaat bijna altijd een informatieve kanjer.</p>`},
+{t: 'Keyword mapping en kannibalisatie', b: `
+<p>Een <b>keyword map</b> koppelt elk cluster aan precies één URL: het bouwplan van je site. Cluster op de SERP, niet op woorden: overlappen minstens 4 van de top 10 URL's, dan is het één cluster.</p>
+<div class="ex"><b class="l">Keyword map Dakdec (uittreksel)</b><div class="tw"><table><tr><th>Cluster</th><th>Hoofdterm</th><th>URL</th><th>Type</th></tr>
+<tr><td>Plat dak</td><td>plat dak vernieuwen</td><td>/platte-daken/</td><td>Dienstpagina</td></tr>
+<tr><td>Prijs plat dak</td><td>plat dak prijs per m²</td><td>/platte-daken/prijs/</td><td>Prijsgids</td></tr>
+<tr><td>Hellend dak</td><td>dak vernieuwen pannen</td><td>/hellende-daken/</td><td>Dienstpagina</td></tr>
+<tr><td>Asbest</td><td>asbestdak verwijderen</td><td>/asbestverwijdering/</td><td>Dienstpagina</td></tr>
+<tr><td>Lokaal Geel</td><td>dakwerker geel</td><td>/regio/geel/</td><td>Lokale pagina</td></tr></table></div></div>
+<h3>Kannibalisatie opsporen</h3>
+<p>Meerdere URL's die voor dezelfde term vertoond worden en elkaar afwisselen. In Search Console: Prestaties → filter op de zoekopdracht → tabblad Pagina's → granulariteit per week. Wisselen ze af, dan heb je echte kannibalisatie. (Homepage op 2 en dienstpagina op 4 is gewoon dubbele zichtbaarheid.)</p>
+<ul><li>Zelfde intentie, één zwakker: samenvoegen + 301.</li><li>Licht verschillende intentie: elke pagina scherper richten en naar elkaar linken.</li><li>Blog tegen dienstpagina: blog op de informatieve vraag, met prominente link naar de dienst.</li><li>Parameterduplicaten: canonical naar de hoofdversie.</li></ul>`},
+{t: 'On-page SEO tot in detail', b: `
+<h3>Title</h3>
+<p>Hoofdterm vooraan, merk achteraan, ± 50-60 tekens, uniek per pagina, met een reden om te klikken.</p>
+<div class="tw"><table><tr><th>Voor</th><th>Na</th></tr>
+<tr><td>Home - Dakdec - Dakwerken, renovatie, isolatie</td><td>Dakwerker in Limburg en de Kempen | 10 jaar garantie | Dakdec</td></tr>
+<tr><td>Platte daken</td><td>Plat dak vernieuwen: roofing of EPDM, met isolatie | Dakdec</td></tr>
+<tr><td>Diensten - Click Performance</td><td>Google Ads-beheer voor kmo's in Limburg | Click Performance</td></tr></table></div>
+<p><b>Meta description</b>: geen rankingfactor maar wel klikkans; ± 140-160 tekens met de zoekterm, een voordeel en een volgende stap.</p>
+<p><b>Koppen</b>: één H1, H2's in de volgorde van de vragen van de zoeker. Een kop met een vraag en meteen een direct antwoord wordt makkelijker hergebruikt door AI-systemen.</p>
+<p><b>Content</b> beantwoordt de intentie beter dan wat er al rankt, niet langer. Bij "plat dak prijs" een vork in de eerste twee zinnen, iets wat concurrenten niet hebben (eigen werffoto's, rekenvoorbeeld), de verwante begrippen (roofing, EPDM, isolatie, opstand) en een duidelijke volgende stap.</p>
+<p><b>Interne links</b> met beschrijvende ankertekst, elke belangrijke pagina binnen 3 klikken, hub-and-spoke. <b>Afbeeldingen</b>: beschrijvende bestandsnaam en alt-tekst, WebP, afmetingen opgegeven, geen lazy loading op de hero.</p>
+<h3>Structured data</h3>
+<p>JSON-LD die de inhoud beschrijft; geen directe rankingfactor. Dakdec: <code>RoofingContractor</code> (LocalBusiness) op home en contact, BreadcrumbList, Article op de blog. Let op: <b>FAQ-rich results worden sinds mei 2026 niet meer getoond</b>; HowTo verdween al eerder. FAQ-markup voor extra ruimte in Google heeft dus geen zin, een FAQ-blok voor lezers wel. Markup moet overeenkomen met wat zichtbaar is.</p>`},
+{t: 'Technische SEO', b: `
+<div class="tw"><table><tr><th>Middel</th><th>Wanneer</th><th>Wat het NIET doet</th></tr>
+<tr><td>robots.txt Disallow</td><td>Interne zoekresultaten, eindeloze filters</td><td>Houdt een gelinkte pagina niet uit de index</td></tr>
+<tr><td>noindex</td><td>Bedankpagina's, dunne tagpagina's</td><td>Werkt enkel als Google mag crawlen: nooit combineren met Disallow</td></tr>
+<tr><td>canonical</td><td>Parameters, sorteringen, duplicaten</td><td>Is een hint, geen bevel</td></tr>
+<tr><td>301-redirect</td><td>Samengevoegde of verhuisde pagina's</td><td>Geen oplossing voor duplicaten die moeten blijven</td></tr>
+<tr><td>404/410</td><td>Verwijderd zonder vervanger</td><td>404's zijn geen fout op zich</td></tr></table></div>
+<p><b>Sitemap</b>: enkel canonieke, indexeerbare URL's met status 200, vermeld in robots.txt en ingediend in Search Console. Blokkeer nooit CSS of JS.</p>
+<div class="ex cp"><b class="l">Bij een nieuwe website (zoals bij de opstart van Dakdec)</b><p>Maak vóór de lancering een redirect-tabel van elke oude URL met verkeer of backlinks naar de best passende nieuwe URL. Alles naar de homepage behandelt Google vaak als soft 404. Dit is de meest voorkomende oorzaak van SEO-rampen bij kmo's.</p></div>
+<h3>Core Web Vitals</h3>
+<p>Gemeten op het 75e percentiel van echte bezoeken: <b>LCP</b> ≤ 2,5 s (laadsnelheid grootste element), <b>INP</b> ≤ 200 ms (reactietijd; verving FID in maart 2024), <b>CLS</b> ≤ 0,1 (visuele stabiliteit). Een rankingsignaal, zelden doorslaggevend, maar belangrijk voor conversie. Typische boosdoeners: zware hero-afbeelding, page builders, cookie- en chatscripts, een tag manager vol tags.</p>
+<p><b>Mobile-first</b>: Google indexeert de mobiele versie. <b>JavaScript</b>: belangrijke inhoud en links in de HTML. <b>hreflang</b> voor NL/FR: elke versie verwijst naar zichzelf en alle andere (nl-be, fr-be, x-default), canonical naar zichzelf, geen automatische doorverwijzing op IP.</p>`},
+{t: 'Linkbuilding voor kmo\'s', b: `
+<p>Links blijven een sterk signaal, maar relevantie en echtheid tellen, geen kwantiteit. Google beschouwt als spam: links kopen of ruilen voor ranking (ook in ruil voor een product), gastartikels op schaal met geoptimaliseerde ankertekst, geautomatiseerde links, expired domain abuse en site reputation abuse. Betaalde links mogen met <code>rel="sponsored"</code>.</p>
+<div class="tw"><table><tr><th>Tactiek</th><th>Dakdec</th><th>Click Performance</th></tr>
+<tr><td>Bestaande relaties</td><td>Fabrikanten (roofing, dakramen) met een installateurszoeker, leveranciers</td><td>Webbouwers en boekhouders waarmee je samenwerkt</td></tr>
+<tr><td>Merkvermeldingen zonder link</td><td>Lokale pers, gemeentesite</td><td>Ondernemersnetwerken, eventpagina's</td></tr>
+<tr><td>Eigen data</td><td>"Zo oud zijn de daken in de Kempen" uit eigen inspecties</td><td>Geanonimiseerde bevindingen uit kmo-accounts</td></tr>
+<tr><td>Lokaal</td><td>Sponsoring lokale club (sponsored), infoavond renovatie</td><td>Lunchsessie bij Unizo of Voka</td></tr>
+<tr><td>Nuttige tools</td><td>Rekentool kostprijs plat dak</td><td>Calculator "wat mag een aanvraag kosten?"</td></tr></table></div>
+<p>Natuurlijke links hebben vooral merknamen en URL's als anker. Een profiel waar 40% "dakwerker geel" als anker heeft, ziet er gekocht uit.</p>`},
+{t: 'Lokale SEO en het Google Bedrijfsprofiel', b: `
+<p>Voor Dakdec is lokale SEO waarschijnlijk het grootste rendement van deze les. Google rangschikt lokaal op <b>relevantie</b>, <b>afstand</b> en <b>bekendheid</b> (links, vermeldingen, aantal en score van reviews, organische posities). Je kan niet betalen voor een betere lokale positie.</p>
+<div class="tw"><table><tr><th>Onderdeel</th><th>Goed</th></tr>
+<tr><td>Naam</td><td>Exact de echte naam, geen zoekwoorden erbij (tegen de richtlijnen)</td></tr>
+<tr><td>Hoofdcategorie</td><td>De meest specifieke: Dakdekker</td></tr>
+<tr><td>Servicegebied</td><td>Gemeenten of regio's waar je werkt; adres verbergen als klanten niet langskomen</td></tr>
+<tr><td>Diensten</td><td>Elke dienst apart met beschrijving</td></tr>
+<tr><td>Foto's en updates</td><td>Echte werven, regelmatig nieuwe</td></tr>
+<tr><td>Reviews</td><td>Op elke review reageren</td></tr></table></div>
+<h3>Reviews</h3>
+<p>Vraag elke tevreden klant op het juiste moment (na oplevering) met een directe link of QR-code. Geen beloningen, geen review gating (enkel tevreden klanten vragen): tegen Googles beleid, en het Belgische consumentenrecht verbiedt misleidende reviews. Antwoord op elke review. Spreiding is beter dan een piek.</p>
+<div class="ex"><b class="l">Vaas & Co</b><p>Met maar 2 Google-reviews mist de winkel sociale bewijskracht in de Local Pack, terwijl de klanten erg tevreden zijn. Een reviewverzoek in de mail na aankoop en een kaartje met QR-code aan de kassa lossen dat structureel op.</p></div>
+<p><b>NAP-consistentie</b>: naam, adres, telefoon overal identiek. <b>Lokale landingspagina's</b> enkel met echte lokale inhoud (projecten, foto's, reviews uit de buurt). Honderd pagina's die enkel in gemeentenaam verschillen zijn doorway pages. Start met 5 tot 10 gemeenten.</p>`},
+{t: 'SEO en AI-zoekresultaten', b: `
+<p>In België zijn AI Overviews en AI Mode van Google beschikbaar in het Nederlands en Frans; daarnaast ChatGPT search, Perplexity, Claude en Gemini. Controleer dit regelmatig: het verandert snel.</p>
+<p>Google zelf is nuchter: <b>geen extra vereisten</b> om in AI Overviews te verschijnen. De pagina moet geïndexeerd zijn en in aanmerking komen voor een snippet; geen speciale markup of bestand. AI-functies gebruiken "query fan-out", waardoor ook pagina's buiten de top 10 kunnen verschijnen.</p>
+<div class="tw"><table><tr><th>Aanbieder</th><th>Zoekcrawler (toelaten)</th><th>Trainingscrawler (eigen keuze)</th></tr>
+<tr><td>OpenAI</td><td>OAI-SearchBot</td><td>GPTBot</td></tr><tr><td>Anthropic</td><td>Claude-SearchBot</td><td>ClaudeBot</td></tr><tr><td>Perplexity</td><td>PerplexityBot</td><td>–</td></tr><tr><td>Google</td><td>Googlebot</td><td>Google-Extended (token)</td></tr></table></div>
+<p>Controleer je CDN of beveiligingsplugin: sommige blokkeren AI-bots standaard.</p>
+<h3>Hoe je geciteerd wordt</h3>
+<ol><li>Eerst gewone SEO.</li><li>Een kop met de vraag en een antwoord van 2-4 zinnen.</li><li>Unieke feiten en cijfers.</li><li>Een sterke entiteit: consistente gegevens overal, Organization-schema met sameAs.</li><li>Actuele, gedateerde informatie.</li><li>Tekst in HTML, niet in afbeeldingen of pdf's.</li></ol>
+<p>Wie een "GEO-garantie" verkoopt, verkoopt lucht. Meet met Search Console, GA4-verwijzers (chatgpt.com, perplexity.ai, claude.ai, gemini.google.com) en een maandelijkse steekproef van 20 vaste vragen. Informatieve pagina's leveren minder kliks op; meet op leads, niet op sessies.</p>`},
+{t: 'Rapportage en verwachtingen', b: `
+<p>SEO sneuvelt in kmo's vaak op verwachtingen. Vuistregel voor een site met enige historiek:</p>
+<div class="tw"><table><tr><th>Periode</th><th>Verwachting</th></tr>
+<tr><td>Week 1-4</td><td>Technische fixes, indexering opgeschoond</td></tr>
+<tr><td>Maand 2-3</td><td>Betere titles → hogere CTR; posities 8-20 schuiven op</td></tr>
+<tr><td>Maand 4-6</td><td>Nieuwe content rankt op long tail; meer acties in het bedrijfsprofiel</td></tr>
+<tr><td>Maand 6-12</td><td>Cumulatief effect van content, links en reviews</td></tr></table></div>
+<p>Wie minder dan 6 maanden geduld heeft, investeert beter in Google Ads. Zeg dat vooraf tegen je klant.</p>
+<p>Rapporteer in drie lagen: <b>bedrijfsresultaat</b> (organische aanvragen), <b>zichtbaarheid</b> (niet-merkgebonden kliks, clusterposities, Local Pack, AI-steekproef) en <b>gezondheid</b> (indexering, CWV, fouten). Splits altijd merk en niet-merk: merkkliks stijgen door reclame, niet door SEO.</p>
+<div class="ex"><b class="l">Wat is SEO waard voor Dakdec?</b><p>Stel dat organisch na 12 maanden 8 extra gekwalificeerde aanvragen per maand oplevert: 96 per jaar × 22,75% = ± 22 opdrachten × €3.080 = ± €67.000 marge. De "vervangingswaarde" via Google Ads aan €40 per aanvraag is ± €3.840 per jaar, maar dat budget zou ook de capaciteit van de ploegen moeten volgen. Het nuttige gesprek met de zaakvoerder gaat dus over welke opdrachten je wil, niet over meer verkeer.</p></div>`}
+],
+quiz: [
+{q: 'Een pagina staat op "Ontdekt, momenteel niet geïndexeerd". Wat is de meest waarschijnlijke oorzaak op een kmo-site?', o: ['Een handmatige actie', 'Weinig interne links of veel URL\'s van lage kwaliteit, waardoor Google weinig prioriteit geeft', 'De meta description ontbreekt', 'Te weinig woorden'], a: 1, e: 'Google kent de URL maar haalde ze nog niet op. Link vanuit sterke pagina\'s, ruim dunne URL\'s op en vraag indexering aan.'},
+{q: 'Waarom combineer je robots.txt Disallow niet met noindex?', o: ['Dat mag wel', 'Google kan de pagina dan niet ophalen en ziet de noindex nooit', 'Omdat noindex trager werkt', 'Omdat Disallow de pagina verwijdert'], a: 1, e: 'Laat de pagina crawlen met noindex tot ze uit de index is.'},
+{q: '"dakwerker geel": 20 zoekopdrachten per maand, 20% CTR, 10% conversie naar aanvraag, 22,75% van aanvraag naar opdracht, €3.080 marge. Hoeveel marge per jaar?', o: ['± €340', '± €3.360', '± €33.600', '± €740'], a: 1, e: '20 × 0,2 = 4 bezoeken; × 0,1 = 0,4 aanvragen per maand = 4,8 per jaar; × 0,2275 = 1,09 opdrachten × €3.080 = ± €3.360. Voor een term die tools als "0" tonen.'},
+{q: 'Welke drempels gelden voor "goede" Core Web Vitals?', o: ['LCP ≤ 4 s, INP ≤ 500 ms, CLS ≤ 0,25', 'LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1', 'LCP ≤ 1 s, FID ≤ 100 ms, CLS ≤ 0', 'Er zijn geen vaste drempels'], a: 1, e: 'Gemeten op het 75e percentiel van echte bezoeken. INP verving FID in maart 2024.'},
+{q: 'Een collega wil FAQ-markup op alle dienstpagina\'s "voor meer ruimte in Google". Wat zeg je?', o: ['Goed idee', 'Google toont sinds mei 2026 geen FAQ-rich results meer; investeer in LocalBusiness, Breadcrumb en Article', 'FAQ-markup is verboden', 'Enkel op de homepage'], a: 1, e: 'Een FAQ-blok blijft nuttig voor lezers en AI-systemen, de markup levert geen extra ruimte op.'},
+{q: 'De zaakvoerder wil 120 gemeentepagina\'s met AI, telkens dezelfde tekst met een andere gemeentenaam. Wat is het risico?', o: ['Geen', 'Doorway pages en scaled content: Google negeert of devalueert ze, mogelijk een handmatige actie', 'Te hoge hostingkosten', 'Ze laden te traag'], a: 1, e: 'Start met 5 tot 10 gemeenten met echte lokale inhoud en breid uit op basis van resultaat.'},
+{q: 'Je wil zichtbaar zijn in ChatGPT search maar niet gebruikt worden voor training. Wat doe je?', o: ['Alle OpenAI-bots blokkeren', 'OAI-SearchBot toelaten en GPTBot blokkeren', 'GPTBot toelaten', 'Een llms.txt maken'], a: 1, e: 'Bij OpenAI zijn beide onafhankelijk. Analoog bij Anthropic: Claude-SearchBot toelaten, ClaudeBot naar keuze.'},
+{q: 'Na 4 maanden: niet-merkkliks +18%, merkkliks −5%, organische aanvragen van 6 naar 8 per maand, totaal verkeer +6%. Hoe presenteer je dit?', o: ['Totaal verkeer +6% als hoofdcijfer', 'Niet-merk en aanvragen vooraan, omgerekend naar marge, met de kanttekening dat de grootste effecten na 6-12 maanden komen', 'Zeggen dat SEO niet werkt', 'Enkel posities tonen'], a: 1, e: 'Merkverkeer wordt niet door SEO gestuurd. 24 extra aanvragen per jaar × 22,75% × €3.080 = ± €16.800 marge, terwijl het effect nog opbouwt.'},
+{q: 'Wat is een kenmerk van echte kannibalisatie in Search Console?', o: ['Twee pagina\'s die beide in de top 3 staan', 'Twee URL\'s die elkaar week na week afwisselen voor dezelfde zoekopdracht', 'Een pagina zonder vertoningen', 'Een hoge CTR'], a: 1, e: 'Homepage op 2 en dienstpagina op 4 is dubbele zichtbaarheid. Afwisseling wijst op verwarring over de beste URL.'}
+],
+exercises: [
+{t: 'Diagnose: waarom staat deze pagina niet in Google?', kind: 'Techniek', q: `<p>De nieuwe pagina /asbestverwijdering/ van Dakdec staat na vier weken niet in Google. URL-inspectie zegt "Gecrawld, momenteel niet geïndexeerd". De pagina telt 180 woorden, lijkt sterk op /hellende-daken/ en wordt enkel vanuit het menu gelinkt. Wat is je diagnose en je plan?</p>`,
+model: `<p>Google mocht crawlen en deed dat ook, maar <b>wil</b> de pagina niet indexeren: een kwaliteits- of duplicaatsignaal (fase 4). Plan: (1) maak de pagina uniek en nuttig: welke asbestdaken, wat zegt OVAM, hoe verloopt de verwijdering, eigen werffoto's, een prijsvork, FAQ; (2) interne links met beschrijvende ankertekst vanuit de homepage, /hellende-daken/ en een blogartikel; (3) Article- of LocalBusiness-context en een duidelijke H1; (4) daarna indexering aanvragen en na twee weken opnieuw inspecteren. Niet doen: dezelfde dunne pagina opnieuw indienen.</p>`},
+{t: 'Titles en meta descriptions herschrijven', kind: 'On-page', q: `<p>Schrijf een title (≤ 60 tekens) en een meta description (± 150 tekens) voor (1) de homepage van Click Performance en (2) de pagina /platte-daken/ van Dakdec.</p>`,
+model: `<p>(1) Title: "Google Ads en meting voor kmo's in Limburg | Click Performance" (± 61, iets inkorten indien nodig: "Google Ads en meting voor Limburgse kmo's | Click Performance"). Meta: "Weet wat je advertenties opleveren. Ik zet eerst je meting juist, dan je campagnes. Vaste maandprijs, maandelijks opzegbaar. Plan een gratis gesprek."</p><p>(2) Title: "Plat dak vernieuwen met isolatie | 10 jaar garantie | Dakdec". Meta: "Roofing of EPDM, met isolatie mee te nemen. Eigen ploegen in Limburg en de Kempen, 10 jaar garantie. Vraag je gratis dakinspectie aan."</p><p>Controleer de lengte in een SERP-previewtool: Google meet in pixels.</p>`},
+{t: 'Waarde van één lokale term', kind: 'Rekenen', q: `<p>"plat dak westerlo": 25 zoekopdrachten per maand, positie 3 onder een Local Pack (CTR 10%), conversie 8%, aanvraag → opdracht 22,75%, gemiddelde opdracht plat dak €14.000 aan 28% marge. Wat levert deze term per jaar op? En wat als Dakdec ook in de Local Pack staat en daar 30% van de zoekers een actie doet, waarvan 20% een aanvraag wordt?</p>`,
+model: `<p>Organisch: 25 × 0,10 = 2,5 bezoeken × 0,08 = 0,2 aanvragen per maand = 2,4 per jaar × 0,2275 = 0,55 opdrachten × (€14.000 × 0,28 = €3.920) = <b>± €2.150</b> per jaar.</p><p>Local Pack: 25 × 0,30 = 7,5 acties × 0,20 = 1,5 aanvragen per maand = 18 per jaar × 0,2275 = 4,1 opdrachten × €3.920 = <b>± €16.000</b>. Conclusie: voor lokale termen is het bedrijfsprofiel (reviews, categorie, servicegebied) vaak meer waard dan de organische pagina.</p>`}
+],
+assignment: {t: 'SEO-audit van 5 pagina\'s + zoekwoordenlijst', time: '± 2,5 uur',
+intro: `<p>Doe een SEO-audit van vijf pagina's van clickperformance.be of van Dakdec (homepage, twee diensten, contact, een blog of project). Lever een prioriteitenlijst op die je morgen kan uitvoeren.</p>`,
+steps: [
+{t: 'Indexering en techniek', d: 'Search Console: pagina-indexering, sitemaps, URL-inspectie per pagina; PageSpeed Insights voor CWV.'},
+{t: 'Zoekwoordenlijst', d: 'Minstens 30 termen uit Search Console, Keyword Planner en klantentaal; Vlaamse varianten; geclusterd.'},
+{t: 'SERP-analyse', d: 'Voor 3 prioritaire clusters: SERP-onderdelen, paginatype en invalshoek van de top 5.'},
+{t: 'Keyword map', d: 'Elk cluster één URL, met status (bestaand, herwerken, nieuw).'},
+{t: 'On-page per pagina', d: 'Title, meta, H1-H2, content, interne links, afbeeldingen, schema: wat moet anders?'},
+{t: 'Lokaal', d: 'Bedrijfsprofiel volgens de checklist, NAP-check, reviewplan.'},
+{t: 'Prioriteiten', d: 'Top 10 acties gescoord op impact en inspanning, met verwachte tijdslijn.'}],
+prompt: `Je bent mijn senior SEO-specialist. Ik volg week 4 van mijn opleiding: SEO.
+Context: ik ben zelfstandig digital marketeer met Click Performance (solo, Belgische kmo's). De audit gaat over [clickperformance.be / klant].
+Hier is mijn audit, keyword map en prioriteitenlijst: [plak]
+
+1. Klopt mijn diagnose per pagina, en mis ik iets in de juiste volgorde (kent, mag crawlen, mag indexeren, wil indexeren, rangschikt)?
+2. Zijn mijn prioriteiten juist gerangschikt op impact voor het bedrijf?
+3. Welke ene actie zou jij deze week eerst doen?
+Wees streng en concreet.`},
+terms: [['Crawlen','Googlebot ontdekt en haalt pagina\'s op.'],['Indexeren','Google analyseert en bewaart de pagina, kiest bij duplicaten een canonieke versie.'],['Canonical','Hint naar de voorkeursversie bij duplicaten.'],['noindex','Instructie om een pagina niet te indexeren; werkt enkel als Google mag crawlen.'],['Zoekintentie','Wat de zoeker wil: informatief, commercieel, transactioneel, navigationeel, lokaal.'],['SERP','De zoekresultatenpagina.'],['Long tail','Veel kleine, specifieke zoektermen die samen veel opleveren.'],['Keyword map','Elk zoekwoordcluster gekoppeld aan precies één URL.'],['Kannibalisatie','Eigen pagina\'s die elkaar afwisselen voor dezelfde zoekopdracht.'],['Core Web Vitals','LCP, INP en CLS: laadsnelheid, reactietijd en stabiliteit.'],['hreflang','Aanduiding welke taalversie bij welke taal hoort.'],['Local Pack','Kaart met drie bedrijven in de zoekresultaten.'],['NAP','Name, Address, Phone: overal identiek.'],['Review gating','Enkel tevreden klanten om een review vragen; tegen Googles beleid.'],['Doorway pages','Pagina\'s op schaal die enkel in plaatsnaam verschillen.'],['Query fan-out','AI-functies die meerdere verwante zoekopdrachten uitvoeren voor één antwoord.']]
+});
+
+(window.CP_MODULES = window.CP_MODULES || []).push({
+id: 5, short: 'CRO', title: 'Landingspagina\'s en conversie-optimalisatie', badge: 'Converter',
+time: '± 4 uur',
+lead: 'Waarom één procentpunt conversie zoveel waard is, conversieonderzoek, de anatomie van een landingspagina, formulieren, A/B-statistiek en wat je doet met weinig verkeer.',
+lessons: [
+{t: 'De economie van CRO', b: `
+<p>Conversieratio werkt als een vermenigvuldiger: alles wat je in verkeer investeert, wordt ermee vermenigvuldigd voor er leads uitkomen. Van 5% naar 7% klinkt als "maar twee procentjes", maar het is 40% meer aanvragen.</p>
+<div class="ex"><b class="l">Dakdec (illustratief)</b><div class="tw"><table><tr><th></th><th>Huidig</th><th>Na optimalisatie</th></tr>
+<tr><td>Google Ads-budget</td><td>€900</td><td>€900</td></tr>
+<tr><td>Klikken (CPC ± €2,40)</td><td>375</td><td>375</td></tr>
+<tr><td>Conversie naar aanvraag</td><td>5%</td><td>7%</td></tr>
+<tr><td>Aanvragen</td><td>± 19</td><td>± 26</td></tr>
+<tr><td>Kost per aanvraag</td><td>± €47</td><td>± €34</td></tr>
+<tr><td>Opdrachten (22,75%)</td><td>± 4,3</td><td>± 6,0</td></tr>
+<tr><td>Brutomarge (€3.080)</td><td>± €13.200</td><td>± €18.400 per maand</td></tr></table></div>
+<p>Maar let op de capaciteit: twee ploegen kunnen niet zomaar 40% meer daken leggen. Dan is de winst niet "meer opdrachten", maar <b>hetzelfde aantal aanvragen voor minder budget</b>, of strenger selecteren op de opdrachten die je wil. Ook dat is CRO.</p></div>
+<p><b>De kwaliteitsval:</b> meer leads is alleen winst als de kwaliteit gelijk blijft. Maak je het formulier zo makkelijk dat iedereen met een dakgoot vol bladeren een offerte vraagt, dan daalt het aandeel dat tekent. Meet altijd verder dan de eerste conversie: gekwalificeerde aanvraag, plaatsbezoek, getekende offerte.</p>
+<p><b>Grenzen:</b> CRO redt geen zwak aanbod. Het grootste effect komt uit de waardepropositie en het aanbod, niet uit cosmetica.</p>`},
+{t: 'Het CRO-proces en conversieonderzoek', b: `
+<p>Geen losse "27 tips", maar een cyclus: <b>onderzoek → hypothese → prioriteren → testen of doorvoeren → leren → herhalen</b>. Webanalyse vertelt je wat er gebeurt; kwalitatief onderzoek waarom. Je hebt beide nodig.</p>
+<p>Niet alles moet getest worden. Test als (a) de oplossing niet evident is, (b) een wijziging ook kan schaden en (c) je genoeg verkeer hebt. Een kapotte knop herstel je gewoon.</p>
+<h3>Onderzoek in zes delen (naar ResearchXL van CXL)</h3>
+<ol><li><b>Heuristische analyse</b>: relevantie, duidelijkheid, waarde, frictie, afleiding. Aandachtspunten, geen conclusies.</li>
+<li><b>Technische analyse</b>: conversie per browser en toestel in GA4. Converteert Safari op iPhone 1,2% en Chrome op Android 3,1%, dan is er vaak iets kapot (een cookiebanner die de knop bedekt).</li>
+<li><b>Webanalyse</b>: waar lekt de trechter? Eerst een gezondheidscheck van je meting.</li>
+<li><b>Heatmaps en opnames</b>: Microsoft Clarity is gratis en markeert rage clicks, dead clicks en quick backs. Filter op wie het formulier startte maar niet verstuurde.</li>
+<li><b>Enquêtes</b>: een on-page poll ("Wat houdt je tegen om vandaag een aanvraag te doen?") en klantenvragen. Voor een kmo zijn 40-80 antwoorden al waardevol, als signaal.</li>
+<li><b>Gebruikerstests</b>: 5 à 8 mensen hardop denkend een taak laten doen.</li></ol>
+<p>Deel elke bevinding in: <b>testen</b>, <b>instrumenteren</b> (meting ontbreekt), <b>hypothese uitwerken</b>, <b>gewoon doen</b> of <b>verder onderzoeken</b>.</p>
+<div class="ex"><b class="l">Vaas & Co (praktijk)</b><p>Voor CRO op de webshop moet de omzetmeting kloppen. Zolang GA4 €0 omzet toonde, was elke conversieanalyse waardeloos. Instrumenteren kwam eerst, optimaliseren daarna.</p></div>`},
+{t: 'LIFT en Fogg: twee diagnose-instrumenten', b: `
+<p>Het <b>LIFT-model</b> (WiderFunnel): de <b>waardepropositie</b> centraal, versterkt door <b>relevantie</b>, <b>duidelijkheid</b> en <b>urgentie</b>, afgeremd door <b>angst</b> en <b>afleiding</b>.</p>
+<div class="tw"><table><tr><th>Factor</th><th>Diagnosevraag</th><th>Click Performance-voorbeeld</th></tr>
+<tr><td>Waardepropositie</td><td>Waarom dit en niet de concurrent of niets doen?</td><td>"Weet wat je ads opleveren" is sterker dan "online marketing"</td></tr>
+<tr><td>Relevantie</td><td>Sluit de pagina aan bij de advertentie of zoekterm?</td><td>Advertentie over "Google Ads voor vakmensen" landt op de algemene homepage</td></tr>
+<tr><td>Duidelijkheid</td><td>Begrijp ik in 5 seconden wat, voor wie, wat te doen?</td><td>"Uw digitale partner" zegt niets</td></tr>
+<tr><td>Urgentie</td><td>Waarom nu?</td><td>Echte: "je betaalt nu elke maand zonder meting". Geen nep-timer</td></tr>
+<tr><td>Angst</td><td>Wat maakt me ongerust?</td><td>"Zit ik vast aan een contract?" "Wat kost het echt?"</td></tr>
+<tr><td>Afleiding</td><td>Wat trekt weg van de hoofdactie?</td><td>Volledige navigatie, chatpop-up op de boekingspagina</td></tr></table></div>
+<h3>Fogg: B = MAP</h3>
+<p>Gedrag ontstaat als <b>motivatie</b>, <b>vermogen</b> (hoe makkelijk) en een <b>prompt</b> samenkomen. Motivatie en gemak compenseren elkaar: wie water door het plafond ziet komen, vult zelfs een lang formulier in; wie "eens wil kijken", haakt af bij elke drempel.</p>
+<div class="ex"><b class="l">Dakdec</b><ul><li><b>Motivatie:</b> twijfel over herstellen of vernieuwen → uitleg met foto's en een prijsvork.</li>
+<li><b>Vermogen:</b> formulier met 9 velden incl. dakoppervlakte → stap 1 enkel postcode en type dak, foto's later.</li>
+<li><b>Prompt:</b> enige knop helemaal onderaan → CTA na elke overtuigende sectie en een sticky knop op gsm.</li></ul></div>
+<p>Is je doelgroep sterk gemotiveerd en haakt ze toch af, dan zit het probleem bijna altijd in vermogen of prompt.</p>`},
+{t: 'Anatomie van een landingspagina', b: `
+<p>Een landingspagina heeft één doel en sluit aan bij de bron (<b>message match</b>). Uitgewerkt voor Dakdec /platte-daken, met verkeer van zoektermen als "plat dak vernieuwen limburg":</p>
+<div class="tw"><table><tr><th>#</th><th>Sectie</th><th>Inhoud Dakdec</th></tr>
+<tr><td>1</td><td>Hero</td><td>Kop: "Plat dak vernieuwen in Limburg en de Kempen". Subkop: "Roofing of EPDM, isolatie mee te nemen, 10 jaar garantie. Eigen ploegen." CTA: "Plan je gratis dakinspectie". Echte werffoto.</td></tr>
+<tr><td>2</td><td>Vertrouwensbalk</td><td>Google-score met aantal reviews, garantie, regio</td></tr>
+<tr><td>3</td><td>Probleem en oplossing</td><td>"Lekt je plat dak na elke bui, of is de roofing op?" Drie voordelen in gewone taal</td></tr>
+<tr><td>4</td><td>Hoe werkt het</td><td>Aanvraag → inspectie met foto's → vaste offerte → uitvoering → oplevering met garantiebewijs</td></tr>
+<tr><td>5</td><td>Prijsindicatie</td><td>Vork per m² per systeem, met wat de prijs bepaalt</td></tr>
+<tr><td>6</td><td>Bewijs</td><td>2-3 projecten met gemeente, foto's voor/na, korte klantuitspraak</td></tr>
+<tr><td>7</td><td>Bezwaren / FAQ</td><td>Hoe lang duurt het? Kan isolatie mee? Premie? Wat als het toch lekt?</td></tr>
+<tr><td>8</td><td>Herhaalde CTA met formulier</td><td>Kort formulier, telefoonnummer als alternatief</td></tr>
+<tr><td>9</td><td>Footer light</td><td>Contact, privacy, geen volledige navigatie</td></tr></table></div>
+<p><b>Voor:</b> "Welkom bij Dakdec, uw partner in dakwerken" met "Meer info". <b>Na:</b> zoekterm in de kop, wat je krijgt, en een knop die de volgende stap beschrijft. "Gratis inspectie" voelt als een kleinere stap dan "offerte aanvragen".</p>
+<p><b>Lang of kort?</b> Hoe hoger prijs, risico en onbekendheid, hoe meer uitleg nodig. Een dak van €11.000 vraagt een lange pagina; een gratis checklist een korte. Lengte is geen probleem zolang elke sectie een vraag beantwoordt.</p>`},
+{t: 'Formulieren, vertrouwen, mobiel en snelheid', b: `
+<h3>Formulieren</h3>
+<ol><li>Vraag enkel wat je nu nodig hebt: wat doet de klant met dit veld in de eerste 48 uur?</li><li>Multi-step bij veel velden: makkelijke vragen eerst, contactgegevens laatst. Meet per stap.</li><li>Labels boven het veld, geen verdwijnende placeholder.</li><li>Juiste invoertypes en autocomplete.</li><li>Duidelijke foutmeldingen: "Vul een Belgisch gsm-nummer in, bv. 0470 12 34 56".</li><li>Microcopy bij de knop: "We bellen je binnen 1 werkdag. Vrijblijvend."</li><li>Kwalificatie als filter, niet als drempel.</li></ol>
+<h3>Vertrouwen</h3>
+<p>Reviews met aantal en bron, specifieke klantverhalen, echte labels, concrete garanties, controleerbare cijfers. Sinds de Europese Omnibusrichtlijn moet je bij consumentenreviews aangeven of en hoe je controleert dat ze echt zijn; nepreviews en selectief verwijderen zijn oneerlijke handelspraktijken.</p>
+<h3>Mobiel en snelheid</h3>
+<p>CTA zichtbaar of sticky, klikbaar telefoonnummer (en meet die klik als conversie), grote tikdoelen, geen pop-ups die alles bedekken. Core Web Vitals: LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1. Snelle winst op WordPress: afbeeldingen comprimeren naar WebP, hero niet lazy-loaden, ongebruikte scripts weg.</p>
+<div class="ex"><b class="l">Vaas & Co: e-commerce in België</b><p>Bancontact is voor veel Belgische consumenten de standaard: toon het prominent. Toon totale kosten inclusief verzending zo vroeg mogelijk: onverwachte kosten in de checkout behoren steevast tot de belangrijkste afhaakredenen (Baymard). Gastcheckout, levertijd en retourbeleid zichtbaar. En voor een winkel met fysieke vestiging: "afhalen in de winkel" als optie.</p></div>`},
+{t: 'Leadgeneratie, e-commerce en de conversie na de conversie', b: `
+<div class="tw"><table><tr><th></th><th>Webshop (Vaas & Co)</th><th>Leadgeneratie (Dakdec)</th><th>Dienstverlener (Click Performance)</th></tr>
+<tr><td>Primaire conversie</td><td>Aankoop</td><td>Aanvraag, telefoon</td><td>Geboekte kennismaking</td></tr>
+<tr><td>Echte doelconversie</td><td>Marge, herhaalaankoop</td><td>Getekende opdracht</td><td>Beheerklant die blijft</td></tr>
+<tr><td>Knelpunten</td><td>Verzendkosten laat, betaalmethodes</td><td>Te lange formulieren, geen prijsindicatie, trage opvolging</td><td>Vage belofte, geen prijs, angst om vast te zitten</td></tr>
+<tr><td>Eerst checken</td><td>Bancontact, gastcheckout</td><td>Werkt het formulier op gsm? Wordt binnen 1 werkdag gebeld?</td><td>Prijs zichtbaar? Boeking in 2 klikken?</td></tr></table></div>
+<p><b>De vergeten conversie na de conversie:</b> een aanvraag die na drie dagen gebeld wordt, heeft intussen twee andere dakwerkers gecontacteerd. Een bedankpagina die meteen een tijdslot voor de inspectie laat kiezen, of een automatische bevestiging met "we bellen je morgen voor 12 uur", is vaak meer waard dan een betere hero.</p>
+<div class="ex cp"><b class="l">Click Performance</b><p>Je boekingspagina is je landingspagina. Toon wat er in de 30 minuten gebeurt ("we kijken samen in je account, je krijgt drie concrete tips"), wie je zal spreken (foto), de prijs van een opstart en beheer, en "maandelijks opzegbaar". Zo verlaag je angst en verhoog je de kwaliteit van de gesprekken.</p></div>`},
+{t: 'Hypotheses, prioriteren en een experimentlog', b: `
+<p><b>Sjabloon:</b> Omdat we [observatie] zagen, verwachten we dat [verandering] voor [pagina/doelgroep] leidt tot [effect op primaire metriek]. We weten dat het klopt als [metriek] na [periode] [richting en grootte] verandert.</p>
+<div class="ex"><b class="l">Dakdec, hypothese I-01</b><p>Omdat Clarity-opnames tonen dat 6 op 10 bezoekers die het formulier starten afhaken bij "dakoppervlakte in m²", en drie klanten aan de telefoon zeiden dat ze dat niet wisten, verwachten we dat het weglaten van dat veld (en vragen naar een foto na het eerste contact) de aanvragen via /platte-daken/ met minstens 30% verhoogt, zonder dat het aandeel gekwalificeerde aanvragen daalt.</p></div>
+<p>Een goede hypothese is falsifieerbaar, bevat een <b>guardrail</b> (kwaliteit) en zegt waarom.</p>
+<h3>Prioriteren</h3>
+<ul><li><b>PIE</b>: potential, importance, ease. Simpel, subjectief.</li><li><b>ICE</b>: impact, confidence, ease. Snel, gevoelig voor onderbuikgevoel.</li><li><b>PXL</b> (CXL): ja/nee-vragen (boven de vouw? opvallend in 5 s? veel verkeer? gesteund door test, enquête, heatmap of analytics?) plus gemak. Beloont bewijs, daarom betrouwbaarder.</li></ul>
+<h3>Experimentlog</h3>
+<p>Elke test én elke doorgevoerde wijziging in één sheet: ID, hypothese, bewijs, pagina, primaire metriek en guardrails, steekproef en duur, datums, resultaat met interval, beslissing, leerpunt, screenshots. Zonder log herhaal je over twee jaar dezelfde test.</p>`},
+{t: 'A/B-testen: statistiek voor marketeers', b: `
+<p>Vier knoppen: <b>baseline</b>, <b>minimaal detecteerbaar effect (MDE)</b>, <b>significantie</b> (α, meestal 5%) en <b>power</b> (meestal 80%).</p>
+<p>Een p-waarde van 0,03 betekent: als er geen verschil was, zou je dit verschil in ± 3% van de gevallen toch zien. Het betekent <b>niet</b> "97% kans dat B beter is", en zegt niets over de grootte. Kijk naar het betrouwbaarheidsinterval.</p>
+<p>Lage power doet je winnaars missen, en een toevallige winnaar is bijna altijd overschat (de "winner's curse").</p>
+<div class="ex"><b class="l">Steekproef voor Dakdec</b><p>n per variant ≈ 7,84 × [p1(1−p1) + p2(1−p2)] / (p2 − p1)².</p><p>Baseline 5%, MDE +30% (naar 6,5%): 7,84 × (0,0475 + 0,0608) / 0,000225 ≈ <b>3.800 per variant</b>, 7.600 in totaal. De pagina krijgt ± 600 bezoekers per maand: <b>ruim een jaar</b>. Niet haalbaar.</p></div>
+<ul><li>Minstens twee volle weken, altijd in hele weken; niet langer dan zes à acht weken.</li><li><b>Peeking</b>: dagelijks kijken en stoppen bij "significant" verhoogt de kans op een vals positief sterk. Kijken mag om fouten te zien, beslissen niet (tenzij je tool sequentiële statistiek gebruikt).</li><li><b>Sample ratio mismatch</b>: 50/50 ingesteld maar 10.400 tegen 9.300? Technisch probleem: vertrouw het resultaat niet.</li><li>Eén primaire metriek, enkele guardrails; achteraf segmenteren is een nieuwe hypothese.</li></ul>
+<p>Google Optimize stopte in 2023; GA4 test zelf niet. Opties: VWO, Convert, AB Tasty, Kameleoon, of Google Ads-experimenten voor een andere eind-URL. Testtools mogen in de EER doorgaans pas na toestemming draaien.</p>`},
+{t: 'Weinig verkeer? Zo pak je het aan', b: `
+<p>De realiteit van de meeste Vlaamse kmo's en van al je klanten.</p>
+<ol><li><b>Test grote veranderingen</b>: een andere waardepropositie of aanbod, geen knopkleur.</li>
+<li><b>Test hoger in de trechter</b>: klikken op de CTA hebben een hogere baseline. Enkel nuttig als ze samenhangen met de echte conversie.</li>
+<li><b>Combineer pagina's</b>: dezelfde wijziging op alle dienstpagina's tegelijk.</li>
+<li><b>Accepteer meer onzekerheid</b> (90% of grotere MDE) als het risico klein is. Beslis vooraf.</li>
+<li><b>Valideer kwalitatief</b>: 5 gebruikers, een 5-secondentest.</li>
+<li><b>Implementeer en monitor</b>: voor/na vergelijken, rekening houdend met seizoen en campagnes. Geen bewijs, wel beter dan niets.</li></ol>
+<div class="ex"><b class="l">Implementatieplan I-01 voor Dakdec (in plaats van een A/B-test)</b><ul>
+<li><b>Wijziging:</b> veld "dakoppervlakte" weg, formulier in twee stappen, sticky belknop op gsm, prijsvork en drie projecten op /platte-daken/.</li>
+<li><b>Voormeting:</b> 8 weken: sessies, formulierstarts, verzonden aanvragen, telefoonklikken, % gekwalificeerd in de offertelijst.</li>
+<li><b>Nameting:</b> 8 weken, zelfde metingen; vergelijk ook met dezelfde periode vorig jaar.</li>
+<li><b>Context noteren:</b> budgetwijzigingen, stormen, seizoen.</li>
+<li><b>Beslisregel:</b> stijgen de aanvragen en blijft het aandeel gekwalificeerd gelijk, dan behouden; daalt de kwaliteit, dan het veld "type werk" scherper maken.</li></ul></div>`},
+{t: 'Toegankelijkheid: wet en conversiehefboom', b: `
+<p>De <b>European Accessibility Act</b> geldt sinds 28 juni 2025. Ze raakt diensten van elektronische handel aan consumenten: webshops, online ticketing, abonnementen. B2B-platformen en puur informatieve sites vallen erbuiten. De norm is EN 301 549, die voor web verwijst naar <b>WCAG 2.1 AA</b>, plus een toegankelijkheidsverklaring. Toezicht ligt bij de FOD Economie.</p>
+<p><b>Micro-ondernemingen</b> (minder dan 10 werknemers en omzet of balans tot €2 miljoen) krijgen in België voor e-handel volgens VLAIO uitstel tot 28 juni 2030, geen volledige vrijstelling. Laat de precieze situatie bevestigen door de FOD Economie of een jurist.</p>
+<div class="tw"><table><tr><th></th><th>Vaas & Co</th><th>Dakdec</th><th>Click Performance</th></tr>
+<tr><td>Online contract met consument?</td><td>Ja, webshop</td><td>Nee, aanvraag → offerte</td><td>Nee, B2B</td></tr>
+<tr><td>Gevolg</td><td>Valt eronder; als micro-onderneming wellicht uitstel tot 2030. Nu al starten</td><td>Waarschijnlijk buiten de strikte definitie</td><td>Buiten de EAA</td></tr></table></div>
+<p>Toegankelijkheid is ook CRO: duidelijke labels, contrast (een gsm in de zon), foutmeldingen in tekst, toetsenbordnavigatie. Een ouder publiek, zoals veel eigenaars die hun dak laten vernieuwen, heeft er direct baat bij.</p>
+<div class="ex tip"><b class="l">Check in 15 minuten</b><ol><li>Pagina en formulier enkel met Tab en Enter.</li><li>Zoom naar 200%.</li><li>Contrast min. 4,5:1.</li><li>Elk veld een zichtbaar label, fouten in tekst.</li><li>Alt-teksten, cookiebanner sluitbaar met toetsenbord.</li><li>Lighthouse of WAVE als start.</li></ol></div>
+<p>"Toegankelijkheidsoverlays" (één script dat alles zou oplossen) worden door experts afgeraden: herstel de code zelf.</p>`}
+],
+quiz: [
+{q: 'Click Performance betaalt €150 per maand voor 60 klikken naar de boekingspagina, die aan 5% converteert. Wat is de kost per kennismaking, en wat bij 8%?', o: ['€50 → €31', '€25 → €15', '€75 → €40', '€50 → €40'], a: 0, e: '60 × 5% = 3 gesprekken: €50 per gesprek. Bij 8%: 4,8 gesprekken, ± €31. Controleer wel of het nog gesprekken met je ICP zijn.'},
+{q: 'Wat betekent een p-waarde van 0,04?', o: ['96% kans dat B beter is', 'Als er geen verschil was, zou je dit verschil in ± 4% van de gevallen toch zien', 'Het effect is 4%', 'De test moet nog 4 dagen lopen'], a: 1, e: 'Ze zegt niets over de grootte van het effect. Kijk naar het betrouwbaarheidsinterval.'},
+{q: 'Je collega ziet na drie dagen "+35%, 96% significant" en wil de variant doorvoeren. Wat zeg je?', o: ['Doen, het is significant', 'Niet doen: te kleine steekproef, geen volle week, en peeking verhoogt de kans op een vals positief', 'Nog één dag wachten', 'Het percentage halveren'], a: 1, e: 'Laat de test lopen tot de vooraf berekende steekproef en duur, tenzij je tool sequentiële statistiek gebruikt.'},
+{q: 'Je stelde 50/50 in, maar A kreeg 12.400 en B 11.100 bezoekers. Wat is er aan de hand?', o: ['Normaal toeval', 'Een sample ratio mismatch: wellicht een technisch probleem; vertrouw het resultaat niet', 'B is beter', 'A is beter'], a: 1, e: 'Zoek de oorzaak (trager laden, redirect, bots, consent), herstel en start opnieuw.'},
+{q: 'Bezoekers bekijken de prijzen, scrollen naar het formulier en haken af bij een verplicht veld "dakoppervlakte in m²". Welk element van B = MAP schiet tekort?', o: ['Motivatie', 'Vermogen (ability)', 'Prompt', 'Geen enkel'], a: 1, e: 'De motivatie is er. Verlaag de drempel: veld weg of optioneel, of vraag later een foto.'},
+{q: 'Waarom vindt CXL PXL betrouwbaarder dan PIE?', o: ['PXL is sneller', 'PXL gebruikt vooral ja/nee-criteria en beloont bewijs uit onderzoek', 'PXL kijkt enkel naar verkeer', 'PIE is verouderd'], a: 1, e: 'Minder ruimte voor subjectieve inschattingen. Een idee zonder steun uit onderzoek scoort lager.'},
+{q: 'Vaas & Co verkoopt online aan consumenten, met minder dan 10 werknemers en minder dan €2 miljoen omzet. Geldt de European Accessibility Act?', o: ['Nee, nooit voor kleine winkels', 'Ja, als e-handel aan consumenten; als micro-onderneming in België volgens VLAIO uitstel tot 28 juni 2030', 'Ja, met boetes vanaf morgen', 'Enkel voor de fysieke winkel'], a: 1, e: 'Start nu al met WCAG 2.1 AA en een toegankelijkheidsverklaring, en laat de situatie bevestigen door de FOD Economie of een jurist.'},
+{q: 'De offertepagina van Dakdec krijgt 600 bezoekers per maand aan 5%. De zaakvoerder wil A/B-testen. Wat adviseer je?', o: ['Een test op knopkleur', 'Conversieonderzoek, evidente frictie meteen oplossen, kwalitatief valideren en voor/na monitoren in het experimentlog', 'Niets veranderen', 'Meer budget'], a: 1, e: 'Zelfs +30% detecteren vraagt ± 7.600 bezoekers, meer dan een jaar. Test eventueel sitebreed of op een micro-conversie.'},
+{q: 'Wat is "de conversie na de conversie" bij leadgeneratie?', o: ['Een tweede formulier', 'De opvolging: hoe snel en goed een aanvraag gebeld en gepland wordt', 'Een retargetingcampagne', 'De bedankpagina-URL'], a: 1, e: 'Een aanvraag die na drie dagen gebeld wordt, heeft al andere dakwerkers gecontacteerd. Een tijdslot op de bedankpagina kan meer opleveren dan een betere hero.'}
+],
+exercises: [
+{t: 'LIFT-analyse van je boekingspagina', kind: 'Diagnose', q: `<p>Analyseer de boekingspagina van clickperformance.be (of de offertepagina van Dakdec) met LIFT. Noteer per factor wat positief en negatief scoort, en kies de drie belangrijkste verbeteringen. Gebruik eventueel Clarity-opnames.</p>`,
+model: `<p>Typische bevindingen bij een dienstverlener: <b>waardepropositie</b> te algemeen ("online marketing"), <b>duidelijkheid</b> mist wat er in het gesprek gebeurt, <b>angst</b> rond prijs en contract niet weggenomen, <b>afleiding</b> door volledige navigatie. Top 3: (1) kop en subkop rond "weet wat je ads opleveren" met wat je na 30 minuten weet; (2) prijs opstart en beheer plus "maandelijks opzegbaar" bij de knop; (3) navigatie weg, één CTA, foto van jou. Elk punt met de bron (heuristiek, opname of gesprek).</p>`},
+{t: 'Schrijf een hypothese met guardrail', kind: 'Hypothese', q: `<p>Schrijf voor Vaas & Co een volledige hypothese volgens het sjabloon, op basis van deze observatie: 40% van de checkouts wordt verlaten op de verzendstap, en in een poll antwoordde de helft "ik wist niet dat verzending €6,95 kost".</p>`,
+model: `<p>"Omdat 40% van de checkouts op de verzendstap wordt verlaten en de helft van de pollrespondenten de verzendkost pas daar ontdekte, verwachten we dat het tonen van de verzendkost en de grens voor gratis verzending op de productpagina en in het winkelmandje het aantal voltooide bestellingen met minstens 15% verhoogt, zonder dat de gemiddelde orderwaarde daalt (guardrail). We weten dat het klopt als het checkout-afhaakpercentage op de verzendstap na 6 weken daalt en het aantal bestellingen stijgt." Met weinig verkeer: doorvoeren als no-regret en voor/na monitoren.</p>`},
+{t: 'Steekproefgrootte berekenen', kind: 'Rekenen', q: `<p>De Lightspeed-checkout van Vaas & Co converteert 40% van de checkout-starters naar een bestelling, met ± 150 checkout-starts per maand. Hoeveel starts per variant heb je nodig om een relatieve stijging van 20% (naar 48%) te detecteren (α 5%, power 80%)? Is een test haalbaar?</p>`,
+model: `<p>p1 = 0,40, p2 = 0,48. p1(1−p1) = 0,24; p2(1−p2) = 0,2496; som 0,4896. (p2 − p1)² = 0,0064. n ≈ 7,84 × 0,4896 / 0,0064 ≈ <b>600 per variant</b>, 1.200 in totaal: ± 8 maanden bij 150 starts per maand.</p><p>Niet haalbaar binnen een redelijke testduur (seizoenen, Interior Days, cookieverlies). Tip: een hoge baseline helpt enorm (vergelijk met 5%), maar het volume blijft te klein. Voer de wijziging door als het risico klein is en monitor voor/na.</p>`}
+],
+assignment: {t: 'CRO-audit en implementatieplan', time: '± 2,5 uur',
+intro: `<p>Doe een CRO-audit van één landingspagina: de boekingspagina van Click Performance, of /platte-daken/ van Dakdec. Met weinig verkeer wordt je eindproduct geen A/B-test maar een onderbouwd implementatieplan met voor/na-meting.</p>`,
+steps: [
+{t: 'Meting controleren', d: 'Komen alle conversies (formulier, telefoon, boeking) correct binnen in GA4 en Ads?'},
+{t: 'Heuristiek en techniek', d: 'LIFT per sectie; conversie per toestel en browser; CWV.'},
+{t: 'Gedrag', d: 'Clarity installeren of openen: 20 opnames van formulierstarters bekijken, rage en dead clicks noteren.'},
+{t: 'Stem van de klant', d: 'Een poll op de pagina of 3 korte gesprekken met recente aanvragers.'},
+{t: 'Bevindingen indelen en prioriteren', d: 'Vijf bakken; PXL-score voor de top 8.'},
+{t: 'Hypotheses en implementatieplan', d: 'Drie hypotheses met guardrail; een plan met voor- en nameting, context en beslisregel.'},
+{t: 'Toegankelijkheidscheck', d: 'De check in 15 minuten, met de gevonden problemen.'}],
+prompt: `Je bent mijn senior CRO-specialist. Ik volg week 5 van mijn opleiding: landingspagina's en CRO.
+Context: ik ben zelfstandig digital marketeer met Click Performance. De audit gaat over [pagina, verkeer per maand, huidige conversie].
+Hier is mijn audit, mijn PXL-prioritering en mijn implementatieplan: [plak]
+
+1. Volgen mijn hypotheses echt uit het onderzoek, of zijn het meningen?
+2. Is mijn voor/na-meting verdedigbaar, en welke vertekening mis ik (seizoen, budget, weer)?
+3. Welke wijziging zou jij als eerste doorvoeren, en waarom?
+Wees streng en concreet.`},
+terms: [['Conversieratio','Aandeel bezoekers dat de gewenste actie uitvoert.'],['Message match','Aansluiting tussen advertentie of zoekterm en de landingspagina.'],['LIFT-model','Waardepropositie versterkt door relevantie, duidelijkheid, urgentie; afgeremd door angst en afleiding.'],['B = MAP','Fogg: gedrag als motivatie, vermogen en prompt samenkomen.'],['ResearchXL','Conversieonderzoek uit zes bronnen (CXL).'],['Rage click','Herhaald klikken uit frustratie.'],['Hypothese','Observatie, verandering, verwacht effect en verklaring; falsifieerbaar.'],['Guardrail-metriek','Metriek die niet mag verslechteren, bv. leadkwaliteit.'],['PXL','Prioriteringsmodel van CXL dat bewijs beloont.'],['MDE','Minimaal detecteerbaar effect.'],['Power','Kans om een echt effect van minstens de MDE te vinden.'],['Peeking','Tussentijds stoppen bij significantie; verhoogt vals positieven.'],['Sample ratio mismatch','Verdeling wijkt af van de ingestelde verhouding: technisch probleem.'],['Experimentlog','Register van alle tests en wijzigingen met resultaat en leerpunt.'],['EAA','European Accessibility Act, sinds 28 juni 2025.'],['WCAG 2.1 AA','Toegankelijkheidsnorm waar EN 301 549 naar verwijst.']]
+});
+
+(window.CP_MODULES = window.CP_MODULES || []).push({
+id: 6, short: 'Google Ads', title: 'Google Ads', badge: 'Biedmeester',
+time: '± 5 uur',
+lead: 'Wanneer Google Ads rendeert, de campagnetypes van 2026, structuur, veiling, zoekwoorden, RSA\'s, conversiemeting met leadwaarde, biedstrategie, budget en audit.',
+lessons: [
+{t: 'Wanneer is Google Ads zinvol?', b: `
+<p>Search werkt het best als er al vraag bestaat. Je koopt geen aandacht, maar een plaats in een bestaand beslissingsmoment. Vijf voorwaarden:</p>
+<div class="tw"><table><tr><th>Voorwaarde</th><th>Dakdec</th><th>Click Performance</th></tr>
+<tr><td>Zoekvraag</td><td>Ja: plat dak, dakwerker, lekkage, isolatie</td><td>Klein: "google ads beheer limburg" heeft weinig volume</td></tr>
+<tr><td>Economie</td><td>Ruim: ± €3.080 marge per opdracht</td><td>Ja, met CLV (€8.100) gerekend</td></tr>
+<tr><td>Landingspagina</td><td>Per dienst opgebouwd in de opstart</td><td>Boekingspagina, te verbeteren (week 5)</td></tr>
+<tr><td>Meetbaarheid</td><td>Formulier, telefoon, offline opvolging nodig</td><td>Boeking meetbaar</td></tr>
+<tr><td>Opvolging</td><td>Kritisch: terugbellen binnen 1 werkdag</td><td>Jij zelf</td></tr></table></div>
+<p>Is een voorwaarde zwak, los dat eerst op: meer budget op een slechte pagina of trage opvolging vergroot het verlies.</p>
+<p><b>Break-even kost per lead</b> = brutomarge per klant × conversie lead → klant.</p>
+<div class="ex"><b class="l">Dakdec</b><p>€3.080 × 22,75% = <b>± €700 per gekwalificeerde aanvraag</b>. Dat is het plafond, niet het doel. In week 1 kwam je, na saleskost en een veilige 3:1-ratio, op een werkbaar maximum van ± €160. Vandaag kost een aanvraag ± €40: er is ruimte, als de ploegen volgen.</p></div>
+<p><b>Niet de eerste keuze</b> bij een budget onder ± €500 per maand in een competitieve sector (te weinig conversies om te leren), bij een lange cyclus zonder offline data, of bij een impulsief, visueel product (dan vaak eerst Meta).</p>
+<div class="ex cp"><b class="l">Click Performance</b><p>Met €150 per maand en weinig zoekvolume is Google Ads voor jezelf een aanvulling, geen fundament: één strakke Search-campagne op koopintentie, exact en woordgroep, geen Smart Bidding-ambities. Je netwerk en partners doen het zware werk (week 1).</p></div>`},
+{t: 'De campagnetypes in 2026', b: `
+<div class="tw"><table><tr><th>Type</th><th>Waarvoor</th><th>Dakdec</th><th>Vaas & Co</th></tr>
+<tr><td>Search (met of zonder AI Max)</td><td>Bestaande vraag oogsten</td><td>Kern</td><td>Merk + niet-merk</td></tr>
+<tr><td>Performance Max</td><td>Conversies over alle kanalen</td><td>Pas met goede meting en beeldmateriaal</td><td>Met productfeed, als de omzetmeting klopt</td></tr>
+<tr><td>Demand Gen</td><td>Vraag creëren, remarketing</td><td>Werfvideo's (test)</td><td>Remarketing, Interior Days</td></tr>
+<tr><td>Shopping</td><td>Producten uit een feed</td><td>–</td><td>Ja, via Merchant Center</td></tr>
+<tr><td>Display</td><td>Wordt uitgefaseerd naar Demand Gen</td><td>Niet starten</td><td>Niet starten</td></tr></table></div>
+<p><b>AI Max</b> is een optielaag op Search met drie functies: <b>zoektermmatching</b> (extra zoekopdrachten via brede overeenkomst en keywordless), <b>tekstaanpassing</b> (Google schrijft koppen) en <b>uitbreiding van de eind-URL</b> (Google kiest de landingspagina). Met controles: merk- en URL-inclusies en -uitsluitingen, locaties per advertentiegroep, tekstrichtlijnen. DSA gaat erin op; migreer gecontroleerd met een 50/50-experiment.</p>
+<p><b>PMax</b> is geen zwarte doos meer: kanaalprestaties, volledig zoektermenrapport, uitsluitingszoekwoorden, assetstatistieken. Let op: sinds 15 juni 2026 telt de productrapportage alle PMax-netwerken mee, wat een eenmalige sprong gaf. Een meetwijziging, geen verbetering.</p>
+<div class="ex"><b class="l">Vaas & Co (praktijk)</b><p>De winkel draaide twee oude <b>Slimme campagnes</b>: €239 uitgegeven, <b>84% van de klikken uit het partnernetwerk</b> (apps en sites, nauwelijks koopintentie), en een advertentie afgekeurd wegens "bestemming werkt niet" (een 404). Nieuwe Smart-campagnes aanmaken kan sinds augustus 2026 niet meer. De vervanging: een zoekcampagne merk + niet-merk met een werkende eind-URL, daarna Shopping zodra de omzetmeting klopt.</p></div>`},
+{t: 'Structuur, merk en targeting', b: `
+<p>De grootste structuurfout is <b>versnippering</b>. Smart Bidding leert per campagne; een campagne met 3 conversies per maand leert niets. Streef naar ± 30 conversies per campagne per 30 dagen voor doel-CPA. Splits enkel als je een andere instelling nodig hebt (budget, doel, taal, regio, uitsluitingen).</p>
+<p><b>Campagne = budget en doel, advertentiegroep = thema en boodschap.</b></p>
+<div class="ex"><b class="l">Dakdec (€900 per maand, ± 24 conversies)</b><div class="tw"><table><tr><th>Campagne</th><th>Advertentiegroepen</th><th>Bieding</th><th>Budget</th></tr>
+<tr><td>S – Merk</td><td>Dakdec, Dakdec reviews</td><td>Handmatige CPC</td><td>€30</td></tr>
+<tr><td>S – Dakwerken – NL</td><td>Plat dak · Hellend dak · Isolatie · Asbest · Lekkage</td><td>Conversies maximaliseren</td><td>€870</td></tr></table></div>
+<p>Waarom niet vijf campagnes? Met ± 24 conversies per maand zou elke campagne te weinig leren. Splitsen kan later, als plat dak een eigen seizoen of doel krijgt.</p></div>
+<h3>Merkcampagnes</h3>
+<p>Voor: concurrenten op je naam, controle over de boodschap, lage CPC. Tegen: je betaalt voor klikken die je organisch kreeg, en merkconversies flatteren je CPA. Test: 3-4 weken uit buiten een seizoenspiek en vergelijk het totaal aantal merkleads. Sluit je merknaam altijd uit in generieke campagnes en in PMax.</p>
+<h3>Locatie en taal</h3>
+<p>Kies <b>Aanwezigheid</b> in plaats van "aanwezigheid of interesse" voor lokale diensten, en controleer na 2 weken het rapport gebruikerslocatie. Voor Dakdec: Limburg plus Geel, Meerhout en Westerlo. Sinds eind september 2026 verdwijnt de taalinstelling voor Search: Google bepaalt de taal zelf. Houd aparte campagnes per taal als je Frans adverteert, en zorg dat advertentie en pagina in dezelfde taal zijn.</p>`},
+{t: 'De veiling, Ad Rank en kwaliteitsscore', b: `
+<p>Wie het hoogst biedt, wint niet automatisch. Ad Rank hangt af van je bod, de kwaliteit van advertentie en pagina, minimumdrempels, concurrentie, context (zoekterm, locatie, toestel, tijdstip) en de verwachte impact van assets. Je betaalt meestal wat nodig is om de partij onder je te verslaan.</p>
+<p>De <b>kwaliteitsscore</b> (1-10) is een diagnose per zoekwoord, <b>geen input in de veiling</b> (Google zegt het letterlijk). Ze vat drie componenten samen:</p>
+<ul><li><b>Verwachte CTR</b>: generieke koppen → zoekterm in de kop, concreet voordeel.</li><li><b>Advertentierelevantie</b>: te veel thema's in één groep → splitsen op intentie.</li><li><b>Ervaring op de landingspagina</b>: homepage als bestemming, trage mobiele site → pagina per dienst.</li></ul>
+<div class="ex"><b class="l">Dakdec</b><p>"plat dak vernieuwen" had score 4 met landingspagina-ervaring "onder gemiddeld": de advertentie leidde naar de homepage. Na een eigen pagina /platte-daken/ met prijsvork, projecten en een kort formulier steeg de score naar 7. Belangrijker: de conversie verdubbelde, dus de kost per aanvraag halveerde. Gebruik de score als diagnose, niet als KPI.</p></div>`},
+{t: 'Zoekwoorden, matchtypes en uitsluitingen', b: `
+<p>Matchtypes gaan nu over betekenis, niet over woorden:</p>
+<ul><li><b>Exact</b> [plat dak vernieuwen]: zelfde betekenis ("vernieuwen plat dak", "plat dak laten vernieuwen").</li>
+<li><b>Woordgroep</b> "plat dak vernieuwen": bevat de betekenis, ook specifieker ("plat dak vernieuwen prijs geel").</li>
+<li><b>Breed</b>: gerelateerd, ook zonder de woorden ("roofing zelf leggen", "dakgoot vervangen").</li></ul>
+<p><b>Keuze:</b> onder ± 30 conversies per maand of zonder betrouwbare meting: exact en woordgroep. Met goede conversiedata (liefst met waarde) en Smart Bidding wordt breed of AI Max interessant. Altijd: wekelijks het zoektermenrapport en uitsluitingen. Bij AI Max krijgen exacte zoekwoorden die woord voor woord overeenkomen voorrang: zet exacte kopieën van je belangrijkste termen erin.</p>
+<p><b>Uitsluitingen</b> matchen niet op synoniemen of meervouden: voeg varianten zelf toe.</p>
+<div class="ex"><b class="l">Startlijst uitsluitingen Dakdec</b><p><code>job, jobs, vacature, vacatures, opleiding, loon, zelf, diy, zelf leggen, tweedehands, gebruikt, gamma, brico, hubo, handleiding, pdf, wat is, gratis</code> en een lijst buiten werkgebied (gent, antwerpen-stad, nederland...). Vul aan via het zoektermenrapport. Let op met "lekkage": dat is net een goede zoekterm, zolang de zoeker een woning heeft in het werkgebied.</p></div>
+<p>Vlaamse varianten: offerte, gsm, premie, Mijn VerbouwPremie, renovatieverplichting, EPC, roofing, dakdekker.</p>`},
+{t: 'Responsieve zoekadvertenties en assets', b: `
+<div class="tw"><table><tr><th>Element</th><th>Limiet</th></tr>
+<tr><td>RSA-kop</td><td>30 tekens, 3-15</td></tr><tr><td>RSA-beschrijving</td><td>90 tekens, 2-4</td></tr><tr><td>Weergavepad</td><td>2 × 15</td></tr><tr><td>Sitelinktekst</td><td>25 tekens (+ 2 × 35 beschrijving)</td></tr><tr><td>Highlight</td><td>25 tekens</td></tr><tr><td>Gestructureerd fragment</td><td>25 tekens per waarde, min. 3</td></tr><tr><td>PMax lange kop</td><td>90 tekens</td></tr></table></div>
+<p>Denk in <b>categorieën koppen</b> zodat elke combinatie werkt: zoekterm/aanbod, voordeel, bewijs, drempelverlager, regio, CTA.</p>
+<div class="ex"><b class="l">Dakdec, voor en na</b><div class="tw"><table><tr><th>Voor</th><th>Na</th></tr>
+<tr><td>Dakdec BV (9)</td><td>Plat dak vernieuwen (19)</td></tr>
+<tr><td>Kwaliteit en service (20)</td><td>10 jaar garantie op ons werk (28)</td></tr>
+<tr><td>Contacteer ons (14)</td><td>Gratis dakinspectie (19)</td></tr></table></div></div>
+<p><b>Pin</b> alleen wat moet; elke pin verkleint de combinaties. <b>Advertentiesterkte</b> meet variatie, geen prestatie. Controleer bij <b>AI Max-tekstaanpassing</b> wat Google schrijft: beloftes die niet kloppen ("vandaag langs"), Nederlandse woorden, verkeerde premies. Gebruik tekstrichtlijnen.</p>
+<p><b>Minimale assets voor een leadgenerator:</b> 6 sitelinks met beschrijving (Plat dak, Hellend dak, Isolatie, Projecten, Werkwijze, Over ons), 6 highlights ("Eigen ploegen", "10 jaar garantie", "Gratis inspectie"), gestructureerd fragment "Diensten", oproep-asset tijdens kantooruren met gesprekken als conversie, locatie via het bedrijfsprofiel, afbeeldingen en logo. Call-only-advertenties verdwijnen in februari 2027.</p>`},
+{t: 'Conversiemeting en de waarde van een lead', b: `
+<p>Smart Bidding optimaliseert naar wat jij aanlevert. Meet je "formulier verzonden", dan krijg je meer formulieren, ook spam en aanvragen buiten je werkgebied. Meet je "opdracht getekend" met waarde, dan krijg je meer winst.</p>
+<ol><li><b>Google tag</b> (via GTM).</li><li><b>Consent Mode v2</b>: ad_storage, analytics_storage, en nieuw: <b>ad_user_data</b> en <b>ad_personalization</b>. Basic laadt pas na toestemming; Advanced laadt meteen met "denied" en stuurt cookieloze pings voor modellering.</li><li><b>Enhanced conversions</b>: gehashte e-mail of telefoon (sinds april 2026 één instelling voor web en leads).</li><li><b>Offline conversion import</b>: latere fases uit je offertelijst terug naar Google, via GCLID of gehashte e-mail.</li><li><b>Waarden</b>.</li></ol>
+<p>In Vlaanderen weigert als vuistregel 30 à 50% van de bezoekers cookies; zonder Consent Mode en enhanced conversions lijkt je CPA veel hoger dan hij is. De GBA verwacht een banner waar weigeren even makkelijk is als aanvaarden.</p>
+<div class="ex"><b class="l">Leadwaarde Dakdec</b><div class="tw"><table><tr><th>Fase</th><th>Kans op opdracht</th><th>Verwachte waarde</th></tr>
+<tr><td>Aanvraag (formulier of gesprek > 60 s)</td><td>22,75%</td><td>± €700</td></tr>
+<tr><td>Plaatsbezoek gepland</td><td>35%</td><td>± €1.080</td></tr>
+<tr><td>Offerte getekend</td><td>100%</td><td>€3.080</td></tr></table></div>
+<p><b>Optie A</b> (eenvoudig): aanvraag primair met €700, de rest secundair. <b>Optie B</b> (geavanceerd): aanvraag €150, plaatsbezoek +€350, getekend +€2.580: samen €3.080 per klant, en Google leert welke klikken doorstromen. Vereist een betrouwbare wekelijkse upload uit de offertelijst. Zet het klikconversievenster op 90 dagen.</p></div>`},
+{t: 'Biedstrategie en budget', b: `
+<div class="tw"><table><tr><th>Situatie</th><th>Strategie</th></tr>
+<tr><td>Nieuw, geen data</td><td>Klikken maximaliseren met max. CPC, of handmatig</td></tr>
+<tr><td>15-30 conversies per maand</td><td>Conversies maximaliseren zonder doel</td></tr>
+<tr><td>30+ per maand, stabiel</td><td>Met doel-CPA</td></tr>
+<tr><td>Verschillende waarden (offline import)</td><td>Conversiewaarde maximaliseren, later doel-ROAS</td></tr>
+<tr><td>Merk</td><td>Doel-vertoningsaandeel of handmatig</td></tr></table></div>
+<p>Wijzig doelen met max. 15-20% en wacht 1-2 weken. Een doel-CPA ver onder je historiek smoort het volume. Sinds augustus 2026 overschrijden budgetbeperkte doel-CPA/ROAS-campagnes hun doel niet meer om budget op te maken. Google mag per dag tot 2× het dagbudget uitgeven, maar rekent per maand max. ± 30,4× aan.</p>
+<div class="ex"><b class="l">Van doel naar budget: Dakdec</b><div class="tw"><table><tr><th>Stap</th><th>Resultaat</th></tr>
+<tr><td>Doel: 2 extra opdrachten per maand via Ads</td><td>2</td></tr>
+<tr><td>Aanvraag → opdracht 22,75%</td><td>± 9 extra aanvragen</td></tr>
+<tr><td>Klik → aanvraag 6,4%</td><td>± 140 extra klikken</td></tr>
+<tr><td>CPC € 2,60 (met marge, duurdere klikken)</td><td>± €365 extra per maand</td></tr>
+<tr><td>Nieuw budget</td><td>± €1.265 per maand</td></tr>
+<tr><td>Extra marge</td><td>2 × €3.080 = €6.160</td></tr></table></div>
+<p>Toets aan drie dingen: is er genoeg zoekvolume in het werkgebied? Ligt de kost per aanvraag ruim onder het plafond? En kunnen de ploegen twee extra daken per maand aan? Vervang na 4-6 weken de aannames door echte cijfers.</p></div>`},
+{t: 'Remarketing en doelgroepen', b: `
+<p>Remarketing toont advertenties aan wie al op je site was of in je klantenbestand zit. Voor een dure aankoop met bedenktijd waardevol. Voorwaarde in de EER: Consent Mode v2 met ad_personalization en ad_user_data toegestaan en een privacyverklaring die het vermeldt. Je lijsten zijn dus kleiner dan je bezoekersaantal.</p>
+<ul><li><b>Websitebezoekers</b>: /platte-daken/ laatste 30 dagen zonder aanvraag.</li><li><b>Klantenlijst</b> (Customer Match): uitsluiten in prospectie, lookalikes in Demand Gen.</li><li><b>YouTube-kijkers</b> van een werfvideo.</li><li><b>Aangepaste segmenten</b>: mensen die zochten op "premie dakisolatie".</li></ul>
+<p>Voeg in Search je bezoekerslijst toe als <b>Observatie</b>, niet als targeting.</p>
+<div class="ex"><b class="l">Vaas & Co</b><p>Bezoekers die een product bekeken maar niet kochten, krijgen in de weken voor Interior Days een Demand Gen-advertentie met de nieuwe collectie en de opendeurdagen. Bestaande klanten uit Mailchimp worden uitgesloten van acquisitie, maar krijgen hun eigen uitnodiging per mail.</p></div>
+<p>Beperk de looptijd tot 30-60 dagen en sluit bestaande leads uit: wie een offerte afwees, wil je niet zes weken achtervolgen.</p>`},
+{t: 'Analyseren, optimaliseren en auditen', b: `
+<p>Met Smart Bidding verstoort elke grote wijziging het leren: werk met een vast ritme en verander één ding per campagne.</p>
+<p><b>Zoektermenrapport</b>: kan dit een klant worden? Nee → uitsluiten. Goed en nog geen zoekwoord → exact toevoegen. Uit AI Max → voegt het iets toe? Bij kleine Vlaamse volumes wordt een deel van de termen niet getoond.</p>
+<p><b>Segmenten</b>: toestel, dag en uur, netwerk (zoekpartners leveren soms niets: uitzetten), conversieactie.</p>
+<p><b>Vertoningsaandeel</b>: verloren door budget (bij goede CPA: budget erbij) of door rangschikking (kwaliteit verbeteren of doel versoepelen).</p>
+<p><b>Optimalisatiescore</b> telt niet in de veiling. Pas aanbevelingen kritisch toe; zet automatisch toepassen uit.</p>
+<h3>Audit in de juiste volgorde</h3>
+<ol><li><b>Eigendom</b>: account op naam van het bedrijf? (Week 1-regel: accounts altijd op naam van de klant.)</li><li><b>Meting</b>: welke acties primair, dubbel, Consent Mode, enhanced?</li><li><b>Waarden</b>: realistisch?</li><li><b>Economie</b>: CPA tegenover break-even.</li><li><b>Structuur</b>: genoeg conversies per campagne, merk apart.</li><li><b>Instellingen</b>: locatie, zoekpartners, Display-uitbreiding.</li><li><b>Zoektermen</b>: aandeel irrelevante kosten.</li><li><b>Advertenties en assets</b>.</li><li><b>PMax/AI Max</b>: merkuitsluiting, URL-uitsluitingen.</li><li><b>Landingspagina's</b>.</li></ol>
+<p>Kwantificeer elke bevinding: "€70 per maand gaat naar zoektermen met 'vacature' en 'zelf'" overtuigt meer dan "uitsluitingen ontbreken".</p>
+<div class="ex cp"><b class="l">Als bureau: wat je zelf belooft</b><p>Accounts op naam van de klant met jou via een managersaccount, transparante mediakosten, rapportering op gekwalificeerde aanvragen en kost per klant, geen grote wijzigingen zonder overleg, en een korte opzegtermijn. Dat is precies wat klanten van een goed bureau mogen verwachten. Pure campagnebeheer valt niet onder de KMO-portefeuille, en Click Performance is geen erkende dienstverlener: zeg dat eerlijk.</p></div>`}
+],
+quiz: [
+{q: 'Is de kwaliteitsscore een factor in de veiling?', o: ['Ja, de belangrijkste', 'Nee, het is een diagnose; Ad Rank hangt af van bod, kwaliteit per veiling, drempels, concurrentie, context en assets', 'Ja, samen met de optimalisatiescore', 'Enkel bij Smart Bidding'], a: 1, e: 'Google zegt letterlijk dat de score geen input is in de veiling. Gebruik ze om pagina\'s en groepen te verbeteren.'},
+{q: 'Wat is de break-even kost per aanvraag voor Dakdec (marge €3.080, aanvraag → opdracht 22,75%)?', o: ['± €160', '± €700', '± €3.080', '± €40'], a: 1, e: '€3.080 × 0,2275 = ± €700. Dat is het plafond. Na saleskost en een 3:1-veiligheid kwam je in week 1 op ± €160 als werkbaar maximum.'},
+{q: 'Een campagne heeft een dagbudget van €30. Wat mag Google maximaal op één dag en in een maand aanrekenen?', o: ['€30 en €900', '€60 en ± €912', '€90 en €1.000', '€45 en €912'], a: 1, e: 'Per dag tot 2× (€60), per maand max. ± 30,4 × €30 = €912.'},
+{q: '18% van de klikken van Dakdec komt uit Antwerpen-stad en Nederland. Wat is de waarschijnlijke oorzaak?', o: ['Klikfraude', 'De locatieoptie staat op "aanwezigheid of interesse"', 'Te hoge biedingen', 'De kwaliteitsscore'], a: 1, e: 'Zet de optie op Aanwezigheid, sluit niet-bediende regio\'s uit en controleer na 2 weken.'},
+{q: 'Vertoningsaandeel 35%, 50% verloren door budget, CPA €180, break-even €150. Verhoog je het budget?', o: ['Ja, er wordt veel gemist', 'Nee: elke extra euro vergroot het verlies; eerst rendabiliteit herstellen', 'Ja, met 100%', 'Enkel in het weekend'], a: 1, e: 'Uitsluitingen, landingspagina, meting (misschien worden offline klanten niet gemeten). Pas onder break-even maakt budgetverlies verhogen interessant.'},
+{q: 'Wat is nieuw in Consent Mode v2?', o: ['ad_storage en analytics_storage', 'ad_user_data en ad_personalization', 'functionality_storage', 'security_storage'], a: 1, e: 'Basic laadt pas na toestemming; Advanced laadt met "denied" en stuurt cookieloze pings voor modellering.'},
+{q: 'Een Google-vertegenwoordiger raadt brede zoekwoorden en automatisch toepassen aan. Je hebt 12 conversies per maand en meet enkel formulieren. Wat doe je?', o: ['Alles aanzetten voor een hogere score', 'Beleefd weigeren: eerst de meting verbeteren (enhanced, offline, waarde), dan breed of AI Max testen via een experiment', 'Het account pauzeren', 'Enkel automatisch toepassen aanzetten'], a: 1, e: 'Te weinig en te ruw signaal. De optimalisatiescore telt niet in de veiling. Automatisch toepassen blijft uit.'},
+{q: 'Waarom draaiden de oude Slimme campagnes van Vaas & Co slecht?', o: ['Te weinig budget', '84% van de klikken kwam uit het partnernetwerk met weinig koopintentie, en een advertentie verwees naar een 404', 'De kwaliteitsscore was te hoog', 'Ze stonden enkel op desktop'], a: 1, e: 'Vervangen door een zoekcampagne merk + niet-merk met werkende eind-URL\'s, daarna Shopping zodra de omzetmeting klopt.'},
+{q: 'Mag "Gratis 14 dagen uitproberen" als sitelinktekst?', o: ['Ja', 'Nee, het telt 27 tekens; de limiet is 25', 'Nee, "gratis" is verboden', 'Enkel op mobiel'], a: 1, e: 'Tel altijd na: spaties en leestekens tellen mee.'}
+],
+exercises: [
+{t: 'Leadwaarde instellen voor Dakdec', kind: 'Rekenen', q: `<p>Uit de offertelijst: 65% van de aanvragen krijgt een plaatsbezoek, 35% daarvan tekent, marge €3.080. Bereken de verwachte waarde per fase en stel een waardeverdeling volgens optie B voor (som per klant = €3.080). Wanneer kies je optie A?</p>`,
+model: `<p>Aanvraag: 0,65 × 0,35 = 22,75% → <b>± €700</b>. Plaatsbezoek: 35% → <b>± €1.080</b>. Getekend: <b>€3.080</b>.</p><p>Optie B: aanvraag €150 primair, plaatsbezoek +€350 primair (offline), getekend +€2.580 primair (offline). Som €3.080. Google leert zo dat een klik die een plaatsbezoek oplevert veel meer waard is dan een aanvraag die strandt.</p><p>Optie A (enkel aanvraag €700 primair, rest secundair) kies je zolang de offline upload niet betrouwbaar wekelijks gebeurt, of zolang er te weinig plaatsbezoeken zijn om op te leren.</p>`},
+{t: 'Zoektermenrapport beoordelen', kind: 'Optimalisatie', q: `<p>Beoordeel deze zoektermen voor Dakdec (actie: behouden, als exact toevoegen, uitsluiten, met welk matchtype): "plat dak vernieuwen hasselt" (2 conversies), "roofing zelf leggen" (€18, 0), "dakwerker vacature" (€11, 0), "epdm dak prijs per m2" (1 conversie), "dakgoot reinigen" (€9, 0), "lek in plat dak" (3 conversies).</p>`,
+model: `<ul><li>"plat dak vernieuwen hasselt": goed → exact toevoegen in Plat dak.</li><li>"roofing zelf leggen": doe-het-zelver → uitsluiting woordgroep "zelf leggen" en breed "zelf".</li><li>"dakwerker vacature": uitsluiting breed "vacature" plus "vacatures", "job", "jobs" in de gedeelde lijst.</li><li>"epdm dak prijs per m2": commercieel, converteert → behouden; overweeg exact toevoegen en verwijzen naar de prijsgids.</li><li>"dakgoot reinigen": klein werk dat Dakdec niet zoekt → uitsluiten (woordgroep "dakgoot reinigen").</li><li>"lek in plat dak": sterk → exact toevoegen in Lekkage met een eigen advertentie ("Lekt je plat dak? We komen kijken").</li></ul>`},
+{t: 'RSA voor Click Performance', kind: 'Copy', q: `<p>Schrijf 6 koppen (≤ 30 tekens) en 2 beschrijvingen (≤ 90) voor de advertentiegroep "google ads beheer limburg", en 4 highlights (≤ 25). Tel alle tekens en vermijd onbewijsbare claims.</p>`,
+model: `<p><b>Koppen:</b> "Google Ads-beheer in Limburg" (28) · "Eerst je meting, dan je ads" (27) · "Weet wat een aanvraag kost" (26) · "Maandelijks opzegbaar" (21) · "Accounts op jouw naam" (21) · "Plan een gratis gesprek" (23).</p><p><b>Beschrijvingen:</b> "Ik zet eerst je conversiemeting juist, daarna je campagnes. Rapport in gewone taal." (83) · "Voor lokale vakmensen en kleine webshops. Vaste maandprijs, geen lange contracten." (82)</p><p><b>Highlights:</b> "Vaste maandprijs" (16) · "Rechtstreeks contact" (20) · "Rapport in gewone taal" (22) · "Maandelijks opzegbaar" (21).</p>`}
+],
+assignment: {t: 'Campagneplan met zoekwoorden en advertenties', time: '± 3 uur',
+intro: `<p>Maak een Google Ads-plan voor Dakdec (of een audit plus plan voor Vaas & Co of je eigen account). Start bij meting en economie, pas daarna structuur en tekst.</p>`,
+steps: [
+{t: 'Economie', d: 'Break-even en werkbare kost per aanvraag of per bestelling; budget teruggerekend uit een doel.'},
+{t: 'Meting', d: 'Primaire en secundaire conversies, Consent Mode v2, enhanced conversions, plan voor offline import en leadwaarde.'},
+{t: 'Structuur', d: 'Campagnes en advertentiegroepen met motivatie (waarom niet meer of minder), merk apart, locatie-instelling.'},
+{t: 'Zoekwoorden en uitsluitingen', d: 'Per groep exacte en woordgroepzoekwoorden; gedeelde uitsluitingslijsten.'},
+{t: 'Advertenties en assets', d: 'Per groep een RSA met 10+ koppen in categorieën, 4 beschrijvingen, sitelinks, highlights, oproep-asset. Alles geteld.'},
+{t: 'Biedstrategie en optimalisatieritme', d: 'Startstrategie, wanneer overschakelen, wekelijkse en maandelijkse checklist.'}],
+prompt: `Je bent mijn senior Google Ads-specialist. Ik volg week 6 van mijn opleiding: Google Ads.
+Context: ik ben zelfstandig digital marketeer met Click Performance. Dit plan gaat over [klant, budget, aantal conversies per maand, werkgebied].
+Hier is mijn plan: [plak]
+
+1. Klopt mijn economie en leadwaarde, en is de meting goed genoeg voor de biedstrategie die ik kies?
+2. Is de structuur te versnipperd of te grof voor het aantal conversies?
+3. Controleer alle tekenlimieten en wijs claims aan die ik moet kunnen bewijzen.
+Wees streng en concreet.`},
+terms: [['AI Max','Optielaag op Search: zoektermmatching, tekstaanpassing en URL-uitbreiding.'],['Performance Max','Eén campagne over alle Google-kanalen met assetgroepen.'],['Demand Gen','Visuele campagnes op YouTube, Discover, Gmail en Display.'],['Ad Rank','Bepaalt positie en kost per veiling.'],['Kwaliteitsscore','Diagnose per zoekwoord (1-10), geen veilingfactor.'],['Exact / woordgroep / breed','Matchtypes die nu op betekenis werken.'],['Uitsluitingszoekwoord','Blokkeert zoekopdrachten; matcht niet op synoniemen of meervouden.'],['RSA','Responsieve zoekadvertentie: max. 15 koppen (30) en 4 beschrijvingen (90).'],['Consent Mode v2','Geeft cookiekeuzes door met vier signalen.'],['Enhanced conversions','Gehashte klantgegevens voor betere koppeling.'],['Offline conversion import','CRM-fases terugsturen naar Google Ads.'],['GCLID','Klik-ID van Google Ads in de URL.'],['Doel-CPA','Biedstrategie die stuurt op kost per conversie.'],['Vertoningsaandeel','Deel van de vertoningen dat je kreeg van wat mogelijk was.'],['Break-even CPL','Brutomarge per klant × conversie lead → klant.'],['Optimalisatiescore','Google\'s inrichtingsscore; telt niet in de veiling.']]
+});
+
