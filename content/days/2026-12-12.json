@@ -1,0 +1,91 @@
+{
+ "updated": "2026-12-12T05:38:12Z",
+ "cards": [],
+ "dives": [
+  {
+   "id": "2026-12-12",
+   "title": "Hoe werkt een windturbine? Van zeewind tot stopcontact",
+   "emoji": "🌬️",
+   "cat": "tech",
+   "date": "2026-12-12T06:00:00Z",
+   "chapters": [
+    {
+     "h": "Wind is bewegende lucht vol energie",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"20\" y1=\"60\" x2=\"130\" y2=\"60\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"8 8\"><animate attributeName=\"stroke-dashoffset\" values=\"32;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M138 60 L130 56 L130 64 Z\" fill=\"#06d6a0\"/><line x1=\"20\" y1=\"95\" x2=\"130\" y2=\"95\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"8 8\"><animate attributeName=\"stroke-dashoffset\" values=\"32;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M138 95 L130 91 L130 99 Z\" fill=\"#06d6a0\"/><line x1=\"20\" y1=\"130\" x2=\"130\" y2=\"130\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"8 8\"><animate attributeName=\"stroke-dashoffset\" values=\"32;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M138 130 L130 126 L130 134 Z\" fill=\"#06d6a0\"/><text x=\"75\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wind</text><ellipse cx=\"160\" cy=\"95\" rx=\"10\" ry=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"160\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rotorvlak</text><rect x=\"220\" y=\"150\" width=\"40\" height=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"240\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wind x1</text><rect x=\"290\" y=\"10\" width=\"40\" height=\"160\" fill=\"#ffd166\" opacity=\"0.8\"><animate attributeName=\"height\" values=\"20;160;160;20\" keyTimes=\"0;0.4;0.8;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"150;10;10;150\" keyTimes=\"0;0.4;0.8;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"310\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wind x2</text><text x=\"275\" y=\"208\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">= 8x vermogen</text></svg>",
+     "text": "Een windturbine doet eigenlijk één ding: ze remt bewegende lucht een beetje af en zet de energie die daarbij vrijkomt om in elektriciteit. Hoeveel energie er in wind zit, hangt van twee dingen af.\n\n## Snelheid telt drie keer\n\nHet vermogen in de wind stijgt met de derde macht van de windsnelheid. Dat betekent: waait het twee keer zo hard, dan zit er niet twee maar acht keer zoveel vermogen in de lucht die door de wieken stroomt (2 x 2 x 2). Een Penn State-cursus over windturbine-aerodynamica gebruikt precies dat voorbeeld. Daarom bouwt men turbines zo hoog mogelijk en zo graag op zee: daar waait het harder en gelijkmatiger dan achter een rij populieren in de Kempen.\n\n## Groter vlak, meer vangst\n\nHet tweede is de oppervlakte die de wieken bestrijken, het rotorvlak. Dat is een cirkel, dus het groeit met het kwadraat van de wieklengte: twee keer zo lange wieken vangen ongeveer vier keer zoveel wind. Dat verklaart waarom turbines elk decennium groter worden. Samen leggen die twee regels uit waarom een moderne zeeturbine zoveel meer stroom levert dan het molentje van vroeger."
+    },
+    {
+     "h": "Wieken werken als een vliegtuigvleugel",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"110\" y1=\"110\" x2=\"110\" y2=\"215\" stroke=\"#fff\" stroke-width=\"3\"/><g><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 110 110\" to=\"360 110 110\" dur=\"6s\" repeatCount=\"indefinite\"/><path d=\"M110 110 L104 30 Q110 22 116 30 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" transform=\"rotate(0 110 110)\"/><path d=\"M110 110 L104 30 Q110 22 116 30 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" transform=\"rotate(120 110 110)\"/><path d=\"M110 110 L104 30 Q110 22 116 30 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" transform=\"rotate(240 110 110)\"/></g><circle cx=\"110\" cy=\"110\" r=\"7\" fill=\"#ffd166\"/><path d=\"M215 120 Q270 80 335 115 Q270 128 215 120 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"275\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wiekprofiel</text><line x1=\"275\" y1=\"90\" x2=\"275\" y2=\"50\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"y2\" values=\"80;45;80\" dur=\"3s\" repeatCount=\"indefinite\"/></line><path d=\"M270 52 L275 42 L280 52 Z\" fill=\"#ffd166\"/><text x=\"275\" y=\"32\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lift</text><line x1=\"200\" y1=\"135\" x2=\"345\" y2=\"135\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><text x=\"272\" y=\"175\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">max 59,3% (Betz)</text></svg>",
+     "text": "Een wiek is geen plank waar de wind tegen duwt. Ze heeft een gebogen profiel, net als een vliegtuigvleugel. Lucht die over de bolle kant stroomt, zorgt voor een drukverschil tussen beide zijden. Daardoor ontstaat een kracht dwars op de wind: lift. Omdat de drie wieken aan een naaf vastzitten, wordt die lift een draaibeweging.\n\n## Je kunt niet alles nemen\n\nZou een turbine alle energie uit de wind halen, dan zou de lucht achter de wieken stilvallen en kon er geen nieuwe lucht meer door. De lucht moet dus blijven stromen. Tussen 1915 en 1920 berekenden Lanchester, Joukowsky en Albert Betz onafhankelijk van elkaar dat een ideale rotor hoogstens 16/27, ongeveer 59,3 procent, van de energie in de wind kan oogsten. Dat heet de Betz-limiet. Het optimum ligt wanneer de wind achter de rotor nog een derde van zijn snelheid heeft.\n\n## In de praktijk\n\nEchte grote turbines halen op hun best ongeveer 75 tot 80 procent van die Betz-limiet, volgens lesmateriaal van de University of Illinois. Wrijving, turbulentie en verliezen in de machine kosten de rest. Dat is geen slecht rapport: weinig machines komen zo dicht bij hun theoretisch maximum."
+    },
+    {
+     "h": "In de gondel: van draaien naar stroom",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">In de gondel</text><rect x=\"20\" y=\"80\" width=\"95\" height=\"56\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#ffd166;#fff\" dur=\"4.5s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></rect><text x=\"67\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">rotor</text><text x=\"67\" y=\"124\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">traag, krachtig</text><rect x=\"135\" y=\"80\" width=\"95\" height=\"56\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#ffd166;#fff\" dur=\"4.5s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></rect><text x=\"182\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tandwielkast</text><text x=\"182\" y=\"124\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sneller</text><rect x=\"250\" y=\"80\" width=\"95\" height=\"56\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#ffd166;#fff\" dur=\"4.5s\" begin=\"3.0s\" repeatCount=\"indefinite\"/></rect><text x=\"297\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">generator</text><text x=\"297\" y=\"124\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stroom</text><line x1=\"115\" y1=\"108\" x2=\"133\" y2=\"108\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M135 108 L129 104 L129 112 Z\" fill=\"#fff\"/><line x1=\"230\" y1=\"108\" x2=\"248\" y2=\"108\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M250 108 L244 104 L244 112 Z\" fill=\"#fff\"/><path d=\"M297 136 L297 175 L60 175\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"0;-24\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">direct drive: zonder tandwielkast</text></svg>",
+     "text": "Bovenop de mast zit de gondel, of nacelle: de machinekamer van de turbine. Daarin zitten de as, vaak een tandwielkast, de generator en een rem.\n\n## Stap voor stap\n\nDe rotor draait traag maar met enorm veel kracht (veel koppel). Een generator werkt het best bij hoge toerentallen. De tandwielkast zet de trage draaiing van de hoofdas om in een veel snellere draaiing van een tweede as. Die snelle as drijft de generator aan. In de generator bewegen magneten en koperspoelen ten opzichte van elkaar, en een bewegend magneetveld wekt in de spoelen een elektrische spanning op. Hetzelfde principe als de dynamo op een oude fiets, maar dan op megawattschaal.\n\n## Zonder tandwielkast\n\nTandwielkasten zijn zware onderdelen die slijten en onderhoud vragen, iets wat op zee duur is. Daarom gebruiken sommige fabrikanten direct drive: de rotor hangt rechtstreeks aan een grote, traag draaiende generator met veel magneetpolen. Minder bewegende delen, maar wel een zwaardere generator. Beide ontwerpen draaien vandaag in de Noordzee.\n\n## Nog geen stopcontactstroom\n\nWat uit de generator komt, is nog niet klaar voor het net. Elektronica en een transformator brengen de stroom op de juiste frequentie en een hogere spanning."
+    },
+    {
+     "h": "Slim sturen: kruien, pitchen en stoppen",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"25\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"190\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">windsnelheid (m/s)</text><text x=\"18\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kW</text><path d=\"M40 180 L80 180 Q140 175 180 60 L290 60 L290 180 L330 180\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"80\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3,5</text><text x=\"290\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">25</text><text x=\"80\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">start</text><text x=\"235\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nominaal: pitch remt</text><text x=\"315\" y=\"120\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stop</text><circle r=\"6\" fill=\"#06d6a0\"><animateMotion dur=\"7s\" repeatCount=\"indefinite\" path=\"M40 180 L80 180 Q140 175 180 60 L290 60 L290 180 L330 180\"/></circle></svg>",
+     "text": "Een windturbine is geen passief molentje: een computer stuurt haar voortdurend bij, op basis van een windmeter en een windvaan op de gondel.\n\n## Met de neus in de wind\n\nDraait de wind, dan zet het kruisysteem (yaw) de hele gondel bovenop de mast weer recht in de wind. Zo blijft het rotorvlak loodrecht op de luchtstroom.\n\n## De vermogenscurve\n\nBij heel weinig wind staat de turbine stil. Vanaf de inschakelsnelheid, bij de meeste types rond 3,5 meter per seconde, begint ze stroom te leveren. Tussen die snelheid en de nominale windsnelheid stijgt het vermogen snel, door die derde macht. Daarboven levert de turbine haar maximale, nominale vermogen.\n\n## Pitch als rem\n\nOm bij harde wind niet te overbelasten, draait het pitchsysteem elke wiek een beetje om haar lengteas. Zo vangt ze minder wind en blijven toerental en kracht op de generator binnen de grenzen. Bij storm, voor veel turbines rond 25 meter per seconde, zet de turbine de wieken in vaanstand en stopt ze. De krachten op de rotor zouden anders schade kunnen veroorzaken. Dat stilstaan bij storm verklaart waarom je soms molens ziet stilstaan terwijl het net heel hard waait."
+    },
+    {
+     "h": "Van de Noordzee naar je stopcontact",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M0 150 Q45 140 90 150 T180 150 T270 150 T360 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"30\" y1=\"150\" x2=\"30\" y2=\"80\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"80\" r=\"4\" fill=\"#fff\"/><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"80\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"80\" r=\"4\" fill=\"#fff\"/><text x=\"50\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">windpark</text><rect x=\"150\" y=\"120\" width=\"60\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">energie-eiland</text><path d=\"M290 150 L300 100 L340 100 L340 150\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"318\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kust</text><path d=\"M70 170 L180 170 L320 170\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zeekabel, ~45 km</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" path=\"M70 170 L180 170 L320 170\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion dur=\"4s\" begin=\"-1.3s\" repeatCount=\"indefinite\" path=\"M70 170 L180 170 L320 170\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion dur=\"4s\" begin=\"-2.6s\" repeatCount=\"indefinite\" path=\"M70 170 L180 170 L320 170\"/></circle><text x=\"180\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">399 turbines, 2,26 GW</text></svg>",
+     "text": "Alle turbines in een park zijn verbonden met kabels op de zeebodem. Die komen samen in een transformatorstation op zee, dat de spanning verhoogt zodat de stroom met minder verlies naar land kan reizen. Aan land neemt netbeheerder Elia het over en verdeelt de stroom via het hoogspanningsnet.\n\n## De Belgische cijfers\n\nIn het Belgische deel van de Noordzee draaien sinds december 2020 negen windparken met samen 399 turbines en ongeveer 2,26 gigawatt vermogen. Daarmee hoort België bij de top vijf in Europa, na het Verenigd Koninkrijk, Duitsland, Nederland en Denemarken. In 2025 leverden ze volgens het Belgian Offshore Platform ongeveer 6,6 terawattuur, goed voor 8,2 procent van het Belgische stroomverbruik. Dat was minder dan in het winderige 2023, toen het rond 8 terawattuur was: windstroom schommelt met het weer.\n\n## Wat komt er nog\n\nVerder op zee komt de Prinses Elisabethzone, met nieuwe parken die het totale vermogen tot maximaal 5,8 gigawatt kunnen brengen. Op zowat 45 kilometer van de kust bouwt Elia daarvoor het Prinses Elisabeth-eiland, een kunstmatig energie-eiland dat de stroom van die parken moet bundelen. In mei 2025 werden de eerste betonnen caissons geplaatst."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wat gebeurt er met het vermogen in de wind als de windsnelheid verdubbelt?",
+     "o": [
+      "Het verdubbelt",
+      "Het wordt vier keer zo groot",
+      "Het wordt acht keer zo groot"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Wat is de Betz-limiet?",
+     "o": [
+      "Het maximale deel van de windenergie dat een ideale rotor kan oogsten, ongeveer 59%",
+      "De hoogste windsnelheid waarbij een turbine nog mag draaien",
+      "De maximale lengte van een wiek"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Waarom staat een turbine soms stil bij heel harde wind?",
+     "o": [
+      "Omdat de generator dan te koud wordt",
+      "Om schade te vermijden: boven de uitschakelsnelheid gaan de wieken in vaanstand",
+      "Omdat het net bij storm geen stroom aanneemt"
+     ],
+     "a": 1
+    }
+   ],
+   "src": [
+    {
+     "t": "Penn State AERSP 583: Wind Turbine Aerodynamics",
+     "u": "https://www.e-education.psu.edu/aersp583/node/470"
+    },
+    {
+     "t": "University of Illinois ECE 333: Limits on Conversion",
+     "u": "https://courses.grainger.illinois.edu/ece333/fa2018/handouts/ECE_333_Lecture%206_Limits%20on%20Conversion.pdf"
+    },
+    {
+     "t": "Belga News Agency: Belgian offshore wind output falls in 2025",
+     "u": "https://www.belganewsagency.eu/belgian-offshore-wind-output-falls-in-2025"
+    },
+    {
+     "t": "Belgian Offshore Platform: productie 2025",
+     "u": "https://www.belgianoffshoreplatform.be/en/news/wind-farms-in-the-belgian-north-sea-can-look-back-on-a-decent-year-for-wind-in-2025-with-production-contributing-to-8-2-of-total-electricity-consumption/"
+    },
+    {
+     "t": "VRT NWS: Prinses Elisabeth-eiland",
+     "u": "https://www.vrt.be/vrtnws/nl/2025/04/30/prinses-elisabeth-eiland/"
+    }
+   ]
+  }
+ ]
+}
