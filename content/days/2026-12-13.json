@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:46:20Z",
+ "updated": "2026-12-13T05:46:59Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -1172,6 +1172,310 @@
     }
    ],
    "date": "2026-12-13T05:46:20Z"
+  },
+  {
+   "cat": "geld",
+   "title": "De euro voelde duurder dan hij eigenlijk was",
+   "body": "Op 1 januari 2002 kwam de euro in je portemonnee, aan 40,3399 frank per euro. Veel mensen zijn overtuigd dat alles toen duurder werd. Eurostat schatte het effect van de overstap op 0,12 tot 0,29 procentpunt inflatie. Wel stegen prijzen van vaak gekochte dingen, zoals koffie op café, opvallend. Net die sturen je gevoel.",
+   "take": "Voel je dat 'alles duurder wordt'? Vergelijk met het officiële inflatiecijfer en noteer welke dagelijkse aankopen je indruk bepalen.",
+   "deep": "## Hoe het werkt\n\nJe gevoel van inflatie is geen netjes gemiddelde over je hele budget. Je onthoudt vooral de prijzen van dingen die je vaak koopt en vaak contant betaalt: koffie, brood, een krant, een knipbeurt. Huur, energie of een nieuwe wasmachine betaal je per overschrijving of koop je zelden, dus die wegen minder zwaar in je hoofd. Bij de overstap naar de euro kwam daar nog iets bij. Elke prijs moest je omrekenen, en met een vaste koers van 40,3399 Belgische frank per euro is dat geen hoofdrekenwerk. Wie afrondt, of een nieuwe europrijs vergelijkt met een herinnerde frankprijs van jaren eerder, ziet snel stijgingen die er niet of niet zo sterk waren.\n\n## Een voorbeeld\n\nStel dat een koffie op café in 2001 50 frank kostte. Omgerekend is dat 1,24 euro. Rondt de cafébaas af naar 1,30 of zelfs 1,50 euro, dan merk je dat elke week aan de toog. Dat je elektriciteit of je huur in dezelfde periode nauwelijks veranderde, merk je veel minder. Zo kan een klein aantal zichtbare prijsstijgingen je beeld van de hele economie kleuren, ook al blijft het gemiddelde bijna gelijk.\n\n## Wat onderzoek zegt\n\nEurostat schatte in 2003 dat de overstap tussen 0,12 en 0,29 procentpunt bijdroeg aan de inflatie in de eurozone in januari 2002. Diensten zoals restaurants, kappers en droogkuis waren samen goed voor hoogstens 0,09 procentpunt, waarvan restaurants 0,06. Een overzicht van de Europese Commissie, een jaar na de invoering, hield het op 0 tot 0,2 procentpunt. De totale inflatie in de eurozone ging van 2 procent in december naar 2,7 procent in januari en zakte tegen juni naar 1,8 procent. De Commissie wees erop dat consumenten hun indruk van inflatie vormen op basis van vaak gekochte goederen en diensten, zoals cafés en restaurants, en net die stegen sterker dan gemiddeld.\n\n## Nuance of misverstand\n\nEen klein gemiddeld effect betekent niet dat er niets gebeurde. In sommige sectoren, vooral diensten, gingen prijzen echt omhoog rond de overstap, en wie elke dag op café gaat, voelde dat. Omgekeerd bewijst je gevoel niet dat de officiële cijfers fout zijn. Het inflatiecijfer meet een volledige korf, met ook dingen waarvan de prijs gelijk bleef of daalde. Beide kunnen tegelijk waar zijn: gemiddeld weinig, voor bepaalde aankopen veel.\n\n## Wat je ermee doet\n\nHoor je jezelf zeggen dat 'alles duurder wordt', kijk dan eerst naar het officiële inflatiecijfer van Statbel. Noteer daarna welke prijzen je die indruk geven. Zijn dat vooral kleine, frequente aankopen, dan weet je dat je gevoel een uitvergroting is. Voor je budget telt wat je echt uitgeeft, dus leg je eigen uitgaven naast het gemiddelde in plaats van op je geheugen te vertrouwen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Inflatie januari 2002 door de euro</text><line x1=\"40\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"166\" width=\"60\" height=\"14\" fill=\"#06d6a0\"/><text x=\"110\" y=\"158\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">0,12-0,29</text><text x=\"110\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">gemeten</text><rect x=\"220\" y=\"80\" width=\"60\" height=\"100\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"10;100;100;10\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"170;80;80;170\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"250\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">gevoeld</text><text x=\"250\" y=\"66\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koffie, kapper</text><text x=\"110\" y=\"140\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">procentpunt</text></svg>",
+   "quiz": {
+    "q": "Hoeveel droeg de overstap naar de euro volgens Eurostat bij aan de inflatie van januari 2002?",
+    "o": [
+     "Tussen 0,12 en 0,29 procentpunt",
+     "Ongeveer 5 procentpunt",
+     "Ongeveer 10 procentpunt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "EUR-Lex: de euro, een jaar later",
+     "u": "https://eur-lex.europa.eu/EN/legal-content/summary/the-introduction-of-euro-banknotes-and-coins-one-year-on.html"
+    },
+    {
+     "t": "Irish Times over Eurostat-studie",
+     "u": "https://www.irishtimes.com/business/euro-changeover-created-higher-prices-than-thought-1.363116"
+    },
+    {
+     "t": "EU-verordening 2866/98 (koersen)",
+     "u": "https://eur-lex.europa.eu/eli/reg/1998/2866/oj/nld/pdf"
+    }
+   ],
+   "date": "2026-12-13T05:46:59Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Dezelfde rendementen in andere volgorde: ander pensioen",
+   "body": "Twee gepensioneerden met 100.000 euro krijgen vijf jaar lang exact dezelfde rendementen, alleen in omgekeerde volgorde. Zonder opnames eindigen ze allebei op 102.465 euro. Halen ze elk jaar 6.000 euro op, dan houdt wie eerst de verliezen krijgt 63.532 euro over, de ander 78.189. Dat heet volgorderisico.",
+   "take": "Ga je binnenkort elk jaar geld opnemen uit je beleggingen? Hou een buffer van enkele jaren opnames apart op een spaarrekening.",
+   "deep": "## Hoe het werkt\n\nZolang je niets toevoegt of opneemt, maakt de volgorde van rendementen niet uit: vermenigvuldigen gaat in elke volgorde even goed. Dat verandert zodra je geld opneemt. Valt de beurs in het begin, dan verkoop je je opnames uit een gekrompen portefeuille. Je moet dus meer aandelen verkopen voor hetzelfde bedrag, en die aandelen zijn er niet meer wanneer de koersen later herstellen. Komen de goede jaren eerst, dan neem je op uit een gegroeide pot en blijft er meer over om de latere klappen op te vangen. Het gemiddelde rendement is hetzelfde, het eindresultaat niet.\n\n## Een voorbeeld\n\nNeem vijf jaarrendementen: min 25, min 10, plus 10, plus 15 en plus 20 procent. Zonder opnames groeit 100.000 euro in beide volgordes naar 102.465 euro. Haal je nu aan het begin van elk jaar 6.000 euro op, bijvoorbeeld als aanvulling op je pensioen. Met de verliezen eerst heb je na vijf jaar 63.532 euro over. Met de winsten eerst is dat 78.189 euro. Een verschil van bijna 15.000 euro, enkel door de volgorde.\n\n## Wat onderzoek zegt\n\nFinancieel adviseurs noemen dit sequence-of-returns risk. Kiplinger beschrijft twee gepensioneerden met dezelfde portefeuille, hetzelfde opnamepercentage en hetzelfde gemiddelde rendement over de hele periode: de een zat in jaar 21 zonder geld, de ander niet. Het verschil zat enkel in de jaren waarin de verliezen vielen. Financieel professor Javier Estrada van IESE wijst er wel op dat zulke voorbeelden vaak extreme reeksen gebruiken, en dat je ook moet vragen hoe waarschijnlijk zo'n slechte reeks echt is.\n\n## Nuance of misverstand\n\nVolgorderisico speelt vooral in de jaren net voor en na het moment dat je begint op te nemen, want dan is je pot het grootst en ben je het kwetsbaarst. Wie nog volop spaart en elke maand bijstort, zit in de omgekeerde situatie: een daling in het begin betekent dan dat je goedkoper aankoopt. Het is ook geen reden om niet te beleggen. Het is een reden om na te denken over hoe je opneemt.\n\n## Wat je ermee doet\n\nPlan je om van je beleggingen te leven, hou dan een buffer aan van een paar jaar opnames in cash of op een spaarrekening, zodat je in een slecht beursjaar niet hoeft te verkopen. Maak je opnames flexibel: neem minder op na een zware daling. Kiplinger merkt op dat wie in de eerste verliesjaren geen geld opnam, een heel ander resultaat had.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">100.000 euro, elk jaar 6.000 eruit</text><path d=\"M40 60 L94 62 L148 64 L202 70 L256 84 L310 96\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M40 60 L94 104 L148 124 L202 118 L256 112 L310 118\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M40 60 L94 62 L148 64 L202 70 L256 84 L310 96\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M40 60 L94 104 L148 124 L202 118 L256 112 L310 118\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"310\" y=\"88\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">78.189</text><text x=\"310\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">63.532</text><text x=\"40\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">start</text><text x=\"20\" y=\"180\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">groen: eerst winst</text><text x=\"20\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">roze: eerst verlies</text><text x=\"340\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">zelfde 5 rendementen</text></svg>",
+   "quiz": {
+    "q": "Wanneer maakt de volgorde van beursrendementen niet uit voor je eindbedrag?",
+    "o": [
+     "Als je elk jaar geld opneemt",
+     "Als je niets toevoegt en niets opneemt",
+     "Als de verliezen in het begin vallen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Kiplinger: sequence-of-returns risk",
+     "u": "https://www.kiplinger.com/retirement/retirement-planning/sequence-of-returns-risk-strategic-withdrawals"
+    },
+    {
+     "t": "Estrada (IESE): Sequence risk",
+     "u": "https://blog.iese.edu/jestrada/files/2021/10/SoRR.pdf"
+    }
+   ],
+   "date": "2026-12-13T05:46:59Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Stagflatie: prijzen stijgen terwijl de economie stilvalt",
+   "body": "Meestal gaan hoge inflatie en een zwakke economie niet samen. In de jaren 1970 gebeurde het toch: na het olie-embargo van oktober 1973 verviervoudigde de olieprijs. De Britse politicus Iain Macleod sprak al in 1965 over 'stagflation'. In de VS piekte de inflatie in maart 1980 op bijna 15 procent.",
+   "take": "Lees je 'stagflatie' in het nieuws, check dan of je spaarrente de inflatie bijhoudt: anders krimpt je koopkracht, ook zonder verlies.",
+   "deep": "## Hoe het werkt\n\nStagflatie is een samentrekking van stagnatie en inflatie: de economie groeit nauwelijks of krimpt, de werkloosheid loopt op en toch stijgen de prijzen. De klassieke oorzaak is een aanbodschok. Wordt een basisgrondstof zoals olie plots veel duurder, dan stijgen de kosten van transport, verwarming en productie. Bedrijven rekenen dat door, dus prijzen gaan omhoog, maar ze produceren ook minder en nemen minder mensen aan. Voor een centrale bank is dat een lastige keuze: de rente verhogen remt de inflatie maar verdiept de crisis, de rente verlagen helpt de economie maar voedt de inflatie.\n\n## Een voorbeeld\n\nNa de Jom Kipoeroorlog kondigden Arabische olieproducerende landen in oktober 1973 een embargo af tegen landen die Israël steunden. De olieprijs verviervoudigde in die crisis en verdubbelde in 1979 nog eens. In België leidde de schaarste in de winter van 1973 op 1974 tot zes autoloze zondagen, volgens de VRT de bekendste in de geschiedenis van ons land. Wie toen leefde, herinnert zich fietsers en wandelaars op lege autosnelwegen.\n\n## Wat onderzoek zegt\n\nHet woord wordt meestal toegeschreven aan Iain Macleod, die in november 1965 in het Britse Lagerhuis klaagde over 'het slechtste van twee werelden': niet inflatie of stagnatie, maar beide samen. Federal Reserve History situeert de Amerikaanse 'Great Inflation' tussen 1965 en 1982. De jaarlijkse prijsstijging piekte in maart 1980 op bijna 15 procent. Pas onder Fed-voorzitter Paul Volcker, met een zeer strak rentebeleid en een diepe recessie, kwam er een einde aan.\n\n## Nuance of misverstand\n\nHet is verleidelijk om alles op de olie te steken, maar economen zijn het daar niet over eens. Een analyse van de Dallas Fed wijst erop dat de Amerikaanse inflatie al boven 7 procent lag voor het embargo begon. Robert Barsky en Lutz Kilian betogen in een NBER-studie dat het monetaire beleid een grotere rol speelde dan de olieschok zelf. Volgens Federal Reserve History droeg ook het geloof in een vaste ruil tussen inflatie en werkloosheid, de Phillipscurve, bij aan de fouten.\n\n## Wat je ermee doet\n\nStagflatie treft je op twee fronten: je inkomen staat onder druk terwijl alles duurder wordt. Bekijk je spaargeld dus in reële termen: een rente onder de inflatie betekent dat je koopkracht verliest, ook al staat er nooit een min op je rekening. En wees voorzichtig met wie één simpele oorzaak aanwijst voor een prijsgolf: zelfs de jaren 1970 hadden er meerdere.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"80\" width=\"70\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"108\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">olie x4</text><text x=\"65\" y=\"126\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1973</text><line x1=\"100\" y1=\"100\" x2=\"180\" y2=\"60\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M180 60 L170 60 L176 68 Z\" fill=\"#fff\"/><line x1=\"100\" y1=\"120\" x2=\"180\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M180 160 L176 152 L170 160 Z\" fill=\"#fff\"/><rect x=\"190\" y=\"40\" width=\"140\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"260\" y=\"65\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">prijzen omhoog</text><rect x=\"190\" y=\"140\" width=\"140\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;0.2;1;0.2\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"260\" y=\"165\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">groei omlaag</text><text x=\"260\" y=\"112\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">= stagflatie</text><text x=\"180\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stagnatie + inflatie</text></svg>",
+   "quiz": {
+    "q": "Wat maakt stagflatie zo lastig voor een centrale bank?",
+    "o": [
+     "Ze mag dan wettelijk geen rente meer wijzigen",
+     "Er is geen inflatie, enkel werkloosheid",
+     "De rente verhogen remt inflatie maar verdiept de crisis"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Federal Reserve History: The Great Inflation",
+     "u": "https://www.federalreservehistory.org/essays/great-inflation"
+    },
+    {
+     "t": "CFR: Stagflation, real threat or imagined?",
+     "u": "https://www.cfr.org/blog/stagflation-real-threat-or-imagined"
+    },
+    {
+     "t": "VRT NWS over autoloze zondagen",
+     "u": "https://www.vrt.be/vrtnws/nl/2022/03/11/autoloze-zondag-zinvol-oekraine/"
+    }
+   ],
+   "date": "2026-12-13T05:46:59Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Onverwachte inflatie maakt je schulden lichter",
+   "body": "Moet je over tien jaar 100.000 euro terugbetalen tegen een vaste rente, dan blijft dat bedrag op papier gelijk. Inflatie knabbelt wel aan de echte waarde: na tien jaar 3 procent inflatie is die schuld in koopkracht nog zo'n 74.400 euro waard. Wat de lener daar wint, verliest de spaarder of obligatiehouder.",
+   "take": "Weeg bij een woonlening vaste en variabele rente af: alleen een vaste rente laat je meeprofiteren van onverwacht hoge inflatie.",
+   "deep": "## Hoe het werkt\n\nDe meeste leningen en spaarproducten zijn nominaal: er staat een vast bedrag in euro in het contract, los van wat dat bedrag later kan kopen. Bij het afsluiten rekenen lener en uitlener de verwachte inflatie mee in de rente. Valt de inflatie daarna hoger uit dan verwacht, dan betaalt de lener terug met euro's die minder waard zijn dan afgesproken. De schuld wordt in koopkracht lichter, en de uitlener krijgt minder terug dan hij dacht. Valt de inflatie lager uit, dan werkt het omgekeerd.\n\n## Een voorbeeld\n\nStel dat je een lening hebt van 100.000 euro die je over tien jaar in één keer terugbetaalt, tegen een vaste rente. Is de inflatie al die jaren 3 procent, dan heeft die 100.000 euro op het einde de koopkracht van ongeveer 74.400 euro van vandaag. Bij 2 procent inflatie is dat ongeveer 82.000 euro. Zat 2 procent in de rente ingerekend en werd het 3, dan wint de lener het verschil. Wie zijn geld op een spaarboekje met lage rente liet staan, is aan de andere kant de verliezer.\n\n## Wat onderzoek zegt\n\nMatthias Doepke en Martin Schneider brachten in 2006 in het Journal of Political Economy in kaart wie in de VS wint en verliest bij een inflatieverrassing. De grootste verliezers zijn rijke, oudere huishoudens, de grote bezitters van obligaties. De winnaars zijn jonge middenklassegezinnen met een hypotheek. Ook de overheid, als grote schuldenaar, wint. De St. Louis Fed vat het samen: onverwachte inflatie verschuift vermogen van nominale uitleners naar nominale leners, omdat het terugbetaalde bedrag in reële termen minder waard is dan het geleende.\n\n## Nuance of misverstand\n\nHet gaat om onverwachte inflatie: wat iedereen ziet aankomen, zit al in de rente. Bovendien zijn de meeste gezinnen tegelijk lener en spaarder, met een woonlening én een spaarrekening, dus het netto-effect hangt af van welke kant groter is. Een variabele rente past zich na verloop van tijd aan, waardoor de winst voor de lener kleiner wordt. En econoom Christopher Neely van de St. Louis Fed waarschuwt dat een inflatiegolf de rente op nieuwe leningen meestal doet stijgen. Lenen omdat je op inflatie gokt, is dus geen strategie.\n\n## Wat je ermee doet\n\nKijk bij je eigen financiën naar beide kanten: welke schulden heb je met een vaste rente, en hoeveel spaargeld staat er tegen een lage rente? Wie veel spaargeld heeft, beschermt zich beter met beleggingen die op lange termijn de inflatie kunnen bijhouden. Wie een woonlening afsluit, weet nu dat een vaste rente ook een verzekering is tegen hoge inflatie, niet alleen tegen een hogere rente.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Schuld van 100.000 euro, 3% inflatie</text><rect x=\"60\" y=\"50\" width=\"80\" height=\"130\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"50\" width=\"80\" height=\"130\" fill=\"#ff6b9d\"/><text x=\"100\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">op papier</text><text x=\"100\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">100.000</text><rect x=\"220\" y=\"50\" width=\"80\" height=\"130\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"220\" y=\"50\" width=\"80\" height=\"130\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"130;97;97;130\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"50;83;83;50\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"260\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">koopkracht na 10 jaar</text><text x=\"260\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">74.400</text></svg>",
+   "quiz": {
+    "q": "Wie verliest het meest bij onverwacht hoge inflatie, volgens Doepke en Schneider?",
+    "o": [
+     "Rijke, oudere huishoudens met obligaties",
+     "Jonge gezinnen met een vaste woonlening",
+     "De overheid als grote schuldenaar"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "St. Louis Fed: winst en verlies bij onverwachte inflatie",
+     "u": "https://www.stlouisfed.org/on-the-economy/2024/oct/how-much-households-gain-lose-unexpected-inflation"
+    },
+    {
+     "t": "Doepke & Schneider (JPE 2006)",
+     "u": "https://econpapers.repec.org/RePEc:ucp:jpolec:v:114:y:2006:i:6:p:1069-1097"
+    },
+    {
+     "t": "St. Louis Fed: inflatie en reële schuld",
+     "u": "https://www.stlouisfed.org/on-the-economy/2022/aug/inflation-real-value-debt-double-edged-sword"
+    }
+   ],
+   "date": "2026-12-13T05:46:59Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een pr-man verkocht sigaretten als fakkels van vrijheid",
+   "body": "Op Paaszondag 31 maart 1929 liepen jonge vrouwen rokend over Fifth Avenue in New York. Het leek een spontaan protest voor gelijke rechten, maar het was bedacht door pr-pionier Edward Bernays voor de American Tobacco Company, de maker van Lucky Strike. De sigaretten heetten 'torches of freedom': fakkels van vrijheid.",
+   "take": "Zie je een 'spontane' trend of actie die toevallig een product in beeld brengt? Vraag je af wie ervoor betaalde.",
+   "deep": "## Hoe het werkt\n\nIn de jaren 1920 was roken op straat voor vrouwen in de VS taboe. Daardoor bleef de helft van de bevolking grotendeels buiten de markt voor sigaretten. George Washington Hill, de baas van American Tobacco, wilde dat taboe breken en schakelde Edward Bernays in, een neef van Sigmund Freud. Bernays maakte geen advertentie, maar een nieuwsfeit. Op advies van psychoanalyticus A.A. Brill koppelde hij de sigaret aan iets wat vrouwen echt wilden: vrijheid en gelijkheid. Een product werd zo een symbool. Wie rookte, deed niet mee aan een gewoonte, maar aan een statement.\n\n## Een voorbeeld\n\nBernays liet jonge vrouwen tijdens de jaarlijkse paasparade rokend meelopen, als een schijnbaar spontaan gebaar. De New York Times kopte op 1 april 1929: 'Group of Girls Puff at Cigarettes as a Gesture of Freedom'. Dat is de kern van de aanpak: lezers zagen nieuws, geen reclame. Dezelfde truc zie je vandaag bij 'virale' acties die achteraf door een merk blijken opgezet.\n\n## Wat onderzoek zegt\n\nVolgens het Wikipedia-overzicht van de campagne kochten vrouwen in 1923 ongeveer 5 procent van de verkochte sigaretten in de VS, en in 1929 ongeveer 12 procent. Historici zijn voorzichtiger dan het populaire verhaal. In 2015 zette onderzoeker Murphree in het vakblad American Journalism vraagtekens bij de mythes rond de mars. Een blog van de Universiteit van Kent wijst erop dat de tien vrouwen in de parade weinig aandacht kregen en dat de term 'torches of freedom' zelf niet in de kranten verscheen.\n\n## Nuance of misverstand\n\nHet verhaal wordt vaak verteld alsof één parade vrouwen aan het roken kreeg. Maar die stijging van 5 naar 12 procent begon al jaren voor maart 1929, en tabaksreclame gericht op vrouwen bestond al. Het heldenverhaal over één geniale stunt is dus zelf een vorm van goede pr. Wat wel vaststaat: de campagne is een vroeg en goed gedocumenteerd voorbeeld van een merk dat een maatschappelijke beweging inzet om een product te verkopen.\n\n## Wat je ermee doet\n\nWanneer een product zich koppelt aan een waarde zoals vrijheid, duurzaamheid of gelijkheid, stel dan twee vragen: wat verandert dit product echt aan die waarde, en wie verdient eraan? Zie je nieuws over een trend waar toevallig één merk in opduikt, zoek dan uit wie de actie organiseerde. Dat is vaak sneller duidelijk dan je denkt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Vrouwen in de sigarettenverkoop (VS)</text><line x1=\"40\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"155\" width=\"50\" height=\"25\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"105\" y=\"148\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">5%</text><text x=\"105\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1923</text><rect x=\"230\" y=\"120\" width=\"50\" height=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"255\" y=\"113\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">12%</text><text x=\"255\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1929</text><line x1=\"140\" y1=\"150\" x2=\"215\" y2=\"125\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"2s\" repeatCount=\"indefinite\"/></line><path d=\"M222 123 L212 121 L215 130 Z\" fill=\"#fff\"/><circle cx=\"180\" cy=\"70\" r=\"8\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"6;11;6\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><line x1=\"180\" y1=\"80\" x2=\"180\" y2=\"108\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"52\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">parade maart 1929</text><text x=\"180\" y=\"212\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de stijging begon al voor de parade</text></svg>",
+   "quiz": {
+    "q": "Voor welk bedrijf bedacht Edward Bernays de 'torches of freedom'-actie?",
+    "o": [
+     "Een vrouwenrechtenorganisatie uit New York",
+     "American Tobacco Company, maker van Lucky Strike",
+     "De stad New York, voor de paasparade"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Torches of Freedom",
+     "u": "https://en.wikipedia.org/wiki/Torches_of_Freedom"
+    },
+    {
+     "t": "University of Kent: Torches of Freedom",
+     "u": "https://blogs.kent.ac.uk/sciencecomma/?p=125"
+    }
+   ],
+   "date": "2026-12-13T05:46:59Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Fitnessclubs verdienen aan de leden die niet komen",
+   "body": "Economen Stefano DellaVigna en Ulrike Malmendier volgden duizenden leden van drie Amerikaanse fitnessclubs. Wie een maandabonnement van meer dan 70 dollar nam, ging zo weinig dat elk bezoek gemiddeld ruim 17 dollar kostte. Losse bezoeken aan 10 dollar waren goedkoper geweest: ze betaalden zo'n 70 procent meer dan nodig.",
+   "take": "Deel na drie maanden je abonnementsprijs door je echte aantal bezoeken. Is een beurtenkaart goedkoper, stap dan over.",
+   "deep": "## Hoe het werkt\n\nWie een abonnement neemt, koopt niet alleen toegang, maar ook een voornemen. Op het moment van inschrijven schatten mensen in hoe vaak ze zullen gaan, en die schatting is te optimistisch. Een vast maandbedrag voelt bovendien als een slimme keuze: elk extra bezoek is 'gratis'. Voor de club is dat ideaal. Leden die weinig komen, betalen evenveel, kosten minder en lopen de zaal niet vol. Opzeggen vraagt dan weer een extra stap, en die stel je makkelijk uit.\n\n## Een voorbeeld\n\nStel dat je in januari een abonnement van 35 euro per maand neemt, overtuigd dat je twee keer per week gaat. Na de eerste weken wordt dat twee keer per maand. Dan betaal je 17,50 euro per bezoek. Biedt dezelfde zaal een tienbeurtenkaart aan 100 euro, dan had je met die kaart 10 euro per bezoek betaald. Het verschil merk je niet, omdat het bedrag elke maand automatisch van je rekening gaat.\n\n## Wat onderzoek zegt\n\nDellaVigna en Malmendier publiceerden 'Paying Not to Go to the Gym' in 2006 in de American Economic Review. Ze gebruikten gegevens van drie Amerikaanse fitnessclubs over meerdere jaren. Leden met een maandcontract van meer dan 70 dollar betaalden gemiddeld 70 procent meer dan wat ze kwijt waren geweest met losse bezoeken voor hetzelfde aantal keren. De auteurs verklaren dat vooral met overschatting van de eigen zelfbeheersing: een eerdere versie van het onderzoek heette letterlijk 'Overestimating Self-Control'.\n\n## Nuance of misverstand\n\nHet onderzoek zegt niet dat abonnementen altijd een slechte deal zijn. Wie echt vaak gaat, is met een vast bedrag wel goedkoper uit. Het gaat om een gemiddelde over leden die sterk van elkaar verschillen. Het gaat ook om Amerikaanse clubs met hun eigen prijzen. Maar het mechanisme, mensen die betalen voor de persoon die ze denken te worden, zie je bij veel abonnementen terug: streamingdiensten, tijdschriften, apps.\n\n## Wat je ermee doet\n\nNoteer een paar maanden lang hoe vaak je echt gaat, en reken de prijs per bezoek uit. Vergelijk die met een beurtenkaart of losse toegang. Hetzelfde trucje werkt voor al je abonnementen: deel de maandprijs door hoe vaak je het echt gebruikt. Wat dan duur blijkt, zeg je op, of je zet een herinnering in je agenda voor het einde van de opzegtermijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Prijs per bezoek, maandabonnement</text><line x1=\"40\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"100\" width=\"60\" height=\"80\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"110\" y=\"92\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">10 dollar</text><text x=\"110\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">los bezoek</text><rect x=\"220\" y=\"44\" width=\"60\" height=\"136\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"80;136;136;80\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"100;44;44;100\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"250\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">abonnement</text><text x=\"250\" y=\"120\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">17+</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">leden betaalden ~70% te veel</text></svg>",
+   "quiz": {
+    "q": "Waarom betaalden veel fitnessleden te veel, volgens DellaVigna en Malmendier?",
+    "o": [
+     "De losse bezoeken waren duurder dan het abonnement",
+     "De clubs rekenden verborgen kosten aan",
+     "Ze overschatten hoe vaak ze zouden gaan"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "AER 2006: Paying Not to Go to the Gym",
+     "u": "https://ideas.repec.org/a/aea/aecrev/v96y2006i3p694-719.html"
+    },
+    {
+     "t": "NBER w10819: Overestimating Self-Control",
+     "u": "https://nber.org/system/files/working_papers/w10819/w10819.pdf"
+    }
+   ],
+   "date": "2026-12-13T05:46:59Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Nokia's beroemde beltoon is een gitaarwals uit 1902",
+   "body": "De bekendste beltoon ooit komt uit 'Gran Vals', een stuk voor sologitaar dat de Spaanse componist Francisco Tárrega in 1902 schreef. Nokia gebruikte de wals in 1992 in een tv-spot voor de Nokia 1011 en zette het fragment vanaf 1994 als beltoon op de Nokia 2110. Zo werden vier maten muziek een merk.",
+   "take": "Wil je een geluid aan je merk koppelen? Kies één korte, herkenbare reeks noten en gebruik die overal consequent, jarenlang.",
+   "deep": "## Hoe het werkt\n\nEen geluidslogo werkt zoals een beeldlogo, maar je hoeft er niet naar te kijken. Het moet kort zijn, makkelijk te herkennen en telkens op hetzelfde moment klinken. Nokia had daarbij een uniek voordeel: de melodie speelde niet in een reclameblok, maar elke keer dat een telefoon ging. Elke oproep in een trein, een klaslokaal of een café was dus gratis herhaling van het merk, voor iedereen die in de buurt stond. Na genoeg herhaling hoorde je geen muziek meer, maar 'Nokia'.\n\n## Een voorbeeld\n\nWie rond de eeuwwisseling een gsm had, kent het: op de bus gaat een beltoon af en een half dozijn mensen tast tegelijk naar de jaszak. Dat zegt alles over hoe wijdverspreid dat ene fragment was. Velen kennen de melodie nog altijd, zonder ooit van Tárrega of zijn wals te hebben gehoord.\n\n## Wat onderzoek zegt\n\nVolgens het overzicht op Wikipedia gaat het om de maten 13 tot 16 van Tárrega's 'Gran Vals'. Nokia gebruikte de wals al in 1992 als achtergrondmuziek in een televisiespot voor de Nokia 1011. Vanaf de Nokia 2110 uit 1994 zat het fragment als beltoon in het toestel. Classic FM legt uit waarom net dit stuk: Nokia zocht een melodie zonder dure auteursrechten, en in Europa wordt muziek publiek domein 70 jaar na de dood van de componist. Tárrega leefde van 1852 tot 1909, dus zijn werk was vrij te gebruiken.\n\n## Nuance of misverstand\n\nNokia heeft de melodie dus niet gecomponeerd, en ze ook niet bedoeld als 'merkgeluid'. Het begon als een van de beltonen die in het toestel zaten, en werd pas later echt als Nokia-geluid gezien en zo benoemd. Je leest soms ook dat Tárrega de melodie van Chopin overnam. Bronnen zeggen dat met 'naar verluidt' en zijn het niet eens over hoeveel hij zou hebben geleend, dus behandel dat met voorzichtigheid. Ook over welke naam de beltoon in de eerste toestellen droeg, verschillen de verslagen.\n\n## Wat je ermee doet\n\nVoor een eigen merk, een podcast of een bedrijf: kies een kort geluid van een paar seconden en gebruik het steeds op hetzelfde moment, bijvoorbeeld aan het begin of het einde. Verander het niet om de haverklap. En wil je bestaande muziek gebruiken, controleer dan of de componist meer dan 70 jaar dood is, en of de specifieke opname zelf ook vrij is van rechten.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Gran Vals, maten 13 tot 16</text><line x1=\"30\" y1=\"70\" x2=\"330\" y2=\"70\" stroke=\"rgba(255,255,255,0.14)\" stroke-width=\"2\"/><line x1=\"30\" y1=\"85\" x2=\"330\" y2=\"85\" stroke=\"rgba(255,255,255,0.14)\" stroke-width=\"2\"/><line x1=\"30\" y1=\"100\" x2=\"330\" y2=\"100\" stroke=\"rgba(255,255,255,0.14)\" stroke-width=\"2\"/><line x1=\"30\" y1=\"115\" x2=\"330\" y2=\"115\" stroke=\"rgba(255,255,255,0.14)\" stroke-width=\"2\"/><line x1=\"30\" y1=\"130\" x2=\"330\" y2=\"130\" stroke=\"rgba(255,255,255,0.14)\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"115\" r=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4.5s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"90\" cy=\"100\" r=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4.5s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"120\" cy=\"85\" r=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4.5s\" begin=\"1.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"150\" cy=\"100\" r=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4.5s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"180\" cy=\"78\" r=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4.5s\" begin=\"2.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"210\" cy=\"92\" r=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4.5s\" begin=\"2.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"240\" cy=\"107\" r=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4.5s\" begin=\"3.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"270\" cy=\"85\" r=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4.5s\" begin=\"3.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"300\" cy=\"100\" r=\"6\" fill=\"#ffd166\" opacity=\"0.2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4.5s\" begin=\"4.0s\" repeatCount=\"indefinite\"/></circle><rect x=\"40\" y=\"160\" width=\"110\" height=\"34\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"95\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Tárrega 1902</text><line x1=\"155\" y1=\"177\" x2=\"200\" y2=\"177\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M208 177 L200 172 L200 182 Z\" fill=\"#fff\"/><rect x=\"212\" y=\"160\" width=\"110\" height=\"34\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"267\" y=\"182\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">beltoon 1994</text></svg>",
+   "quiz": {
+    "q": "Waarom was Tárrega's 'Gran Vals' handig voor Nokia?",
+    "o": [
+     "De componist was lang genoeg dood: geen dure auteursrechten",
+     "Tárrega was een Finse componist, net als Nokia",
+     "Nokia had de wals zelf laten componeren"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Nokia tune",
+     "u": "https://en.wikipedia.org/wiki/Nokia_tune"
+    },
+    {
+     "t": "Classic FM: oorsprong van de Nokia-tune",
+     "u": "https://classicfm.com/composers/tarrega/nokia-theme-tune-origins"
+    },
+    {
+     "t": "Windows blog: History of Nokia, Grande Valse",
+     "u": "https://blogs.windows.com/devices/2009/01/21/history-of-nokia-part-3-grand-valse/"
+    }
+   ],
+   "date": "2026-12-13T05:46:59Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een lampenkartel legde de levensduur vast op 1000 uur",
+   "body": "In december 1924 sloten Osram, Philips, General Electric en andere lampenmakers in Genève het Phoebus-kartel. Een gewone gloeilamp mocht voortaan zo'n 1000 uur branden, terwijl 1500 tot 2000 uur eerder gangbaar was. Fabrieken stuurden stalen naar een Zwitsers labo en riskeerden boetes als hun lampen te lang meegingen.",
+   "take": "Vergelijk lampen en toestellen op kostprijs per uur gebruik, niet op aankoopprijs. Kijk naar de levensduur op de verpakking.",
+   "deep": "## Hoe het werkt\n\nConcurrenten verdienen meer als ze niet tegen elkaar strijden. Bij lampen betekende dat: niet concurreren op hoe lang een lamp meegaat. Hoe korter de levensduur, hoe vaker klanten een nieuwe kopen. Het Phoebus-kartel legde daarom een gemeenschappelijke norm vast van 1000 uur voor een gewone huishoudlamp. Om te controleren of iedereen zich eraan hield, moest elke fabriek regelmatig stalen opsturen naar een testlabo in Zwitserland. Wie lampen leverde die de norm te ver overschreden, kreeg een boete in Zwitserse frank.\n\n## Een voorbeeld\n\nDe afspraak had meetbaar effect. Volgens het IEEE-artikel van historicus Markus Krajewski daalde de gemiddelde levensduur van een standaard referentielamp in de fabrieken van de kartelleden van ongeveer 1800 uur in 1926 naar 1205 uur in het boekjaar 1933-34. Ook Philips uit Eindhoven, een naam die je in elke Vlaamse winkel kende, zat mee aan tafel.\n\n## Wat onderzoek zegt\n\nKrajewski beschreef het kartel in 2014 in IEEE Spectrum als 'The Great Lightbulb Conspiracy'. Volgens hem bedacht het kartel met die korte levensduur de industriële strategie die we vandaag geplande veroudering noemen. De afspraak moest lopen tot 1955, maar viel door de Tweede Wereldoorlog uit elkaar; volgens de meeste overzichten was het kartel actief van 1925 tot 1939.\n\n## Nuance of misverstand\n\nEr zit ook een technisch verhaal achter. Een gloeidraad die heter brandt, geeft meer licht per watt en witter licht, maar verdampt sneller. Een kortere levensduur kan dus een efficiëntere lamp betekenen, en 1000 uur werd ook als redelijk compromis verdedigd. Interne opmerkingen van het kartel en een latere Amerikaanse rechterlijke uitspraak wijzen er wel op dat winst het hoofdmotief was. Het verhaal is dus niet 'lampen kunnen eeuwig branden', maar 'concurrenten beslisten samen wat de klant mocht krijgen'.\n\n## Wat je ermee doet\n\nKijk bij aankopen naar de totale kost over de levensduur: deel de prijs door het aantal uren of jaren dat iets meegaat, en tel het verbruik mee. Een duurdere ledlamp met een veel langere levensduur is vaak goedkoper per uur dan een goedkope lamp. En wees kritisch bij 'zo zijn alle producten nu eenmaal': soms is dat een afspraak, geen natuurwet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Levensduur referentielamp (uur)</text><line x1=\"40\" y1=\"180\" x2=\"250\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"70\" y=\"72\" width=\"50\" height=\"108\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"95\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1.800</text><text x=\"95\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1926</text><rect x=\"170\" y=\"108\" width=\"50\" height=\"72\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"195\" y=\"100\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1.205</text><text x=\"195\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1933-34</text><line x1=\"40\" y1=\"120\" x2=\"250\" y2=\"120\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"224\" y=\"136\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">doel 1.000</text><circle cx=\"305\" cy=\"90\" r=\"26\" fill=\"#ffd166\" opacity=\"0.5\"><animate attributeName=\"r\" values=\"20;30;20\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.6;0.2;0.6\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"305\" cy=\"90\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"297\" y=\"108\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"305\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kartel</text><text x=\"305\" y=\"166\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1924</text></svg>",
+   "quiz": {
+    "q": "Wat legde het Phoebus-kartel vast voor een gewone gloeilamp?",
+    "o": [
+     "Een minimumprijs van 1 Zwitserse frank",
+     "Een levensduur van ongeveer 1000 uur",
+     "Een verbod op lampen sterker dan 60 watt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "IEEE Spectrum: The Great Lightbulb Conspiracy",
+     "u": "https://spectrum.ieee.org/the-great-lightbulb-conspiracy"
+    },
+    {
+     "t": "Wikipedia: Phoebus cartel",
+     "u": "https://en.wikipedia.org/wiki/Phoebus_cartel"
+    }
+   ],
+   "date": "2026-12-13T05:46:59Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Serendipiteit begon met een sprookje over Sri Lanka",
+   "body": "Op 28 januari 1754 bedacht de Engelse schrijver Horace Walpole in een brief aan Horace Mann het woord 'serendipity'. Hij haalde het uit het sprookje 'De drie prinsen van Serendip', de oude naam van Sri Lanka. Die prinsen deden 'door toeval en scherpzinnigheid' ontdekkingen van dingen waar ze niet naar zochten.",
+   "take": "Hou een notitie bij van vreemde of onverwachte dingen die je opvallen. Toeval wordt pas een vondst als iemand het opmerkt.",
+   "deep": "## Hoe het werkt\n\nWalpole maakte het woord bewust: hij nam de naam Serendip en maakte er met een Engelse uitgang een nieuw zelfstandig naamwoord van. Het belangrijke zit in zijn eigen omschrijving. De prinsen deden ontdekkingen 'by accidents and sagacity', door toeval én scherpzinnigheid. Het is dus niet gewoon geluk. Het toeval zet iets op je pad, maar je moet slim genoeg zijn om te zien dat het belangrijk is. Precies daardoor werd het woord later zo geliefd bij wetenschappers.\n\n## Een voorbeeld\n\nWalpole schreef de brief omdat hij zelf zoiets had meegemaakt. Merriam-Webster vertelt dat hij een onverwachte ontdekking deed terwijl hij een wapenschild uitzocht, in verband met een verloren schilderij. In het sprookje leiden de prinsen uit sporen langs de weg af hoe een dier eruitziet dat ze nooit zagen. Walpole herinnerde zich dat als een muilezel. Volgens JSTOR Daily ging het in het oorspronkelijke verhaal om een kameel: Walpole had het als kind gelezen en onthield het verkeerd.\n\n## Wat onderzoek zegt\n\nSocioloog Robert K. Merton en Elinor Barber schreven in de jaren 1950 een heel boek over de reis van het woord, 'The Travels and Adventures of Serendipity'. Het manuscript was in 1958 klaar, maar verscheen pas in 2004. Volgens een recensie in American Scientist gebruikten onderzoekers bij General Electric, zoals Irving Langmuir, het begrip al vroeg in de twintigste eeuw om te pleiten voor vrij onderzoek. In het Nederlands vermeldde Van Dale 'serendipiteit' eerst als afleiding van het Engels; pas vanaf de dertiende druk kreeg het een eigen trefwoord.\n\n## Nuance of misverstand\n\nSerendipiteit wordt vaak gebruikt als deftig woord voor 'gelukkig toeval'. Dat is maar de helft. Van Dale omschrijft het als de gave om door toeval én intelligentie iets te ontdekken waarnaar je niet zocht. Zonder iemand die het onverwachte opmerkt en begrijpt, blijft een toevalstreffer gewoon een vreemd detail dat niemand oppikt.\n\n## Wat je ermee doet\n\nJe kunt toeval niet plannen, maar wel de kans vergroten dat je het herkent. Noteer dingen die anders lopen dan je verwachtte, in plaats van ze weg te wuiven. Lees of praat af en toe buiten je eigen vakgebied. En als iets 'mislukt', vraag je dan eerst af wat het je wel vertelt, voor je het weggooit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zoeken naar A, vinden van B</text><path d=\"M30 170 C90 170 110 120 160 120 C210 120 230 170 300 170\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/><circle r=\"6\" fill=\"#06d6a0\"><animateMotion path=\"M30 170 C90 170 110 120 160 120 C210 120 230 170 300 170\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"300\" cy=\"170\" r=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"300\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">doel</text><path d=\"M160 50 L166 66 L183 66 L169 76 L174 92 L160 82 L146 92 L151 76 L137 66 L154 66 Z\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;1;0.15\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"252\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">onverwachte vondst</text><text x=\"70\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">toeval</text><text x=\"70\" y=\"138\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+ scherpzinnigheid</text><text x=\"30\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">start</text></svg>",
+   "quiz": {
+    "q": "Welk land heette vroeger Serendip?",
+    "o": [
+     "Perzië",
+     "India",
+     "Sri Lanka"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Merriam-Webster: The Creation of 'Serendipity'",
+     "u": "https://merriam-webster.com/wordplay/happy-birthday-serendipity"
+    },
+    {
+     "t": "JSTOR Daily: What is serendipity?",
+     "u": "https://daily.jstor.org/what-is-serendipity"
+    },
+    {
+     "t": "DBNL: over serendipiteit in Van Dale",
+     "u": "https://dbnl.org/tekst/_nee003200501_01/_nee003200501_01_0018.php"
+    }
+   ],
+   "date": "2026-12-13T05:46:59Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Nicotine draagt de naam van een Franse woordenboekmaker",
+   "body": "Rond 1560 was Jean Nicot Frans ambassadeur in Lissabon. Hij stuurde tabak naar het Franse hof en prees het aan als geneesmiddel. Plantkundigen noemden de tabaksplant daarom Nicotiana, en toen twee Heidelbergse studenten in 1828 de werkzame stof isoleerden, werd dat nicotine. Nicot zelf werkte intussen aan een van de eerste Franse woordenboeken.",
+   "take": "Kom je een stofnaam op '-ine' tegen, zoek dan de herkomst op: vaak schuilt er een plant, plaats of persoon achter.",
+   "deep": "## Hoe het werkt\n\nVeel namen in de scheikunde zijn in twee stappen ontstaan. Eerst krijgt een plant een wetenschappelijke naam, vaak naar een persoon. Daarna krijgt de stof die chemici uit die plant halen een naam die daarop verder bouwt, met een uitgang zoals '-ine'. Zo reisde de naam van één Franse diplomaat van een tuin in Lissabon naar een plantengeslacht en uiteindelijk naar een molecule die vandaag in elke sigaret zit.\n\n## Een voorbeeld\n\nVolgens een artikel in een medisch tijdschrift op PubMed Central kreeg Nicot rond 1560 in Lissabon een plant aangeboden, die hij in zijn tuin liet groeien. Hij stuurde tabak en zaden naar Parijs, naar koning Frans II en diens moeder Catharina de' Medici, en raadde het aan als snuif tegen kwaaltjes zoals hoofdpijn. Tabak gold toen in Europa als een geneeskrachtig kruid. Wat wij vandaag als verslavend en schadelijk kennen, werd aan het hof dus als medicijn binnengebracht.\n\n## Wat onderzoek zegt\n\nVolgens Europeana gaf de plantkundige Jacques Daléchamps de tabaksplant in 1586 de naam 'Herba nicotiana'. De Zweedse botanicus Carl Linnaeus nam die naam later over voor het hele geslacht Nicotiana. In 1828 isoleerden twee scheikundestudenten van de universiteit van Heidelberg, Wilhelm Heinrich Posselt en Ludwig Reimann, de werkzame stof uit tabak en noemden die naar Nicot. Daarnaast werkte Nicot meer dan dertig jaar aan de 'Thresor de la langue françoyse', dat in 1606 verscheen en volgens het vakblad Dictionaries geldt als het eerste eentalige Franse woordenboek.\n\n## Nuance of misverstand\n\nNicot heeft tabak niet ontdekt en ook niet als eerste naar Europa gebracht: inheemse volkeren in Amerika gebruikten het al lang, en Spanjaarden en Portugezen kenden het eerder. Hij was vooral degene die het aan het Franse hof introduceerde, en daardoor bleef zijn naam eraan kleven. Over zijn precieze jaren in Lissabon en zelfs zijn sterfjaar zijn de bronnen het niet eens. En het woordenboek was niet helemaal zijn eigen werk: hij bouwde voort op het materiaal van anderen en breidde dat sterk uit.\n\n## Wat je ermee doet\n\nWanneer je een wetenschappelijke naam of een stofnaam tegenkomt, loont het om naar de herkomst te zoeken: achter heel wat plantennamen zit een persoon of een plaats. Een naam met een verhaal onthoud je veel makkelijker. En het is een mooie herinnering dat een woord vaak langer leeft dan de reputatie van wat het benoemt: Nicot wilde een geneesmiddel aanprijzen, zijn naam staat nu voor een verslavende stof.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van diplomaat naar stofnaam</text><line x1=\"74\" y1=\"110\" x2=\"160\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M166 110 L158 105 L158 115 Z\" fill=\"#fff\"/><line x1=\"194\" y1=\"110\" x2=\"280\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M286 110 L278 105 L278 115 Z\" fill=\"#fff\"/><circle cx=\"60\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"60\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">ca. 1560</text><text x=\"60\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Jean Nicot</text><circle cx=\"180\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1586</text><text x=\"180\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Nicotiana</text><circle cx=\"300\" cy=\"110\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.3\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1828</text><text x=\"300\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">nicotine</text><text x=\"60\" y=\"162\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ambassadeur</text><text x=\"180\" y=\"162\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">plantengeslacht</text><text x=\"300\" y=\"162\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Heidelberg</text><text x=\"180\" y=\"195\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">en Nicot schreef ook een woordenboek</text></svg>",
+   "quiz": {
+    "q": "Waarnaar is de stof nicotine genoemd?",
+    "o": [
+     "Naar het Latijnse woord voor rook",
+     "Naar een Franse diplomaat, Jean Nicot",
+     "Naar een Portugese havenstad"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Europeana: How did nicotine get its name?",
+     "u": "https://www.europeana.eu/stories/how-did-nicotine-get-its-name"
+    },
+    {
+     "t": "PubMed Central: geschiedenis van tabak",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1079499"
+    },
+    {
+     "t": "Project MUSE (Dictionaries): Nicots Thresor",
+     "u": "https://muse.jhu.edu/article/456689/pdf"
+    }
+   ],
+   "date": "2026-12-13T05:46:59Z"
   }
  ],
  "dives": [
