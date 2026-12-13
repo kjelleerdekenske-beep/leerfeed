@@ -1,6 +1,295 @@
 {
- "updated": "2026-12-13T05:39:29Z",
- "cards": [],
+ "updated": "2026-12-13T05:43:36Z",
+ "cards": [
+  {
+   "cat": "wetenschap",
+   "title": "De geur van een watervlo remt zijn prooi af",
+   "body": "Een studie in Ecological Monographs, begin december 2026 in het nieuws, toont dat de invasieve stekelwatervlo in het Michiganmeer zijn prooi afremt zonder die op te eten. Bij gemiddelde aantallen daalde de groeisnelheid van de watervlooien Daphnia en Bosmina met 27 en 28 procent, bij piekdichtheden met meer dan 90 procent.",
+   "take": "Zie je een roofdier, tel dan niet alleen wat het opeet. Ook angst kost een prooi energie, tijd en groei.",
+   "deep": "## Hoe het werkt\n\nDe stekelwatervlo is een klein, roofzuchtig kreeftje dat in de Grote Meren van Noord-Amerika is binnengedrongen. Het jaagt op andere watervlooien, zoals Daphnia en Bosmina. Die hebben een uitweg: overdag zakken ze naar diep, donker water, waar de jager hen moeilijker ziet. Volgens eerdere labproeven in het lab van Scott Peacor (Michigan State University) volstaat alleen al de geur van de stekelwatervlo om Daphnia die vlucht te laten maken. Maar diep water is koud, en in de kou groeien en vermenigvuldigen zulke diertjes trager. De prooi overleeft dus, maar betaalt met groei. Biologen noemen dat een niet-consumptief effect: schade door angst, niet door opgegeten worden.\n\n## Een voorbeeld\n\nVergelijk het met een merel in een tuin waar vaak een kat rondsluipt. De kat vangt misschien zelden iets, maar de merel zit meer in de struiken en zoekt minder lang naar wormen op het open gazon. Wie alleen de gevangen vogels telt, onderschat wat de kat doet.\n\n## Wat onderzoek zegt\n\nMahir Demir, Scott Peacor en collega's gebruikten meer dan twintig jaar metingen van de Amerikaanse oceaan- en atmosfeerdienst NOAA, verzameld bij Muskegon aan het Michiganmeer. Met zogenaamde state-space-modellen haalden ze twee effecten uit elkaar: opgegeten worden en vluchten. Bij gemiddelde dichtheden van de stekelwatervlo daalde de groeisnelheid van de populatie met 27 procent bij Daphnia en 28 procent bij Bosmina. Bij de hoogste gemeten dichtheden was dat meer dan 90 procent. Het angsteffect woog volgens de auteurs vaak zwaarder dan het rechtstreekse eten, en was het sterkst in de late zomer, wanneer de rover het talrijkst is. Het nieuws verscheen rond 7 en 8 december 2026.\n\n## Nuance of misverstand\n\nDe '90 procent' uit de krantenkoppen geldt alleen bij piekdichtheden. Gemiddeld gaat het om ruim een kwart. Het gaat bovendien om modelschattingen op basis van veldgegevens, geen proef waarin onderzoekers de rover weghaalden en keken wat er gebeurde. Het mechanisme, vluchten naar koud water, steunt wel op aparte labexperimenten.\n\n## Wat je ermee doet\n\nOnthoud dat een invasieve soort een ecosysteem kan veranderen zonder veel te eten. Dat maakt het belangrijk dat ze zich niet verspreiden. Vaar, vis of duik je in verschillende meren of plassen, spoel dan je boot, lijnen en materiaal schoon en laat ze drogen voor je naar een ander water gaat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"30\" width=\"320\" height=\"170\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"20\" y1=\"100\" x2=\"340\" y2=\"100\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 5\"/><text x=\"70\" y=\"52\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">warm, licht</text><text x=\"70\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">koud, donker</text><g transform=\"translate(250 60)\"><line x1=\"-14\" y1=\"0\" x2=\"14\" y2=\"0\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><line x1=\"14\" y1=\"0\" x2=\"40\" y2=\"0\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><circle cx=\"-14\" cy=\"0\" r=\"6\" fill=\"#ff6b9d\"/></g><text x=\"262\" y=\"45\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stekelwatervlo</text><circle cx=\"230\" cy=\"80\" r=\"18\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" opacity=\"0.6\"><animate attributeName=\"r\" values=\"10;60\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"0.7;0\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"250\" y=\"120\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geur</text><g><circle cx=\"0\" cy=\"0\" r=\"7\" fill=\"#fff\"/><animateMotion path=\"M140 70 L140 165 L140 70\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"108\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">Daphnia</text><path d=\"M170 80 L170 150\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M164 144 L170 156 L176 144 Z\" fill=\"#fff\"/><text x=\"196\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">trager groeien</text></svg>",
+   "quiz": {
+    "q": "Hoe remt de stekelwatervlo vooral de groei van Daphnia?",
+    "o": [
+     "Door al hun voedsel op te eten",
+     "Doordat Daphnia uit angst naar koud, diep water vluchten",
+     "Doordat hij een gif in het water afscheidt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Interesting Engineering",
+     "u": "https://interestingengineering.com/science/tiny-invasive-predator-can-cut-prey-population-growth"
+    },
+    {
+     "t": "Ecological Monographs (Demir e.a.)",
+     "u": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecm.70092"
+    }
+   ],
+   "date": "2026-12-13T05:43:36Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Muizenembryo's groeiden zonder baarmoeder tot organen ontstonden",
+   "body": "STAT meldde op 10 december 2026 dat twee teams, één in China en één Amerikaans-Israëlisch rond Jacob Hanna, muizenembryo's van bevruchting tot het begin van de orgaanvorming volledig buiten een baarmoeder lieten groeien. Dat stadium komt ruwweg overeen met vier weken zwangerschap bij de mens. Het gaat nog om preprints die niet door vakgenoten zijn nagelezen.",
+   "take": "Lees je 'preprint' bij een doorbraak, onthoud dan: veelbelovend, maar nog niet nagekeken. Wacht op de gepubliceerde versie voor je conclusies trekt.",
+   "deep": "## Hoe het werkt\n\nEen zoogdierembryo groeit normaal in de baarmoeder. Na enkele dagen nestelt het zich in de baarmoederwand en vanaf dan haalt het zuurstof en voedingsstoffen uit het lichaam van de moeder. Wie dat buiten het lichaam wil nabootsen, moet een kweekomgeving bouwen die al die stappen overneemt: de juiste voedingsvloeistof, de juiste hoeveelheid zuurstof en een omgeving waarin het embryo zich ruimtelijk kan ontwikkelen. Het nieuwe aan deze werken is dat de hele weg vanaf de bevruchting buiten de moeder verliep, ook de fase waarin een embryo zich anders in de baarmoederwand nestelt.\n\n## Een voorbeeld\n\nBij ivf in Belgische fertiliteitscentra groeit een menselijk embryo enkele dagen in het lab, waarna het in de baarmoeder wordt teruggeplaatst. Daarna neemt het lichaam het over. De muizenembryo's in deze studies gingen nooit terug: ze ontwikkelden zich tot het moment dat hart, hersenen en andere organen begonnen te vormen, helemaal in het lab.\n\n## Wat onderzoek zegt\n\nDe Amerikaans-Israëlische preprint, met Jacob Hanna als leider en auteurs van het Weizmann Instituut en Janelia, verscheen op 17 november 2026 op bioRxiv. Ze beschrijft ononderbroken kweek van bevruchte eicel tot dag 9,5 van de muizenontwikkeling, wat overeenkomt met ruwweg dag 26 tot 32 bij de mens. Een team in China kwam met een andere kweekmethode tot een vergelijkbaar stadium. STAT bracht beide op 10 december 2026 samen. Het bouwt voort op eerder werk: in 2021 hield Hanna's groep muizenembryo's die na enkele dagen uit de baarmoeder waren gehaald, zes dagen verder in leven, ongeveer een derde van de draagtijd van zo'n twintig dagen.\n\n## Nuance of misverstand\n\nDit zijn preprints, dus nog niet gecontroleerd door onafhankelijke vakgenoten. Het gaat om muizen, niet om mensen, en niemand heeft een embryo voldragen buiten een baarmoeder. Externe experts wijzen erop dat nog niet duidelijk is of de moeder toch iets onmisbaars levert voor latere stappen. Een kunstmatige baarmoeder voor mensen is dus geen gevolg van dit werk. De directe winst is wetenschappelijk: onderzoekers kunnen nu van dichtbij zien wat er misloopt in de vroegste ontwikkeling, een fase die in het lichaam bijna onzichtbaar is.\n\n## Wat je ermee doet\n\nLees bij zulk nieuws drie dingen na: welk dier, welk stadium en of het al gepubliceerd is. Hier is het antwoord: muis, begin van de orgaanvorming en nog een preprint. Dan weet je meteen hoe groot de stap echt is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"30\" y1=\"160\" x2=\"330\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"40\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">bevruchting</text><text x=\"325\" y=\"185\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">organen</text><path d=\"M30 130 L330 130\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"300\" stroke-dashoffset=\"300\"><animate attributeName=\"stroke-dashoffset\" values=\"300;0;0\" keyTimes=\"0;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"120\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">volledig in het lab</text><ellipse cx=\"180\" cy=\"70\" rx=\"70\" ry=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"38\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kweekschaal</text><circle cx=\"180\" cy=\"70\" r=\"4\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"4;16;16\" keyTimes=\"0;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tot E9,5: ongeveer 4 weken bij de mens</text></svg>",
+   "quiz": {
+    "q": "Wat is nieuw aan deze muizenembryo-experimenten?",
+    "o": [
+     "Er werd een muis volledig buiten de baarmoeder geboren",
+     "Embryo's werden voor het eerst ingevroren",
+     "De ontwikkeling liep van bevruchting tot orgaanvorming volledig buiten de baarmoeder"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "STAT News",
+     "u": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/"
+    },
+    {
+     "t": "bioRxiv-preprint (Hanna e.a.)",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.11.17.767265v1"
+    }
+   ],
+   "date": "2026-12-13T05:43:36Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Google's beeld-AI knipt een foto nu in lagen",
+   "body": "Op 8 december 2026 lanceerde Google Nano Banana 3, een beeldmodel dat een platte afbeelding opsplitst in aparte lagen: achtergrond, objecten en tekst. Wat achter een object verborgen zat, vult het model zelf in. Elk beeld krijgt een onzichtbaar SynthID-watermerk en C2PA-gegevens die tonen waar het vandaan komt.",
+   "take": "Twijfel je of een beeld bewerkt is, check dan de C2PA-inhoudsgegevens met een gratis verificatietool zoals contentcredentials.org.",
+   "deep": "## Hoe het werkt\n\nKlassieke fotobewerking werkt met lagen, zoals in Photoshop: tekst, objecten en achtergrond liggen los van elkaar, zodat je één ding kunt verschuiven zonder de rest te raken. Een gewone foto is plat: alle pixels vormen één vlak. Nano Banana 3 doet twee dingen. Eerst herkent het welke pixels bij welk object of welke tekst horen. Daarna verzint het wat er achter die objecten lag, want dat stuk heeft de camera nooit gezien. Het resultaat is een stapel bewerkbare lagen. Je kunt ook een object aantikken of omcirkelen om het los te maken, een kleur opgeven met een hexcode of een lettertype noemen.\n\n## Een voorbeeld\n\nJe hebt een foto van je gevel in Gent, maar er staat een bestelwagen voor. Vroeger moest je die met de hand wegretoucheren. Nu kan het model de wagen als aparte laag losmaken en de gevel erachter aanvullen. Of je maakt van een logo een sticker met transparante achtergrond.\n\n## Wat onderzoek zegt\n\nGoogle kondigde het model op 8 december 2026 aan; TechCrunch en 9to5Google berichtten dezelfde dag. Het rolt uit in de Gemini-app, Google Zoeken en de Gemini-API voor ontwikkelaars, die ook bewerkbare SVG-bestanden kunnen exporteren. Gebruikers vanaf 18 jaar kunnen het ook gratis proberen: gratis gebruikers krijgen tot vier beelden per opdracht, betalende AI Pro- en Ultra-abonnees tot tien. Volgens Google krijgt elk gemaakt of bewerkt beeld een onzichtbaar SynthID-watermerk en C2PA-inhoudsgegevens, een open standaard die de herkomst en bewerkingsgeschiedenis van een bestand vastlegt.\n\n## Nuance of misverstand\n\nWat het model 'achter' een object invult, is geen herstelde werkelijkheid maar een geloofwaardige gok. Als bewijs, bijvoorbeeld bij een schadeclaim of in de pers, is zo'n aangevulde zone waardeloos. Ook de herkomstgegevens zijn geen waterdichte garantie: C2PA-metadata kunnen verdwijnen wanneer een bestand opnieuw wordt opgeslagen of via sommige platformen wordt gedeeld. SynthID zit in de pixels zelf, maar is alleen met Googles eigen tools te controleren. Andere AI-makers gebruiken andere systemen of helemaal geen.\n\n## Wat je ermee doet\n\nGebruik zulke tools gerust voor creatief werk, maar vermeld het als een beeld fors met AI bewerkt is. Krijg je zelf een verdacht beeld, kijk dan of er inhoudsgegevens bij zitten. Vind je niets, dan bewijst dat niets: het betekent alleen dat je verder moet zoeken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><g><rect x=\"110\" y=\"40\" width=\"140\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"180\" y=\"65\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tekst</text><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-80 0;-80 0;0 0\" keyTimes=\"0;0.4;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"110\" y=\"90\" width=\"140\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"115\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">objecten</text><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 0;0 0;0 0\" keyTimes=\"0;0.4;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"110\" y=\"140\" width=\"140\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"180\" y=\"165\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">achtergrond</text><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;80 0;80 0;0 0\" keyTimes=\"0;0.4;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">één platte foto wordt drie lagen</text><text x=\"180\" y=\"25\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">AI vult in wat verborgen zat</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er met het stuk achtergrond dat achter een object verborgen zat?",
+    "o": [
+     "Het model verzint een geloofwaardige invulling",
+     "Het wordt hersteld uit de originele camerabeelden",
+     "Het blijft een zwart gat"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+    },
+    {
+     "t": "Google Blog",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "t": "9to5Google",
+     "u": "https://9to5google.com/2026/12/08/nano-banana-3-launch/"
+    }
+   ],
+   "date": "2026-12-13T05:43:36Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Imec test chipbedrading van ruthenium in plaats van koper",
+   "body": "Het Leuvense imec, Samsung, ASML en Lam Research maakten bedrading van ruthenium met een steek van 18 nanometer, in één belichting met High-NA EUV. Elektrische tests op 1,2 millimeter lange testlijnen gaven geen fouten. Digitimes berichtte erover op 9 december 2026; het werk wordt op 15 december voorgesteld op de chipconferentie IEDM.",
+   "take": "Lees je over snellere chips, kijk dan ook naar de bedrading: bij de kleinste structuren remt koper steeds meer af.",
+   "deep": "## Hoe het werkt\n\nEen chip bestaat niet alleen uit transistors, maar ook uit kilometers piepkleine draadjes die ze verbinden. Die zijn al decennia van koper. Koper heeft twee problemen op heel kleine schaal. Ten eerste stijgt de weerstand sterk zodra een draad smaller wordt dan de afstand die een elektron gemiddeld vrij aflegt, zo'n 40 nanometer bij koper. Ten tweede heeft koper een beschermende barrièrelaag nodig, zodat het niet in het omringende materiaal lekt. Die laag geleidt slecht en neemt een steeds groter deel van een smal draadje in. Ruthenium kan zonder zo'n barrière, en de weerstand ervan stijgt veel minder bij kleinere afmetingen. Ruthenium wordt bovendien rechtstreeks geëtst, in plaats van koper in gegraven groefjes te gieten.\n\n## Een voorbeeld\n\nDenk aan een waterleiding met een dikke binnenbekleding. Bij een brede buis maakt die bekleding weinig uit. Bij een rietje blijft er bijna geen ruimte over voor water. Zo verliest koper bij elke chipgeneratie meer geleiding.\n\n## Wat onderzoek zegt\n\nDe steek of pitch van 18 nanometer is de afstand van het midden van één lijn tot het midden van de volgende, dus lijn plus tussenruimte. Volgens de berichtgeving testten de partners 1,2 millimeter lange lijnen zonder elektrische fouten. Ze maakten het patroon met één belichting op ASML's High-NA EUV-machine. Met oudere EUV-machines moet je zo'n fijn patroon in meerdere belichtingen opbouwen, waarbij de lijnafstanden kunnen verschuiven. In september 2025 had imec al een volledig werkende testopbrengst gemeld bij een steek van 20 nanometer. Digitimes schreef er op 9 december 2026 over; de presentatie op IEDM in San Francisco staat gepland voor 15 december.\n\n## Nuance of misverstand\n\nDit zijn teststructuren in een onderzoekslab, geen chips in je smartphone. Ruthenium vervangt koper ook niet overal: bij bredere draden blijft koper de beste keuze. De verwachting is dat ruthenium eerst opduikt in de allerfijnste, onderste bedradingslagen. De details komen bovendien uit persmateriaal; het volledige conferentiepaper moet nog tonen hoeveel proefstukken er getest zijn.\n\n## Wat je ermee doet\n\nVlaanderen speelt hier een sleutelrol: imec in Leuven test wat de chipfabrieken van morgen gebruiken. Volg dus het imec-nieuws als je wilt weten welke technologie over enkele jaren in je toestellen zit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"90\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">koper</text><text x=\"270\" y=\"30\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ruthenium</text><rect x=\"40\" y=\"45\" width=\"100\" height=\"140\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"62\" y=\"45\" width=\"56\" height=\"140\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"90\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dikke barrièrelaag</text><rect x=\"220\" y=\"45\" width=\"100\" height=\"140\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"270\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen barrière nodig</text><g><circle r=\"4\" fill=\"#ffd166\"/><animateMotion path=\"M90 180 L90 50\" dur=\"4s\" repeatCount=\"indefinite\"/></g><g><circle r=\"4\" fill=\"#06d6a0\"/><animateMotion path=\"M255 180 L255 50\" dur=\"2.5s\" repeatCount=\"indefinite\"/></g><g><circle r=\"4\" fill=\"#06d6a0\"/><animateMotion path=\"M285 180 L285 50\" dur=\"2.5s\" begin=\"1.2s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stroom</text></svg>",
+   "quiz": {
+    "q": "Waarom is ruthenium aantrekkelijk voor de allerfijnste chipbedrading?",
+    "o": [
+     "Het is goedkoper dan koper",
+     "Het heeft geen slecht geleidende barrièrelaag nodig",
+     "Het is doorzichtig voor licht"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Digitimes",
+     "u": "https://www.digitimes.com/news/a20261209VL230/samsung-high-na-euv-asml-production-lam-research.html"
+    },
+    {
+     "t": "Semiconductor Engineering",
+     "u": "https://semiengineering.com/the-end-of-copper-interconnects/"
+    },
+    {
+     "t": "imec (2025)",
+     "u": "https://www.imec-int.com/en/press/imec-achieves-new-milestones-single-patterning-high-na-euv-lithography-both-damascene-and"
+    }
+   ],
+   "date": "2026-12-13T05:43:36Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Korte immuunkuur maakte myeloomresten bij negen op tien onmeetbaar",
+   "body": "Op het hematologiecongres ASH stelde het Sylvester-kankercentrum van de Universiteit van Miami op 12 december 2026 de IMMUNOPLANT-studie voor. Na een korte kuur van het medicijn linvoseltamab was bij ongeveer negen op tien van 37 patiënten met multipel myeloom geen restziekte meer meetbaar. Alle tien die al een jaar gevolgd werden, bleven negatief.",
+   "take": "Hoor je 'geen meetbare ziekte meer', vraag dan: met welke test, en hoelang gevolgd? Dat is iets anders dan genezen.",
+   "deep": "## Hoe het werkt\n\nMultipel myeloom is een kanker van plasmacellen, afweercellen in het beenmerg die normaal antistoffen maken. Na een eerste combinatiebehandeling blijven vaak enkele kankercellen over, te weinig om op een gewone scan of bloedtest te zien. Die restziekte, in het Engels minimal residual disease of MRD, meet men met een zeer gevoelige DNA-test. Linvoseltamab is een bispecifiek antilichaam: het ene uiteinde hecht aan BCMA, een eiwit op myeloomcellen, het andere aan CD3 op T-cellen van het afweersysteem. Zo legt het de T-cel tegen de kankercel aan, waarna de T-cel die kan vernietigen.\n\n## Een voorbeeld\n\nIn België krijgen geschikte patiënten met myeloom na hun eerste behandeling vaak een autologe stamceltransplantatie: hoge dosis chemo, waarna eigen stamcellen worden teruggegeven. Dat is zwaar. IMMUNOPLANT onderzoekt of een korte, vaste immuunkuur in die fase zinvol kan zijn.\n\n## Wat onderzoek zegt\n\nHet gaat om een fase 2-studie in één centrum, met Ola Landgren als laatste auteur, voorgesteld als abstract 417 op 12 december 2026. Patiënten met restziekte kregen standaard vier kuren; wie daarna nog positief was, kon er twee extra krijgen. Bij de 37 patiënten die de behandeling afrondden, meldt het abstract 91,9 procent MRD-negatief met een DNA-sequentietest. Een persbericht van de universiteit noemt voor dezelfde groep 86,5 procent, dus het exacte cijfer moet nog worden rechtgezet. Alle tien patiënten die al een jaar gevolgd waren, bleven negatief. De mediane opvolging was bij de afsluitdatum ruim zeven maanden.\n\n## Nuance of misverstand\n\nMRD-negatief betekent dat de test niets meer vindt, niet dat de kanker zeker weg is. De studie is klein, er is geen vergelijkingsgroep en de opvolging is kort. Of patiënten langer leven of langer ziektevrij blijven, is nog niet aangetoond. Linvoseltamab is niet goedgekeurd als behandeling in deze eerste fase van de ziekte. De onderzoekers volgen de patiënten nog tot 24 maanden.\n\n## Wat je ermee doet\n\nKen je iemand met myeloom, dan is dit geen reden om een behandelplan te wijzigen. Het is wel een goede vraag voor de hematoloog: loopt er een studie waarvoor ik in aanmerking kom? Klinische studies zijn vaak de eerste plek waar zulke nieuwe behandelingen beschikbaar worden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"80\" cy=\"110\" r=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"80\" y=\"114\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">T-cel</text><circle cx=\"280\" cy=\"110\" r=\"34\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"34;34;12;34\" keyTimes=\"0;0.4;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"280\" y=\"170\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">myeloomcel</text><path d=\"M114 110 L246 110\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"6 5\"><animate attributeName=\"stroke-dashoffset\" values=\"22;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"95\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">antilichaam</text><text x=\"180\" y=\"130\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met twee armen</text><text x=\"80\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">CD3</text><text x=\"280\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">BCMA</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de afweer wordt naar de kankercel gebracht</text></svg>",
+   "quiz": {
+    "q": "Wat doet een bispecifiek antilichaam als linvoseltamab?",
+    "o": [
+     "Het brengt een T-cel en een myeloomcel samen",
+     "Het vervangt de stamcellen in het beenmerg",
+     "Het stopt de aanmaak van alle plasmacellen in één keer"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "EurekAlert (Sylvester)",
+     "u": "https://www.eurekalert.org/news-releases/1153891"
+    },
+    {
+     "t": "InventUM, University of Miami",
+     "u": "https://news.med.miami.edu/american-society-hematology-immunoplant-landgren/"
+    }
+   ],
+   "date": "2026-12-13T05:43:36Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Benen erbij trainen remt je biceps niet af",
+   "body": "Onderzoekers van de University of Mississippi lieten 105 ongetrainde vrijwilligers zes weken trainen: alleen biceps, biceps plus benen, of niets. Gemeten met echografie groeide de biceps even goed wanneer er beentraining bij kwam. De studie, rond 8 december 2026 in het nieuws, verscheen in het Journal of Strength and Conditioning Research.",
+   "take": "Kies het schema dat je volhoudt: een volledige lichaamstraining of een opgesplitste. Voor beginners lijkt dat voor spiergroei weinig uit te maken.",
+   "deep": "## Hoe het werkt\n\nAls je een spier zwaar belast, maakt die nieuwe eiwitten aan en wordt hij geleidelijk dikker. Daarvoor heeft hij bouwstenen nodig, onder meer aminozuren uit je bloed. In fitnesskringen leeft al lang het idee dat spieren met elkaar concurreren: train je benen en armen op dezelfde dag, dan zouden je benen een deel van die bouwstenen 'opeisen' en groeien je armen minder. Daarom splitsen veel mensen hun training op per spiergroep. De onderzoekers wilden nagaan of die concurrentie echt meetbaar is.\n\n## Een voorbeeld\n\nIn een Vlaamse fitnesszaal hoor je vaak: maandag borst, dinsdag benen, woensdag armen. Wie maar twee keer per week tijd heeft, vraagt zich dan af of een volledige lichaamstraining wel zin heeft. Deze studie zegt: voor de groei van je armen hoef je je benen niet weg te laten.\n\n## Wat onderzoek zegt\n\nRyo Kataoka, Jeremy Loenneke en collega's verdeelden 105 vrijwilligers die nog niet trainden over drie groepen: een groep die alleen de biceps trainde, een groep die biceps én benen trainde in dezelfde sessie, en een controlegroep zonder training. Na zes weken maten ze de dikte van de bicepsspier met echografie. De biceps groeide in beide trainingsgroepen evenveel. De onderzoekers vonden geen aanwijzing dat spieren elkaar bouwstenen zoals aminozuren afsnoepen. Het nieuws verscheen rond 8 december 2026.\n\n## Nuance of misverstand\n\nDe deelnemers waren beginners, de trainingshoeveelheid was beperkt en wat ze aten werd niet gecontroleerd. Bij gevorderde sporters die heel zware en lange sessies doen, kan vermoeidheid een rol spelen: wie eerst een uur benen traint, heeft misschien minder energie voor zijn armen. Dat is een ander effect dan concurrentie om bouwstenen. Een eerdere studie vond juist een licht voordeel voor één spiergroep per sessie, dus het debat is niet helemaal beslecht.\n\n## Wat je ermee doet\n\nBen je beginner, dan mag je gerust je hele lichaam in één sessie trainen. Belangrijker dan de verdeling is dat je regelmatig traint, de belasting geleidelijk verhoogt en genoeg eiwitten eet. Voor je gezondheid is training van meerdere spiergroepen sowieso een pluspunt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"180\" cy=\"50\" r=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"54\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bloed</text><path d=\"M165 68 L100 130\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M195 68 L260 130\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><rect x=\"70\" y=\"190\" width=\"60\" height=\"10\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"10;50;50\" keyTimes=\"0;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"190;150;150\" keyTimes=\"0;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"230\" y=\"190\" width=\"60\" height=\"10\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"10;50;50\" keyTimes=\"0;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"190;150;150\" keyTimes=\"0;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"100\" y=\"215\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">biceps alleen</text><text x=\"260\" y=\"215\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">biceps + benen</text><text x=\"180\" y=\"120\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">geen wedstrijd</text></svg>",
+   "quiz": {
+    "q": "Wat vonden de onderzoekers bij ongetrainde vrijwilligers?",
+    "o": [
+     "De biceps groeide minder als er beentraining bijkwam",
+     "De biceps groeide meer als er beentraining bijkwam",
+     "De biceps groeide even goed met of zonder beentraining"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Medical Xpress",
+     "u": "https://medicalxpress.com/news/2026-12-multiple-muscle-groups-session-hinder.html"
+    },
+    {
+     "t": "The Local Voice (Ole Miss)",
+     "u": "https://www.thelocalvoice.net/oxford/ole-miss-study-challenges-conventional-workout-wisdom"
+    }
+   ],
+   "date": "2026-12-13T05:43:36Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Nationale Bank ziet groei afzwakken tot 0,2 procent",
+   "body": "In haar Business Cycle Monitor van 9 december 2026 verwacht de Nationale Bank van België dat de economie in het vierde kwartaal met 0,2 procent groeit, na 0,3 procent in het derde. Haar ramingsmodellen geven een vork van 0,0 tot 0,2 procent. Hogere energieprijzen drukken de koopkracht en bedrijven investeren minder.",
+   "take": "Lees je een groeicijfer, check dan of het om een kwartaal of een jaar gaat. 0,2 procent per kwartaal is ongeveer 0,8 procent op jaarbasis.",
+   "deep": "## Hoe het werkt\n\nHet officiële groeicijfer van een kwartaal komt pas weken na het einde ervan. De Nationale Bank wil niet zo lang wachten en maakt daarom een nowcast: een schatting van de groei in het lopende kwartaal. Daarvoor combineert ze cijfers die wel al snel beschikbaar zijn, zoals de maandelijkse enquêtes bij bedrijven en consumenten en financiële gegevens. Verschillende statistische modellen vertalen die signalen naar een groeicijfer. De economen vullen dat aan met eigen inschatting. Zo krijg je zo'n zeven à acht weken vóór de eerste officiële kwartaalcijfers al een beeld.\n\n## Een voorbeeld\n\nNeem een bakker die eind november wil weten hoe zijn kwartaal loopt. Hij heeft zijn kasticket-totalen van oktober en november, en hoort dat klanten voorzichtiger worden. Hij hoeft niet tot eind januari te wachten op zijn boekhouder om te raden dat december wat rustiger wordt. Een nowcast doet hetzelfde voor het hele land.\n\n## Wat onderzoek zegt\n\nIn de editie van 9 december 2026, met informatie tot 7 december, raamt de Nationale Bank de reële groei van het Belgische bbp op 0,2 procent in het vierde kwartaal, na 0,3 procent in het derde. Haar nowcastingmodellen geven 0,0 tot 0,2 procent; eenvoudigere modellen met telkens één indicator kwamen gemiddeld op 0,4 procent. Als oorzaken noemt de bank een dalend vertrouwen bij consumenten en bedrijven: gezinnen geven minder uit omdat hogere energieprijzen hun koopkracht aantasten, en bedrijven investeren minder na een sterk derde kwartaal. De risico's rond de raming noemt ze in evenwicht. De Business Cycle Monitor verschijnt vier keer per jaar, rond 9 maart, juni, september en december.\n\n## Nuance of misverstand\n\nEen nowcast is een raming, geen meting. De eerste officiële cijfers kunnen ervan afwijken en worden later zelf nog bijgesteld. Lagere groei betekent ook geen krimp: 0,2 procent is nog steeds groei, alleen trager. En let op het verschil tussen groei tegenover het vorige kwartaal en tegenover hetzelfde kwartaal een jaar eerder.\n\n## Wat je ermee doet\n\nZet de officiële flashraming van eind januari naast deze nowcast en kijk hoe dicht de Nationale Bank zat. Zo leer je hoeveel vertrouwen zulke ramingen verdienen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"50\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"90\" y=\"90\" width=\"60\" height=\"90\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"120\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">0,3%</text><text x=\"120\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Q3 2026</text><rect x=\"210\" y=\"120\" width=\"60\" height=\"60\" fill=\"#ffd166\"/><text x=\"240\" y=\"112\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">0,2%</text><text x=\"240\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Q4 (raming)</text><rect x=\"290\" y=\"120\" width=\"10\" height=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"310\" y=\"52\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">vork 0,0 tot 0,2%</text><path d=\"M302 58 L298 112\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"60\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">groei t.o.v. vorig kwartaal</text></svg>",
+   "quiz": {
+    "q": "Wat is een nowcast?",
+    "o": [
+     "Een prognose voor de komende vijf jaar",
+     "Een schatting van de groei in het lopende kwartaal",
+     "Het definitieve, officiële groeicijfer"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nationale Bank: Business Cycle Monitor dec. 2026",
+     "u": "https://www.nbb.be/doc/ts/publications/bcm/2026_12_bcm_publication.pdf"
+    },
+    {
+     "t": "Investing.com",
+     "u": "https://www.investing.com/news/economic-indicators/belgium-gdp-growth-set-to-slow-to-02-in-q4-central-bank-says-93CH-5075817"
+    }
+   ],
+   "date": "2026-12-13T05:43:36Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "AI kiest de kerstspot die kijkers het meest raakt",
+   "body": "Het bedrijf DAIVID zette met gegevens tot 7 december 2026 de Amerikaanse kerstreclames op een rij. Winnaar: 'Best Christmas Ever' van Home Depot en AMC, over een adjunct-directeur van een basisschool. Volgens het AI-model zou 55,7 procent van de kijkers intense positieve emoties voelen. Er werd geen publiek bevraagd: het is een voorspelling.",
+   "take": "Lees je 'de meest ontroerende reclame', check dan of kijkers echt bevraagd zijn of een model het voorspelde.",
+   "deep": "## Hoe het werkt\n\nVroeger testte een merk een reclamespot met een panel: mensen keken, vulden vragenlijsten in en soms filmde men hun gezicht. DAIVID heeft een AI getraind op tientallen miljoenen zulke menselijke reacties op advertenties, gecombineerd met gezichtsherkenning, oogbewegingsmetingen en enquêtes. Het model 'kijkt' nu zelf naar beeld en geluid van een nieuwe spot en voorspelt hoe mensen zouden reageren: op 39 emoties, maar ook op aandacht, merkherinnering en koopintentie. Elke emotie krijgt een intensiteit van 1 tot 10; een score van 8 tot 10 telt als intens. De ranglijst sorteert spots op het aandeel kijkers dat volgens het model intens positief reageert.\n\n## Een voorbeeld\n\nStel dat een Belgische supermarktketen twijfelt tussen twee kerstspots. In plaats van weken op een panel te wachten, laat ze beide door zo'n model lopen en krijgt ze binnen enkele minuten een voorspelling van welke spot meer warmte oproept. Dat is snel en goedkoop, maar het blijft een inschatting.\n\n## Wat onderzoek zegt\n\nIn de Amerikaanse ranglijst voor 2026, met gegevens tot 7 december, stond 'Best Christmas Ever' van Home Depot en AMC bovenaan met 55,7 procent intens positieve reacties, het hoogste van alle Amerikaanse kerstcampagnes. De spot kreeg een Creative Effectiveness Score van 6,91, wat hem bij de beste 16 procent van alle geteste advertenties plaatst. In de Britse ranglijst won Dogs Trust met 'Kira Needs A Happy Place' met 58,4 procent. Ter vergelijking: vorig jaar won een Disney-spot, toevallig ook 'Best Christmas Ever' genoemd, met 58,2 procent.\n\n## Nuance of misverstand\n\nDit zijn modelvoorspellingen, geen gemeten reacties van echte kijkers. DAIVID publiceert niet hoe nauwkeurig zijn nieuwste tool is en geeft ook niet de volledige lijst van 39 emoties. Bovendien betekent ontroering niet automatisch meer verkoop: een spot kan raken zonder dat kijkers het merk onthouden. En het bedrijf dat de ranglijst maakt, verkoopt zelf het meetinstrument.\n\n## Wat je ermee doet\n\nWerk je met reclame, gebruik zo'n voorspelling dan als eerste filter, niet als eindoordeel. Test de beste versie daarna nog bij echte mensen uit je doelgroep, en meet achteraf wat er echt verkocht werd.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">voorspelde emotie-intensiteit</text><rect x=\"30\" y=\"60\" width=\"26\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"43\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1</text><rect x=\"60\" y=\"60\" width=\"26\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"73\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2</text><rect x=\"90\" y=\"60\" width=\"26\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"103\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3</text><rect x=\"120\" y=\"60\" width=\"26\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"133\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">4</text><rect x=\"150\" y=\"60\" width=\"26\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"163\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">5</text><rect x=\"180\" y=\"60\" width=\"26\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"193\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">6</text><rect x=\"210\" y=\"60\" width=\"26\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"223\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">7</text><rect x=\"240\" y=\"60\" width=\"26\" height=\"40\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"253\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">8</text><rect x=\"270\" y=\"60\" width=\"26\" height=\"40\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"283\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">9</text><rect x=\"300\" y=\"60\" width=\"26\" height=\"40\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"313\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">10</text><text x=\"285\" y=\"120\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">8-10 = intens</text><rect x=\"30\" y=\"150\" width=\"300\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"150\" width=\"0\" height=\"22\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"0;167;167\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">55,7% van de kijkers: intens positief</text></svg>",
+   "quiz": {
+    "q": "Hoe kwam het cijfer van 55,7 procent tot stand?",
+    "o": [
+     "Via een panel van duizend Amerikaanse kijkers",
+     "Via kijkcijfers op kerstavond",
+     "Via een AI-model dat reacties van kijkers voorspelt"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "MarCom News",
+     "u": "https://marcommnews.com/home-depot-and-amcs-best-christmas-ever-tops-daivids-ranking-of-2026s-most-emotionally-engaging-u-s-holiday-ads/"
+    },
+    {
+     "t": "Media Shotz",
+     "u": "https://mediashotz.co.uk/home-depot-and-amc-top-daivids-us-christmas-ads-ranking/"
+    }
+   ],
+   "date": "2026-12-13T05:43:36Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Wie tevredener is met zijn leven, sterft minder vroeg",
+   "body": "In The Lancet Healthy Longevity (4 december 2026, in het nieuws vanaf 7 december) volgden McMaster-onderzoekers 86.454 volwassenen uit 25 landen. Per punt hoger op een tevredenheidsschaal tot 10 was het sterfterisico 13 procent lager, ook na correctie voor leeftijd, welvaart, voeding en bestaande ziektes. Of tevredenheid het leven verlengt, bewijst dit niet.",
+   "take": "Geef jezelf maandelijks een score van 0 tot 10. Zakt die enkele keren na elkaar, zoek dan uit waarom, eventueel met je huisarts.",
+   "deep": "## Hoe het werkt\n\nDe onderzoekers stelden één vraag: hoe tevreden ben je met je leven, op een schaal tot 10? Daarna volgden ze wie in de jaren erna stierf. Met een statistisch model vergeleken ze mensen met een hogere en een lagere score, terwijl ze rekening hielden met verschillen in leeftijd, geslacht, opleiding, werk, burgerlijke staat, vermogen, voeding, gewicht en bestaande ziektes. Wat overblijft, is een verband: per punt meer tevredenheid een lager risico om op een gegeven moment te overlijden. In vaktaal: een hazard ratio van 0,87, wat neerkomt op 13 procent minder relatief risico.\n\n## Een voorbeeld\n\nNeem twee zestigers in Hasselt, even oud, even welgesteld, met dezelfde gezondheid op papier. De ene geeft zijn leven een 8, de andere een 6. Volgens dit verband heeft de eerste op elk moment een wat kleinere kans om te overlijden. Het blijft wel een gemiddelde over grote groepen, geen voorspelling voor één persoon.\n\n## Wat onderzoek zegt\n\nDe analyse komt uit de PURE-studie, geleid door McMaster University en het Population Health Research Institute in Canada. Van de 86.454 deelnemers stierven er 1.999 tijdens een mediane opvolging van 4,1 jaar, ongeveer 2,3 procent. Voor sterfte door hart- en vaatziekten was het verband 11 procent per punt, voor andere oorzaken 14 procent. Het verband gold in arme en rijke landen, maar was sterker in rijke landen en bij 70-plussers. De gemiddelde score varieerde van 8,1 in Canada tot 4,5 in Tanzania.\n\n## Nuance of misverstand\n\nHet grootste probleem is omgekeerde oorzakelijkheid. Wie ziek wordt, ook als dat nog niet gediagnosticeerd is, voelt zich vaak minder tevreden. Dan veroorzaakt de ziekte zowel de lage score als het overlijden. De opvolging was bovendien kort, de tevredenheid werd maar één keer gemeten en de deelnemers waren niet representatief voor hun land. Ook een relatief risico van 13 procent zegt weinig over je absolute kans, die in deze groep laag was.\n\n## Wat je ermee doet\n\nZie je tevredenheid als een signaal, niet als een knop om aan te draaien. Een dalende score kan wijzen op stress, eenzaamheid of een beginnend gezondheidsprobleem. Dat serieus nemen is zinvol, ook al is nog niet bewezen dat een hogere score je leven rechtstreeks verlengt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"60\" y=\"25\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tevredenheid</text><line x1=\"40\" y1=\"190\" x2=\"80\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"175\" x2=\"80\" y2=\"175\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"160\" x2=\"80\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"145\" x2=\"80\" y2=\"145\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"80\" y2=\"130\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"115\" x2=\"80\" y2=\"115\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"100\" x2=\"80\" y2=\"100\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"85\" x2=\"80\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"70\" x2=\"80\" y2=\"70\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"55\" x2=\"80\" y2=\"55\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"55\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"80\" y1=\"190\" x2=\"80\" y2=\"55\" stroke=\"#fff\" stroke-width=\"2\"/><g><circle r=\"6\" fill=\"#06d6a0\"/><animateMotion path=\"M60 190 L60 60\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"240\" y=\"25\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">relatief sterfterisico</text><rect x=\"170\" y=\"60\" width=\"140\" height=\"22\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"140;40\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"240\" y=\"120\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">-13% per punt</text><text x=\"240\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">86.454 mensen, 25 landen</text><text x=\"240\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verband, geen bewijs van oorzaak</text></svg>",
+   "quiz": {
+    "q": "Waarom bewijst deze studie niet dat tevredenheid je leven verlengt?",
+    "o": [
+     "Omdat beginnende ziekte zowel tevredenheid als sterfte kan beïnvloeden",
+     "Omdat er te weinig landen meededen",
+     "Omdat het verband enkel in arme landen gold"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "News-Medical",
+     "u": "https://www.news-medical.net/news/20261207/People-who-are-more-satisfied-with-their-lives-tend-to-live-longer.aspx"
+    },
+    {
+     "t": "Medical Daily",
+     "u": "https://www.medicaldaily.com/life-satisfaction-linked-lower-death-risk-pure-study-482139"
+    }
+   ],
+   "date": "2026-12-13T05:43:36Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Duikers vonden huizen en graven van een bronstijdhaven",
+   "body": "In het vakblad Antiquity, rond 10 december 2026 in het nieuws, beschrijven onderzoekers van onder meer de Universiteit van Haifa wat duikers tussen 2017 en 2025 vonden in de baai van Neve Yam: vermoedelijke huisfunderingen, drie stenen graven en tien stenen ankers bij Tel Nami, een handelsstad uit de bronstijd. Alles ligt minder dan een meter diep.",
+   "take": "Wandel je langs een kust, bedenk dan dat de zee vroeger lager of verderop kon liggen: oud land loopt vaak onder water door.",
+   "deep": "## Hoe het werkt\n\nKusten liggen niet vast. Door een stijgende zeespiegel, verschuivend zand en erosie komt wat ooit droog land was, onder water te liggen. Tel Nami is een heuvel op de Israëlische kust waar in de bronstijd een havenstad lag. Een deel van die stad ligt nu in de ondiepe baai van Neve Yam, ten zuiden van Haifa. Duikers brengen zulke resten in kaart door ze te fotograferen, op te meten en te vergelijken met wat archeologen op het land opgroeven. Stenen ankers, zware stenen met een gat voor het touw, verraden waar schepen voor anker gingen.\n\n## Een voorbeeld\n\nStel je voor dat de huizen langs een Belgische kustdijk over duizenden jaren half in zee liggen. Een duiker vindt rechthoekige muurresten, een kerkhof dat tot onder de golven doorloopt en ankers op een plek waar ooit boten lagen. Zo reconstrueer je een havenstad, zonder één geschreven document.\n\n## Wat onderzoek zegt\n\nHet onderzoek, gepubliceerd in Antiquity en rond 10 december 2026 breed in het nieuws, is uitgevoerd door een team van de Universiteit van Haifa en twee andere universiteiten. De duikers vonden vermoedelijke funderingen van rechthoekige kamers, vergelijkbaar met bronstijdgebouwen die op het land zijn opgegraven. Ten noordoosten van Tel Nami liggen drie stenen graven op 0,5 tot 0,8 meter diepte; één heeft zijn stenen deksel nog. De onderzoekers zien ze als het onderwaterdeel van een begraafplaats die al op het land bekend was. Tien stenen ankers wijzen, samen met eerdere vondsten, op een ankerplaats 1 tot 1,5 kilometer ten noorden van de nederzetting. De auteurs beschrijven Tel Nami als een havenstad met woonwijken, begraafplaatsen en haveninfrastructuur, bewoond in meerdere periodes.\n\n## Nuance of misverstand\n\nKoppen spreken van een 'verzonken stad', maar het gaat om verspreide resten in heel ondiep water, geen intacte straten op de zeebodem. Twee muren van grote keien konden niet gedateerd worden, en hun functie is onzeker. Of Tel Nami echt aparte havenwerken had, zoals kades, blijft een open vraag. Ankers kunnen ook in latere periodes zijn verloren.\n\n## Wat je ermee doet\n\nVolg je een archeologisch bericht over iets 'onder water', kijk dan naar de diepte, de datering en wat zeker en wat vermoedelijk is. Zo onderscheid je een degelijke vondst van een spannende kop.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M0 60 Q30 50 60 60 T120 60 T180 60 T240 60 T300 60 T360 60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;-60 0\" dur=\"4s\" repeatCount=\"indefinite\"/></path><line x1=\"0\" y1=\"180\" x2=\"360\" y2=\"180\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"40\" y=\"160\" width=\"60\" height=\"20\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">funderingen</text><rect x=\"150\" y=\"164\" width=\"40\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"170\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3 graven</text><circle cx=\"270\" cy=\"170\" r=\"9\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"172\" r=\"7\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"285\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">10 ankers</text><g><circle r=\"6\" fill=\"#fff\"/><line x1=\"0\" y1=\"-6\" x2=\"0\" y2=\"-18\" stroke=\"#fff\" stroke-width=\"2\"/><animateMotion path=\"M60 80 L70 140 L170 145 L280 140 L280 80\" dur=\"8s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">baai van Neve Yam, ten zuiden van Haifa</text></svg>",
+   "quiz": {
+    "q": "Waar wijzen de tien stenen ankers bij Tel Nami vooral op?",
+    "o": [
+     "Een verdedigingsmuur tegen piraten",
+     "Een ankerplaats waar schepen lagen",
+     "Een scheepswerf waar ankers werden gemaakt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Phys.org",
+     "u": "https://phys.org/news/2026-12-divers-uncover-submerged-bronze-age.html"
+    },
+    {
+     "t": "Antiquity (Cambridge)",
+     "u": "https://www.cambridge.org/core/journals/antiquity/article/submerged-structures-illuminate-bronze-age-seascape-in-the-neve-yam-bay-israel/A3B7462A5F8A0F4B33F9C5F3AFF1CCB8"
+    }
+   ],
+   "date": "2026-12-13T05:43:36Z"
+  }
+ ],
  "dives": [
   {
    "id": "2026-12-13",
