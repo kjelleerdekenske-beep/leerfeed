@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:43:36Z",
+ "updated": "2026-12-13T05:45:00Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -288,6 +288,302 @@
     }
    ],
    "date": "2026-12-13T05:43:36Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Woestijnmieren meten afstand door hun passen te tellen",
+   "body": "Saharamieren (Cataglyphis fortis) lopen tientallen meters van hun nest en vinden toch in rechte lijn terug. In 2006 plakten Matthias Wittlinger, Rüdiger Wehner en Harald Wolf varkenshaartjes als stelten aan hun poten. Die mieren liepen hun nest voorbij; mieren met ingekorte poten zochten te vroeg. Ze meten afstand dus met een soort stappenteller.",
+   "take": "Schat je afstand op wandeling: tel 100 passen op een gekende afstand, en reken voortaan met jouw paslengte.",
+   "deep": "## Hoe het werkt\n\nEen woestijnmier die op zoek gaat naar voedsel, loopt kriskras over een kale zoutvlakte. Herkenningspunten zijn er amper. Toch loopt ze na haar vondst in een rechte lijn terug naar het nest. Daarvoor heeft ze twee dingen nodig: een richting en een afstand. De richting haalt ze uit de stand van de zon en het patroon van gepolariseerd licht aan de hemel. Voor de afstand gebruikt ze haar poten. Haar zenuwstelsel houdt bij hoeveel passen ze zet en houdt daarbij rekening met de lengte van die passen. Het resultaat is een interne kilometerteller, of beter: een passenintegrator.\n\n## Een voorbeeld\n\nStel dat je in een groot, leeg sportpark staat met je ogen dicht. Iemand laat je twintig passen vooruit lopen en vraagt je dan om terug te keren. Je telt gewoon twintig passen terug. Zou iemand stiekem je schoenen vervangen door hoge plateauzolen, dan zet je grotere stappen en kom je verder uit dan je vertrekpunt. Dat is precies wat de onderzoekers bij de mieren deden.\n\n## Wat onderzoek zegt\n\nWittlinger, Wehner en Wolf trainden mieren in Tunesië om tussen hun nest en een voederplek te lopen langs een gang van 10 meter. Bij de voederplek kregen sommige mieren stelten van varkenshaar aan hun poten gekleefd, bij andere werden de poten ingekort. Volgens Science News Explores gingen de mieren op stelten pas na ongeveer 15 meter naar hun nest zoeken, de mieren met stompjes al na ongeveer 6 meter. De resultaten verschenen in 2006 in Science. In een vervolgstudie in 2007 in de Journal of Experimental Biology toonde dezelfde groep dat de teller rekening houdt met zowel paslengte als stapsnelheid.\n\n## Nuance of misverstand\n\nDe mier telt niet letterlijk 'een, twee, drie'. Wat ze bijhoudt is een optelsom van beenbewegingen in haar zenuwstelsel. Ze gebruikt ook niet alleen die teller: herkenningspunten en geur spelen eveneens een rol, en mieren zoeken systematisch rond als ze hun nest niet meteen vinden. Belangrijk in de proef: de poten werden pas aan de voederplek aangepast. De heenweg was dus met gewone passen gemeten, de terugweg met langere of kortere. Daardoor klopte de rekensom niet meer.\n\n## Wat je ermee doet\n\nJe kunt hetzelfde principe gebruiken. Meet een stuk van 100 meter af, bijvoorbeeld op een atletiekpiste, en tel je passen. Zo ken je je eigen paslengte en kun je afstanden schatten zonder gsm. Onthoud wel dat je paslengte verandert als je bergop loopt, moe bent of andere schoenen draagt. Precies zoals bij de mier.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"30\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"40\" cy=\"150\" r=\"8\" fill=\"#06d6a0\"/><text x=\"40\" y=\"178\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">nest</text><rect x=\"300\" y=\"140\" width=\"20\" height=\"20\" fill=\"#ffd166\"/><text x=\"310\" y=\"178\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">voedsel</text><line x1=\"40\" y1=\"110\" x2=\"190\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><text x=\"115\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stelten: te ver</text><path d=\"M40 110 L22 110\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M22 110 L30 105 L30 115 Z\" fill=\"#ff6b9d\"/><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M300 125 L10 125\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"0\" cy=\"0\" r=\"5\" fill=\"#fff\"><animateMotion path=\"M300 70 L90 70\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"170\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stompjes: te kort</text><text x=\"180\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Afstand = aantal passen x paslengte</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er met woestijnmieren die stelten kregen voor de terugweg?",
+    "o": [
+     "Ze liepen hun nest voorbij",
+     "Ze stopten te vroeg",
+     "Ze vonden hun nest perfect"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Science News Explores: Ants on Stilts",
+     "u": "https://www.snexplores.org/article/ants-stilts"
+    },
+    {
+     "t": "Wittlinger e.a., J Exp Biol 2007",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/17210957/"
+    }
+   ],
+   "date": "2026-12-13T05:45:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een eend op het ijs heeft bewust koude voeten",
+   "body": "Eenden en meeuwen staan urenlang op ijs zonder te bevriezen. Het geheim: in hun poten lopen slagaders met warm bloed vlak naast aders met koud bloed. De warmte springt over naar het terugkerende bloed, zodat de voet koud blijft en weinig warmte verliest. Wilde eenden verliezen zo maar zo'n 5 procent van hun lichaamswarmte via de voeten.",
+   "take": "Zie je eenden op een bevroren vijver, gooi geen brood: hun koude voeten zijn geen noodsignaal, het is energie besparen.",
+   "deep": "## Hoe het werkt\n\nWarm bloed uit het lichaam stroomt via slagaders naar beneden, naar de poten. Koud bloed uit de voeten stroomt via aders terug naar boven. In de poot van een eend liggen die bloedvaten dicht tegen elkaar, soms als een fijn netwerk. Omdat ze in tegengestelde richting stromen, geeft het warme bloed onderweg voortdurend warmte af aan het koude bloed ernaast. Biologen noemen dat een tegenstroomwarmtewisselaar. Het resultaat: het bloed komt al afgekoeld aan in de voet, en het terugkerende bloed is alweer opgewarmd voor het het lijf bereikt. De voet zelf blijft koud, en een koude voet verliest weinig warmte aan het ijs.\n\n## Een voorbeeld\n\nDenk aan een winterse zondag aan de vijver in het Gentse Citadelpark of het Antwerpse Stadspark. De eenden staan op het ijs of dobberen in het ijskoude water, en lijken er geen last van te hebben. Een mens die op blote voeten op dat ijs staat, houdt het geen minuut vol. Het verschil zit in de bouw van de poot en de manier waarop het bloed er doorheen loopt.\n\n## Wat onderzoek zegt\n\nDe Cornell Lab of Ornithology legt op All About Birds uit dat de bloedvaten in de poten van meeuwen werken als tegenstroomwarmtewisselaars. Daardoor ontstaat een steile temperatuurgradiënt in de poot, wat veel energie bespaart. Af en toe stuurt de vogel even meer bloed naar de voet, zodat er net genoeg warmte aankomt om bevriezing te voorkomen. Bovendien bestaan vogelvoeten vooral uit pezen en bot, met weinig spier- en zenuwweefsel dat gevoelig is voor kou. Ducks Unlimited Canada meldt dat wilde eenden zo maar ongeveer 5 procent van hun totale lichaamswarmte via hun voeten verliezen.\n\n## Nuance of misverstand\n\nHet systeem is geen garantie. Bij een strenge winter of een plotse temperatuurval kunnen ook watervogels bevriezingsletsels oplopen. En de voet is niet warm: het systeem werkt net omdat de voet koud mag worden. Een eend die op één poot staat en de andere in haar veren stopt, beperkt het warmteverlies nog verder.\n\n## Wat je ermee doet\n\nZie je in de winter eenden op het ijs, dan hoef je ze niet te redden: hun koude voeten zijn normaal. Brood voeren helpt hen niet en vervuilt het water. Wil je het principe thuis herkennen: een ventilatiesysteem met warmteterugwinning werkt op dezelfde manier, met uitgaande en inkomende lucht die langs elkaar stromen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"150\" y=\"20\" width=\"60\" height=\"70\" rx=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">warm lijf</text><line x1=\"170\" y1=\"90\" x2=\"170\" y2=\"175\" stroke=\"#ff6b9d\" stroke-width=\"4\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"190\" y1=\"175\" x2=\"190\" y2=\"90\" stroke=\"#06d6a0\" stroke-width=\"4\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"2s\" repeatCount=\"indefinite\"/></line><path d=\"M150 180 L210 180 L225 192 L135 192 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"40\" y=\"198\" width=\"280\" height=\"10\" fill=\"#fff\" opacity=\"0.5\"/><text x=\"180\" y=\"217\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ijs</text><text x=\"120\" y=\"110\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">warm bloed</text><text x=\"120\" y=\"124\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">naar beneden</text><text x=\"245\" y=\"110\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koud bloed</text><text x=\"245\" y=\"124\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">terug omhoog</text><path d=\"M172 130 L188 130\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M188 130 L182 126 L182 134 Z\" fill=\"#ffd166\"/><text x=\"300\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">warmte</text><text x=\"300\" y=\"164\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">springt over</text><text x=\"60\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voet: koud,</text><text x=\"60\" y=\"179\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">niet bevroren</text></svg>",
+   "quiz": {
+    "q": "Waarom bevriezen de voeten van een eend niet op ijs?",
+    "o": [
+     "Er zit een laagje vet onder de voet",
+     "Warm en koud bloed wisselen warmte uit in de poot",
+     "De voeten worden even warm gehouden als het lijf"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "All About Birds (Cornell Lab): How do gulls deal with cold feet?",
+     "u": "https://www.allaboutbirds.org/how-do-gulls-deal-with-cold-feet/"
+    },
+    {
+     "t": "Ducks Unlimited Canada: Getting cold feet?",
+     "u": "https://iwwr.ducks.ca/?p=128"
+    },
+    {
+     "t": "NIEHS Kids: Why don't birds' feet get frostbite?",
+     "u": "https://www.niehs.nih.gov/health/kids/topics/natural-world/wildlife/animals/feet"
+    }
+   ],
+   "date": "2026-12-13T05:45:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een kolibrie zweeft door zijn vleugel om te keren",
+   "body": "Een kolibrie hangt stil voor een bloem doordat hij ook bij de opwaartse vleugelslag nog draagkracht maakt. Hij kantelt zijn vleugel daarbij om, zoals een insect. In 2005 maten Douglas Warrick, Bret Tobalske en Donald Powers in Nature: 75 procent van het gewicht komt van de neerslag, 25 procent van de opslag.",
+   "take": "Kijk bij een vogel die opvliegt naar de opslag: bij de meeste vogels plooit de vleugel dan in, bij een kolibrie draait hij om.",
+   "deep": "## Hoe het werkt\n\nOm stil te hangen moet een vogel elk moment evenveel kracht omhoog maken als hij weegt. De meeste vogels halen hun draagkracht vooral uit de neerwaartse slag en vouwen hun vleugel bij de opwaartse slag deels in. Een kolibrie doet het anders. Zijn vleugel slaat ongeveer horizontaal heen en weer, in een soort liggende acht. Bij de terugslag kantelt hij de vleugel om zijn lengteas, zodat de bovenkant even naar onderen wijst. Zo duwt ook die slag lucht naar beneden. Bij de neerslag krijgt hij extra hulp van een wervel die over de voorrand van de vleugel draait, een truc die we vooral van insecten kennen.\n\n## Een voorbeeld\n\nKolibries leven alleen in Amerika, dus in Vlaanderen zie je ze niet in het wild. Wat je hier wel kunt zien, is de kolibrievlinder of meekrapvlinder die in de zomer voor bloemen hangt te zuigen. Dat is een nachtvlinder die overdag vliegt en zo sterk op een kolibrie lijkt dat mensen hem soms voor een vogeltje houden.\n\n## Wat onderzoek zegt\n\nWarrick, Tobalske en Powers lieten rosse kolibries in een windtunnel zweven door een nevel van piepkleine deeltjes. Met lasers en camera's (particle image velocimetry) zagen ze hoe de lucht achter de vleugels bewoog. Hun resultaat, in 2005 gepubliceerd in Nature (volume 435), was dat de neerslag 75 procent van het lichaamsgewicht draagt en de opslag 25 procent. De neerslag is dus ongeveer drie keer zo effectief. Bij de neerslag vonden ze ook voorrandwervels, zoals bij insecten.\n\n## Nuance of misverstand\n\nVaak lees je dat kolibries 'net als insecten' vliegen. Dat klopt maar half. Insecten halen bij het zweven ongeveer evenveel uit beide slagen, de kolibrie niet: zijn vleugel blijft een vogelvleugel met beperkingen in de bouw. Hij zit dus ergens tussen een gewone vogel en een insect in. Een latere computerstudie kwam uit op een verhouding van ongeveer 2,5 tegen 1, wat in dezelfde richting wijst.\n\n## Wat je ermee doet\n\nKijk de volgende keer in slow motion naar een filmpje van een zwevende kolibrie of een kolibrievlinder in je tuin. Let op het moment waarop de vleugel terugzwaait: je ziet hem omkantelen. En wie drones of modelvliegtuigen bouwt, ziet hier waarom flappende vliegmachines zo moeilijk na te bootsen zijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"180\" cy=\"110\" r=\"14\" fill=\"#ffd166\"/><g><line x1=\"180\" y1=\"110\" x2=\"270\" y2=\"110\" stroke=\"#fff\" stroke-width=\"4\"/><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-35 180 110;35 180 110;-35 180 110\" dur=\"1.2s\" repeatCount=\"indefinite\"/></g><g><line x1=\"180\" y1=\"110\" x2=\"90\" y2=\"110\" stroke=\"#fff\" stroke-width=\"4\"/><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"35 180 110;-35 180 110;35 180 110\" dur=\"1.2s\" repeatCount=\"indefinite\"/></g><rect x=\"40\" y=\"180\" width=\"105\" height=\"18\" fill=\"#06d6a0\"/><rect x=\"145\" y=\"180\" width=\"35\" height=\"18\" fill=\"#ff6b9d\"/><text x=\"92\" y=\"172\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">neerslag 75%</text><text x=\"220\" y=\"193\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">opslag 25%</text><text x=\"180\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Vleugel kantelt om bij de opslag</text></svg>",
+   "quiz": {
+    "q": "Hoeveel van zijn gewicht draagt een zwevende kolibrie met de opwaartse slag?",
+    "o": [
+     "Niets",
+     "Ongeveer de helft",
+     "Ongeveer een kwart"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Warrick e.a., Nature 2005 (IDEAS/RePEc)",
+     "u": "https://ideas.repec.org/a/nat/nature/v435y2005i7045d10.1038_nature03647.html"
+    },
+    {
+     "t": "Scientific American: High-tech pictures reveal hummingbird flight",
+     "u": "https://www.scientificamerican.com/article/high-tech-pictures-reveal/"
+    }
+   ],
+   "date": "2026-12-13T05:45:00Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Planten meten de nacht, niet de dag",
+   "body": "Een 'kortedagplant' zoals de kerstster bloeit eigenlijk op lange nachten. In 1938 toonden Karl Hamner en James Bonner bij de stekelnoot (Xanthium) dat de duur van het donker telt. Eén korte lichtflits midden in de nacht volstaat om de bloei tegen te houden. Een kerstster wil daarom vanaf oktober elke nacht 14 uur onafgebroken donker.",
+   "take": "Wil je je kerstster opnieuw rood zien kleuren? Zet hem vanaf 1 oktober elke nacht 14 uur in volledige duisternis.",
+   "deep": "## Hoe het werkt\n\nPlanten bevatten een lichtgevoelig pigment, fytochroom, dat in twee vormen bestaat. Rood licht zet het om naar de actieve vorm, in het donker valt het traag terug. Samen met een interne klok laat dat de plant 'meten' hoe lang de nacht duurt. Kortedagplanten bloeien pas als de nacht langer is dan een kritische grens. Langedagplanten doen het omgekeerde. Een korte lichtflits midden in de nacht zet het systeem terug, alsof de nacht in twee korte stukken is geknipt.\n\n## Een voorbeeld\n\nDe kerstster (Euphorbia pulcherrima) is een bekend voorbeeld. Wat we als rode bloemen zien, zijn gekleurde schutbladeren. Die kleuren pas als de plant een paar weken lange nachten krijgt. Kwekers sturen dat met verduisteringsdoeken. Thuis gaat het vaak mis: de plant staat 's avonds in de woonkamer onder de lamp, en dan kleurt ze het volgende jaar niet meer.\n\n## Wat onderzoek zegt\n\nKarl Hamner en James Bonner van Caltech publiceerden in 1938 hun proeven met de stekelnoot. Ze varieerden licht en donker los van elkaar, ook in cycli die langer duurden dan 24 uur. Hun conclusie: de plant reageert vooral op de lengte van de donkerperiode, met ongeveer 9 uur als kritische grens bij deze soort. Werd de lange nacht kort onderbroken door licht, dan bleef de bloei uit. Voor de kerstster adviseren landbouwvoorlichtingsdiensten van Amerikaanse universiteiten zoals NC State 14 uur onafgebroken donker per nacht en 6 tot 10 uur fel licht overdag. De University of Maryland waarschuwt dat zelfs een klein lichtlek de bloei kan verhinderen.\n\n## Nuance of misverstand\n\nDe namen 'kortedag' en 'langedag' zijn een historisch ongelukje: ze stammen uit de tijd voor men wist dat de nacht het signaal is. Ze worden nog altijd gebruikt. Ook is de exacte nachtduur niet voor elke soort gelijk, en temperatuur speelt eveneens mee. Hoe planten de tijd precies meten, met fytochroom en een interne klok samen, is nog volop onderzoeksgebied.\n\n## Wat je ermee doet\n\nWil je een kerstster van vorig jaar weer laten kleuren: zet ze vanaf begin oktober elke avond in een donkere kast of onder een kartonnen doos, en haal ze 's ochtends terug naar het licht. Hou dat vol tot de schutbladeren kleuren, meestal tegen eind november. Ook bij chrysanten en andere kortedagplanten kun je met kunstlicht of verduistering de bloei verschuiven.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"60\" width=\"300\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"60\" width=\"100\" height=\"30\" fill=\"#ffd166\" opacity=\"0.4\"/><text x=\"80\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">licht</text><text x=\"230\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lange nacht</text><text x=\"180\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">24 uur</text><rect x=\"30\" y=\"140\" width=\"300\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"140\" width=\"100\" height=\"30\" fill=\"#ffd166\" opacity=\"0.4\"/><text x=\"80\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">licht</text><rect x=\"228\" y=\"140\" width=\"6\" height=\"30\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"112\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">onafgebroken donker: bloei</text><text x=\"180\" y=\"192\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Lichtflits breekt de nacht: geen bloei</text><text x=\"180\" y=\"212\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Kortedagplant meet het donker</text></svg>",
+   "quiz": {
+    "q": "Wat houdt de bloei van een kortedagplant tegen?",
+    "o": [
+     "Een korte schaduw overdag",
+     "Een lichtflits midden in de lange nacht",
+     "Een koude nacht"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Hamner & Bonner 1938, Caltech Authors",
+     "u": "https://authors.library.caltech.edu/records/2ptdz-7rx34"
+    },
+    {
+     "t": "NC State Extension: How to make a poinsettia rebloom",
+     "u": "https://polk.ces.ncsu.edu/2020/12/how-to-make-poinsettia-rebloom"
+    },
+    {
+     "t": "University of Maryland Extension: Poinsettias",
+     "u": "https://www.extension.umd.edu/resource/poinsettias"
+    }
+   ],
+   "date": "2026-12-13T05:45:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Jezelf kietelen lukt niet: je brein ziet het aankomen",
+   "body": "Je kunt jezelf niet echt kietelen omdat je hersenen bij elke beweging voorspellen wat je zult voelen, en dat gevoel dan afzwakken. In 1998 toonden Sarah-Jayne Blakemore, Daniel Wolpert en Chris Frith met een robotarm en hersenscans dat aanraking door jezelf minder kietelt. Laat een robot je beweging een fractie van een seconde vertragen, dan kietelt het weer meer.",
+   "take": "Voel je een plots gekriebel dat je niet zelf veroorzaakt, dan let je brein extra op: dat is dezelfde waakzaamheid.",
+   "deep": "## Hoe het werkt\n\nTelkens als je hersenen een beweging opstarten, maken ze ook een kopie van dat bevel. Daarmee voorspellen ze welk gevoel die beweging zal geven. Komt het echte gevoel overeen met de voorspelling, dan wordt het gedempt. Zo hoef je niet steeds te schrikken van je eigen aanrakingen, zoals je kleren of je hand op je arm. Kietelen werkt net door verrassing. Omdat je je eigen vingers perfect kunt voorspellen, blijft het kietelende effect grotendeels uit. Volgens de onderzoekers speelt de kleine hersenen, het cerebellum, een belangrijke rol bij die voorspelling.\n\n## Een voorbeeld\n\nProbeer maar eens je eigen voetzool te kietelen. Je voelt de aanraking, maar je moet er niet om lachen. Laat je partner of kind hetzelfde doen, en je trekt je voet waarschijnlijk meteen weg. Het is dezelfde beweging, met hetzelfde soort aanraking. Het enige verschil is of je hersenen haar konden voorspellen.\n\n## Wat onderzoek zegt\n\nBlakemore, Wolpert en Frith publiceerden in 1998 in Nature Neuroscience een studie waarin proefpersonen met een robotarm een zachte aanraking op hun eigen handpalm opwekten. Ze vonden die minder kietelend dan dezelfde aanraking die extern werd opgewekt. In de hersenscanner zagen ze minder activiteit in het cerebellum bij zelf opgewekte aanraking. In een vervolgstudie uit 1999 lieten ze de robot de beweging vertragen of van richting doen veranderen. Hoe groter de vertraging of afwijking, hoe kieteliger het voelde. Volgens Neuroscience News volstaat een vertraging van 100 tot 300 milliseconden al om het gevoel duidelijk kieteliger te maken.\n\n## Nuance of misverstand\n\nHet idee dat het cerebellum de voorspelling maakt, is breed aanvaard maar niet helemaal beslecht: latere studies vonden niet altijd dezelfde hersenpatronen. En het gaat niet alleen om kietelen. Ook gewone druk die je zelf geeft, voelt zwakker aan dan dezelfde druk van buitenaf. Dat je jezelf niet kunt kietelen, betekent dus niet dat je niets voelt: je voelt het gedempt.\n\n## Wat je ermee doet\n\nHet verklaart waarom je jezelf niet kunt verrassen en waarom een massage door iemand anders anders aanvoelt dan zelf je nek kneden. Wil je toch wat meer gevoel bij zelfmassage, gebruik dan een hulpmiddel zoals een massagebal: hoe minder voorspelbaar de druk, hoe sterker je hem waarneemt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"40\" width=\"90\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"65\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">beweging</text><rect x=\"135\" y=\"40\" width=\"90\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"65\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">voorspelling</text><rect x=\"250\" y=\"40\" width=\"90\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"65\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">gevoel</text><path d=\"M110 60 L130 60\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M130 60 L124 56 L124 64 Z\" fill=\"#fff\"/><path d=\"M225 60 L245 60\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M245 60 L239 56 L239 64 Z\" fill=\"#fff\"/><rect x=\"60\" y=\"120\" width=\"240\" height=\"16\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"120\" width=\"40\" height=\"16\" rx=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"40;240;40\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"60\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">0 ms vertraging</text><text x=\"300\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">300 ms</text><text x=\"180\" y=\"110\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">hoe kietelig?</text><text x=\"180\" y=\"195\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Klopt de voorspelling, dan dempt je brein</text></svg>",
+   "quiz": {
+    "q": "Wat maakte zelf opgewekte aanraking in de robotproeven weer kieteliger?",
+    "o": [
+     "Een harder duwende robot",
+     "Een koudere robotarm",
+     "Een kleine vertraging tussen beweging en aanraking"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Blakemore, Wolpert & Frith, Nature Neuroscience 1998",
+     "u": "https://link.springer.com/article/10.1038/2870"
+    },
+    {
+     "t": "Neuroscience News: Why we can't tickle ourselves",
+     "u": "https://neurosciencenews.com/neuroscience-tickling-4283/"
+    }
+   ],
+   "date": "2026-12-13T05:45:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Witte vingers in de kou: dat is Raynaud",
+   "body": "Worden je vingers bij kou of stress spierwit, dan blauw en daarna rood, dan heb je waarschijnlijk het fenomeen van Raynaud. Kleine bloedvaten knijpen dan te sterk samen. Het komt vaak voor: volgens een overzichtsstudie in BMJ Open met 33.733 deelnemers heeft ongeveer 4,85 procent van de bevolking de primaire vorm, vaker vrouwen dan mannen.",
+   "take": "Warm je hele lijf op, niet alleen je handen: draag laagjes en handschoenen, en neem geen ijskoude dingen uit de diepvries met blote handen.",
+   "deep": "## Hoe het werkt\n\nBij kou vernauwt je lichaam de bloedvaatjes in vingers en tenen om warmte vast te houden. Bij het fenomeen van Raynaud schiet die reactie door. De vaatjes knijpen zo hard samen dat er even nauwelijks bloed doorstroomt. De huid wordt wit. Daarna kan ze blauw kleuren, omdat het weinige bloed dat er nog is zijn zuurstof kwijtraakt. Als de vaatjes zich weer openen, stroomt het bloed terug en wordt de huid rood, vaak met tintelingen of een kloppende pijn. Zo'n aanval kan enkele minuten tot enkele uren duren. Ook oren, neus of lippen kunnen het krijgen. De aandoening is genoemd naar de Franse arts Maurice Raynaud.\n\n## Een voorbeeld\n\nJe staat op een koude decemberavond op een kerstmarkt en houdt een koude gsm vast. Plots zijn twee vingers lijkbleek en gevoelloos, terwijl de rest van je hand gewoon roze is. Een halfuur later binnen, bij een tas warme chocolademelk, kleuren ze knalrood en prikken ze. Ook de koelkast of een koude kraan kan zo'n aanval uitlokken, net als stress.\n\n## Wat onderzoek zegt\n\nEen systematische review in BMJ Open (2015) bundelde 33 studies met samen 33.733 deelnemers en schatte het voorkomen van primaire Raynaud op 4,85 procent van de bevolking. De American Academy of Family Physicians spreekt van 3 tot 5 procent in de meeste bevolkingsstudies, waarvan 80 tot 90 procent de primaire vorm is. Die primaire vorm heeft geen onderliggende oorzaak. De secundaire vorm hangt samen met een andere ziekte zoals lupus of sclerodermie, met bepaalde medicijnen of met langdurig werken met trillend gereedschap.\n\n## Nuance of misverstand\n\nKoude handen hebben is nog geen Raynaud: het gaat om scherp afgelijnde verkleuring van vingers. Bij de meeste mensen is het hinderlijk maar onschuldig. De NHS raadt wel aan een huisarts te raadplegen als de klachten erg zijn of verergeren, maar één kant van het lichaam treffen, of als je ouder bent dan 30 en het voor het eerst krijgt. Dat kan wijzen op de secundaire vorm.\n\n## Wat je ermee doet\n\nHou je hele lichaam warm, niet alleen je handen: een koude romp vernauwt je bloedvaten ook. Draag handschoenen als je iets uit de diepvries neemt, beperk roken en zoek manieren om stress te verminderen. Krijg je een aanval, verwarm je vingers dan rustig, bijvoorbeeld onder je oksels of onder lauw water.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"160\" y=\"60\" width=\"40\" height=\"110\" rx=\"20\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"160\" y=\"60\" width=\"40\" height=\"110\" rx=\"20\" fill=\"#ffffff\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.1;0.3;0.4\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"160\" y=\"60\" width=\"40\" height=\"110\" rx=\"20\" fill=\"#5b7cfa\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.1;0.3;0.4\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><rect x=\"160\" y=\"60\" width=\"40\" height=\"110\" rx=\"20\" fill=\"#ff6b9d\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.1;0.3;0.4\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"80\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1. wit</text><text x=\"80\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bloedvat knijpt</text><text x=\"285\" y=\"80\" fill=\"#9fb3ff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2. blauw</text><text x=\"285\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">weinig zuurstof</text><text x=\"180\" y=\"195\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3. rood: bloed stroomt terug</text><text x=\"180\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Kou of stress als trigger</text></svg>",
+   "quiz": {
+    "q": "In welke volgorde verkleuren de vingers meestal bij Raynaud?",
+    "o": [
+     "Wit, blauw, rood",
+     "Rood, wit, blauw",
+     "Blauw, rood, wit"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "NHS: Raynaud's",
+     "u": "https://www.nhs.uk/conditions/raynauds/"
+    },
+    {
+     "t": "Garner e.a., BMJ Open 2015",
+     "u": "https://bmjopen.bmj.com/content/5/3/e006389.long"
+    },
+    {
+     "t": "AAFP: Raynaud phenomenon",
+     "u": "https://www.aafp.org/pubs/afp/issues/2014/0915/p403.html"
+    }
+   ],
+   "date": "2026-12-13T05:45:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "De vliegjes in je zicht zweven in je oog",
+   "body": "De draadjes en puntjes die door je beeld drijven als je naar een witte muur of blauwe lucht kijkt, heten mouches volantes of floaters. Het zijn klontjes in de gel die je oogbol vult, het glasvocht. Die gel krimpt met de leeftijd. Meestal onschuldig, maar plots veel nieuwe vlekjes, lichtflitsen of een 'gordijn' vragen dringend een oogarts.",
+   "take": "Zie je plots veel nieuwe vlekjes, flitsen of een schaduw die over je zicht schuift? Bel dezelfde dag een oogarts of de spoed.",
+   "deep": "## Hoe het werkt\n\nAchter de lens zit je oog vol met een heldere gel: het glasvocht. Die bestaat vooral uit water met een netwerk van fijne vezels. Met de jaren wordt die gel vloeibaarder en krimpt ze. De vezels klonteren samen tot draadjes, puntjes of spinnenwebjes. Omdat ze vlak voor het netvlies zweven, het lichtgevoelige laagje achteraan in je oog, zie je ze als vlekjes in je beeld. Kijk je opzij, dan deint de gel mee en dwarrelen de vlekjes achter je blik aan. Op een gegeven moment kan de gel loskomen van de achterwand van het oog. Daarbij kan ze aan het netvlies trekken, en dat zie je als lichtflitsen.\n\n## Een voorbeeld\n\nJe zit op een zonnige dag aan zee in De Panne en kijkt naar de lucht. Plots zie je doorzichtige wormpjes en bolletjes die wegschieten zodra je ze wilt bekijken. Ze lijken buiten je te zweven, maar ze zitten in je eigen oog. Tegen een effen, heldere achtergrond vallen ze het meest op, in een gewoon druk beeld nauwelijks.\n\n## Wat onderzoek zegt\n\nDe NHS noemt vlekjes en lichtflitsen in je zicht veelvoorkomend en meestal niet ernstig, zeker als ze er al lang zijn en niet erger worden. Een NHS-patiëntenfolder legt uit dat ze vaak ontstaan doordat het glasvocht met de leeftijd krimpt. Loskomen van het glasvocht heet een achterste glasvochtloslating. Gevaarlijk wordt het als het netvlies mee scheurt. Volgens Duke Health zijn herhaalde lichtflitsen een belangrijk alarmsignaal, en een scheur die vroeg ontdekt wordt, is vaak met een laserbehandeling te herstellen. Zonder behandeling kan een netvliesloslating tot blijvend zichtverlies leiden.\n\n## Nuance of misverstand\n\nFloaters gaan meestal niet weg, maar je hersenen leren ze na een tijd te negeren, zodat ze minder storen. Het zijn geen vuiltjes op je oog: wrijven of oogdruppels helpen niet. Een oogarts kan zonder onderzoek ook niet zien of nieuwe flitsen onschuldig zijn of op een scheur wijzen. Daarvoor worden je pupillen verwijd en wordt het netvlies bekeken.\n\n## Wat je ermee doet\n\nHeb je al jaren een paar vaste vlekjes, dan hoef je niets te doen. Maar ken de alarmsignalen: plots veel nieuwe vlekjes, nieuwe lichtflitsen, of een donkere schaduw of gordijn dat over je zicht schuift. Wacht dan niet af tot het overgaat, maar contacteer dezelfde dag een oogarts of de spoeddienst.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"180\" cy=\"110\" r=\"85\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M95 110 A85 85 0 0 1 265 110\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" transform=\"rotate(90 180 110)\"/><path d=\"M0 0 q8 -6 16 0 q8 6 16 0\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animateMotion path=\"M150 80 Q200 100 170 140 Q140 120 150 80\" dur=\"7s\" repeatCount=\"indefinite\"/></path><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M200 130 Q170 120 190 90 Q215 110 200 130\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><line x1=\"20\" y1=\"110\" x2=\"95\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><path d=\"M95 110 L87 106 L87 114 Z\" fill=\"#fff\"/><text x=\"40\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">licht</text><text x=\"180\" y=\"35\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">glasvocht (gel)</text><text x=\"300\" y=\"60\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">netvlies</text><text x=\"180\" y=\"212\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Klontjes zweven voor het netvlies</text></svg>",
+   "quiz": {
+    "q": "Waar zitten de vlekjes die je tegen een blauwe lucht ziet zweven?",
+    "o": [
+     "Op het oppervlak van je oog",
+     "In het glasvocht van je oog",
+     "In de lucht voor je ogen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "NHS: Floaters and flashes in the eyes",
+     "u": "https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/"
+    },
+    {
+     "t": "Duke Health: Flashing lights in the eye",
+     "u": "https://www.dukehealth.org/blog/flashing-lights-eye-when-see-doctor"
+    }
+   ],
+   "date": "2026-12-13T05:45:00Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Een wondje in je mond geneest drie keer sneller",
+   "body": "Beet je in je wang, dan is dat wondje meestal na enkele dagen weg, terwijl een schaafwonde op je arm veel langer blijft. In 2018 maakten onderzoekers van de Amerikaanse NIH bij gezonde vrijwilligers identieke wondjes in wang en bovenarm. In de mond sloten ze met zo'n 0,3 mm per dag, op de arm met minder dan 0,1 mm.",
+   "take": "Een wondje in je mond dat na drie weken niet genezen is, is niet normaal: laat het door je tandarts of huisarts bekijken.",
+   "deep": "## Hoe het werkt\n\nHet slijmvlies in je mond staat als het ware altijd klaar om te herstellen. Bepaalde genregelaars, eiwitten die andere genen aan- en uitzetten, zijn in mondcellen veel actiever dan in huidcellen, ook als er nog geen wonde is. Twee daarvan heten SOX2 en PITX1. Ze zetten processen aan die cellen laten bewegen en wondjes sluiten, en houden ontsteking in toom. Daardoor beginnen de cellen bij een wonde sneller te kruipen en te delen, en blijft er zelden een litteken achter.\n\n## Een voorbeeld\n\nJe bijt per ongeluk in je wang tijdens het eten van een boterham, of je verbrandt je gehemelte aan een te hete croque. Het doet een paar dagen pijn en dan ben je het vergeten. Schaaf je op hetzelfde moment je knie bij het fietsen, dan zie je daar na een week vaak nog een korstje.\n\n## Wat onderzoek zegt\n\nDe studie verscheen in 2018 in Science Translational Medicine, onder leiding van Maria Morasso van de NIH en Silvio Gutkind van de University of California San Diego. Ze maakten bij 30 gezonde vrijwilligers gelijke wondjes in het wangslijmvlies en aan de binnenkant van de bovenarm en namen over de tijd stukjes weefsel af. Volgens Science News sloten de mondwondjes met ongeveer 0,3 millimeter per dag, de armwondjes met minder dan 0,1 millimeter. Muizen die genetisch meer SOX2 in hun huid hadden, genazen in ongeveer drie dagen in plaats van negen.\n\n## Nuance of misverstand\n\nSpeeksel helpt ook, maar het is niet de hele verklaring: de cellen zelf zijn anders geprogrammeerd. Wonden likken is dus geen goed idee voor je huid, want speeksel bevat ook veel bacteriën. En sneller genezen betekent niet dat alles in je mond onschuldig is: een zweertje of wit plekje dat niet weggaat, moet je laten nakijken.\n\n## Wat je ermee doet\n\nEen gewone bijtwonde of afte in je mond geneest meestal vanzelf. Spoel eventueel met lauw zout water en vermijd een paar dagen heel pikant of zuur eten. Duurt het langer dan drie weken, ga dan naar je tandarts of huisarts. Onderzoekers hopen met deze kennis ooit huidwonden, zoals doorligwonden of diabetische voetwonden, sneller te laten genezen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"95\" y=\"30\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wang (mond)</text><text x=\"265\" y=\"30\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">bovenarm (huid)</text><rect x=\"45\" y=\"45\" width=\"100\" height=\"100\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"215\" y=\"45\" width=\"100\" height=\"100\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"95\" r=\"30\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"30;0;0;30\" keyTimes=\"0;0.3;0.95;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"265\" cy=\"95\" r=\"30\" fill=\"#ff6b9d\"><animate attributeName=\"r\" values=\"30;20;20;30\" keyTimes=\"0;0.9;0.95;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"95\" y=\"170\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">0,3 mm per dag</text><text x=\"265\" y=\"170\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">minder dan 0,1 mm</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Zelfde wonde, ander tempo</text></svg>",
+   "quiz": {
+    "q": "Wat verklaart vooral waarom mondwondjes sneller genezen?",
+    "o": [
+     "Mondcellen hebben andere genregelaars actief",
+     "Speeksel ontsmet de wonde volledig",
+     "In de mond is het warmer"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Science News: Why wounds heal faster in the mouth",
+     "u": "https://www.sciencenews.org/article/why-wounds-heal-faster-mouth-other-skin"
+    },
+    {
+     "t": "Iglesias-Bartolome e.a., Sci Transl Med 2018 (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6598699"
+    }
+   ],
+   "date": "2026-12-13T05:45:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Dokter Guillotin vond de guillotine niet uit",
+   "body": "De guillotine draagt de naam van arts Joseph-Ignace Guillotin, maar hij bouwde haar niet. Hij stelde in 1789 voor dat elke veroordeelde op dezelfde, snelle manier onthoofd zou worden. Chirurg Antoine Louis ontwierp de machine, de Duitse klavecimbelbouwer Tobias Schmidt bouwde ze. Op 25 april 1792 werd ze voor het eerst gebruikt.",
+   "take": "Hoor je een uitvinding met een persoonsnaam, check dan wie ze echt bedacht: de naam vertelt vaak wie ze verdedigde of populair maakte.",
+   "deep": "## Hoe het werkt\n\nEen eponiem is een woord dat van een persoonsnaam komt. Dat gebeurt vaak met wie een idee bekendmaakt, niet per se met wie het uitvindt. Guillotin was arts en lid van de Nationale Vergadering in het revolutionaire Frankrijk. Op 10 oktober 1789 stelde hij voor dat de doodstraf voortaan voor iedereen op dezelfde manier zou worden uitgevoerd: door onthoofding met een eenvoudig mechanisme. Voor de revolutie hing de straf af van je stand: edelen werden met het zwaard onthoofd, gewone mensen opgehangen of erger. Kranten en spotliedjes koppelden zijn naam al snel aan de machine, en die naam bleef plakken.\n\n## Een voorbeeld\n\nOok België kende de guillotine. De laatste onthoofding in ons land vond plaats op 26 maart 1918 in Veurne, het enige stukje België dat toen niet bezet was. Soldaat Emiel Ferfaille was veroordeeld voor moord. Omdat de Belgische guillotine in bezet gebied stond, haalde men de Franse beul Anatole Deibler met een guillotine uit Parijs. Volgens VRT NWS was het de eerste onthoofding in België in meer dan een halve eeuw.\n\n## Wat onderzoek zegt\n\nHistorici zijn het eens over de grote lijnen. De Nationale Vergadering gaf de chirurg Antoine Louis, de opdracht een machine te ontwerpen. Tobias Schmidt, een Duitse klavecimbelbouwer, bouwde het prototype. Op 25 april 1792 werd Nicolas-Jacques Pelletier als eerste met de machine terechtgesteld, in Parijs. In het begin heette ze ook 'louison' of 'louisette'. Volgens Smithsonian was Guillotin zelf eigenlijk tegen de doodstraf.\n\n## Nuance of misverstand\n\nEen hardnekkige mythe zegt dat Guillotin zelf onder zijn machine stierf. Dat klopt niet: hij overleed in 1814 een natuurlijke dood. Ook was de valbijl niet nieuw; Europa kende al eerder gelijkaardige toestellen. De familie Guillotin schaamde zich zo voor de naam dat ze de Franse overheid vroeg de machine anders te noemen. Dat werd geweigerd, en volgens History.com en History Today veranderde de familie dan maar haar eigen naam.\n\n## Wat je ermee doet\n\nEponiemen zitten overal: van saxofoon tot sandwich. Zie je er een, vraag dan: is dit de uitvinder, de promotor of gewoon iemand die toevallig in de buurt stond? Bij de guillotine is het antwoord: de man die er een humane, gelijke straf van wilde maken, en die er zijn naam onvrijwillig aan verloor.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"180\" stroke=\"#fff\" stroke-width=\"3\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"180\" stroke=\"#fff\" stroke-width=\"3\"/><line x1=\"130\" y1=\"20\" x2=\"230\" y2=\"20\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M142 40 L218 40 L218 60 L142 75 Z\" fill=\"#ffd166\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 0;0 95;0 95;0 0\" keyTimes=\"0;0.4;0.5;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><rect x=\"120\" y=\"180\" width=\"120\" height=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">idee:</text><text x=\"70\" y=\"66\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Guillotin</text><text x=\"70\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ontwerp:</text><text x=\"70\" y=\"116\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Antoine Louis</text><text x=\"290\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gebouwd:</text><text x=\"290\" y=\"66\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Tobias Schmidt</text><text x=\"290\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eerste keer:</text><text x=\"290\" y=\"116\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">25 april 1792</text><text x=\"180\" y=\"212\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Eén naam, drie mensen</text></svg>",
+   "quiz": {
+    "q": "Wat was de rol van Joseph-Ignace Guillotin?",
+    "o": [
+     "Hij bouwde het eerste prototype",
+     "Hij was de eerste beul die de machine bediende",
+     "Hij stelde voor iedereen op dezelfde manier te onthoofden"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "History.com: 8 things you may not know about the guillotine",
+     "u": "https://www.history.com/articles/8-things-you-may-not-know-about-the-guillotine"
+    },
+    {
+     "t": "VRT NWS: De laatste onthoofding in België",
+     "u": "https://www.vrt.be/vrtnws/nl/2018/03/26/de-laatste-onthoofding-in-belgie/"
+    },
+    {
+     "t": "Smithsonian: Guillotin opposed capital punishment",
+     "u": "https://www.smithsonianmag.com/smart-news/joseph-guillotin-opposed-capital-punishment-180962630/"
+    }
+   ],
+   "date": "2026-12-13T05:45:00Z"
+  },
+  {
+   "cat": "taal",
+   "title": "'Abrikoos' betekent eigenlijk 'vroegrijpe' perzik",
+   "body": "Het woord abrikoos maakte een rondreis rond de Middellandse Zee. Het begon als Latijn praecox, 'vroegrijp', omdat de vrucht eerder rijp is dan de perzik. Via het Grieks werd het Arabisch al-barqūq, met lidwoord al-. Dat ging naar Spaans en Portugees, dan Frans abricot, en in 1668 duikt abrikoos op in het Nederlands.",
+   "take": "Zie je een woord dat met al- of a- begint, zoals alcohol of alkoof, check of er een Arabisch lidwoord in verstopt zit.",
+   "deep": "## Hoe het werkt\n\nWoorden verhuizen mee met handel en verovering. De Romeinen noemden de abrikoos een 'vroegrijpe' vrucht: praecox. Griekstaligen namen dat over als iets als prekokkion. In het Arabisch werd dat al-barqūq, met het Arabische lidwoord al- ervoor geplakt. Via het Arabisch sprekende Spanje kwam het woord in het Spaans en Portugees terecht, als albaricoque of albricoque. Het Frans maakte er abricot van, en het Nederlands leende het daaruit. Het Latijnse woord voor 'vroeg' en het Arabische lidwoord zitten dus allebei nog in ons fruitwoord.\n\n## Een voorbeeld\n\nOp de markt in Brugge of op je ontbijttafel zie je abrikozen als vers fruit, gedroogd of als confituur. Weinig mensen denken bij dat woord aan Latijn of Arabisch. Toch zit er dezelfde Latijnse wortel in als in precociteit, het woord voor vroegrijpheid bij kinderen.\n\n## Wat onderzoek zegt\n\nDe Etymologiebank van het Instituut voor de Nederlandse Taal geeft oudere Nederlandse vormen als abricock (1588) en abrikok (1625); abrikoos verschijnt in 1668. De uitgang -oos werd misschien beïnvloed door het woord framboos. Een stuk op de blog van Oxford University Press beschrijft hoe de Grieken het Latijnse woord uitspraken als praikókon en hoe de Arabieren het inkortten en het lidwoord toevoegden. Het Duitse Aprikose zou via het Nederlands zijn ontleend. In sommige dialecten zeggen mensen ook appelkoos, een verbastering waarin een vertrouwd woord, appel, werd ingebouwd.\n\n## Nuance of misverstand\n\nHet Arabische barqūq betekent vandaag in veel Arabische varianten eerder 'pruim' dan 'abrikoos'; dat noteerde de taalkundige Dozy al in 1867. Woorden verschuiven dus ook van betekenis onderweg. Over de precieze tussenstappen in het Grieks en Byzantijns verschillen bronnen een beetje in spelling, maar de grote lijn Latijn, Grieks, Arabisch, Iberisch, Frans, Nederlands is breed aanvaard.\n\n## Wat je ermee doet\n\nWie de reis van abrikoos kent, herkent het patroon ook in andere woorden met een Arabisch lidwoord, zoals alkoof, algebra of alchemie. Gebruik de Etymologiebank gratis online om de herkomst van een woord op te zoeken: het is een leuke manier om geschiedenis en taal samen te leren.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"25\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Een woord op reis rond de Middellandse Zee</text><path d=\"M50 70 L310 70 L310 160 L50 160\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><circle cx=\"50\" cy=\"70\" r=\"6\" fill=\"#fff\"/><text x=\"50\" y=\"56\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">praecox</text><text x=\"50\" y=\"92\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Latijn</text><circle cx=\"180\" cy=\"70\" r=\"6\" fill=\"#fff\"/><text x=\"180\" y=\"56\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">praikokion</text><text x=\"180\" y=\"92\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Grieks</text><circle cx=\"310\" cy=\"70\" r=\"6\" fill=\"#fff\"/><text x=\"310\" y=\"56\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">al-barqūq</text><text x=\"310\" y=\"92\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Arabisch</text><circle cx=\"310\" cy=\"160\" r=\"6\" fill=\"#fff\"/><text x=\"310\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">albaricoque</text><text x=\"310\" y=\"197\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Spaans</text><circle cx=\"180\" cy=\"160\" r=\"6\" fill=\"#fff\"/><text x=\"180\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">abricot</text><text x=\"180\" y=\"197\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Frans</text><circle cx=\"50\" cy=\"160\" r=\"6\" fill=\"#06d6a0\"/><text x=\"50\" y=\"182\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">abrikoos</text><text x=\"50\" y=\"197\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1668</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M50 70 L310 70 L310 160 L50 160\" dur=\"8s\" repeatCount=\"indefinite\"/></circle></svg>",
+   "quiz": {
+    "q": "Waar verwijst de Latijnse oorsprong van 'abrikoos' naar?",
+    "o": [
+     "De oranje kleur",
+     "Het vroege rijpen",
+     "De pit in de vrucht"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Etymologiebank: abrikoos",
+     "u": "https://www.etymologiebank.nl/trefwoord/abrikoos"
+    },
+    {
+     "t": "OUP Blog: Word origin of apricot",
+     "u": "https://blog.oup.com/2012/08/word-origin-apricot-etymology/"
+    }
+   ],
+   "date": "2026-12-13T05:45:00Z"
   }
  ],
  "dives": [
