@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:57:05Z",
+ "updated": "2026-12-15T06:02:18Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -11,11 +11,11 @@
    "quiz": {
     "q": "Hoeveel meer gistcellen vonden de onderzoekers in een druif met fruitvlieglarven?",
     "o": [
-     "Ongeveer twee keer zoveel",
      "100.000 tot een miljoen keer zoveel",
+     "Ongeveer twee keer zoveel",
      "Evenveel, maar andere soorten"
     ],
-    "a": 1
+    "a": 0
    },
    "src": [
     {
@@ -44,10 +44,10 @@
     "q": "Welke rol spelen geluidsgolven volgens de nieuwe studie?",
     "o": [
      "Ze koelen de corona af",
-     "Ze verwarmen het plasma dicht bij het oppervlak",
-     "Ze maken de zon hoorbaar op aarde"
+     "Ze maken de zon hoorbaar op aarde",
+     "Ze verwarmen het plasma dicht bij het oppervlak"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -160,10 +160,10 @@
     "q": "Wat verwachten markten volgens Raisin van de ECB op 17 december?",
     "o": [
      "Een renteverlaging naar 2,25%",
-     "Een verhoging van de depositorente naar 2,75%",
-     "Geen verandering"
+     "Geen verandering",
+     "Een verhoging van de depositorente naar 2,75%"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -192,10 +192,10 @@
     "q": "Welk aandeel van alle reclame-inkomsten gaat volgens WPP Media in 2026 naar sociale media?",
     "o": [
      "Ongeveer 10%",
-     "Ongeveer 34,5%",
-     "Meer dan 70%"
+     "Meer dan 70%",
+     "Ongeveer 34,5%"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -224,10 +224,10 @@
     "q": "Wat vond de meta-analyse over IQ-tests bij hoge scores?",
     "o": [
      "Ze meten nauwkeuriger",
-     "Ze meten algemene vaardigheid minder precies",
-     "Ze zijn helemaal onbruikbaar"
+     "Ze zijn helemaal onbruikbaar",
+     "Ze meten algemene vaardigheid minder precies"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -248,10 +248,10 @@
     "q": "Waarom werkt een lithiumbatterij slecht in de kou?",
     "o": [
      "Het lithium bevriest tot ijs",
-     "Het elektrolyt wordt stroperig en de ionen bewegen trager",
-     "De batterij verliest permanent haar lading"
+     "De batterij verliest permanent haar lading",
+     "Het elektrolyt wordt stroperig en de ionen bewegen trager"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -340,10 +340,10 @@
     "q": "Waarom zie je kleuren in een zeepbel?",
     "o": [
      "Door kleurstoffen in de zeep",
-     "Doordat licht van binnen- en buitenkant van het vlies interfereert",
-     "Doordat de lucht in de bel gekleurd is"
+     "Doordat de lucht in de bel gekleurd is",
+     "Doordat licht van binnen- en buitenkant van het vlies interfereert"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -400,10 +400,10 @@
     "q": "Waarom is onweerssneeuw zeldzaam?",
     "o": [
      "Sneeuw geleidt geen elektriciteit",
-     "In de winter stijgt er zelden genoeg warme lucht op",
-     "Bliksem kan niet bij temperaturen onder nul"
+     "Bliksem kan niet bij temperaturen onder nul",
+     "In de winter stijgt er zelden genoeg warme lucht op"
     ],
-    "a": 1
+    "a": 2
    },
    "src": [
     {
@@ -1224,7 +1224,405 @@
     }
    ],
    "date": "2026-12-15T05:57:05Z"
+  },
+  {
+   "cat": "taal",
+   "title": "'Verkavelingsvlaams' was eerst een scheldwoord",
+   "body": "Tussen dialect en Standaardnederlands spreken veel Vlamingen tussentaal: 'Hedde gij da gezien?' Schrijver Geert van Istendael noemde het in 1989 in 'Het Belgisch labyrint' spottend 'Verkavelingsvlaams'. Typisch zijn ge/gij, verkleinwoorden op -ke, 'ne' en 'nen' voor mannelijke woorden en een weggevallen slot-t. Antwerpse taalkundigen verdedigden de taalvorm later in 'De manke usurpator'.",
+   "take": "Let eens op in een Vlaamse tv-serie: wanneer spreken personages tussentaal en wanneer schakelen ze naar standaardtaal?",
+   "deep": "## Hoe het werkt\n\nTaal bestaat in lagen. Bovenaan staat de standaardtaal, die je in het journaal, in wetteksten en op school hoort. Onderaan staan de dialecten, sterk verschillend van streek tot streek. In Vlaanderen groeide in de twintigste eeuw een tussenlaag: mensen spraken minder dialect, maar ook niet helemaal standaardtaal. Ze namen elementen uit verschillende Brabantse en andere dialecten mee en vlakten de sterkste lokale kenmerken af. Zo ontstond een vorm die je van Kortrijk tot Hasselt grotendeels begrijpt: tussentaal.\n\n## Een voorbeeld\n\nStandaardnederlands: 'Heb jij dat boekje gezien? Het ligt op die grote tafel.' Tussentaal: 'Hedde gij da boekske gezien? 't Ligt op ne grote tafel.' Je hoort ge/gij in plaats van jij, -ke in plaats van -je, 'ne' voor een mannelijk woord en 'da' zonder t. Veel Vlamingen gebruiken die vorm thuis, op het werk en in de winkel, en schakelen naar standaardtaal in formele situaties.\n\n## Wat onderzoek zegt\n\nGeert van Istendael gebruikte in 1989 in zijn boek 'Het Belgisch labyrint' de term 'Verkavelingsvlaams', een verwijzing naar de verkavelingswijken waar mensen van overal samenwoonden. Hij zag het als een gedrocht uit luiheid. Taalkundigen zoals Dirk Geeraerts beschrijven het neutraler als een tussenlaag tussen dialect en standaard. Andere namen zijn soap-Vlaams en schoon Vlaams. De Antwerpse onderzoekers Kevin Absillis, Jürgen Jaspers en Sarah Van Hoof bundelden in 'De manke usurpator' teksten die betoogden dat tussentaal geen monster is, maar een normale taalontwikkeling. De Vlaamse overheid somt op haar taaladvieswebsite typische kenmerken van tussentaal op, met de standaardtalige tegenhanger.\n\n## Nuance of misverstand\n\nTussentaal is geen 'fout Nederlands', maar ook niet geschikt voor elke situatie. Taalkundigen spreken van registers: zoals je je kleding aanpast aan de gelegenheid, pas je je taal aan. Het debat gaat vooral over wanneer welke variant gepast is, bijvoorbeeld op school of in de media.\n\n## Wat je ermee doet\n\nWees je bewust van je eigen registers. In een sollicitatiegesprek of presentatie helpt standaardtaal om breed begrepen te worden. Thuis en onder vrienden mag je gerust tussentaal spreken: het drukt nabijheid en herkomst uit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Drie lagen van taal in Vlaanderen</text><rect x=\"60\" y=\"45\" width=\"240\" height=\"40\" rx=\"6\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"180\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">standaard: 'Heb jij dat gezien?'</text><rect x=\"60\" y=\"95\" width=\"240\" height=\"40\" rx=\"6\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tussentaal: 'Hedde gij da gezien?'</text><rect x=\"60\" y=\"145\" width=\"240\" height=\"40\" rx=\"6\" fill=\"rgba(255,107,157,0.2)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"180\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dialect: verschilt per streek</text><circle r=\"5\" fill=\"#fff\"><animateMotion path=\"M40 65 L40 165 L40 65\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"30\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">schakelen</text></svg>",
+   "quiz": {
+    "q": "Wie bedacht de term 'Verkavelingsvlaams'?",
+    "o": [
+     "Geert van Istendael",
+     "Hugo Claus",
+     "Johan Taeldeman"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Vlaamse overheid, taaladvies",
+     "u": "https://www.vlaanderen.be/team-taaladvies/taaladviezen/tussentaal-kenmerken"
+    },
+    {
+     "t": "Taal en Tongval (DBNL)",
+     "u": "https://dbnl.org/tekst/_taa014199901_01/_taa014199901_01_0148.php"
+    },
+    {
+     "t": "Onze Taal",
+     "u": "https://onzetaal.nl/tijdschrift/november-2021/artikel/een-pot-nat-tussentaal-en-ander-belgisch-nederlands"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Waarom Vlamingen je een 'zalig' kerstfeest wensen",
+   "body": "In Vlaanderen wens je elkaar 'zalig kerstfeest' en 'zalig nieuwjaar', in Nederland eerder 'vrolijk kerstfeest', 'fijne feestdagen' of 'gelukkig nieuwjaar'. 'Zalig' komt van Middelnederlands 'salich' en betekende oorspronkelijk diep gelukkig, ook in religieuze zin: delend in de eeuwige zaligheid. Vandaag betekent het in Vlaanderen vaak gewoon 'heerlijk', zoals in 'zalig eten'.",
+   "take": "Schrijf je kerstkaartjes naar Nederland, dan klinkt 'fijne feestdagen' daar vertrouwder dan 'zalig kerstfeest'.",
+   "deep": "## Hoe het werkt\n\nWoorden verschuiven van betekenis. 'Zalig' begon als een woord voor intens geluk, en kreeg in de christelijke taal de betekenis van gelukzalig, gered, delend in het eeuwige leven: denk aan 'zalig zijn de armen van geest' uit de Bergrede, of aan 'zaliger' voor een overledene. In Vlaanderen bleef het woord sterk in de feestwensen hangen, waar het een plechtige, warme klank geeft. Tegelijk verbleekte de betekenis in de dagelijkse taal tot 'heel lekker' of 'heel fijn'. Dat proces, waarbij een sterk woord gewoon wordt, zie je bij veel woorden.\n\n## Een voorbeeld\n\nOp 1 januari zeggen Vlaamse kinderen een nieuwjaarsbrief op bij meter en peter en wensen ze 'een zalig nieuwjaar'. Een Nederlandse collega mailt diezelfde dag 'gelukkig nieuwjaar!'. Later op de dag zegt iemand in Gent over de nieuwjaarsreceptie: 'Die hapjes waren zalig.' Drie betekenissen van één woord, op één dag.\n\n## Wat onderzoek zegt\n\nVolgens woordenboekgegevens gaat 'zalig' terug op Middelnederlands 'salich' en verder op een Oudnederlandse en Germaanse vorm. Het Woordenboek der Nederlandsche Taal beschrijft als grondbetekenis 'iemand opperst gelukkig makend' en als religieuze betekenis 'deelachtig aan de eeuwige gelukzaligheid'. Encyclo vermeldt de alledaagse betekenis 'heel lekker', zoals in 'zalige koekjes', en de wens 'een zalig uiteinde'. Het woord leeft ook voort in samenstellingen als gelukzalig, rampzalig en armzalig, waar '-zalig' soms bijna 'vol van' betekent. Een taalkundig artikel uit 1946 merkte al op dat de herkomst van alle woorden op '-zalig' nog niet volledig opgehelderd is.\n\n## Nuance of misverstand\n\n'Zalig kerstfeest' is geen fout, en Nederlanders begrijpen het prima. Het is een verschil in gewoonte, zoals 'goesting' en 'trek'. In Nederland klinkt het voor sommigen wat plechtig of katholiek, in Vlaanderen is het net de standaardwens.\n\n## Wat je ermee doet\n\nKies je wens volgens je publiek: 'zalig' voor Vlaamse familie, 'fijne feestdagen' voor een gemengd of internationaal publiek. En geniet van het detail dat een woord dat ooit over eeuwig heil ging, nu ook gewoon over een goed stuk taart gaat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Eén woord, drie betekenissen</text><rect x=\"20\" y=\"60\" width=\"100\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"70\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">salich</text><text x=\"70\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">diep gelukkig</text><rect x=\"130\" y=\"60\" width=\"100\" height=\"50\" rx=\"6\" fill=\"rgba(255,209,102,0.2)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zaligheid</text><text x=\"180\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">eeuwig heil</text><rect x=\"240\" y=\"60\" width=\"100\" height=\"50\" rx=\"6\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"290\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">'zalig eten'</text><text x=\"290\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">heerlijk</text><line x1=\"120\" y1=\"85\" x2=\"128\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M128 85 L121.7 88.0 L121.7 82.0 Z\" fill=\"#fff\"/><line x1=\"230\" y1=\"85\" x2=\"238\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M238 85 L231.7 88.0 L231.7 82.0 Z\" fill=\"#fff\"/><text x=\"100\" y=\"160\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Vlaanderen:</text><text x=\"100\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zalig kerstfeest</text><text x=\"260\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Nederland:</text><text x=\"260\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">fijne feestdagen</text></svg>",
+   "quiz": {
+    "q": "Wat betekende 'zalig' oorspronkelijk?",
+    "o": [
+     "Lekker van smaak",
+     "Diep gelukkig, ook in religieuze zin",
+     "Vrolijk en luid"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Encyclo",
+     "u": "https://www.encyclo.nl/begrip/zalig"
+    },
+    {
+     "t": "Kaikki (Wiktionary-data)",
+     "u": "https://kaikki.org/dictionary/Dutch/meaning/z/za/zalig.html"
+    },
+    {
+     "t": "Taal en Tongval 1946 (DBNL)",
+     "u": "https://dbnl.org/tekst/_taa014194601_01/_taa014194601_01_0110.php"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je touchscreen voelt geen druk, maar je lading",
+   "body": "Een smartphonescherm heeft onder het glas een fijn rooster van doorzichtige elektroden. De chip meet voortdurend de capaciteit op elk kruispunt. Je vinger geleidt en verstoort daar het elektrische veld; uit dat patroon berekent de chip waar je tikt, ook met meerdere vingers tegelijk. Daarom werkt een gewone handschoen niet: die isoleert.",
+   "take": "Koop in de winter handschoenen met geleidende vingertoppen, of tik met je knokkel als je scherm nat is.",
+   "deep": "## Hoe het werkt\n\nEen capacitief touchscreen bevat twee lagen doorzichtige geleiders, meestal indiumtinoxide, in rijen en kolommen die elkaar kruisen. Op elk kruispunt vormen ze samen een piepkleine condensator. De controller stuurt een wisselspanning door de rijen en meet hoeveel daarvan op de kolommen terechtkomt. Nadert een vinger, dan trekt die een deel van het elektrische veld naar zich toe, omdat je lichaam geleidend is en met de aarde verbonden. Op dat kruispunt verandert de gemeten capaciteit. Door alle kruispunten honderden keren per seconde af te tasten, maakt de chip een kaart van aanrakingen en berekent hij precies waar je vinger zit, zelfs tussen twee kruispunten in.\n\n## Een voorbeeld\n\nJe wacht in januari op de tram in Antwerpen en wil een ticket kopen in de app. Met je wollen handschoenen gebeurt er niets. Doe je ze uit, dan werkt het meteen. Regendruppels geven soms 'spooktikken', omdat water ook geleidt. Een goedkope stylus met een rubberen punt werkt alleen omdat dat rubber geleidend gemaakt is.\n\n## Wat onderzoek zegt\n\nUitleg van MIT en van elektronicaleverancier Mouser beschrijft het principe: een geleidend rooster wordt onder spanning gezet en de controller meet veranderingen in het elektrostatische veld. Bij 'wederzijdse capaciteit' meet de chip elk kruispunt van rij en kolom apart, wat multitouch mogelijk maakt. Bij 'zelfcapaciteit' meet hij elke rij en kolom afzonderlijk: dat geeft een sterker signaal, maar kan bij meerdere vingers 'spookpunten' opleveren. Een patent voor touchscreenhandschoenen legt uit dat je een capacitief scherm niet kunt bedienen door de meeste isolerende materialen heen; daarom hebben zulke handschoenen een geleidend stukje op de vingertop.\n\n## Nuance of misverstand\n\nJe scherm meet geen druk. Sommige toestellen hebben daarnaast wel een aparte druksensor, maar het aanwijzen zelf gebeurt via capaciteit. Oudere schermen, zoals in sommige parkeerautomaten, werken wel met druk: dat zijn resistieve schermen met twee lagen die elkaar raken als je duwt.\n\n## Wat je ermee doet\n\nMaak je scherm schoon met een licht vochtige microvezeldoek: vet en vuil kunnen het signaal storen. Werkt een betaalautomaat niet met je nagel, gebruik dan de vingertop. En weet dat een gebarsten scherm vaak nog prima werkt zolang het rooster onder het glas heel is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Vinger verstoort het veld op een kruispunt</text><line x1=\"60\" y1=\"60\" x2=\"300\" y2=\"60\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"60\" y1=\"85\" x2=\"300\" y2=\"85\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"60\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"60\" y1=\"135\" x2=\"300\" y2=\"135\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"60\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"#06d6a0\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"80\" y1=\"45\" x2=\"80\" y2=\"175\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"120\" y1=\"45\" x2=\"120\" y2=\"175\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"160\" y1=\"45\" x2=\"160\" y2=\"175\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"200\" y1=\"45\" x2=\"200\" y2=\"175\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"240\" y1=\"45\" x2=\"240\" y2=\"175\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.6\"/><line x1=\"280\" y1=\"45\" x2=\"280\" y2=\"175\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"200\" cy=\"110\" r=\"16\" fill=\"rgba(255,107,157,0.3)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"cx\" values=\"120;200;280;200;120\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"r\" values=\"12;18;12\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">rijen + kolommen = capaciteitskaart</text><text x=\"320\" y=\"64\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">rij</text><text x=\"80\" y=\"38\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">kolom</text></svg>",
+   "quiz": {
+    "q": "Waarom werkt een gewone wollen handschoen niet op een smartphonescherm?",
+    "o": [
+     "Het scherm voelt de druk niet",
+     "De handschoen isoleert, zodat je vinger het elektrische veld niet verstoort",
+     "Wol is te warm voor het glas"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "MIT Engineering",
+     "u": "https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work"
+    },
+    {
+     "t": "Mouser",
+     "u": "https://www.mouser.com/applications/touch_touchscreen_technology/"
+    },
+    {
+     "t": "TechTarget",
+     "u": "https://techtarget.com/whatis/definition/capacitive-touch-screen"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Unicode geeft elk teken ter wereld een eigen nummer",
+   "body": "Vroeger had elk land eigen tekencodes, waardoor een é in een mail kon verminken. Het Unicode Consortium, opgericht in januari 1991 in Californië, geeft elk teken een vast nummer: van A tot Chinese karakters en emoji. In september 1992 bedachten Ken Thompson en Rob Pike UTF-8, de manier waarop het grootste deel van het web die nummers opslaat.",
+   "take": "Zie je 'Ã©' in plaats van 'é', dan is een bestand als UTF-8 geschreven maar verkeerd gelezen: kies UTF-8 bij openen.",
+   "deep": "## Hoe het werkt\n\nEen computer kent alleen getallen. Om tekst op te slaan, spreek je af welk getal bij welk teken hoort. In de oude ASCII-code paste alleen het Engelse alfabet, cijfers en leestekens. Elk land voegde zijn eigen uitbreidingen toe, met andere nummers voor dezelfde tekens. Unicode maakt één grote tabel: elk teken krijgt een uniek 'codepunt', zoals U+00E9 voor é. UTF-8 vertaalt die codepunten naar bytes: gewone Engelse letters nemen één byte, andere tekens twee tot vier. Daardoor blijven oude Engelse teksten geldig en kan toch elk teken ter wereld erbij.\n\n## Een voorbeeld\n\nJe opent een csv-bestand uit je boekhoudprogramma in een spreadsheet en ziet 'CafÃ©' in plaats van 'Café'. Het bestand is in UTF-8 geschreven, maar het programma las het met een oude Europese codering. De é bestaat in UTF-8 uit twee bytes, die het programma als twee aparte tekens toont. Kies je bij het importeren UTF-8, dan is het opgelost.\n\n## Wat onderzoek zegt\n\nVolgens de officiële geschiedenis van het Unicode Consortium groeide het project uit werk van ingenieurs bij Xerox en Apple en werd het consortium in januari 1991 in Californië opgericht. Het eerste deel van de standaard verscheen in oktober 1991, het tweede, met de Chinese, Japanse en Koreaanse karakters, in juni 1992. Ken Thompson en Rob Pike van Bell Labs werkten UTF-8 uit in september 1992 voor het besturingssysteem Plan 9; volgens Pike schetste Thompson het ontwerp op een placemat in een eetcafé in New Jersey. UTF-8 kan alle 1.112.064 geldige Unicode-codepunten voorstellen, met één tot vier bytes per teken. Mark Davis was van 1991 tot 2023 voorzitter van het consortium.\n\n## Nuance of misverstand\n\nUnicode bepaalt welk nummer bij een teken hoort, niet hoe het eruitziet: dat doet het lettertype. Daarom ziet dezelfde emoji er op een iPhone en een Android-toestel anders uit. En niet elk teken dat je wil, staat erin: voorstellen voor nieuwe tekens en emoji worden jaarlijks beoordeeld.\n\n## Wat je ermee doet\n\nSla tekstbestanden, websites en exports altijd op in UTF-8. Kies dat ook in je e-mailprogramma of database als je die instelling ziet. Zo verdwijnen de meeste 'rare tekens' voorgoed.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Teken → nummer → bytes</text><rect x=\"30\" y=\"80\" width=\"70\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"65\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"22\" text-anchor=\"middle\">é</text><line x1=\"100\" y1=\"105\" x2=\"130\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M130 105 L123.7 108.0 L123.7 102.0 Z\" fill=\"#fff\"/><rect x=\"135\" y=\"80\" width=\"90\" height=\"50\" rx=\"6\" fill=\"rgba(255,209,102,0.2)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"4s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">U+00E9</text><line x1=\"225\" y1=\"105\" x2=\"255\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M255 105 L248.7 108.0 L248.7 102.0 Z\" fill=\"#fff\"/><rect x=\"260\" y=\"70\" width=\"40\" height=\"30\" rx=\"4\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"4s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"280\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">C3</text><rect x=\"260\" y=\"110\" width=\"40\" height=\"30\" rx=\"4\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"4s\" begin=\"2.5s\" repeatCount=\"indefinite\"/></rect><text x=\"280\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">A9</text><text x=\"180\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">UTF-8: 1 tot 4 bytes per teken</text><text x=\"180\" y=\"200\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">fout gelezen: 'Ã©'</text></svg>",
+   "quiz": {
+    "q": "Wie bedachten in 1992 de UTF-8-codering?",
+    "o": [
+     "Ken Thompson en Rob Pike",
+     "Bill Gates en Paul Allen",
+     "Tim Berners-Lee en Robert Cailliau"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Unicode history",
+     "u": "https://www.unicode.org/history/summary.html"
+    },
+    {
+     "t": "Unicode early years",
+     "u": "https://www.unicode.org/history/earlyyears.html"
+    },
+    {
+     "t": "UTF-8 Plan 9 paper",
+     "u": "https://www.cl.cam.ac.uk/~mgk25/ucs/UTF-8-Plan9-paper.pdf"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je bankkaart heeft geen batterij: de kassa voedt haar",
+   "body": "Contactloos betalen gebruikt NFC op 13,56 MHz, over een afstand van hooguit enkele centimeters. De betaalterminal maakt een wisselend magnetisch veld. De antenne in je kaart vangt dat op en wekt zo genoeg stroom op voor de chip. Die antwoordt door het veld subtiel te moduleren. Elke betaling krijgt bovendien eenmalige gegevens, zodat een afgeluisterde transactie niet herbruikbaar is.",
+   "take": "Liggen twee betaalkaarten samen in je portefeuille, hou er dan maar één tegen de terminal om verwarring te vermijden.",
+   "deep": "## Hoe het werkt\n\nNear Field Communication werkt met inductie, hetzelfde principe als een draadloze lader of transformator. In de terminal zit een spoel die een wisselend magnetisch veld opwekt op 13,56 megahertz. Breng je een kaart met een antennespoel in dat veld, dan ontstaat er een kleine stroom in die spoel. Die volstaat om de chip in de kaart op te starten. De kaart zendt zelf niets uit: ze 'antwoordt' door de belasting op het veld ritmisch te veranderen, wat de terminal kan aflezen. Omdat het veld snel zwakker wordt met de afstand, werkt het alleen van heel dichtbij, meestal minder dan tien centimeter.\n\n## Een voorbeeld\n\nBij de bakker houd je je kaart of gsm boven de terminal. In een fractie van een seconde wordt de chip gevoed, wisselen kaart en terminal gegevens uit en piept het toestel. Met je gsm werkt het iets anders: die heeft wel een batterij, maar bootst in 'kaartmodus' een passieve kaart na. Mobiele wallets sturen bovendien geen echt kaartnummer, maar een vervangnummer, een token.\n\n## Wat onderzoek zegt\n\nVolgens technische overzichten werkt NFC in een vrij te gebruiken frequentieband op 13,56 MHz en vereist het doorgaans een afstand van 10 centimeter of minder. Het actieve toestel, de terminal, wekt een radiofrequent veld op dat een passief doelwit van energie kan voorzien: de draaggolf induceert een stroom in de antenne van de kaart, die daarmee haar chip aandrijft en het ritme bepaalt. Bij EMV-contactloze betalingen bevat elke transactie dynamische gegevens, waardoor dezelfde informatie niet opnieuw bruikbaar is. Gewone RFID kan in sommige varianten veel verder reiken; NFC is bewust beperkt tot korte afstand.\n\n## Nuance of misverstand\n\nIemand kan niet 'zomaar vanop afstand' je kaart leegroven: de afstand is heel klein en elke transactie is uniek. Wel bestaan er limieten voor betalingen zonder pincode, waarna de terminal toch om je code vraagt. Een metalen hoesje blokkeert het veld, maar voor de meeste mensen is dat niet nodig.\n\n## Wat je ermee doet\n\nZet in je bankapp meldingen aan voor elke betaling, zodat je vreemde transacties meteen ziet. Verlies je je kaart, blokkeer ze dan onmiddellijk via Card Stop of je bank.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Inductie: het veld voedt de kaart</text><rect x=\"30\" y=\"70\" width=\"90\" height=\"100\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"75\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">terminal</text><path d=\"M120 120 Q150 90 180 120 Q150 150 120 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.7\"><animate attributeName=\"opacity\" values=\"0;0.8;0\" dur=\"2s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></path><path d=\"M120 120 Q165 82 210 120 Q165 158 120 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.7\"><animate attributeName=\"opacity\" values=\"0;0.8;0\" dur=\"2s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></path><path d=\"M120 120 Q180 74 240 120 Q180 166 120 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" opacity=\"0.7\"><animate attributeName=\"opacity\" values=\"0;0.8;0\" dur=\"2s\" begin=\"1.0s\" repeatCount=\"indefinite\"/></path><rect x=\"250\" y=\"85\" width=\"80\" height=\"55\" rx=\"6\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><rect x=\"262\" y=\"100\" width=\"18\" height=\"14\" rx=\"2\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"2s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><text x=\"290\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kaart: geen batterij</text><text x=\"180\" y=\"60\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">13,56 MHz</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">enkele centimeters</text></svg>",
+   "quiz": {
+    "q": "Waar haalt een contactloze bankkaart haar energie vandaan?",
+    "o": [
+     "Uit een ingebouwde knoopcel",
+     "Uit zonlicht",
+     "Uit het magnetische veld van de betaalterminal"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "IONOS Digital Guide",
+     "u": "https://www.ionos.com/digitalguide/server/know-how/nfc-near-field-communication/"
+    },
+    {
+     "t": "Plaid",
+     "u": "https://fin.plaid.com/articles/how-does-nfc-payment-work"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Zelfs licht doet 28 milliseconden over de oceaan",
+   "body": "Licht reist in glasvezel niet aan 300.000 km/s, maar aan ongeveer 200.000 km/s: zo'n twee derde. Vuistregel: 1 milliseconde per 200 kilometer, enkele richting. Een trans-Atlantische route van 5.600 km kost dus minstens 28 ms heen en evenveel terug. De Hibernia Express-kabel haalt tussen New York en Londen een gemeten rondtrip van iets minder dan 59 ms.",
+   "take": "Speel je online games of videobel je met Amerika, kies dan een server dicht bij jou: afstand bepaalt een ondergrens die geen techniek wegneemt.",
+   "deep": "## Hoe het werkt\n\nLatentie is de vertraging tussen een signaal versturen en het antwoord krijgen. Een deel daarvan is pure natuurkunde: licht heeft tijd nodig om afstand af te leggen. In glasvezel loopt licht door glas met een brekingsindex van ongeveer 1,47, waardoor het trager gaat dan in vacuüm, rond de 200.000 kilometer per seconde. Bovenop die looptijd komen nog vertragingen door routers, switches, wachtrijen en de omweg die kabels maken. Wat je als 'ping' ziet, is meestal de tijd voor een heen- en terugrit.\n\n## Een voorbeeld\n\nBrussel en New York liggen hemelsbreed bijna 5.900 kilometer uit elkaar. Zelfs met een perfect rechte kabel zou het licht in glas er ongeveer 29 milliseconden over doen, en terug evenveel: zo'n 59 ms. In de praktijk zie je eerder 80 tot 100 ms, omdat kabels via Londen of Amsterdam lopen en er apparatuur tussen zit. Bel je met iemand in Australië, dan loopt het nog veel verder op.\n\n## Wat onderzoek zegt\n\nVolgens telecomanalisten van TeleGeography en technische bronnen reist licht in vezel aan ongeveer 200.000 tot 203.000 kilometer per seconde, zo'n twee derde van de lichtsnelheid in vacuüm. Een veelgebruikte vuistregel onder netwerkingenieurs is 1 milliseconde vertraging per 200 kilometer vezel, in één richting. Een trans-Atlantische route van ongeveer 5.600 kilometer geeft dus bijna 28 ms enkele reis. De Hibernia Express-kabel, speciaal aangelegd voor snelle financiële handel, rapporteerde een gemeten rondtrip van minder dan 58,95 ms tussen New York en Londen. Echte routes zijn vaak langer dan de afstand in vogelvlucht, en elk schakelpunt voegt wat tijd toe.\n\n## Nuance of misverstand\n\nMeer bandbreedte maakt je verbinding niet sneller in de zin van latentie. Een snellere abonnementsformule laat meer data tegelijk door, maar het licht reist niet harder. Satellieten in een lage baan kunnen soms korter zijn dan een kabelroute met omwegen, omdat licht in vacuüm sneller gaat dan in glas.\n\n## Wat je ermee doet\n\nTest je verbinding met een ping naar een server in de buurt en een ver weg: zo zie je wat afstand doet. Voor videobellen en gaming is een bekabelde verbinding met je router vaak belangrijker dan een hogere downloadsnelheid.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Licht in glasvezel: ± 200.000 km/s</text><text x=\"40\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">New York</text><text x=\"320\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Londen</text><path d=\"M50 110 Q180 160 310 110\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M50 110 Q180 160 310 110\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"170\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">5.600 km ≈ 28 ms enkele reis</text><text x=\"180\" y=\"195\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">rondtrip gemeten: onder 59 ms</text><text x=\"180\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1 ms per 200 km</text></svg>",
+   "quiz": {
+    "q": "Hoe snel reist licht ongeveer in een glasvezelkabel?",
+    "o": [
+     "300.000 km/s, net als in vacuüm",
+     "Zo'n 200.000 km/s, twee derde van de vacuümsnelheid",
+     "Ongeveer 1.000 km/s"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "TeleGeography",
+     "u": "https://blog.telegeography.com/its-time-to-learn-about-latency"
+    },
+    {
+     "t": "The Broadcast Bridge",
+     "u": "https://thebroadcastbridge.com/content/entry/3988/trans-atlantic-network-latency-reduced"
+    },
+    {
+     "t": "arXiv: latency in fiber",
+     "u": "https://ar5iv.labs.arxiv.org/html/1811.10737"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Dubbel glas isoleert vooral met de spleet ertussen",
+   "body": "Glas zelf isoleert slecht. Enkel glas heeft een warmteverlies (U-waarde) van ongeveer 5 tot 5,8 W/m²K, gewoon dubbel glas met lucht 2,8 tot 3. De winst zit in de laag gas tussen de ruiten, meestal 12 tot 20 mm. Met argon en een onzichtbare coating die infrarood terugkaatst, zakt de waarde tot rond 1,0 à 1,1.",
+   "take": "Vervang je ramen, vraag dan naar de Ug-waarde van het glas: hoe lager, hoe minder warmte je naar buiten stookt.",
+   "deep": "## Hoe het werkt\n\nWarmte verlaat je huis via drie wegen: geleiding (door materiaal heen), convectie (bewegende lucht) en straling (infrarood licht). Een enkele ruit van 4 mm is dun en geleidt warmte vlot naar buiten. Bij dubbel glas zit er een laag stilstaand gas tussen twee ruiten. Gas geleidt slecht, dus de geleiding daalt sterk. Is de spleet te breed, dan gaat het gas binnenin rondstromen en verlies je weer warmte door convectie. Argon is zwaarder dan lucht en geleidt minder, waardoor het die stroming afremt. Een flinterdunne metaaloxidelaag op het glas, de lage-emissiecoating, kaatst bovendien infrarode warmtestraling terug de kamer in.\n\n## Een voorbeeld\n\nIn een oude Vlaamse rijwoning met enkel glas voel je in de winter een koude luchtstroom bij het raam, terwijl de radiator voluit staat. Na renovatie met hoogrendementsglas blijft de binnenruit bijna op kamertemperatuur, verdwijnen de ijsbloemen en kan de verwarming een graad lager. Ook geluid van de straat wordt minder.\n\n## Wat onderzoek zegt\n\nVolgens glasproducenten zoals Pilkington en Saint-Gobain en bouwtechnische bronnen heeft enkel glas een U-waarde van ongeveer 4,8 tot 5,8 W/m²K, gewoon dubbel glas met lucht ongeveer 2,8 tot 3,0. Argon verlaagt de waarde typisch met zo'n 0,2 W/m²K, afhankelijk van de spleet, doordat het de convectie in de spouw vertraagt. Saint-Gobain geeft als rekenvoorbeeld 1,0 W/m²K bij een spouw van 16 mm met 90% argon, en 1,1 bij een bredere spouw van 20 mm: breder is dus niet altijd beter. De spleet is meestal 12 tot 20 mm breed.\n\n## Nuance of misverstand\n\nHet raam bestaat uit meer dan glas: ook het kader en de afstandhouder tussen de ruiten verliezen warmte. Kijk dus naar de U-waarde van het hele raam (Uw) en niet alleen van het glas (Ug). En driedubbel glas is niet overal zinvol: het is zwaarder, duurder en laat iets minder zonnewarmte binnen.\n\n## Wat je ermee doet\n\nBij renovatie: vergelijk offertes op Ug- en Uw-waarde en vraag naar premies voor hoogrendementsbeglazing. Zonder te verbouwen: sluit 's avonds gordijnen of rolluiken, want ook die creëren een extra isolerende luchtlaag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Warmteverlies (U-waarde, W/m²K)</text><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"60\" width=\"60\" height=\"120\" fill=\"#ff6b9d\" opacity=\"0.85\"><animate attributeName=\"height\" values=\"0;120;120\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;60;60\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"90\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">enkel ± 5,8</text><rect x=\"150\" y=\"120\" width=\"60\" height=\"60\" fill=\"#ffd166\" opacity=\"0.85\"><animate attributeName=\"height\" values=\"0;60;60\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;120;120\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.3s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dubbel ± 2,8</text><rect x=\"240\" y=\"157\" width=\"60\" height=\"23\" fill=\"#06d6a0\" opacity=\"0.85\"><animate attributeName=\"height\" values=\"0;23;23\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;157;157\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.6s\" repeatCount=\"indefinite\"/></rect><text x=\"270\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">argon + coating ± 1,1</text><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M90 50 L90 30\" dur=\"1s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"3\" fill=\"#06d6a0\"><animateMotion path=\"M270 147 L270 140\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle></svg>",
+   "quiz": {
+    "q": "Wat zorgt bij dubbel glas voor de grootste isolatiewinst?",
+    "o": [
+     "Dikker glas",
+     "De laag gas tussen de ruiten",
+     "Een kleurfilter in het glas"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Pilkington FAQ",
+     "u": "https://www.pilkington.com/en/global/knowledge-base/types-of-glass/energy-efficient-glass/thermal-insulation-faqs"
+    },
+    {
+     "t": "Saint-Gobain Glass",
+     "u": "https://saint-gobain-glass.co.uk/document/thermal-insulation"
+    },
+    {
+     "t": "Designing Buildings",
+     "u": "https://www.designingbuildings.co.uk/wiki/Double_glazing"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Tien minuten je examenstress opschrijven helpt",
+   "body": "Gerardo Ramirez en Sian Beilock (University of Chicago) lieten in 2011 negendejaars vlak voor een biologie-examen 10 minuten schrijven over hun zorgen rond die test. Volgens hun studie in Science scoorden vooral angstige leerlingen daarna beter, ongeveer even goed als hun minder angstige klasgenoten. Schrijven over iets anders hielp niet. Een latere replicatie in de klas vond geen effect.",
+   "take": "Ben je zenuwachtig voor een examen of presentatie, schrijf dan tien minuten eerlijk op wat je vreest, en leg het blad weg.",
+   "deep": "## Hoe het werkt\n\nJe werkgeheugen is de kladblok van je brein: daar hou je tijdelijk informatie vast terwijl je redeneert of rekent. Die ruimte is klein. Piekergedachten zoals 'wat als ik blokkeer?' nemen een deel ervan in, waardoor er minder overblijft voor de opgave zelf. Het idee achter expressief schrijven is dat je die zorgen op papier zet, ze een plaats geeft en ze daardoor minder blijven rondzingen. Je kan ze ook beter bekijken: soms blijkt een zorg kleiner dan ze aanvoelde.\n\n## Een voorbeeld\n\nEen student aan de hogeschool in Hasselt zit tien minuten voor een moeilijk mondeling examen in de gang. In plaats van nog snel notities door te bladeren, schrijft ze op wat haar zorgen baart: 'Ik ben bang dat ik de formules vergeet en dat de prof me dom vindt.' Daarna stopt ze het blad weg en gaat ze binnen met een iets rustiger hoofd.\n\n## Wat onderzoek zegt\n\nRamirez en Beilock publiceerden hun resultaten in januari 2011 in Science. In het labo presteerden studenten die onder druk gezet werden en eerst over hun zorgen schreven, beter dan wie stil zat of over iets anders schreef. In klasonderzoek met leerlingen van het negende jaar (ongeveer 14-15 jaar) die een eindexamen biologie aflegden, haalden vooral de meest faalangstige leerlingen voordeel: na tien minuten schrijven presteerden ze ongeveer even goed als minder angstige klasgenoten, volgens de University of Chicago bijna een vol cijfer hoger. Hoe meer negatieve gedachten ze opschreven, hoe groter de verbetering. Een latere studie in een ander klasverband vond echter geen effect op examenangst of resultaten.\n\n## Nuance of misverstand\n\nHet is geen trucje dat altijd werkt: de grote studie had relatief kleine groepen, en een replicatie mislukte. De techniek lijkt vooral nuttig voor mensen met veel faalangst. Bij ernstige angst is begeleiding door een studentenpsycholoog of huisarts beter.\n\n## Wat je ermee doet\n\nProbeer het voor examens, sollicitaties of presentaties. Schrijf tien minuten zonder jezelf te censureren, lees het niet opnieuw en gooi het weg als je wil. Combineer het met goede voorbereiding: schrijven vervangt geen studeren.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Zorgen op papier, ruimte in je hoofd</text><circle cx=\"80\" cy=\"110\" r=\"45\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><text x=\"80\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">werkgeheugen</text><circle cx=\"70\" cy=\"100\" r=\"6\" fill=\"#ff6b9d\"><animate attributeName=\"cx\" values=\"70;260;260\" keyTimes=\"0;0.6;1\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"82\" cy=\"115\" r=\"6\" fill=\"#ff6b9d\"><animate attributeName=\"cx\" values=\"82;260;260\" keyTimes=\"0;0.6;1\" dur=\"6s\" begin=\"0.3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"94\" cy=\"100\" r=\"6\" fill=\"#ff6b9d\"><animate attributeName=\"cx\" values=\"94;260;260\" keyTimes=\"0;0.6;1\" dur=\"6s\" begin=\"0.6s\" repeatCount=\"indefinite\"/></circle><rect x=\"240\" y=\"70\" width=\"70\" height=\"90\" rx=\"4\" fill=\"rgba(255,209,102,0.15)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><line x1=\"250\" y1=\"90\" x2=\"300\" y2=\"90\" stroke=\"#ffd166\" stroke-width=\"1\"/><line x1=\"250\" y1=\"105\" x2=\"300\" y2=\"105\" stroke=\"#ffd166\" stroke-width=\"1\"/><line x1=\"250\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#ffd166\" stroke-width=\"1\"/><line x1=\"250\" y1=\"135\" x2=\"300\" y2=\"135\" stroke=\"#ffd166\" stroke-width=\"1\"/><text x=\"275\" y=\"180\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">10 minuten schrijven</text><text x=\"180\" y=\"210\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vooral nuttig bij faalangst</text></svg>",
+   "quiz": {
+    "q": "Waarover lieten Ramirez en Beilock leerlingen schrijven vóór het examen?",
+    "o": [
+     "Over hun zorgen rond die test",
+     "Over hun favoriete vakantie",
+     "Over de leerstof van het examen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "PubMed (Science 2011)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21233387/"
+    },
+    {
+     "t": "University of Chicago",
+     "u": "https://news.uchicago.edu/story/writing-about-worries-eases-anxiety-and-improves-test-performance"
+    },
+    {
+     "t": "Replicatiestudie (PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192598"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Toetsen later op de dag gaan slechter, pauze herstelt",
+   "body": "Hans Henrik Sievertsen en collega's analyseerden in PNAS (2016) alle nationale toetsen van leerlingen in Deense openbare scholen van 2009/10 tot 2012/13. Elk later uur op de dag ging gepaard met een daling van 0,9% van een standaardafwijking. Een pauze van 20 tot 30 minuten vlak voor de toets verhoogde de score gemiddeld met 1,7%: meer dan het verlies.",
+   "take": "Plan je zwaarste denkwerk vroeg op de dag en neem een echte pauze van twintig minuten voor een lastige taak.",
+   "deep": "## Hoe het werkt\n\nDenkwerk vraagt aandacht en zelfcontrole. Hoe langer je achter elkaar geconcentreerd bezig bent, hoe meer cognitieve vermoeidheid je opbouwt: je wordt trager, maakt meer slordigheidsfouten en geeft sneller op. Een pauze, zeker met beweging, eten of een sociaal moment, laat je weer opladen. Bij een toets is het moment van de dag dus niet neutraal: wie al uren lesgevolgd heeft, begint vermoeider aan de opgaven dan wie 's ochtends start.\n\n## Een voorbeeld\n\nTwee klassen van hetzelfde niveau maken dezelfde digitale toets. Klas A start om 8.30 uur, klas B om 14 uur na een volle voormiddag. Klas B scoort gemiddeld iets lager, niet omdat ze minder kunnen, maar door vermoeidheid. Had klas B vlak voor de toets een halfuur speeltijd gehad, dan was het verschil grotendeels weggewerkt.\n\n## Wat onderzoek zegt\n\nIn Denemarken hangt het tijdstip van de nationale computertoetsen af van het weekrooster van de klas en van wanneer de computers vrij zijn, niet van hoe goed de leerlingen zijn. Dat maakte het een bijna willekeurig experiment. Sievertsen, Francesca Gino en Marco Piovesan gebruikten gegevens van alle leerlingen in Deense openbare scholen over vier schooljaren. Per uur later op de dag daalde de prestatie met ongeveer 0,9% van een standaardafwijking. Een pauze van 20 tot 30 minuten voor de toets verhoogde de prestatie met ongeveer 1,7% van een standaardafwijking. Volgens een toelichting van de auteurs had alleen Sievertsen toegang tot de Deense data en deed hij de analyse.\n\n## Nuance of misverstand\n\nDe effecten zijn klein per leerling, maar groot op het niveau van een heel land, zeker als toetsresultaten gebruikt worden om scholen te vergelijken. Het gaat ook om gemiddelden: avondmensen kunnen individueel anders reageren. En het bewijst niet dat langere schooldagen slecht zijn, wel dat pauzes ertoe doen.\n\n## Wat je ermee doet\n\nLeg moeilijke taken op je beste uren, vaak de ochtend. Werk je lang door, plan dan bewust pauzes van een twintigtal minuten, liefst weg van je scherm. Als leerkracht of leidinggevende: plan toetsen en belangrijke beslissingen niet aan het einde van een lange dag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Score daalt per uur, pauze herstelt</text><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><polyline points=\"50,70 110,90 170,110 170,75 230,95 290,115\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"320\" stroke-dashoffset=\"320\"><animate attributeName=\"stroke-dashoffset\" values=\"320;0;0\" keyTimes=\"0;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></polyline><text x=\"170\" y=\"62\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">pauze</text><line x1=\"170\" y1=\"70\" x2=\"170\" y2=\"180\" stroke=\"#ffd166\" stroke-width=\"1\" stroke-dasharray=\"4 4\"/><text x=\"60\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">8 u</text><text x=\"170\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">middag</text><text x=\"290\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">later</text><text x=\"110\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">−0,9% per uur</text><text x=\"250\" y=\"140\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+1,7% na pauze</text></svg>",
+   "quiz": {
+    "q": "Wat deed een pauze van 20 tot 30 minuten met de toetsscores in de Deense studie?",
+    "o": [
+     "Niets",
+     "Ze daalden",
+     "Ze stegen gemiddeld, meer dan het uurverlies"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Universiteit Kopenhagen",
+     "u": "https://econ.ku.dk/Nyheder/Alle_nyheder/marco-piovesan-publishes-in-pnas"
+    },
+    {
+     "t": "University of Bristol",
+     "u": "https://research-information.bris.ac.uk/en/publications/cognitive-fatigue-influences-students-performance-on-standardized/"
+    },
+    {
+     "t": "HBS Working Knowledge",
+     "u": "https://www.library.hbs.edu/working-knowledge/why-it-s-best-to-take-tests-early-in-the-day"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Je werkdag heeft vaak drie pieken, ook 's avonds",
+   "body": "Microsoft Research volgde een maand lang de computeractiviteit van 65 softwareontwikkelaars. Naast de bekende pieken rond 10 en 14 uur vonden ze een derde piek rond 21 uur: de 'triple peak day'. Volgens Microsofts Work Trend Index van 2025 duikt om 22 uur nog 29% van de actieve werknemers in zijn mailbox.",
+   "take": "Werk je 's avonds nog, kies dan bewust: een korte, geplande sessie, en daarna een vaste afsluittijd zonder mail.",
+   "deep": "## Hoe het werkt\n\nVroeger viel werk netjes tussen 9 en 17 uur. Met laptops, smartphones en thuiswerk vervaagt die grens. Veel mensen werken overdag in blokken rond vergaderingen, onderbreken voor het gezin of de kinderen, en doen 's avonds nog iets af. Bedrijven als Microsoft meten dat via anonieme gegevens over toetsenbord- en muisactiviteit, mails en agenda's. Zo zie je wanneer mensen echt actief zijn, los van wat hun officiële werkuren zijn.\n\n## Een voorbeeld\n\nEen projectleider in Mechelen werkt van 8.30 tot 12 uur, haalt de kinderen om 16 uur, kookt en klapt om 20.30 uur nog de laptop open 'om de mailbox leeg te maken'. Het voelt efficiënt, maar de dag krijgt geen echt einde en de volgende ochtend begint ze minder uitgerust.\n\n## Wat onderzoek zegt\n\nIn een studie van Microsoft Research, gepubliceerd in IEEE Transactions on Software Engineering, verzamelden onderzoekers een maand lang anonieme computeractiviteit van 65 ontwikkelaars, samen met dagelijkse scores voor stress en productiviteit. Ze bevestigden de bekende twee pieken rond 10 en 14 uur en vonden een duidelijke derde piek rond 21 uur. Een eerdere Microsoft-analyse van toetsenbordgebruik vond dat ongeveer 30% van de bestudeerde medewerkers zo'n avondpiek had. Microsoft spreekt in zijn Work Trend Index van 2025 van een 'oneindige werkdag': om 22 uur controleert 29% van de actieve werknemers opnieuw zijn mailbox.\n\n## Nuance of misverstand\n\nEen avondpiek is niet per definitie slecht: voor sommige mensen is het een bewuste keuze die overdag ruimte geeft. Het probleem ontstaat als het onbedoeld gebeurt, uit druk of gewoonte, en herstel verdringt. De gegevens komen bovendien van één bedrijf en vooral van kenniswerkers. In België geldt sinds 2023 voor bedrijven met minstens 20 werknemers een recht op deconnectie dat via afspraken geregeld moet worden.\n\n## Wat je ermee doet\n\nKijk een week lang wanneer je echt werkt. Kies daarna bewust: liever een afgebakend avondblok dan de hele avond half online. Zet meldingen van je werkmail na een vast uur uit en plan het versturen van mails die 's avonds klaar zijn voor de volgende ochtend.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Activiteit over de dag: drie pieken</text><line x1=\"30\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M30 175 C60 175 70 70 95 70 C120 70 125 140 150 140 C175 140 180 80 200 80 C220 80 235 160 260 160 C280 160 285 110 300 110 C315 110 325 175 340 175\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"420\" stroke-dashoffset=\"420\"><animate attributeName=\"stroke-dashoffset\" values=\"420;0;0\" keyTimes=\"0;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"95\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">10 u</text><text x=\"200\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">14 u</text><text x=\"300\" y=\"100\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">21 u</text><text x=\"180\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">om 22 u: 29% checkt nog mail</text></svg>",
+   "quiz": {
+    "q": "Rond welk uur vond Microsoft Research een derde activiteitspiek?",
+    "o": [
+     "Rond 21 uur",
+     "Rond 6 uur",
+     "Rond 12 uur"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Microsoft WorkLab",
+     "u": "https://www.microsoft.com/en-us/worklab/triple-peak-day"
+    },
+    {
+     "t": "Microsoft Research",
+     "u": "https://www.microsoft.com/en-us/research/?p=1132935"
+    },
+    {
+     "t": "Microsoft Work Trend Index",
+     "u": "https://microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
   }
  ],
- "dives": []
+ "dives": [
+  {
+   "id": "2026-12-15",
+   "title": "Hoe werkt een MRI-scanner? Van magneet tot beeld",
+   "emoji": "🧲",
+   "cat": "tech",
+   "chapters": [
+    {
+     "h": "Een magneet sterker dan de aarde",
+     "text": "Een MRI-scanner is in de eerste plaats een enorme magneet. In een ziekenhuis heeft die meestal een sterkte van 1,5 of 3 tesla; onderzoekstoestellen gaan tot 7 tesla en hoger. Ter vergelijking: het magnetisch veld van de aarde is tienduizenden keren zwakker. Zo'n sterk veld maak je met een spoel van supergeleidende draad, die zonder weerstand stroom geleidt als hij extreem koud is. Daarom zit de spoel in een groot vat met vloeibaar helium, op enkele graden boven het absolute nulpunt.\n\n## Waarom het veld altijd aan staat\n\nEen supergeleidende magneet zet je niet even uit zoals een lamp. De stroom blijft rondlopen, ook 's nachts en in het weekend. Daarom gelden er strenge regels: geen metalen voorwerpen in de scannerruimte. Een stalen zuurstoffles of een schaar kan met grote kracht naar de opening vliegen. Daarom moet je vooraf je juwelen, bankkaarten en horloge afleggen en vraagt het personeel naar implantaten zoals een pacemaker.\n\n## Waarom een magneet?\n\nHet lichaam zelf is niet magnetisch zoals ijzer. Maar het bestaat voor een groot deel uit water, en elk watermolecuul bevat twee waterstofatomen. De kern van zo'n waterstofatoom, een proton, gedraagt zich als een piepklein kompasnaaldje. Op die miljarden kompasnaaldjes richt de scanner zich.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Supergeleidende spoel in vloeibaar helium</text><ellipse cx=\"180\" cy=\"115\" rx=\"120\" ry=\"70\" fill=\"rgba(255,255,255,0.08)\" stroke=\"#fff\" stroke-width=\"2\"/><ellipse cx=\"180\" cy=\"115\" rx=\"55\" ry=\"40\" fill=\"rgba(0,0,0,0.3)\" stroke=\"#fff\" stroke-width=\"2\"/><ellipse cx=\"180\" cy=\"115\" rx=\"90\" ry=\"55\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"10 8\"><animate attributeName=\"stroke-dashoffset\" values=\"36;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></ellipse><text x=\"180\" y=\"119\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">patiënt</text><text x=\"180\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1,5 tot 3 tesla, altijd aan</text><text x=\"305\" y=\"60\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stroom rond</text></svg>"
+    },
+    {
+     "h": "Miljarden kompasnaaldjes richten zich",
+     "text": "Buiten de scanner wijzen de protonen in je lichaam in alle richtingen: hun magnetische effecten heffen elkaar op. Lig je in het sterke veld, dan richt een klein overschot ervan zich mee met het veld, zoals kompasnaaldjes naar het noorden. Ze staan daarbij niet stil: ze tollen rond de richting van het veld, zoals een tol die schuin draait. Die tolbeweging heeft een vaste frequentie, die afhangt van de sterkte van het veld. Bij 1,5 tesla is dat ongeveer 64 megahertz, in het bereik van radiogolven.\n\n## Netto magnetisatie\n\nEén proton geeft een veel te zwak signaal. Maar je lichaam bevat onvoorstelbaar veel waterstofkernen. Samen vormen ze een meetbare netto magnetisatie in de richting van het veld. Dat is het startpunt van elke MRI-opname.\n\n## Waarom water zo belangrijk is\n\nWeefsels verschillen in hoeveel water ze bevatten en hoe dat water gebonden is: in vet, in spieren, in hersenen, in een ontsteking of tumor. Daarom kan MRI zachte weefsels zo goed onderscheiden. Botten bevatten weinig vrij water en zie je op MRI vaak donker, terwijl een röntgenfoto net botten goed toont. MRI gebruikt bovendien geen ioniserende straling, in tegenstelling tot röntgen en CT.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Van chaos naar gericht</text><line x1=\"60\" y1=\"70\" x2=\"70\" y2=\"62\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"85\" y1=\"70\" x2=\"77\" y2=\"80\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"110\" y1=\"70\" x2=\"122\" y2=\"74\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"60\" y1=\"105\" x2=\"54\" y2=\"95\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"85\" y1=\"105\" x2=\"94\" y2=\"114\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"110\" y1=\"105\" x2=\"98\" y2=\"107\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"60\" y1=\"140\" x2=\"64\" y2=\"152\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"85\" y1=\"140\" x2=\"75\" y2=\"134\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"110\" y1=\"140\" x2=\"118\" y2=\"130\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zonder veld</text><line x1=\"150\" y1=\"110\" x2=\"200\" y2=\"110\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M200 110 L193.7 113.0 L193.7 107.0 Z\" fill=\"#ffd166\"/><text x=\"175\" y=\"95\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">B</text><line x1=\"240\" y1=\"80\" x2=\"240\" y2=\"64\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-12 240 80;12 240 80;-12 240 80\" dur=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"265\" y1=\"80\" x2=\"265\" y2=\"64\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-12 265 80;12 265 80;-12 265 80\" dur=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"290\" y1=\"80\" x2=\"290\" y2=\"64\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-12 290 80;12 290 80;-12 290 80\" dur=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"240\" y1=\"115\" x2=\"240\" y2=\"99\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-12 240 115;12 240 115;-12 240 115\" dur=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"265\" y1=\"115\" x2=\"265\" y2=\"99\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-12 265 115;12 265 115;-12 265 115\" dur=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"290\" y1=\"115\" x2=\"290\" y2=\"99\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-12 290 115;12 290 115;-12 290 115\" dur=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"240\" y1=\"150\" x2=\"240\" y2=\"134\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-12 240 150;12 240 150;-12 240 150\" dur=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"265\" y1=\"150\" x2=\"265\" y2=\"134\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-12 265 150;12 265 150;-12 265 150\" dur=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"290\" y1=\"150\" x2=\"290\" y2=\"134\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-12 290 150;12 290 150;-12 290 150\" dur=\"2s\" repeatCount=\"indefinite\"/></line><text x=\"265\" y=\"180\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">in het veld: tollen</text></svg>"
+    },
+    {
+     "h": "Een radiopuls duwt ze uit evenwicht",
+     "text": "Nu komt de 'resonantie' uit magnetische resonantie. De scanner zendt via een spoel rond je lichaam een korte radiogolfpuls uit, precies op de tolfrequentie van de protonen. Net zoals je een schommel alleen hoger krijgt als je op het juiste ritme duwt, nemen de protonen alleen energie op als de frequentie klopt. De puls kantelt de netto magnetisatie weg van de richting van het veld, bijvoorbeeld 90 graden opzij.\n\n## Terugvallen en signaal geven\n\nZodra de puls stopt, keren de protonen terug naar hun evenwicht. Terwijl de gekantelde magnetisatie ronddraait, wekt ze in de ontvangstspoel een zwak radiosignaal op, net zoals een draaiende magneet stroom opwekt in een fietsdynamo. Dat signaal is wat de scanner meet.\n\n## T1 en T2\n\nHoe snel de protonen terugkeren, hangt af van hun omgeving. Natuurkundigen gebruiken twee tijdconstanten. T1 beschrijft hoe snel de magnetisatie weer langs het veld komt te staan. T2 beschrijft hoe snel de protonen uit de pas raken en het signaal opzij verdwijnt. Vet, water, hersenweefsel en vocht in een ontsteking hebben andere T1- en T2-tijden. Door de pulsen slim te timen, maakt de radioloog 'T1-gewogen' of 'T2-gewogen' beelden die telkens andere weefsels laten oplichten.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Puls kantelt, protonen keren terug</text><line x1=\"90\" y1=\"170\" x2=\"90\" y2=\"70\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M90 70 L93.0 76.3 L87.0 76.3 Z\" fill=\"#06d6a0\"/><text x=\"90\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">evenwicht</text><path d=\"M120 120 Q135 105 150 120 T180 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0;0;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"150\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">radiopuls</text><line x1=\"260\" y1=\"170\" x2=\"260\" y2=\"70\" stroke=\"#ff6b9d\" stroke-width=\"3\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 260 170;90 260 170;90 260 170;0 260 170\" keyTimes=\"0;0.25;0.4;1\" dur=\"4s\" repeatCount=\"indefinite\"/></line><text x=\"260\" y=\"195\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">terugkeer = signaal (T1, T2)</text></svg>"
+    },
+    {
+     "h": "Gradiënten: waar komt het signaal vandaan?",
+     "text": "Als alle protonen in je lichaam even snel zouden tollen, wist de scanner niet uit welk deel van je lichaam een signaal komt. Daarvoor zijn er gradiëntspoelen. Die maken het magnetisch veld bewust een heel klein beetje sterker aan de ene kant dan aan de andere. Daardoor tollen protonen op verschillende plaatsen met een iets andere frequentie en fase. Het ontvangen signaal is een mengsel van al die frequenties.\n\n## Rekenen tot een beeld\n\nEen computer ontrafelt dat mengsel met een wiskundige techniek, de Fouriertransformatie, en zet zo elk stukje frequentie om naar een plek in je lichaam. Door de gradiënten in drie richtingen te variëren, bouwt de scanner laag na laag een driedimensionaal beeld op. Paul Lauterbur publiceerde in 1973 het idee om gradiënten te gebruiken voor beeldvorming; Peter Mansfield werkte snelle wiskundige en technische methodes uit. Samen kregen ze in 2003 de Nobelprijs Geneeskunde.\n\n## Waarom het zo lawaaierig is\n\nDe gradiëntspoelen worden razendsnel aan- en uitgeschakeld. In het sterke hoofdveld trekken die stroomstoten aan de spoelen, die daardoor trillen als een luidspreker. Dat geeft het typische kloppen, zoemen en ratelen. Daarom krijg je oordopjes of een koptelefoon.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Veld iets sterker aan één kant</text><rect x=\"40\" y=\"90\" width=\"280\" height=\"40\" fill=\"rgba(255,255,255,0.08)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"60\" y1=\"125\" x2=\"60\" y2=\"110\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 60 125;360 60 125\" dur=\"3.0s\" repeatCount=\"indefinite\"/></line><line x1=\"110\" y1=\"125\" x2=\"110\" y2=\"104\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 110 125;360 110 125\" dur=\"2.6s\" repeatCount=\"indefinite\"/></line><line x1=\"160\" y1=\"125\" x2=\"160\" y2=\"98\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 160 125;360 160 125\" dur=\"2.2s\" repeatCount=\"indefinite\"/></line><line x1=\"210\" y1=\"125\" x2=\"210\" y2=\"92\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 210 125;360 210 125\" dur=\"1.8s\" repeatCount=\"indefinite\"/></line><line x1=\"260\" y1=\"125\" x2=\"260\" y2=\"86\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 260 125;360 260 125\" dur=\"1.4s\" repeatCount=\"indefinite\"/></line><line x1=\"310\" y1=\"125\" x2=\"310\" y2=\"80\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 310 125;360 310 125\" dur=\"1.0s\" repeatCount=\"indefinite\"/></line><text x=\"60\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">trager</text><text x=\"310\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sneller</text><line x1=\"80\" y1=\"180\" x2=\"290\" y2=\"180\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M290 180 L283.7 183.0 L283.7 177.0 Z\" fill=\"#ffd166\"/><text x=\"180\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">frequentie verraadt de plaats</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Fourier → beeld</text></svg>"
+    },
+    {
+     "h": "In de scanner: wat jij merkt",
+     "text": "Voor een MRI-onderzoek vul je een vragenlijst in over metaal in je lichaam, zoals een pacemaker, een neurostimulator, metaalsplinters of bepaalde clips. Daarna lig je op een tafel die in een tunnel schuift. Rond het te onderzoeken deel, bijvoorbeeld je knie of hoofd, wordt een extra ontvangstspoel gelegd. Een onderzoek duurt vaak 20 tot 45 minuten. Je moet stil liggen, want elke beweging maakt het beeld wazig. Soms krijg je een contrastmiddel met gadolinium ingespoten, dat bepaalde weefsels of bloedvaten feller laat oplichten.\n\n## Wie heeft het uitgevonden?\n\nRaymond Damadian toonde begin jaren 1970 dat tumorweefsel andere relaxatietijden heeft en maakte op 3 juli 1977 met zijn team een van de eerste lichaamsscans van een mens. De Nobelprijs van 2003 ging naar Lauterbur en Mansfield, wat Damadian luid aanvocht met paginagrote advertenties in Amerikaanse kranten.\n\n## Waarom dit belangrijk is\n\nMRI toont scheuren in een knieband, een hernia, multiple sclerose of een beroerte, zonder straling. Het is wel duur en traag, en niet voor iedereen geschikt. Daarom kiest je arts soms voor echografie, röntgen of CT.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Je onderzoek in vier stappen</text><rect x=\"15\" y=\"80\" width=\"75\" height=\"45\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"52\" y=\"107\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vragenlijst</text><rect x=\"100\" y=\"80\" width=\"75\" height=\"45\" rx=\"6\" fill=\"rgba(255,209,102,0.2)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"8s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"137\" y=\"107\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">metaal weg</text><rect x=\"185\" y=\"80\" width=\"75\" height=\"45\" rx=\"6\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"8s\" begin=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"222\" y=\"107\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stil liggen</text><rect x=\"270\" y=\"80\" width=\"75\" height=\"45\" rx=\"6\" fill=\"rgba(255,107,157,0.2)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"8s\" begin=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"307\" y=\"107\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">beelden</text><line x1=\"90\" y1=\"102\" x2=\"98\" y2=\"102\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M98 102 L91.7 105.0 L91.7 99.0 Z\" fill=\"#fff\"/><line x1=\"175\" y1=\"102\" x2=\"183\" y2=\"102\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M183 102 L176.7 105.0 L176.7 99.0 Z\" fill=\"#fff\"/><line x1=\"260\" y1=\"102\" x2=\"268\" y2=\"102\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M268 102 L261.7 105.0 L261.7 99.0 Z\" fill=\"#fff\"/><text x=\"180\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">20 tot 45 minuten, met oordopjes</text></svg>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Welke atoomkernen gebruikt een MRI-scanner vooral om beelden te maken?",
+     "o": [
+      "IJzerkernen in het bloed",
+      "Waterstofkernen (protonen) in water en vet",
+      "Calciumkernen in de botten"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Waarom maakt een MRI-scanner zoveel lawaai?",
+     "o": [
+      "Het vloeibare helium kookt",
+      "De gradiëntspoelen trillen door snelle stroomstoten in het sterke veld",
+      "De tafel beweegt met een motor"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Wie kregen in 2003 de Nobelprijs voor MRI?",
+     "o": [
+      "Raymond Damadian en Paul Lauterbur",
+      "Wilhelm Röntgen en Marie Curie",
+      "Paul Lauterbur en Peter Mansfield"
+     ],
+     "a": 2
+    }
+   ],
+   "src": [
+    {
+     "t": "NIBIB (NIH)",
+     "u": "https://nibib.nih.gov/science-education/science-topics/magnetic-resonance-imaging-mri"
+    },
+    {
+     "t": "NIST",
+     "u": "https://www.nist.gov/how-do-you-measure-it/how-does-mri-machine-work"
+    },
+    {
+     "t": "Physics Today: Nobel 2003",
+     "u": "https://physicstoday.aip.org/news/lauterbur-and-mansfield-awarded-nobel-medicine-prize-for-magnetic-resonance-imaging"
+    },
+    {
+     "t": "History of MRI",
+     "u": "https://en.wikipedia.org/wiki/History_of_magnetic_resonance_imaging"
+    }
+   ],
+   "date": "2026-12-15T06:02:18Z"
+  }
+ ]
 }
