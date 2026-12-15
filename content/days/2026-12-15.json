@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:45:34Z",
+ "updated": "2026-12-15T05:49:28Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -296,6 +296,306 @@
     }
    ],
    "date": "2026-12-15T05:45:34Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Elke vuurwerkkleur is de handtekening van een metaal",
+   "body": "Vuurwerk kleurt door metaalzouten. Volgens de Amerikaanse geologische dienst USGS geeft strontium rood, barium groen, natrium geel-oranje en koper blauw. Paars is een mengsel van strontium en koper. In de hitte krijgen de elektronen extra energie; als ze terugvallen, zenden ze licht uit met een golflengte die typisch is voor dat ene element.",
+   "take": "Kijk op oudejaarsavond naar de kleuren en raad het metaal: rood is strontium, groen barium, diepblauw is vakmanschap.",
+   "deep": "## Hoe het werkt\n\nEen vuurwerkbom bevat een buskruitachtige lading en 'sterren': korrels met brandstof, een oxidator en een metaalzout. Als een ster ontbrandt, wordt ze zeer heet. De elektronen rond de metaalatomen nemen energie op en springen naar een hoger energieniveau. Dat is onstabiel: ze vallen meteen terug en geven het verschil af als een lichtdeeltje. Elk element heeft zijn eigen vaste trapjes tussen energieniveaus, en dus zijn eigen kleuren licht. Daarom kan je aan de kleur zien welk metaal brandt. Scheikundigen noemen dat een emissiespectrum.\n\n## Een voorbeeld\n\nBij het nieuwjaarsvuurwerk boven de Schelde in Antwerpen of de Leie in Gent zie je diep rood (strontium), groen (barium) en felgeel (natrium). Een paarse pioen is een slim mengsel: strontium voor rood plus koper voor blauw. Witte flitsen en sterretjes komen van metalen zoals magnesium of aluminium die heel heet branden.\n\n## Wat onderzoek zegt\n\nDe USGS beschrijft welke mineralen achter de kleuren zitten: strontium voor rood, barium voor groen, koper voor blauw en natrium voor geel. Purdue-chemicus Paul Smith legt uit dat de elektronen van koper in de vlam energie opnemen en die als blauw licht weer afgeven. Blauw is het moeilijkst. De verbinding die het mooiste blauw geeft, koperchloride, valt uiteen als het te heet wordt, en dan vervaagt de kleur tot wit. Vuurwerkmakers moeten de temperatuur dus precies juist krijgen. Barium op zijn beurt wordt gecombineerd met chloorhoudende stoffen om een helder groen te krijgen.\n\n## Nuance of misverstand\n\nDe kleur komt niet van 'verf' of kleurstof zoals bij een stift: het is licht dat ontstaat in de atomen zelf. En vuurwerk is niet onschuldig: de metaalzouten en het fijnstof komen in de lucht en de bodem terecht, en de knallen stressen dieren.\n\n## Wat je ermee doet\n\nGebruik vuurwerk als mini-scheikundeles met kinderen: laat ze kleuren tellen en koppel elke kleur aan een metaal. Wie zelf vuurwerk afsteekt: hou je aan de regels van je gemeente en denk aan huisdieren in de buurt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Elektron springt op en valt terug: licht</text><circle cx=\"90\" cy=\"115\" r=\"10\" fill=\"rgba(255,255,255,0.3)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"90\" cy=\"115\" r=\"35\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"90\" cy=\"115\" r=\"60\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle r=\"5\" fill=\"#ffd166\"><animate attributeName=\"cx\" values=\"125;150;125\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"cy\" values=\"115;115;115\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><path d=\"M160 115 Q180 100 200 115 T240 115\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><text x=\"90\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">atoom</text><text x=\"200\" y=\"95\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">licht</text><text x=\"300\" y=\"70\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">strontium: rood</text><text x=\"300\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">barium: groen</text><text x=\"300\" y=\"130\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">natrium: geel</text><text x=\"300\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">koper: blauw</text></svg>",
+   "quiz": {
+    "q": "Welk metaal zorgt voor rood vuurwerk?",
+    "o": [
+     "Strontium",
+     "Koper",
+     "Natrium"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "USGS",
+     "u": "https://www.usgs.gov/faqs/what-minerals-produce-colors-fireworks?page=1"
+    },
+    {
+     "t": "Fast Company (Purdue)",
+     "u": "https://fastcompany.com/90765908/the-science-of-fireworks-colors-explained"
+    },
+    {
+     "t": "PBS NOVA",
+     "u": "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors"
+    }
+   ],
+   "date": "2026-12-15T05:49:28Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een zeepbel kleurt zonder één druppel kleurstof",
+   "body": "Een zeepvlies is duizend keer dunner dan een haar. Licht kaatst terug op de buitenkant én de binnenkant. Die twee lichtgolven overlappen: sommige kleuren versterken elkaar, andere doven uit. Welke kleur je ziet, hangt af van de dikte. Bovenaan wordt het vlies door de zwaartekracht het dunst; vlak voor de bel knapt, wordt het daar zwart.",
+   "take": "Zie je een zwarte vlek bovenaan je zeepbel, dan weet je: nog even en hij knapt.",
+   "deep": "## Hoe het werkt\n\nLicht gedraagt zich als een golf. Valt het op een zeepvlies, dan kaatst een deel terug op de buitenkant, en een ander deel gaat door het vlies en kaatst terug op de binnenkant. Die tweede golf legt een iets langere weg af. Komen de twee golven weer samen, dan kunnen hun toppen samenvallen, waardoor die kleur versterkt wordt, of kan een top op een dal vallen, waardoor die kleur uitdooft. Dat heet interferentie. Omdat elke kleur een andere golflengte heeft, wordt bij een bepaalde dikte de ene kleur weggepoetst en de andere versterkt. Wat je ziet, is wit licht min de uitgedoofde kleur.\n\n## Een voorbeeld\n\nBlaas een bel met afwasmiddel en kijk goed: de kleuren draaien en schuiven. Dat komt doordat het vlies voortdurend dunner wordt en het water naar beneden zakt. Hetzelfde zie je in een olievlek op een natte parking: ook daar is het een dun laagje dat licht laat interfereren.\n\n## Wat onderzoek zegt\n\nNatuurkundige uitleg van onder meer de University of Arizona en Harvard toont het patroon: dikkere delen van het vlies geven blauwgroene tinten, dunnere eerder gele. Rode golven, die langer zijn, hebben een dikkere wand nodig om 'uit de pas' te lopen dan violet licht. Omdat de vloeistof onder zijn eigen gewicht naar beneden stroomt, wordt het vlies een wig: dun boven, dikker onder, met kleurbanden ertussen. Vlak voor de bel knapt, is het vlies bovenaan zo dun dat alle zichtbare kleuren uitdoven en het deel zwart lijkt.\n\n## Nuance of misverstand\n\nDe kleuren zitten niet in de zeep en je kan ze niet 'bijkleuren' met kleurstof op dezelfde manier. Het is structuurkleur, net als bij de veren van een pauw of de vleugels van sommige vlinders: de vorm op nanoschaal maakt de kleur, niet een pigment.\n\n## Wat je ermee doet\n\nWil je bellen die langer meegaan, voeg dan wat glycerine toe: die vertraagt het verdampen en uitzakken van het water. En kijk naar een bel als naar een meetlat: de kleuren vertellen hoe dik het vlies op elke plek is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Twee weerkaatsingen, één kleur</text><rect x=\"150\" y=\"50\" width=\"30\" height=\"140\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"165\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zeepvlies</text><path d=\"M30 80 L150 120\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M150 120 L60 160\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M180 120 L150 130 L70 175\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"70\" y=\"140\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">buitenkant</text><text x=\"90\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">binnenkant</text><circle cx=\"285\" cy=\"105\" r=\"40\" fill=\"rgba(255,255,255,0.06)\" stroke=\"#fff\" stroke-width=\"2\"></circle><path d=\"M250 90 Q285 75 320 90\" stroke=\"#000\" stroke-width=\"5\" fill=\"none\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"285\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">boven: dunst</text><text x=\"285\" y=\"180\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">→ zwart → knal</text></svg>",
+   "quiz": {
+    "q": "Waarom zie je kleuren in een zeepbel?",
+    "o": [
+     "Door kleurstoffen in de zeep",
+     "Doordat licht van binnen- en buitenkant van het vlies interfereert",
+     "Doordat de lucht in de bel gekleurd is"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "University of Arizona",
+     "u": "https://webs.optics.arizona.edu/gsmith/BubbleColor.html"
+    },
+    {
+     "t": "Harvard Science Demonstrations",
+     "u": "https://sciencedemonstrations.fas.harvard.edu/presentations/thin-film-interference"
+    },
+    {
+     "t": "UNSW Physics",
+     "u": "https://www.animations.physics.unsw.edu.au/jw/light/soap-bubbles.htm"
+    }
+   ],
+   "date": "2026-12-15T05:49:28Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een ijsbeer heeft doorzichtige haren en een zwarte huid",
+   "body": "Een ijsbeer is niet echt wit. Volgens NOAA zijn zijn haren pigmentloos en doorzichtig, met een holle kern die licht verstrooit en terugkaatst: daardoor lijkt de vacht wit. Daaronder zit een zwarte huid. In dierentuinen kleurden ijsberen soms groen, doordat algen in die holle haren gingen groeien.",
+   "take": "Zie je wit sneeuw of wolken, denk dan aan de ijsbeer: wit is vaak geen kleurstof, maar verstrooid licht.",
+   "deep": "## Hoe het werkt\n\nEen kleur ontstaat meestal door pigment: moleculen die bepaalde kleuren licht opslorpen. Wit werkt anders. Valt licht op veel kleine, doorzichtige structuren, dan kaatst het in alle richtingen terug, en alle kleuren tegelijk. Ons oog ziet dat als wit. Zo is ook sneeuw wit, terwijl ijs doorzichtig is. De dekharen van een ijsbeer zijn doorzichtig en hol vanbinnen. Dat holle kanaal en de vele oppervlakken verstrooien het zonlicht, waardoor de vacht wit lijkt, of gelig als er vuil en vet in zit.\n\n## Een voorbeeld\n\nBekijk een glas suiker of zout: één korrel is doorzichtig, een hoop korrels is wit. Hetzelfde met verse sneeuw in de Ardennen: ijs is helder, maar duizenden kristallen naast elkaar kaatsen alle kleuren terug. Een ijsbeer gebruikt dat principe als camouflage in een witte omgeving.\n\n## Wat onderzoek zegt\n\nNOAA beschrijft de haren als pigmentvrij en doorzichtig, met een holle kern die zichtbaar licht verstrooit en weerkaatst. Ocean Conservancy wijst erop dat de holle haarschachten het zonlicht terugkaatsen. De huid onder de vacht is zwart, wat warmte beter opneemt. In dierentuinen met warm, vochtig weer zijn ijsberen soms groenig geworden: algen nestelden zich in de holle haren. Een populaire theorie zei dat de haren als glasvezels ultraviolet licht naar de huid leiden. Natuurkundige Daniel Koon toonde in 1998 dat dat niet klopt: de haren geleiden nauwelijks licht.\n\n## Nuance of misverstand\n\nZwarte huid en witte vacht zijn geen tegenstrijdigheid, maar ook geen perfecte zonnecollector. De warmte van een ijsbeer komt vooral van een dikke vetlaag en een dichte ondervacht die lucht vasthoudt. Het belangrijkste nut van de 'witte' vacht is camouflage bij het besluipen van zeehonden.\n\n## Wat je ermee doet\n\nWanneer je iets wit ziet, vraag je af: is dit pigment of verstrooiing? Wit papier, melk, wolken en ijsberen zijn allemaal wit door verstrooid licht. Handig om te weten bij het kiezen van kleding: witte stof kaatst meer zonlicht terug en blijft koeler.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Doorzichtig haar verstrooit licht</text><rect x=\"40\" y=\"170\" width=\"280\" height=\"20\" fill=\"#000\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"207\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zwarte huid</text><rect x=\"80\" y=\"70\" width=\"14\" height=\"100\" rx=\"7\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"87\" y1=\"78\" x2=\"87\" y2=\"162\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><rect x=\"125\" y=\"70\" width=\"14\" height=\"100\" rx=\"7\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"132\" y1=\"78\" x2=\"132\" y2=\"162\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><rect x=\"170\" y=\"70\" width=\"14\" height=\"100\" rx=\"7\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"177\" y1=\"78\" x2=\"177\" y2=\"162\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><rect x=\"215\" y=\"70\" width=\"14\" height=\"100\" rx=\"7\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"222\" y1=\"78\" x2=\"222\" y2=\"162\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><rect x=\"260\" y=\"70\" width=\"14\" height=\"100\" rx=\"7\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"267\" y1=\"78\" x2=\"267\" y2=\"162\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M30 40 L87 110 L40 60\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M150 35 L177 105 L230 50\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M260 35 L267 100 L330 60\" dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"310\" y=\"130\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">holle</text><text x=\"310\" y=\"145\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">haren</text></svg>",
+   "quiz": {
+    "q": "Waarom lijkt de vacht van een ijsbeer wit?",
+    "o": [
+     "Door wit pigment in elke haar",
+     "Door een laagje sneeuw",
+     "Doordat doorzichtige, holle haren licht verstrooien"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "NOAA",
+     "u": "https://noaa.gov/media/37096"
+    },
+    {
+     "t": "Ocean Conservancy",
+     "u": "https://oceanconservancy.org/blog/2020/02/20/polar-bears-white-fur/"
+    }
+   ],
+   "date": "2026-12-15T05:49:28Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Onweer met sneeuw: bliksem in een winterbui",
+   "body": "Onweerssneeuw is een onweersbui die sneeuw geeft in plaats van regen. Het is zeldzaam: in de winter is er zelden genoeg opstijgende warme lucht. Lukt het toch, dan scheiden ijskristallen (positief, bovenaan) en zachte korrelhagel (negatief, onderaan) hun lading, zoals in een zomerbui. De sneeuw dempt de donder, waardoor je die minder ver hoort.",
+   "take": "Zie je bliksem tijdens een sneeuwbui, ga dan net zo snel naar binnen als bij een zomeronweer: het gevaar is even groot.",
+   "deep": "## Hoe het werkt\n\nEen onweersbui heeft drie ingrediënten nodig: vocht, onstabiele lucht en iets dat die lucht omhoog duwt. In de zomer warmt de zon de grond op, zodat bellen warme lucht snel opstijgen. In de winter ontbreekt die warmte meestal. Soms wordt toch een laag relatief warme, vochtige lucht omhooggestuwd, bijvoorbeeld door een koufront, een heuvelrug of koude lucht die over warmer water stroomt. Stijgt die lucht vanzelf verder, dan ontstaat in de wolk dezelfde botsingsmachine als in een zomerbui: ijskristallen en korrelhagel (graupel) botsen en wisselen lading uit.\n\n## Een voorbeeld\n\nStel je een winterse bui voor die van de Noordzee landinwaarts trekt. Het water is warmer dan de ijskoude lucht erboven, waardoor de onderste luchtlaag opwarmt, vocht opneemt en opstijgt. Er vallen dikke sneeuwvlokken, en plots licht de hemel op. De donder klinkt gedempt, alsof iemand een deken over de knal legt.\n\n## Wat onderzoek zegt\n\nVolgens de Amerikaanse weerdienst NOAA is onweerssneeuw zeldzaam omdat convectie, het opstijgen van warme lucht, in de winter weinig voorkomt. In sommige winterstormen wordt een ondiepe laag warmere lucht opgetild en stijgt die vanzelf verder, wat zowel de sneeuwval versterkt als genoeg ladingsscheiding geeft voor bliksem. De wolk krijgt dan positief geladen ijskristallen bovenaan en negatief geladen korrelhagel onderaan. Het verschijnsel komt het vaakst voor bij meereffectsneeuw rond de Grote Meren en het Great Salt Lake in de VS, en boven bergen. NASA-onderzoekers bestudeerden met simulaties hoe de elektrische lading in zulke buien opgebouwd wordt.\n\n## Nuance of misverstand\n\nOnweerssneeuw is geen 'zacht' onweer. De bliksem is even gevaarlijk als in een zomerbui, en zo'n bui gaat vaak gepaard met de hevigste sneeuwval en slecht zicht. Dat je de donder minder hoort, komt doordat verse sneeuw geluid dempt, niet doordat de ontlading zwakker is.\n\n## Wat je ermee doet\n\nHoor of zie je onweer tijdens sneeuw, ga dan naar binnen. Verwacht bovendien plots veel sneeuw in korte tijd: rij voorzichtig, want het zicht kan op enkele minuten sterk dalen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Ladingsscheiding in een sneeuwbui</text><path d=\"M60 90 Q70 50 120 55 Q150 25 200 45 Q250 30 280 60 Q320 65 310 95 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"150\" y=\"62\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+ + + ijskristallen</text><text x=\"220\" y=\"88\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">− − − korrelhagel</text><path d=\"M200 95 L185 130 L200 130 L180 175\" stroke=\"#ffd166\" stroke-width=\"3\" fill=\"none\"><animate attributeName=\"opacity\" values=\"0;0;1;0;0\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><circle cx=\"80\" cy=\"110\" r=\"3\" fill=\"#fff\"><animate attributeName=\"cy\" values=\"105;200\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"110\" cy=\"110\" r=\"3\" fill=\"#fff\"><animate attributeName=\"cy\" values=\"105;200\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><circle cx=\"140\" cy=\"110\" r=\"3\" fill=\"#fff\"><animate attributeName=\"cy\" values=\"105;200\" dur=\"3.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"250\" cy=\"110\" r=\"3\" fill=\"#fff\"><animate attributeName=\"cy\" values=\"105;200\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"280\" cy=\"110\" r=\"3\" fill=\"#fff\"><animate attributeName=\"cy\" values=\"105;200\" dur=\"4.5s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sneeuw dempt donder</text></svg>",
+   "quiz": {
+    "q": "Waarom is onweerssneeuw zeldzaam?",
+    "o": [
+     "Sneeuw geleidt geen elektriciteit",
+     "In de winter stijgt er zelden genoeg warme lucht op",
+     "Bliksem kan niet bij temperaturen onder nul"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Live Science",
+     "u": "https://www.livescience.com/planet-earth/weather/what-is-thundersnow-the-weird-weather-phenomenon-rumbling-through-the-east-coast-and-midwest"
+    },
+    {
+     "t": "Fox Weather (NOAA)",
+     "u": "https://www.foxweather.com/learn/thundersnow-what-causes-lightning-and-thunder-during-a-snowstorm.amp"
+    },
+    {
+     "t": "NASA NCCS",
+     "u": "https://www.nccs.nasa.gov/news-events/nccs-highlights/electrical-dynamics-of-thundersnow-at-nccs"
+    }
+   ],
+   "date": "2026-12-15T05:49:28Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "IJsbloemen groeien vanuit krasjes op je ruit",
+   "body": "IJsbloemen ontstaan als een ruit onder nul is en de lucht binnen vochtig. Waterdamp gaat dan rechtstreeks over in ijs, en dat begint op stofjes en piepkleine krasjes. Van daaruit groeien vertakte ijsnaalden als varens over het glas. Vroeger, met enkel glas, zag je ze veel vaker; dubbel glas houdt de binnenruit te warm.",
+   "take": "Zie je ijsbloemen binnen op je raam, dan verlies je er warmte: tijd om dat raam of de kierdichting na te kijken.",
+   "deep": "## Hoe het werkt\n\nLucht in huis bevat waterdamp. Komt die damp in contact met een oppervlak dat kouder is dan het vriespunt, dan kan hij rechtstreeks overgaan van gas naar ijs, zonder eerst water te worden. Natuurkundigen noemen dat depositie of rijpvorming. Maar ijs begint niet zomaar overal: het heeft een kiem nodig, een plekje waar de eerste watermoleculen zich kunnen vastzetten. Op glas zijn dat stofdeeltjes, vetresten of krasjes. Vanaf zo'n kiem groeit het ijs in vertakkingen, omdat de uitstekende punten makkelijker nieuwe damp vangen dan de holtes ertussen. Zo ontstaan de varenachtige patronen.\n\n## Een voorbeeld\n\nIn oude Vlaamse boerderijen of rijhuizen met enkel glas werden kinderen vroeger wakker met ijsbloemen op hun slaapkamerraam. Vandaag zie je het nog op de autoruit na een heldere vriesnacht, of op het raam van een tuinhuis. Vaak volgen de ijsvarens een kras of de rand van het glas.\n\n## Wat onderzoek zegt\n\nVolgens de uitleg van onder meer Washington State University en kristalfysicus Kenneth Libbrecht (Caltech) heb je drie dingen nodig: een oppervlak onder het vriespunt, genoeg vocht in de lucht en kiemen zoals stof of krasjes. De ijskristallen groeien in twee richtingen over het glas en vertakken zich steeds verder, wat de varenvorm geeft. Omdat de kristallen niet volledig plat liggen, groeien ze niet netjes zeshoekig zoals een sneeuwvlok. IJsbloemen kwamen vroeger veel vaker voor, toen huizen enkel glas hadden; moderne dubbele beglazing isoleert zo goed dat de binnenruit zelden onder nul komt.\n\n## Nuance of misverstand\n\nDe naam 'ijsbloemen' wordt ook gebruikt voor iets anders: dunne ijslinten die op natte, rottende stengels of hout groeien. Die ontstaan uit vloeibaar water dat door het hout naar buiten wordt geperst, niet uit waterdamp. Twee verschijnselen, één naam.\n\n## Wat je ermee doet\n\nKrijg je binnen ijs of veel condens op je ramen, kijk dan naar ventilatie en isolatie: te veel vocht in huis kan schimmel geven. Voor je autoruit: een droge, schone ruit en een zonnescherm 's nachts helpen al tegen rijp.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Van kras tot ijsvaren</text><rect x=\"40\" y=\"45\" width=\"280\" height=\"150\" rx=\"4\" fill=\"rgba(255,255,255,0.06)\" stroke=\"#fff\" stroke-width=\"2\"></rect><line x1=\"80\" y1=\"170\" x2=\"130\" y2=\"150\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"105\" y=\"185\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kras</text><path d=\"M110 158 L180 110 L250 70 M150 130 L140 100 M150 130 L180 140 M190 103 L180 75 M190 103 L220 112 M225 85 L220 60 M225 85 L255 92\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"260\" stroke-dashoffset=\"260\"><animate attributeName=\"stroke-dashoffset\" values=\"260;0;0\" keyTimes=\"0;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"255\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">damp → ijs</text><text x=\"255\" y=\"168\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zonder water</text></svg>",
+   "quiz": {
+    "q": "Waar beginnen ijsbloemen op een ruit vaak te groeien?",
+    "o": [
+     "Op stofjes en krasjes",
+     "In het midden van perfect schoon glas",
+     "Op de warmste plek van het raam"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Caltech (Libbrecht)",
+     "u": "https://www.its.caltech.edu/~atomic/snowcrystals/frost/frost.htm"
+    },
+    {
+     "t": "Ask Dr. Universe (WSU)",
+     "u": "https://askdruniverse.wsu.edu/2021/01/08/frost-make-shapes-like-flowers-ferns/"
+    },
+    {
+     "t": "Bluewin",
+     "u": "https://www.bluewin.ch/en/news/why-hardly-any-ice-flowers-grow-even-in-the-cold-2552046.html"
+    }
+   ],
+   "date": "2026-12-15T05:49:28Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "De zee is zout omdat regen bergen afbreekt",
+   "body": "Regen is licht zuur en lost mineralen uit gesteente op. Rivieren voeren die opgeloste zouten naar zee: volgens de USGS zo'n 4 miljard ton per jaar. Rivieren smaken niet zout, omdat regen ze steeds ververst. In zee verdampt water, maar het zout blijft, vooral natrium en chloride. Volgens NOAA is de aan- en afvoer van zout nu ongeveer in evenwicht.",
+   "take": "Proef je zeewater aan de kust, bedenk dan dat je een snuifje Alpen, Ardennen en Andes proeft, aangevoerd door rivieren.",
+   "deep": "## Hoe het werkt\n\nRegenwater neemt koolstofdioxide uit de lucht op en wordt daardoor licht zuur. Dat zwakke zuur vreet heel traag aan gesteente en lost mineralen op, zoals natrium, calcium, magnesium en kalium. Beken en rivieren voeren die opgeloste stoffen af naar zee. In de oceaan verdampt water, waarna het als regen weer op land valt en de cyclus herhaalt. Het zout verdampt niet mee en blijft achter. Zo stapelde het zich in de loop van honderden miljoenen jaren op. Ook onderzeese bronnen en vulkanen leveren stoffen aan, zoals chloride.\n\n## Een voorbeeld\n\nDenk aan een waterkoker waarin kalk achterblijft. Je kookt telkens water, de damp verdwijnt, maar de mineralen blijven en vormen na een tijd een laagje. De oceaan is een gigantische waterkoker die al miljarden jaren water 'kookt' via verdamping, terwijl rivieren telkens nieuwe mineralen aanvoeren.\n\n## Wat onderzoek zegt\n\nDe Amerikaanse geologische dienst USGS schat dat rivieren elk jaar ongeveer 4 miljard ton opgeloste zouten naar zee brengen. NOAA legt uit dat de eerste oceanen waarschijnlijk maar licht zout waren en dat regen die gesteenten afbrak, de mineralen naar zee verplaatste. Het Woods Hole Oceanographic Institution beschrijft waarom vooral natrium en chloride, de bestanddelen van keukenzout, overblijven: andere stoffen worden door organismen opgenomen, zoals calcium voor schelpen, of slaan neer op de bodem. NOAA voegt eraan toe dat de oceaan vandaag waarschijnlijk niet zouter wordt: er komt ongeveer evenveel zout bij als er in sedimenten verdwijnt. Gemiddeld bevat zeewater zo'n 35 gram zout per liter.\n\n## Nuance of misverstand\n\nRivieren bevatten wel zout, maar zo weinig dat je het niet proeft. Het verschil met zee zit niet in de bron, maar in het ophopen. En de zee wordt dus niet elk jaar zouter: er is een evenwicht tussen aanvoer en afzetting op de zeebodem.\n\n## Wat je ermee doet\n\nSnap je dit, dan snap je ook waarom de Dode Zee en het Great Salt Lake zo zout zijn: ze hebben geen uitweg, alleen verdamping. Handig om aan kinderen uit te leggen met een glas zout water dat je laat verdampen op de vensterbank.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Regen → rivier → zee: zout blijft</text><path d=\"M20 150 L70 70 L120 150 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gesteente</text><path d=\"M110 140 Q170 150 230 165\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"170\" y=\"140\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rivier</text><rect x=\"230\" y=\"150\" width=\"110\" height=\"40\" rx=\"4\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"285\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zee</text><circle r=\"3\" fill=\"#fff\"><animateMotion path=\"M270 150 Q250 90 160 50 Q90 30 70 65\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verdamping, geen zout</text><rect x=\"245\" y=\"180\" width=\"5\" height=\"5\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"265\" y=\"180\" width=\"5\" height=\"5\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><rect x=\"285\" y=\"180\" width=\"5\" height=\"5\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><rect x=\"305\" y=\"180\" width=\"5\" height=\"5\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"285\" y=\"210\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zout blijft</text></svg>",
+   "quiz": {
+    "q": "Waarom smaken rivieren niet zout, terwijl ze zout naar zee brengen?",
+    "o": [
+     "Rivieren bevatten helemaal geen zout",
+     "Regen ververst ze steeds; het zout hoopt pas in zee op",
+     "Vissen filteren het zout eruit"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "USGS",
+     "u": "https://www.usgs.gov/water-science-school/science/why-ocean-salty"
+    },
+    {
+     "t": "NOAA Ocean Service",
+     "u": "https://oceanservice.noaa.gov/facts/riversnotsalty.html"
+    },
+    {
+     "t": "WHOI",
+     "u": "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/"
+    }
+   ],
+   "date": "2026-12-15T05:49:28Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Spiegelneuronen verklaren minder dan de hype beloofde",
+   "body": "Begin jaren 1990 ontdekten onderzoekers in Parma rond Giacomo Rizzolatti hersencellen bij makaken die vuurden als een aap iets vastpakte én als hij een ander dat zag doen. Ze werden 'spiegelneuronen' genoemd en snel gepresenteerd als verklaring voor empathie en autisme. Neurowetenschapper Gregory Hickok schreef in 2014 'The Myth of Mirror Neurons': het bewijs voor die grote claims is mager.",
+   "take": "Lees je 'spiegelneuronen' als verklaring voor empathie of verkoop, beschouw het dan als een hypothese, niet als een feit.",
+   "deep": "## Hoe het werkt\n\nMet dunne elektroden kan je de activiteit van één hersencel meten. In de premotorische schors van makaken, een gebied dat bewegingen plant, vond het team in Parma cellen die actief werden wanneer de aap een rozijn pakte. Verrassend: dezelfde cellen reageerden ook als de aap zag hoe een onderzoeker zo'n rozijn pakte. Het idee werd: als je hersenen een actie 'nadoen' terwijl je kijkt, begrijp je misschien zo wat een ander doet en voelt.\n\n## Een voorbeeld\n\nJe ziet iemand zich snijden aan een papiertje en je trekt zelf een grimas. Het klinkt logisch dat spiegelneuronen dat verklaren. Marketingboeken beweerden zelfs dat reclame via spiegelneuronen kopers 'besmet'. Maar dat je meevoelt, bewijst nog niet welk mechanisme erachter zit.\n\n## Wat onderzoek zegt\n\nDe eerste waarnemingen werden in 1992 beschreven; de naam 'spiegelneuronen' volgde een paar jaar later. Ze kregen daarna enorm veel aandacht in media zoals de New York Times en werden voorgesteld als biologische basis voor gedachtelezen, empathie en taal. Er kwam ook de 'gebroken spiegel'-theorie van autisme. Gregory Hickok (University of California) zette in 2009 'acht problemen' op een rij en schreef in 2014 het boek 'The Myth of Mirror Neurons'. Hij ontkent niet dat zulke cellen bestaan, maar wel dat ze het begrijpen van acties verklaren. Studies met gedrags- en hersenmetingen vonden geen overtuigend bewijs voor de gebroken-spiegeltheorie van autisme. Rizzolatti zelf beperkt de rol intussen eerder tot het begrijpen van acties vanuit eigen ervaring.\n\n## Nuance of misverstand\n\nSpiegelneuronen zijn echt: het bestaan van zulke cellen bij apen staat vast. Het probleem is de sprong van 'deze cel vuurt bij kijken en doen' naar 'dit is het empathiecentrum'. Bij mensen is meten met elektroden zeldzaam, dus veel claims steunen op indirecte hersenscans.\n\n## Wat je ermee doet\n\nGebruik dit als test voor neuro-claims: vraag of het gaat om cellen bij apen, hersenscans bij mensen of gedragsexperimenten. Hoe groter de sprong naar dagelijks gedrag, hoe sterker het bewijs moet zijn.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Zelfde cel: doen én kijken</text><circle cx=\"80\" cy=\"110\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><text x=\"80\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aap pakt</text><circle cx=\"280\" cy=\"110\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><text x=\"280\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aap kijkt</text><circle cx=\"180\" cy=\"80\" r=\"14\" fill=\"rgba(255,209,102,0.3)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"12;18;12\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"55\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">spiegelneuron</text><line x1=\"110\" y1=\"105\" x2=\"162\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M162 85 L157.2 90.1 L155.0 84.4 Z\" fill=\"#fff\"/><line x1=\"250\" y1=\"105\" x2=\"198\" y2=\"85\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M198 85 L205.0 84.4 L202.8 90.1 Z\" fill=\"#fff\"/><text x=\"180\" y=\"195\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">empathie? autisme? bewijs mager</text></svg>",
+   "quiz": {
+    "q": "Wat is de kern van Hickoks kritiek op spiegelneuronen?",
+    "o": [
+     "Ze bestaan helemaal niet",
+     "Ze komen alleen bij mensen voor",
+     "Hun rol in begrip en empathie is sterk overdreven"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/skeptic-considers-hype-over-brain-cells-linked-complex-behavior-excerpt/"
+    },
+    {
+     "t": "Harvard SITN",
+     "u": "https://sitn.hms.harvard.edu/flash/2016/mirror-neurons-quarter-century-new-light-new-cracks/"
+    }
+   ],
+   "date": "2026-12-15T05:49:28Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Een nepil kan echte bijwerkingen geven: het nocebo-effect",
+   "body": "In de SAMSON-studie van Imperial College kregen 60 mensen die gestopt waren met cholesterolverlagers (statines) een jaar lang maandpotjes: vier met statines, vier met nepillen en vier leeg. Ze wisten niet welke. Volgens de resultaten in de NEJM (2020) kwam 90% van de klachten bij statines ook voor bij de nepillen. Zes maanden later nam de helft weer statines.",
+   "take": "Lees je de bijsluiter en voel je meteen 'alles', bespreek het met je arts vóór je stopt: verwachting kan klachten maken.",
+   "deep": "## Hoe het werkt\n\nBij het placebo-effect voel je je beter door de verwachting dat een behandeling helpt. Het nocebo-effect is de keerzijde: verwacht je bijwerkingen, dan krijg je ze vaker of let je er scherper op. Je brein interpreteert gewone ongemakken, zoals spierpijn na het tuinieren of vermoeidheid, als bijwerking. Angst en aandacht kunnen ook echte lichamelijke reacties versterken. De klachten zijn dus niet ingebeeld: ze zijn echt, maar de oorzaak is niet de werkzame stof.\n\n## Een voorbeeld\n\nJe begint aan een statine en leest in de bijsluiter: 'spierpijn'. Na een week voel je je kuiten na het fietsen. Je denkt: het is de pil, en je stopt. Misschien had je die pijn ook zonder pil gehad, maar nu valt ze op en krijgt ze een naam.\n\n## Wat onderzoek zegt\n\nDe SAMSON-studie van Imperial College London, gefinancierd door de British Heart Foundation, werkte met 60 patiënten die eerder binnen twee weken met statines gestopt waren door bijwerkingen. Elke deelnemer kreeg twaalf maandpotjes in willekeurige volgorde: vier met een statine, vier met een placebo en vier lege. Dagelijks noteerden ze hun klachten op een app. Gemiddeld bleek 90% van de klachtenlast tijdens statinemaanden ook in placebomaanden op te duiken. De resultaten verschenen in 2020 als brief in The New England Journal of Medicine en uitgebreider in 2021. Zes maanden na de studie nam de helft van de deelnemers opnieuw statines.\n\n## Nuance of misverstand\n\nDe 90% is een gemiddelde verhouding over alle deelnemers, geen regel voor elke persoon. Sommige mensen krijgen echt last van statines, en zeldzame ernstige spierproblemen bestaan. De studie was ook klein. Het punt is dat een deel van de klachten door verwachting komt, niet dat iedereen zich iets inbeeldt.\n\n## Wat je ermee doet\n\nStop niet zelf met belangrijke medicatie omdat je een bijwerking vermoedt. Hou een dagboek bij en bespreek het met je huisarts; soms helpt een andere dosis of een ander middel. En besef dat hoe je informatie leest, invloed heeft op hoe je je voelt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">12 maandpotjes, geblindeerd</text><rect x=\"30\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"56\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"82\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"rgba(255,255,255,0.1)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"108\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"134\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"160\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"rgba(255,255,255,0.1)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"186\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"212\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"238\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"rgba(255,255,255,0.1)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"264\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"#06d6a0\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"290\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"316\" y=\"60\" width=\"20\" height=\"34\" rx=\"3\" fill=\"rgba(255,255,255,0.1)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"115\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">statine</text><text x=\"160\" y=\"115\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">placebo</text><text x=\"260\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">leeg</text><rect x=\"90\" y=\"130\" width=\"40\" height=\"50\" fill=\"#06d6a0\" opacity=\"0.85\"><animate attributeName=\"height\" values=\"0;50;50\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;130;130\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"110\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">statine</text><rect x=\"170\" y=\"135\" width=\"40\" height=\"45\" fill=\"#ffd166\" opacity=\"0.85\"><animate attributeName=\"height\" values=\"0;45;45\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;135;135\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.3s\" repeatCount=\"indefinite\"/></rect><text x=\"190\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">placebo</text><rect x=\"250\" y=\"170\" width=\"40\" height=\"10\" fill=\"#fff\" opacity=\"0.85\"><animate attributeName=\"height\" values=\"0;10;10\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;170;170\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.6s\" repeatCount=\"indefinite\"/></rect><text x=\"270\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">leeg</text><text x=\"330\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">klachten</text></svg>",
+   "quiz": {
+    "q": "Welk deel van de klachten bij statines kwam in SAMSON ook voor bij de nepillen?",
+    "o": [
+     "Ongeveer 90%",
+     "Ongeveer 10%",
+     "Ongeveer 50%"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "British Heart Foundation",
+     "u": "https://www.bhf.org.uk/what-we-do/news-from-the-bhf/news-archive/2020/november/no-difference-in-side-effects-with-a-statin-or-dummy-pill"
+    },
+    {
+     "t": "JACC (2021, PMC)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453640"
+    }
+   ],
+   "date": "2026-12-15T05:49:28Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Een groeimindset helpt, maar veel minder dan beloofd",
+   "body": "Carol Dweck (Stanford) maakte het idee beroemd: wie gelooft dat intelligentie groeit, presteert beter. Twee meta-analyses van Sisk en collega's (Psychological Science, 2018) bekeken 273 studies met 365.915 deelnemers en 43 interventiestudies met 57.155 deelnemers. Het verband met schoolresultaten bleek zwak, net als het effect van mindsettrainingen. Een latere analyse (2023) was nog kritischer.",
+   "take": "Prijs bij kinderen de aanpak en het oefenen, maar verwacht geen wonderen van een mindsetposter in de klas.",
+   "deep": "## Hoe het werkt\n\nVolgens de mindsettheorie heb je grofweg twee overtuigingen over je talenten. Met een 'vaste' mindset denk je dat intelligentie vastligt; een slecht punt betekent dan 'ik ben er niet goed in'. Met een 'groeimindset' denk je dat je beter wordt door oefenen; een slecht punt is dan informatie. De theorie voorspelt dat de tweede groep meer doorzet, uitdagingen opzoekt en daardoor beter presteert. Scholen wereldwijd gingen daarom leerlingen trainen in een groeimindset, vaak met korte lessen of online modules.\n\n## Een voorbeeld\n\nEen leerling in het derde middelbaar krijgt een slecht rapport voor wiskunde. Zegt de leerkracht 'je bent nu eenmaal geen wiskundeknobbel', dan voedt dat een vaste mindset. Zegt ze 'je aanpak werkte niet, laten we je oefenstrategie bekijken', dan stimuleert ze een groeimindset. Dat klinkt verstandig, maar de vraag is hoeveel verschil het in cijfers maakt.\n\n## Wat onderzoek zegt\n\nVictoria Sisk, Alexander Burgoyne en collega's publiceerden in 2018 twee meta-analyses in Psychological Science. De eerste bundelde 273 studies met 365.915 deelnemers en vond een zwak verband tussen mindset en schoolresultaten, iets sterker bij kinderen en tieners dan bij volwassenen. De tweede bekeek 43 studies met 57.155 deelnemers over mindsettrainingen en vond een klein effect op prestaties. Brooke Macnamara en Burgoyne concludeerden in een meta-analyse van 2023 zelfs dat de schijnbare effecten van interventies grotendeels te verklaren zijn door zwakke studieopzet, gebrekkige rapportering en vertekening.\n\n## Nuance of misverstand\n\n'Klein effect' is niet 'geen effect'. Voorstanders wijzen erop dat goedkope, korte interventies bij sommige groepen, zoals leerlingen die het moeilijk hebben, wel iets kunnen opleveren. Maar de beloftes uit populaire boeken, dat mindset het verschil maakt tussen falen en slagen, staan op zwak bewijs.\n\n## Wat je ermee doet\n\nFeedback op inzet en strategie blijft zinvol: het is concreet en helpt bij leren. Investeer daarnaast vooral in wat sterker werkt, zoals goed uitgelegde lesstof, regelmatig oefenen met feedback en gespreid herhalen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Verwachte vs gemeten effect</text><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"80\" y=\"50\" width=\"60\" height=\"130\" fill=\"#ffd166\" opacity=\"0.85\"><animate attributeName=\"height\" values=\"0;130;130\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;50;50\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"110\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">populaire belofte</text><rect x=\"220\" y=\"165\" width=\"60\" height=\"15\" fill=\"#06d6a0\" opacity=\"0.85\"><animate attributeName=\"height\" values=\"0;15;15\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;165;165\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></rect><text x=\"250\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">meta-analyse</text><text x=\"250\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zwak</text><text x=\"110\" y=\"42\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">groot</text></svg>",
+   "quiz": {
+    "q": "Wat vonden Sisk en collega's (2018) over groeimindsettrainingen?",
+    "o": [
+     "Ze verdubbelen schoolresultaten",
+     "Ze hebben een klein effect op prestaties",
+     "Ze werken alleen bij volwassenen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PubMed (Sisk e.a. 2018)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29505339/"
+    },
+    {
+     "t": "Psychological Science",
+     "u": "https://journals.sagepub.com/doi/abs/10.1177/0956797617739704"
+    }
+   ],
+   "date": "2026-12-15T05:49:28Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Bezig wachten voelt korter dan niets doen",
+   "body": "David Maister schreef in 1985 'The Psychology of Waiting Lines'. Zijn eerste wet: bezette tijd voelt korter dan lege tijd. Ook onzekere, onverklaarde en oneerlijke wachttijden voelen langer, net als alleen wachten. Een hotel kreeg klachten over trage liften; in plaats van snellere liften hing men spiegels op, waarna de klachten afnamen.",
+   "take": "Laat je klanten of gasten wachten, geef dan een geschatte wachttijd, een uitleg en iets om te doen.",
+   "deep": "## Hoe het werkt\n\nHoe lang een wachttijd aanvoelt, hangt niet alleen af van de klok. Ons brein schat tijd op basis van aandacht: hoe meer je let op de tijd zelf, hoe trager die lijkt te gaan. Heb je niets te doen, dan kijk je naar de klok en voelt elke minuut lang. Daarnaast spelen emoties mee. Onzekerheid ('hoelang nog?') en angst maken het wachten zwaarder, net als het gevoel dat iemand voorsteekt. Een wachttijd met uitleg ('door een ongeval') voelt korter dan een wachttijd zonder.\n\n## Een voorbeeld\n\nAan het loket van het gemeentehuis trek je een nummertje en zie je op een scherm hoeveel mensen voor je zijn. Dat voelt beter dan in een rij staan zonder te weten hoe snel het gaat. In pretparken krijg je in de wachtrij filmpjes en decors te zien, en bij de NMBS helpt een aankondiging met het aantal minuten vertraging meer dan stilte.\n\n## Wat onderzoek zegt\n\nDavid Maister, toen professor aan Harvard Business School, publiceerde 'The Psychology of Waiting Lines' in 1985 in een boek over dienstverlening. Hij vatte zijn inzichten samen in stellingen: bezette tijd voelt korter dan onbezette tijd; wachten vóór de dienst begint voelt langer dan wachten tijdens de dienst; angst, onzekerheid en onverklaarde wachttijden maken het erger; oneerlijk wachten voelt langer dan eerlijk wachten; en alleen wachten voelt langer dan in groep. Hij beschreef ook een hotel dat klachten kreeg over wachten op de liften en spiegels liet ophangen: mensen waren bezig met zichzelf bekijken en de klachten verminderden. Zijn doel was niet de wachttijd te verkorten, maar te sturen hoe klanten die beleven.\n\n## Nuance of misverstand\n\nWachtrijpsychologie kan ook misbruikt worden: wie alleen de beleving 'oplapt' maar structurele wachttijden niet aanpakt, verliest op termijn klanten. En wat de ene als afleiding ervaart, voelt voor de ander als drukte.\n\n## Wat je ermee doet\n\nOrganiseer je een evenement, een praktijk of een webshop: communiceer een eerlijke schatting, leg vertragingen uit, behandel iedereen volgens een zichtbare volgorde en geef mensen iets om te doen of te lezen. Zelf wachten? Neem iets mee om je aandacht te vullen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Dezelfde 10 minuten, ander gevoel</text><text x=\"40\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">niets te doen</text><rect x=\"160\" y=\"58\" width=\"0\" height=\"16\" rx=\"4\" fill=\"rgba(255,107,157,0.4)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"width\" values=\"0;170;170\" keyTimes=\"0;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"40\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">bezig + uitleg</text><rect x=\"160\" y=\"108\" width=\"0\" height=\"16\" rx=\"4\" fill=\"rgba(6,214,160,0.4)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"width\" values=\"0;90;90\" keyTimes=\"0;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"245\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gevoelde wachttijd →</text><text x=\"180\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">spiegels bij de lift = minder klachten</text></svg>",
+   "quiz": {
+    "q": "Welke wachttijd voelt volgens Maister het langst?",
+    "o": [
+     "Bezette tijd met uitleg",
+     "Wachten in een groep",
+     "Onzekere, onverklaarde wachttijd"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Maister (1985), via Services Management",
+     "u": "https://uen.pressbooks.pub/servicesmgt/chapter/chapter-12-the-psychology-of-waiting/"
+    },
+    {
+     "t": "Don Norman, jnd.org",
+     "u": "https://jnd.org/the-psychology-of-waiting-lines/"
+    }
+   ],
+   "date": "2026-12-15T05:49:28Z"
   }
  ],
  "dives": []
