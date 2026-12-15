@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:49:28Z",
+ "updated": "2026-12-15T05:53:23Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -596,6 +596,314 @@
     }
    ],
    "date": "2026-12-15T05:49:28Z"
+  },
+  {
+   "cat": "geld",
+   "title": "De eerste geldautomaat gaf één briefje van tien pond",
+   "body": "Op 27 juni 1967 opende Barclays in Enfield, bij Londen, 's werelds eerste geldautomaat. Uitvinder John Shepherd-Barron had het idee van een chocoladeautomaat. Klanten staken er een papieren waardebon in en kregen precies één briefje van 10 pond. Acteur Reg Varney haalde als eerste geld af. Voor de vijftigste verjaardag kreeg de plek een gouden automaat.",
+   "take": "Gebruik de automaat van je eigen bank of een neutrale Batopin-automaat; vraag bij twijfel vooraf welke kosten je betaalt.",
+   "deep": "## Hoe het werkt\n\nEen geldautomaat is in de kern een kluis met een computer en een telefoonverbinding. Je kaart vertelt welk rekeningnummer en welke bank erachter zitten, je pincode bewijst dat jij de eigenaar bent. De automaat vraagt via een beveiligd netwerk aan je bank of er genoeg geld op je rekening staat. Zegt de bank ja, dan telt een mechanisme de briefjes af, controleert met sensoren of er niet twee aan elkaar plakken en schuift ze naar buiten. Je rekening wordt meteen gedebiteerd.\n\n## Een voorbeeld\n\nIn België verdwijnen automaten uit veel bankkantoren. Batopin, een samenwerking van grote Belgische banken, zet in de plaats neutrale automaten op centrale plekken. Je kan er met je kaart van die banken geld afhalen, ook al is het niet het kantoor van je eigen bank.\n\n## Wat onderzoek zegt\n\nVolgens Barclays en Historic England ging de eerste geldautomaat ter wereld open op 27 juni 1967 aan het kantoor van Barclays in Enfield, in het noorden van Londen. Een blauwe plaquette herinnert eraan. Uitvinder John Shepherd-Barron kreeg van Barclays de opdracht om zes geldautomaten te bouwen; hij zou het idee gehaald hebben bij een automaat voor chocoladerepen. Er waren nog geen bankkaarten zoals nu: klanten kregen papieren waardebonnen die ze in de machine staken, en kregen daarvoor één briefje van 10 pond. De Britse acteur Reg Varney, bekend van de tv-reeks On the Buses, was de eerste gebruiker. Later dat jaar volgden automaten in onder meer Hove, Ipswich en Luton. Voor de vijftigste verjaardag in 2017 plaatste Barclays er een goudkleurige automaat.\n\n## Nuance of misverstand\n\nWie 'de eerste' was, is iets omstreden: in dezelfde periode werkten ook Zweedse en andere Britse ontwerpers aan geldautomaten. Enfield wordt meestal erkend als de eerste die echt in gebruik kwam, onder meer door Guinness World Records.\n\n## Wat je ermee doet\n\nBescherm je pincode altijd met je hand, ook als niemand in de buurt lijkt te staan. Kijk of de kaartgleuf of het toetsenbord er vreemd uitziet. En plan je cash: wie weet waar de dichtstbijzijnde automaat staat, betaalt minder vaak extra kosten bij een andere aanbieder.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Van waardebon naar briefje (1967)</text><rect x=\"40\" y=\"60\" width=\"110\" height=\"110\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"95\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geldautomaat</text><rect x=\"60\" y=\"140\" width=\"70\" height=\"8\" rx=\"2\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><rect x=\"70\" y=\"140\" width=\"50\" height=\"22\" fill=\"rgba(6,214,160,0.5)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"y\" values=\"140;175;175\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M300 110 L160 110\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"95\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">papieren bon</text><text x=\"95\" y=\"205\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1 × £10</text><text x=\"260\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">27 juni 1967</text><text x=\"260\" y=\"178\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Enfield, Londen</text></svg>",
+   "quiz": {
+    "q": "Wat kreeg je in 1967 uit de eerste geldautomaat?",
+    "o": [
+     "Een rol munten",
+     "Eén briefje van 10 pond",
+     "Een zelfgekozen bedrag"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Barclays",
+     "u": "https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50"
+    },
+    {
+     "t": "Historic England",
+     "u": "https://historicengland.org.uk/whats-new/news/enfield-bank-listed"
+    },
+    {
+     "t": "Guinness World Records",
+     "u": "https://www.guinnessworldrecords.com/world-records/first-cash-dispenser"
+    }
+   ],
+   "date": "2026-12-15T05:53:23Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Wie nieuw geld eerst krijgt, wint: het Cantillon-effect",
+   "body": "Richard Cantillon, een Iers-Franse bankier, schreef rond 1730 dat nieuw geld niet overal tegelijk aankomt. Wie het eerst krijgt, kan uitgeven vóór de prijzen stijgen. Wie het als laatste krijgt, bijvoorbeeld met een vast inkomen, betaalt al hogere prijzen. Zijn 'Essai sur la nature du commerce en général' verscheen pas in 1755, na zijn dood.",
+   "take": "Lees je over geldcreatie of centrale banken, vraag dan: via welke kanalen komt dat geld binnen, en wie profiteert eerst?",
+   "deep": "## Hoe het werkt\n\nNeem aan dat er plots meer geld in een economie komt, bijvoorbeeld door een goudvondst, door een bank die meer krediet geeft of door een centrale bank die obligaties koopt. Dat geld landt eerst bij bepaalde mensen of sectoren. Zij geven het uit aan wat zij willen kopen, en daar stijgen de prijzen eerst. Hun uitgaven worden het inkomen van de verkopers, die het op hun beurt weer uitgeven. Zo schuift het geld in golven door de economie, en stijgen prijzen ongelijk. De eerste ontvangers kopen nog aan oude prijzen; de laatste betalen al nieuwe.\n\n## Een voorbeeld\n\nStel dat een overheid een grote som uitgeeft aan bouwprojecten. Aannemers en bouwvakkers krijgen het geld eerst en kopen materialen, auto's, misschien een huis. In die sectoren stijgen prijzen. Een gepensioneerde met een vast pensioen merkt pas later dat alles duurder is geworden, terwijl zijn inkomen niet meesteeg.\n\n## Wat onderzoek zegt\n\nRichard Cantillon was een bankier die rijk werd tijdens de Mississippizeepbel van John Law in Parijs. Rond 1730 schreef hij zijn 'Essai sur la nature du commerce en général', dat pas in 1755 verscheen. Hij beschreef hoe extra geld uit goud- en zilvermijnen eerst de mijneigenaars en hun leveranciers rijker maakt, en via hun bestedingen pas later de rest van de economie bereikt. Hij merkte ook op dat het effect op de rente afhangt van waar het geld binnenkomt: bij ondernemers of bij consumenten. Economen van de Oostenrijkse school, zoals Ludwig von Mises en Friedrich Hayek, bouwden later op zijn analyse voort.\n\n## Nuance of misverstand\n\nHet Cantillon-effect wordt vaak gebruikt als argument in debatten over centrale banken en bitcoin. Dat er verdelingseffecten zijn, betwisten weinig economen. Hoe groot ze zijn en wie precies wint, is wel moeilijk te meten en hangt sterk af van de situatie. Het is dus geen wet die altijd dezelfde winnaars aanwijst.\n\n## Wat je ermee doet\n\nKijk bij inflatie niet alleen naar het gemiddelde, maar ook naar wie het eerst geraakt wordt. Heb je een vast inkomen zonder indexering, dan ben je vaak de laatste in de rij. In België beschermt de automatische loonindexering veel werknemers deels, maar niet iedereen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Nieuw geld schuift in golven door</text><circle cx=\"50\" cy=\"110\" r=\"22\" fill=\"rgba(255,209,102,0.3)\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"50\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">€</text><text x=\"50\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nieuw geld</text><rect x=\"100\" y=\"90\" width=\"70\" height=\"40\" rx=\"6\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"135\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eerste</text><rect x=\"190\" y=\"90\" width=\"70\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"225\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">daarna</text><rect x=\"280\" y=\"90\" width=\"70\" height=\"40\" rx=\"6\" fill=\"rgba(255,107,157,0.2)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"315\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">laatste</text><line x1=\"72\" y1=\"110\" x2=\"98\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M98 110 L91.7 113.0 L91.7 107.0 Z\" fill=\"#fff\"/><line x1=\"170\" y1=\"110\" x2=\"188\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M188 110 L181.7 113.0 L181.7 107.0 Z\" fill=\"#fff\"/><line x1=\"260\" y1=\"110\" x2=\"278\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M278 110 L271.7 113.0 L271.7 107.0 Z\" fill=\"#fff\"/><text x=\"135\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oude prijzen</text><text x=\"315\" y=\"160\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nieuwe prijzen</text></svg>",
+   "quiz": {
+    "q": "Wie verliest volgens Cantillon het meest als er nieuw geld bijkomt?",
+    "o": [
+     "Wie het geld als laatste ontvangt",
+     "Wie het geld als eerste ontvangt",
+     "Niemand, prijzen stijgen overal tegelijk"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Mises Institute",
+     "u": "https://mises.org/wire/cantillon-effects-why-inflation-helps-some-and-hurts-others"
+    },
+    {
+     "t": "MasterClass",
+     "u": "https://www.masterclass.com/articles/cantillon-effect"
+    }
+   ],
+   "date": "2026-12-15T05:53:23Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Het briefje van 500 euro wordt niet meer gemaakt",
+   "body": "De ECB besliste op 4 mei 2016 om geen biljetten van 500 euro meer te drukken, uit vrees dat ze criminaliteit en witwassen makkelijk maken. Sinds 27 januari 2019 geven de meeste nationale banken ze niet meer uit; Duitsland en Oostenrijk volgden in april 2019. Het briefje blijft wel wettig betaalmiddel en is onbeperkt inwisselbaar.",
+   "take": "Erf je een briefje van 500 euro, dan is het nog evenveel waard; je bank of de Nationale Bank wisselt het om.",
+   "deep": "## Hoe het werkt\n\nEen centrale bank beslist welke coupures ze drukt. Voor de dagelijkse handel volstaan kleine en middelgrote briefjes. Een heel groot briefje heeft één voordeel: je kan veel waarde in weinig ruimte stoppen. Dat is handig voor wie spaargeld thuis bewaart, maar ook voor wie illegaal geld wil verplaatsen of verbergen. Een miljoen euro in briefjes van 500 euro is een stapeltje van 2.000 briefjes; in briefjes van 50 euro zijn dat er 20.000. Hoe kleiner de hoogste coupure, hoe omslachtiger het wordt om grote bedragen ongezien te verplaatsen.\n\n## Een voorbeeld\n\nEen Belg die vroeger een huis kocht en een deel in cash wou betalen, kon met een handvol paarse briefjes een groot bedrag meebrengen. Vandaag mag dat sowieso niet meer: in België gelden strikte grenzen voor cashbetalingen. Wie nog een oud briefje van 500 euro in een la vindt, kan het gewoon bij de bank binnenbrengen.\n\n## Wat onderzoek zegt\n\nDe ECB maakte op 4 mei 2016 bekend dat ze de productie van het biljet van 500 euro stopzette en het niet zou opnemen in de nieuwe Europa-serie. Ze verwees naar de bezorgdheid dat dit biljet illegale activiteiten kan vergemakkelijken. Op 27 januari 2019 stopten 17 van de toen 19 nationale centrale banken van de eurozone met de uitgifte; de Bundesbank en de Oostenrijkse nationale bank deden dat op 26 april 2019. De ECB benadrukt dat bestaande briefjes wettig betaalmiddel blijven 'om het vertrouwen in eurobankbiljetten te bewaren', en dat ze voor onbeperkte tijd inwisselbaar zijn bij de nationale centrale banken van het Eurosysteem.\n\n## Nuance of misverstand\n\n'Niet meer uitgegeven' is niet 'ongeldig'. Winkels mogen een groot briefje wel weigeren als dat in verhouding tot het bedrag onredelijk is, maar het blijft geld. Of het afschaffen echt criminaliteit vermindert, is moeilijk te meten: criminelen kunnen uitwijken naar andere middelen.\n\n## Wat je ermee doet\n\nBewaar geen grote sommen cash thuis: dat is riskant bij brand of diefstal en levert geen rente op. Heb je toch oude grote briefjes, breng ze naar je bank of naar de Nationale Bank van België.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Hoeveel briefjes voor 1 miljoen?</text><rect x=\"60\" y=\"170\" width=\"60\" height=\"5\" fill=\"#ff6b9d\" stroke=\"#fff\" stroke-width=\"0.5\"/><rect x=\"60\" y=\"164\" width=\"60\" height=\"5\" fill=\"#ff6b9d\" stroke=\"#fff\" stroke-width=\"0.5\"/><rect x=\"60\" y=\"158\" width=\"60\" height=\"5\" fill=\"#ff6b9d\" stroke=\"#fff\" stroke-width=\"0.5\"/><text x=\"90\" y=\"195\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">500 euro: 2.000</text><rect x=\"220\" y=\"170\" width=\"60\" height=\"0\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"0;120;120\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"175;55;55\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"250\" y=\"195\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">50 euro: 20.000</text><text x=\"90\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">gestopt in 2019</text><text x=\"90\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wel nog geldig</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er met een biljet van 500 euro dat je vandaag nog hebt?",
+    "o": [
+     "Het is waardeloos sinds 2019",
+     "Het moest vóór 2020 ingeleverd worden",
+     "Het blijft wettig betaalmiddel en onbeperkt inwisselbaar"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "ECB persbericht 2016",
+     "u": "https://www.ecb.europa.eu/press/pr/date/2016/html/pr160504.en.html"
+    },
+    {
+     "t": "Bundesbank",
+     "u": "https://www.bundesbank.de/en/homepage/ecb-ends-production-and-issuance-of-500-banknote-667080"
+    }
+   ],
+   "date": "2026-12-15T05:53:23Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Euribor: elke ochtend om elf uur een rentecijfer",
+   "body": "Euribor is de rente waartegen grote banken elkaar in euro geld lenen zonder onderpand. Niet de ECB maar het European Money Markets Institute (EMMI) in Brussel berekent en publiceert ze elke werkdag rond 11 uur, voor looptijden van een week tot twaalf maanden. Het cijfer steunt zoveel mogelijk op echte transacties van een panel banken.",
+   "take": "Heb je een variabele lening, zoek in je contract welke referentierente geldt en hoe vaak die wordt herzien.",
+   "deep": "## Hoe het werkt\n\nBanken lenen elkaar dagelijks geld, voor een dag, een week of enkele maanden. De rente die ze daarvoor vragen, zegt veel over hoe duur geld op dat moment is. Euribor vat dat samen in één cijfer per looptijd: één week, één maand, drie, zes en twaalf maanden. Een panel van grote Europese banken levert gegevens aan over hun echte leningen op de ongedekte geldmarkt. EMMI berekent daaruit het gemiddelde. Zijn er te weinig transacties, dan gebruikt EMMI aanvullende rekenmethodes volgens een vastgelegde methodologie. Het resultaat verschijnt elke werkdag rond 11.00 uur.\n\n## Een voorbeeld\n\nEen bedrijf in Gent leent geld voor een nieuwe machine aan 'driemaands-Euribor plus 1,5%'. Staat Euribor op 2,5%, dan betaalt het 4%. Stijgt Euribor na een ECB-renteverhoging naar 2,75%, dan wordt het 4,25% bij de volgende herziening. In buurlanden zoals Nederland en Spanje zijn ook veel hypotheken aan Euribor gekoppeld. In België volgen variabele woonkredieten wettelijk vastgelegde referte-indexen, maar zakelijke kredieten gebruiken vaak Euribor.\n\n## Wat onderzoek zegt\n\nVolgens de ECB zelf stelt de centrale bank Euribor niet vast; het European Money Markets Institute beheert en publiceert de benchmark. EMMI beschrijft in zijn methodologie de 'hybride' aanpak: zoveel mogelijk gebaseerd op echte transacties, met terugvalopties als die er niet zijn. Die hervorming kwam er na het Euribor- en Liborschandaal van 2012-2013, toen bleek dat handelaars bij sommige banken de opgegeven cijfers manipuleerden. De Europese Commissie legde in 2013 boetes op aan meerdere banken voor kartelafspraken rond Euribor.\n\n## Nuance of misverstand\n\nEuribor volgt de ECB-rente meestal nauw, maar niet perfect: verwachtingen over toekomstige ECB-besluiten zitten er al in. Daarom kan de twaalfmaands-Euribor al stijgen voor de ECB iets beslist. En de opslag die je bank bovenop Euribor vraagt, hangt af van je contract, niet van EMMI.\n\n## Wat je ermee doet\n\nLees bij elke lening met variabele rente welke referentie geldt, hoe vaak ze herzien wordt en of er een plafond is. Vergelijk het totale kostenplaatje, niet alleen de startrente.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Van bankleningen tot één cijfer</text><rect x=\"30\" y=\"50\" width=\"70\" height=\"25\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"85\" width=\"70\" height=\"25\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"120\" width=\"70\" height=\"25\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"30\" y=\"155\" width=\"70\" height=\"25\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">panelbanken</text><path d=\"M100 62 L180 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M100 97 L180 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M100 132 L180 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M100 167 L180 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><circle cx=\"210\" cy=\"120\" r=\"30\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><text x=\"210\" y=\"124\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">EMMI</text><line x1=\"240\" y1=\"120\" x2=\"280\" y2=\"120\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M280 120 L273.7 123.0 L273.7 117.0 Z\" fill=\"#fff\"/><rect x=\"285\" y=\"100\" width=\"65\" height=\"40\" rx=\"6\" fill=\"rgba(255,209,102,0.2)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"317\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Euribor</text><text x=\"317\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"middle\">± 11 uur</text><text x=\"210\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1 week tot 12 maanden</text></svg>",
+   "quiz": {
+    "q": "Wie berekent en publiceert Euribor?",
+    "o": [
+     "De Europese Centrale Bank",
+     "Het European Money Markets Institute (EMMI)",
+     "De Nationale Bank van België"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "ECB uitleg (NL)",
+     "u": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/benchmark_rates_qa.nl.html"
+    },
+    {
+     "t": "EMMI methodologie",
+     "u": "https://www.emmi-benchmarks.eu/benchmarks/euribor/methodology/"
+    }
+   ],
+   "date": "2026-12-15T05:53:23Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Cadbury verloor de strijd om één tint paars",
+   "body": "Cadbury wou de kleur Pantone 2685C, het paars van zijn chocoladewikkels, als merk registreren. In 2012 kreeg het gelijk, maar in oktober 2013 floot het Britse Court of Appeal dat terug na een zaak van Nestlé: de omschrijving 'overheersende kleur' was te vaag. Het Supreme Court weigerde in 2014 een nieuw beroep. Een kleur claimen is dus bijzonder moeilijk.",
+   "take": "Bouw je een merk, kies een kleur maar combineer ze met een logo en vorm: een kleur alleen beschermen lukt zelden.",
+   "deep": "## Hoe het werkt\n\nEen merk is wettelijk beschermd als het jouw product onderscheidt van dat van anderen. Woorden, logo's en vormen lukken vaak. Een kleur op zich is lastiger: kleuren zijn beperkt, iedereen gebruikt ze, en een rechtbank wil voorkomen dat één bedrijf een kleur 'opeist' voor een hele productcategorie. Daarom moet je een kleur heel precies omschrijven, bijvoorbeeld met een Pantonecode, en bewijzen dat consumenten die kleur echt met jouw merk verbinden.\n\n## Een voorbeeld\n\nSta je in de supermarkt voor het chocoladerek, dan herken je sommige merken zonder de naam te lezen: het paars van Cadbury of Milka, het blauw van Côte d'Or. Dat is waardevol, want je ogen vinden je merk in een fractie van een seconde. Juist daarom vechten bedrijven om die kleuren.\n\n## Wat onderzoek zegt\n\nCadbury diende in 2004 in het Verenigd Koninkrijk een aanvraag in voor de kleur Pantone 2685C, omschreven als 'de overheersende kleur' van de verpakking van chocolade. Nestlé verzette zich. In 2012 oordeelde het High Court dat het paars voor melkchocolade onderscheidend was voor Cadbury. Maar in oktober 2013 vernietigde het Court of Appeal die beslissing: door het woord 'overheersend' kon de registratie slaan op talloze combinaties van paars met andere elementen, en dat is niet één duidelijk teken. Het Britse Supreme Court weigerde Cadbury in 2014 toestemming om nog in beroep te gaan. Een latere zaak in 2018 ging over een oudere registratie van Cadbury voor specifieke producten.\n\n## Nuance of misverstand\n\nKleurmerken bestaan wel: het blauw van Tiffany is bijvoorbeeld geregistreerd. Het verschil zit in hoe precies de aanvraag is en hoe sterk het bewijs is dat klanten de kleur met één merk verbinden. Cadbury verloor niet omdat paars niet herkenbaar was, maar door de vage omschrijving.\n\n## Wat je ermee doet\n\nWil je een herkenbaar merk, wees dan consequent met je kleur, maar bouw ook andere herkenningspunten: naam, logo, vorm van je verpakking. Zo hang je niet af van één kleur die je juridisch misschien niet kan claimen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Kleur alleen of kleur + teken?</text><rect x=\"40\" y=\"60\" width=\"120\" height=\"80\" rx=\"8\" fill=\"rgba(120,60,170,0.6)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"100\" y=\"105\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Pantone 2685C</text><text x=\"100\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alleen kleur</text><line x1=\"45\" y1=\"65\" x2=\"155\" y2=\"135\" stroke=\"#ff6b9d\" stroke-width=\"4\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></line><rect x=\"200\" y=\"60\" width=\"120\" height=\"80\" rx=\"8\" fill=\"rgba(120,60,170,0.6)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"260\" y=\"95\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">MERK</text><text x=\"260\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+ logo + vorm</text><text x=\"260\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sterker beschermd</text><text x=\"180\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2013: 'overheersende kleur' te vaag</text></svg>",
+   "quiz": {
+    "q": "Waarom verloor Cadbury in 2013 de zaak over zijn paars?",
+    "o": [
+     "De omschrijving 'overheersende kleur' was te vaag",
+     "Paars werd al door Nestlé geregistreerd",
+     "Klanten herkenden het paars niet"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Food Manufacture",
+     "u": "https://www.foodmanufacture.co.uk/Article/2013/10/07/Nestle-appeal-overturns-Cadbury-purple-trademark-ruling"
+    },
+    {
+     "t": "FoodNavigator",
+     "u": "https://www.foodnavigator.com/Article/2014/04/04/Cadbury-purple-trademark-appeal-against-Nestle-denied/"
+    },
+    {
+     "t": "Design Week",
+     "u": "https://www.designweek.co.uk/cadbury-loses-legal-fight-over-rights-to-pantone-2685c-purple/"
+    }
+   ],
+   "date": "2026-12-15T05:53:23Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Google testte 41 tinten blauw voor één link",
+   "body": "Bij Google konden ontwerpers niet kiezen tussen twee blauwe tinten voor links. Marissa Mayer liet daarom 41 tinten testen: telkens kreeg een klein deel van de gebruikers een andere kleur, en men mat wie het meest klikte. Topdesigner Doug Bowman vertrok in 2009 uit frustratie over zulke tests. Een Google-manager claimde later 200 miljoen dollar extra per jaar.",
+   "take": "Twijfel je tussen twee versies van een knop of nieuwsbrief, test ze op een deel van je publiek en meet wat werkt.",
+   "deep": "## Hoe het werkt\n\nEen A/B-test vergelijkt twee of meer versies van iets door ze willekeurig aan verschillende groepen te tonen. Groep A ziet de oude knop, groep B de nieuwe. Omdat het toeval bepaalt wie wat ziet, zijn de groepen gemiddeld gelijk, en kan je een verschil in klikken toeschrijven aan de versie. Bij grote websites volstaat een klein percentage van de bezoekers per variant om toch duizenden mensen te testen. Hoe kleiner het verschil dat je zoekt, hoe meer bezoekers je nodig hebt om het betrouwbaar te meten.\n\n## Een voorbeeld\n\nEen webwinkel in Antwerpen twijfelt of de knop 'In winkelmandje' groen of oranje moet zijn. Een week lang ziet de helft van de bezoekers groen en de andere helft oranje. Daarna vergelijkt de winkel welk percentage effectief iets kocht. Geen discussie meer over smaak, wel over cijfers.\n\n## Wat onderzoek zegt\n\nVolgens Doug Bowman, de visuele hoofdontwerper van Google, kon een team niet kiezen tussen twee blauwen, waarna het 41 tinten daartussen testte. Bowman vertrok in maart 2009 en schreef dat hij niet langer wilde werken in een omgeving waar elke ontwerpbeslissing met data moest worden bewezen, tot de breedte van een rand toe. Marissa Mayer, toen vicepresident bij Google, verdedigde die aanpak. Volgens berichtgeving liet Google telkens zo'n 1% van de gebruikers een andere tint zien. Later zei een Google-manager dat de gekozen tint 200 miljoen dollar per jaar extra advertentie-inkomsten opleverde; Google publiceerde die berekening nooit.\n\n## Nuance of misverstand\n\nKleine A/B-tests vinden kleine verbeteringen, maar geven geen visie. Een merk dat alleen nog optimaliseert op klikken, kan saai of zelfs manipulatief worden. Bovendien geldt een resultaat voor die context: de beste blauwe tint voor Google zegt niets over jouw website.\n\n## Wat je ermee doet\n\nGebruik A/B-tests voor duidelijke keuzes met meetbare doelen: onderwerpregels van mails, knoppen, prijsweergave. Test één ding tegelijk, laat de test lang genoeg lopen en bepaal vooraf wat 'winnen' betekent. Voor de grote lijnen van je merk blijft een goed ontwerp de basis.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">A/B-test: wie klikt meer?</text><rect x=\"30\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(20,80,200)\"/><rect x=\"37\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(21,82,201)\"/><rect x=\"44\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(22,84,202)\"/><rect x=\"51\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(23,86,203)\"/><rect x=\"58\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(24,88,204)\"/><rect x=\"65\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(25,90,205)\"/><rect x=\"72\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(26,92,206)\"/><rect x=\"79\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(27,94,207)\"/><rect x=\"86\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(28,96,208)\"/><rect x=\"93\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(29,98,209)\"/><rect x=\"100\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(30,100,210)\"/><rect x=\"107\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(31,102,211)\"/><rect x=\"114\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(32,104,212)\"/><rect x=\"121\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(33,106,213)\"/><rect x=\"128\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(34,108,214)\"/><rect x=\"135\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(35,110,215)\"/><rect x=\"142\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(36,112,216)\"/><rect x=\"149\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(37,114,217)\"/><rect x=\"156\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(38,116,218)\"/><rect x=\"163\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(39,118,219)\"/><rect x=\"170\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(40,120,220)\"/><rect x=\"177\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(41,122,221)\"/><rect x=\"184\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(42,124,222)\"/><rect x=\"191\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(43,126,223)\"/><rect x=\"198\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(44,128,224)\"/><rect x=\"205\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(45,130,225)\"/><rect x=\"212\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(46,132,226)\"/><rect x=\"219\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(47,134,227)\"/><rect x=\"226\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(48,136,228)\"/><rect x=\"233\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(49,138,229)\"/><rect x=\"240\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(50,140,230)\"/><rect x=\"247\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(51,142,231)\"/><rect x=\"254\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(52,144,232)\"/><rect x=\"261\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(53,146,233)\"/><rect x=\"268\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(54,148,234)\"/><rect x=\"275\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(55,150,235)\"/><rect x=\"282\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(56,152,236)\"/><rect x=\"289\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(57,154,237)\"/><rect x=\"296\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(58,156,238)\"/><rect x=\"303\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(59,158,239)\"/><rect x=\"310\" y=\"45\" width=\"7\" height=\"22\" fill=\"rgb(60,160,240)\"/><text x=\"180\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">41 tinten blauw</text><rect x=\"40\" y=\"100\" width=\"120\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.06)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"100\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">versie A</text><rect x=\"200\" y=\"100\" width=\"120\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.06)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"260\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">versie B</text><rect x=\"80\" y=\"170\" width=\"40\" height=\"30\" fill=\"#06d6a0\" opacity=\"0.85\"><animate attributeName=\"height\" values=\"0;30;30\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"200;170;170\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"240\" y=\"160\" width=\"40\" height=\"40\" fill=\"#ffd166\" opacity=\"0.85\"><animate attributeName=\"height\" values=\"0;40;40\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"200;160;160\" keyTimes=\"0;0.5;1\" dur=\"4s\" begin=\"0.3s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">klikken</text></svg>",
+   "quiz": {
+    "q": "Waarom vertrok ontwerper Doug Bowman in 2009 bij Google?",
+    "o": [
+     "Hij kreeg te weinig budget voor tests",
+     "Hij wilde niet dat elke ontwerpkeuze met data moest worden bewezen",
+     "Hij verkoos rood boven blauw"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Fast Company",
+     "u": "https://www.fastcompany.com/1403230/googles-marissa-mayer-assaults-designers-data"
+    },
+    {
+     "t": "Fortune (2009)",
+     "u": "https://fortune.com/2009/03/21/are-googles-nerds-destroying-design/"
+    },
+    {
+     "t": "Manchester Digital",
+     "u": "https://www.manchesterdigital.com/post/manchester-digital/why-google-has-200m-reasons-to-put-engineers-over-designers"
+    }
+   ],
+   "date": "2026-12-15T05:53:23Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Bijna vier op tien supermarktproducten zijn huismerk",
+   "body": "Volgens PLMA en NielsenIQ kwam het marktaandeel van huismerken in Europese supermarkten in 2025 op 38,8%, goed voor meer dan 387 miljard euro. België scoorde in 2023 38,9%. In 2025 groeiden huismerken in de meeste landen sneller dan A-merken, maar in België niet. Een huismerk bespaart vooral op reclame en wordt vaak door gespecialiseerde producenten gemaakt.",
+   "take": "Vergelijk eens bewust de ingrediëntenlijst en prijs per kilo van een A-merk en het huismerk ernaast.",
+   "deep": "## Hoe het werkt\n\nEen huismerk, of private label, is een product onder de naam van de winkel, zoals Boni, Everyday of de eigen lijnen van Aldi en Lidl. De supermarkt maakt het meestal niet zelf, maar laat het produceren door een fabrikant volgens eigen specificaties. Omdat de winkel geen grote reclamecampagnes nodig heeft en zelf het beste plekje in het rek bepaalt, kan ze lagere prijzen vragen en toch een goede marge maken. Voor de supermarkt is het huismerk ook een onderhandelingswapen: als een A-merk te duur wordt, ligt er een alternatief naast.\n\n## Een voorbeeld\n\nJe koopt cornflakes. Het bekende merk kost bijvoorbeeld meer dan het dubbele van de huismerkversie. Kijk je naar de ingrediënten, dan lijken ze vaak sterk op elkaar. Het prijsverschil betaalt deels de reclame, de verpakking en de merkbeleving. Steeds meer winkels hebben ook 'premium'-huismerken die net als A-merken op smaak en uitstraling mikken.\n\n## Wat onderzoek zegt\n\nDe Private Label Manufacturers Association (PLMA) publiceert jaarlijks cijfers op basis van NielsenIQ-gegevens. Voor 2025 lag het Europese marktaandeel van huismerken op 38,8%, met een omzet van meer dan 387 miljard euro. België haalde volgens het jaarboek van 2023 38,9%, een van de hoogste aandelen van Europa. In 2025 groeiden huismerken in de meeste landen sneller dan fabrikantenmerken, maar België was een uitzondering, meldde RetailDetail. Volgens het VLAM-rapport over verse producten heeft private label in Vlaanderen zelfs 64% van het volume aan versproducten.\n\n## Nuance of misverstand\n\n'Huismerk is hetzelfde als het A-merk in een andere verpakking' klopt soms, maar zeker niet altijd. Recepten, kwaliteit en herkomst kunnen verschillen. Omgekeerd is 'duurder is beter' ook geen regel: in blinde smaaktesten scoren huismerken geregeld even goed.\n\n## Wat je ermee doet\n\nMaak een lijst van vaste aankopen en test bij elk product één keer het huismerk. Waar je geen verschil merkt, wissel je definitief en bespaar je zonder moeite. Kijk altijd naar de prijs per kilo of liter op het rekkaartje.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Huismerkaandeel in Europa (2025)</text><circle cx=\"110\" cy=\"115\" r=\"60\" fill=\"rgba(255,255,255,0.06)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"110\" cy=\"115\" r=\"45\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"30\" stroke-dasharray=\"110 283\" transform=\"rotate(-90 110 115)\"><animate attributeName=\"stroke-dasharray\" values=\"0 283;110 283;110 283\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"110\" y=\"119\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">38,8%</text><text x=\"260\" y=\"80\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">huismerk</text><text x=\"260\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen reclamebudget</text><text x=\"260\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">winkel kiest rekplek</text><text x=\"260\" y=\"160\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">België 2023: 38,9%</text></svg>",
+   "quiz": {
+    "q": "Hoe groot was het marktaandeel van huismerken in Europa in 2025 volgens PLMA?",
+    "o": [
+     "Ongeveer 12%",
+     "Ongeveer 60%",
+     "Ongeveer 38,8%"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "RetailDetail BE",
+     "u": "https://www.retaildetail.be/nl/news/food/huismerken-zetten-europese-opmars-verder/"
+    },
+    {
+     "t": "RetailDetail EU",
+     "u": "https://www.retaildetail.eu/news/food/private-labels-once-again-outperformed-manufacturer-brands-last-year-but-not-in-belgium/"
+    },
+    {
+     "t": "VLAM versrapport",
+     "u": "https://www.vlaanderen.be/vlam/sites/default/files/publications/2025-12/versrapport%202024.pdf"
+    }
+   ],
+   "date": "2026-12-15T05:53:23Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Duvel kreeg zijn naam van een schoenmaker",
+   "body": "Na de Eerste Wereldoorlog brouwde de familie Moortgat in Breendonk een sterk bier dat ze 'Victory Ale' doopte, om het einde van de oorlog te vieren. Volgens de brouwerij proefde een plaatselijke schoenmaker, Van De Wouwer, het en noemde het 'nen echten duvel'. Rond 1923 kreeg het bier die naam. Het oorspronkelijke bier was donker.",
+   "take": "Zoek je een merknaam, luister dan naar hoe klanten je product spontaan beschrijven: daar zit soms de beste naam.",
+   "deep": "## Hoe het werkt\n\nEen goede merknaam is kort, makkelijk uit te spreken, roept een gevoel op en is te beschermen. 'Victory Ale' was beschrijvend en verwees naar een moment in de tijd. 'Duvel' (dialect voor duivel) vertelt iets over het bier zelf: verraderlijk sterk, met een ondeugende knipoog. Zo'n naam blijft hangen, geeft stof voor verhalen en past bij een product dat zachter smaakt dan het is. Dat de naam uit de mond van een klant kwam, maakt het verhaal bovendien geloofwaardig en sympathiek.\n\n## Een voorbeeld\n\nBestel je in een Vlaams café een Duvel, dan krijg je een goudblond bier van 8,5% in een tulpglas. Wie het drinkt als een gewone pils, merkt snel waarom het die naam draagt. De brouwerij speelt daar al decennia mee in reclame en communicatie, met de duivel en het verleidelijke als vaste thema's.\n\n## Wat onderzoek zegt\n\nVolgens de geschiedenis van Duvel Moortgat werd de brouwerij in 1871 in Breendonk opgericht door Jan-Leonard Moortgat. Na de Eerste Wereldoorlog kreeg een nieuw, sterk bier de naam Victory Ale, uit respect voor het einde van de oorlog. De brouwerij vertelt dat een schoenmaker uit de buurt, Van De Wouwer, het bier proefde en het 'een echte Duvel' noemde. Volgens bronnen zoals het Brookston Beer Bulletin kwam het bier vanaf 1923 als Duvel op de markt. Albert Moortgat zou in Schotland een giststam gehaald hebben die volgens verschillende bronnen nog altijd gebruikt wordt. Het oorspronkelijke Victory Ale was donker, eerder in de richting van een Schotse ale; later werd Duvel het goudblonde bier dat we nu kennen.\n\n## Nuance of misverstand\n\nHet schoenmakersverhaal komt van de brouwerij zelf en is moeilijk onafhankelijk te controleren: zulke oorsprongsverhalen zijn vaak ook marketing. Bronnen verschillen bovendien over jaartallen. Wat vaststaat, is dat de naam Duvel al ruim honderd jaar meegaat.\n\n## Wat je ermee doet\n\nAls je een product of dienst een naam geeft: test hoe mensen erover praten, kies iets dat in de mond ligt en vertel een eerlijk verhaal. Als bierliefhebber: drink sterke bieren met respect, ook als ze licht smaken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Van Victory Ale tot Duvel</text><rect x=\"30\" y=\"70\" width=\"110\" height=\"50\" rx=\"6\" fill=\"rgba(120,70,30,0.6)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"85\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Victory Ale</text><text x=\"85\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">na WO I, donker</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M150 95 L215 95\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"182\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">'nen echten duvel'</text><rect x=\"220\" y=\"70\" width=\"110\" height=\"50\" rx=\"6\" fill=\"rgba(255,209,102,0.35)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.25;1;0.25\" dur=\"4s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><text x=\"275\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Duvel</text><text x=\"275\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">± 1923</text><text x=\"180\" y=\"195\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">een klant bedacht de naam</text></svg>",
+   "quiz": {
+    "q": "Hoe heette het bier dat later Duvel werd?",
+    "o": [
+     "Victory Ale",
+     "Breendonk Tripel",
+     "Moortgat Blond"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Duvel Moortgat",
+     "u": "https://www.duvelmoortgat.com/en/who-we-are"
+    },
+    {
+     "t": "Brookston Beer Bulletin",
+     "u": "https://brookstonbeerbulletin.com/historic-beer-birthday-albert-moortgat"
+    },
+    {
+     "t": "Craft Beer & Brewing",
+     "u": "https://beerandbrewing.com/giving-the-devil-its-due-brewing-it-golden-and-strong-the-duvel-way/"
+    }
+   ],
+   "date": "2026-12-15T05:53:23Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "De eerste elektrische kerstboom draaide in New York",
+   "body": "Op 22 december 1882 zette Edward H. Johnson, vicevoorzitter van de Edison Electric Light Company, in zijn huis in New York een kerstboom met 80 met de hand bedrade lampjes in rood, wit en blauw, zo groot als walnoten. De boom draaide zelfs rond. Tot dan gebruikte men kaarsjes, met veel brandgevaar.",
+   "take": "Gebruik binnen alleen kerstverlichting met CE-markering en trek de stekker uit als je gaat slapen of weggaat.",
+   "deep": "## Hoe het werkt\n\nEen gloeilamp geeft licht doordat stroom door een dun draadje loopt dat zo heet wordt dat het gloeit. In 1882 was elektriciteit in huis nog uitzonderlijk: alleen enkele rijke huizen in New York hadden een aansluiting op een van Edisons eerste centrales of een eigen generator. Johnson liet 80 kleine lampjes met de hand bedraden en aan de boom hangen. Een elektromotor liet de boom ronddraaien, zodat de gekleurde lichtjes knipperend leken te bewegen. Het was een publiciteitsstunt om te tonen wat elektriciteit kon.\n\n## Een voorbeeld\n\nKijk naar de kerstverlichting op de Grote Markt in Brussel of op de Meir in Antwerpen: duizenden ledjes, aangestuurd door computers. Hun voorouder is die ene boom in een New Yorkse salon. Daarvoor zetten gezinnen echte kaarsjes in de takken, wat geregeld tot woningbranden leidde.\n\n## Wat onderzoek zegt\n\nVolgens History.com en Guinness World Records verlichtte Edward Hibberd Johnson op 22 december 1882 zijn kerstboom met 80 rode, witte en blauwe lampjes, elk ongeveer zo groot als een walnoot, met de hand aan elkaar bedraad. Johnson was vicevoorzitter van de Edison Electric Light Company en een vriend en compagnon van Thomas Edison. Een journalist van een krant uit Detroit beschreef het schouwspel. Latere bronnen vermelden voor een volgende versie van zijn boom 120 lampjes. Johnson staat bekend als de 'vader van de elektrische kerstverlichting'.\n\n## Nuance of misverstand\n\nElektrische kerstverlichting werd niet meteen populair. Ze was duur, je had een elektriciteitsaansluiting nodig en vaak een elektricien om alles te bedraden. Pas tientallen jaren later, toen voorgemonteerde snoeren goedkoper werden en meer huizen stroom kregen, verdrongen ze de kaarsjes.\n\n## Wat je ermee doet\n\nLedverlichting verbruikt een fractie van de stroom van oude gloeilampjes en wordt veel minder heet. Vervang oude snoeren met beschadigde draden en gebruik buiten alleen verlichting die daarvoor gemaakt is. Een tijdschakelaar bespaart energie en vermindert brandrisico.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">1882: 80 lampjes, rood-wit-blauw</text><path d=\"M180 40 L240 170 L120 170 Z\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><rect x=\"172\" y=\"170\" width=\"16\" height=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"70\" r=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"165\" cy=\"95\" r=\"4\" fill=\"#fff\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" begin=\"0.3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"195\" cy=\"100\" r=\"4\" fill=\"#7ab8ff\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" begin=\"0.6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"150\" cy=\"125\" r=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" begin=\"0.8999999999999999s\" repeatCount=\"indefinite\"/></circle><circle cx=\"180\" cy=\"125\" r=\"4\" fill=\"#fff\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" begin=\"1.2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"210\" cy=\"130\" r=\"4\" fill=\"#7ab8ff\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"140\" cy=\"155\" r=\"4\" fill=\"#fff\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" begin=\"1.7999999999999998s\" repeatCount=\"indefinite\"/></circle><circle cx=\"170\" cy=\"150\" r=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" begin=\"2.1s\" repeatCount=\"indefinite\"/></circle><circle cx=\"200\" cy=\"155\" r=\"4\" fill=\"#7ab8ff\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" begin=\"2.4s\" repeatCount=\"indefinite\"/></circle><circle cx=\"225\" cy=\"158\" r=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"2s\" begin=\"2.6999999999999997s\" repeatCount=\"indefinite\"/></circle><path d=\"M110 200 Q180 215 250 200\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-3 180 200;3 180 200;-3 180 200\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"300\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Edward</text><text x=\"300\" y=\"105\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">H. Johnson</text><text x=\"300\" y=\"130\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">draaiende boom</text></svg>",
+   "quiz": {
+    "q": "Wie stak in 1882 de eerste elektrisch verlichte kerstboom aan?",
+    "o": [
+     "Thomas Edison zelf",
+     "Edward H. Johnson",
+     "Nikola Tesla"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "History.com",
+     "u": "https://www.history.com/news/electric-christmas-tree-lights"
+    },
+    {
+     "t": "Guinness World Records",
+     "u": "https://guinnessworldrecords.com/world-records/720033-first-electric-christmas-tree-lights"
+    },
+    {
+     "t": "Library of Congress",
+     "u": "https://blogs.loc.gov/loc/2017/12/trending-who-invented-electric-christmas-lights/"
+    }
+   ],
+   "date": "2026-12-15T05:53:23Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "De eerste moderne atlas kwam uit Antwerpen",
+   "body": "Op 20 mei 1570 verscheen in Antwerpen het 'Theatrum Orbis Terrarum' van Abraham Ortelius: 53 kaarten in hetzelfde formaat, gebundeld in één boek. Het wordt beschouwd als de eerste moderne atlas. Ortelius vermeldde de makers van zijn bronkaarten bij naam en werkte het boek bij tot zijn dood in 1598; er verschenen tientallen edities.",
+   "take": "Bezoek eens het Museum Plantin-Moretus in Antwerpen: daar zie je hoe de stad toen een wereldcentrum voor drukwerk en kaarten was.",
+   "deep": "## Hoe het werkt\n\nVoor 1570 waren kaarten meestal losse bladen, in allerlei formaten en stijlen, verzameld door wie het kon betalen. Ortelius deed iets nieuws: hij verzamelde de beste beschikbare kaarten van Europese cartografen, liet ze opnieuw graveren in een uniform formaat en bundelde ze in een logische volgorde: eerst de wereld, dan de werelddelen, dan landen en regio's. Bij elke kaart schreef hij uitleg op de achterkant. Hij noemde ook zijn bronnen: een lijst van de makers van de oorspronkelijke kaarten. Zo werd zijn boek een naslagwerk dat je kon doorbladeren zoals een moderne atlas.\n\n## Een voorbeeld\n\nAntwerpen was rond 1570 een van de rijkste handelssteden van Europa, met een bloeiende drukkersindustrie, onder meer bij Christoffel Plantin. Kooplieden, zeevaarders en geleerden hadden kaarten nodig. Een handig boek met de hele wereld erin was dus een commercieel succes en tegelijk een statussymbool in de bibliotheek van rijke burgers.\n\n## Wat onderzoek zegt\n\nVolgens de Universiteit Utrecht, de University of Michigan en andere bibliotheken verscheen het Theatrum Orbis Terrarum op 20 mei 1570 in Antwerpen. De eerste editie telde 53 kaarten. Ortelius werkte het atlasboek bij tot zijn dood in 1598; een bibliotheekbron telt 31 edities in totaal, waarvan 25 tussen 1570 en 1598, in onder meer het Latijn, Nederlands, Frans, Duits en Spaans. De titel betekent 'Theater van de wereld': de aarde als een toneel dat je kan bekijken.\n\n## Nuance of misverstand\n\n'Eerste atlas' is een afspraak, geen absoluut feit. Al in 1524-1526 maakte de Italiaan Pietro Coppo een boek met systematisch geordende kaarten van gelijke grootte. Het woord 'atlas' zelf werd pas later gebruikt, door Gerardus Mercator. Toch geldt het werk van Ortelius algemeen als het begin van de moderne atlas.\n\n## Wat je ermee doet\n\nBekijk oude kaarten als bronnen van hun tijd: ze tonen wat men wist en wat men dacht te weten. Veel bibliotheken hebben gedigitaliseerde exemplaren van het Theatrum online staan; zoek eens de kaart van de Nederlanden op en vergelijk met vandaag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">53 kaarten, één formaat, één boek</text><rect x=\"30\" y=\"60\" width=\"60\" height=\"45\" fill=\"rgba(255,255,255,0.1)\" stroke=\"#fff\" stroke-width=\"1.5\"><animate attributeName=\"x\" values=\"30;200;200\" keyTimes=\"0;0.6;1\" dur=\"6s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></rect><rect x=\"44\" y=\"64\" width=\"60\" height=\"45\" fill=\"rgba(255,255,255,0.1)\" stroke=\"#fff\" stroke-width=\"1.5\"><animate attributeName=\"x\" values=\"44;200;200\" keyTimes=\"0;0.6;1\" dur=\"6s\" begin=\"0.4s\" repeatCount=\"indefinite\"/></rect><rect x=\"58\" y=\"68\" width=\"60\" height=\"45\" fill=\"rgba(255,255,255,0.1)\" stroke=\"#fff\" stroke-width=\"1.5\"><animate attributeName=\"x\" values=\"58;200;200\" keyTimes=\"0;0.6;1\" dur=\"6s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></rect><rect x=\"72\" y=\"72\" width=\"60\" height=\"45\" fill=\"rgba(255,255,255,0.1)\" stroke=\"#fff\" stroke-width=\"1.5\"><animate attributeName=\"x\" values=\"72;200;200\" keyTimes=\"0;0.6;1\" dur=\"6s\" begin=\"1.2000000000000002s\" repeatCount=\"indefinite\"/></rect><rect x=\"86\" y=\"76\" width=\"60\" height=\"45\" fill=\"rgba(255,255,255,0.1)\" stroke=\"#fff\" stroke-width=\"1.5\"><animate attributeName=\"x\" values=\"86;200;200\" keyTimes=\"0;0.6;1\" dur=\"6s\" begin=\"1.6s\" repeatCount=\"indefinite\"/></rect><rect x=\"195\" y=\"55\" width=\"120\" height=\"110\" rx=\"4\" fill=\"rgba(255,209,102,0.15)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"255\" y=\"185\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Theatrum (1570)</text><text x=\"90\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">losse kaarten</text><text x=\"180\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Abraham Ortelius, Antwerpen</text></svg>",
+   "quiz": {
+    "q": "Waar verscheen in 1570 het Theatrum Orbis Terrarum van Ortelius?",
+    "o": [
+     "Antwerpen",
+     "Amsterdam",
+     "Venetië"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Universiteit Utrecht",
+     "u": "https://www.uu.nl/en/special-collections/about-special-collections/maps-and-atlases/the-world-atlas-by-ortelius"
+    },
+    {
+     "t": "University of Michigan Library",
+     "u": "https://www.lib.umich.edu/about-us/news/ortelius-atlas-part-1-first-modern-atlas"
+    },
+    {
+     "t": "Library of Congress",
+     "u": "https://blogs.loc.gov/maps/2020/04/ortelius-a-legendary-mapmaker/"
+    }
+   ],
+   "date": "2026-12-15T05:53:23Z"
   }
  ],
  "dives": []
