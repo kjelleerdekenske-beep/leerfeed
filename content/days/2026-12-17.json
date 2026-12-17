@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:43:30Z",
+ "updated": "2026-12-17T05:47:47Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -280,6 +280,286 @@
     }
    ],
    "date": "2026-12-17T05:43:30Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Koolstofdatering telt atomen die langzaam verdwijnen",
+   "body": "Levende wezens nemen koolstof-14 op zolang ze leven. Na de dood vervalt dat radioactieve koolstof: na ongeveer 5.700 jaar is de helft weg. Door de verhouding met stabiel koolstof-12 te meten, weet je hoe lang iets dood is. Willard Libby ontwikkelde de methode eind jaren 1940 in Chicago en kreeg er in 1960 de Nobelprijs voor.",
+   "take": "Hoor je 'koolstofdatering' bij een dinosaurus? Klopt niet: de methode reikt maar tot zo'n 50.000 jaar.",
+   "deep": "## Hoe het werkt\n\nHoog in de atmosfeer botsen kosmische deeltjes op stikstofatomen, en daarbij ontstaat koolstof-14. Dat koolstof wordt deel van koolstofdioxide, planten nemen het op via fotosynthese en dieren eten de planten. Zo heeft elk levend wezen ongeveer dezelfde verhouding koolstof-14 tot gewone koolstof-12 als de lucht. Sterft een organisme, dan stopt de aanvoer. Koolstof-12 blijft, maar koolstof-14 vervalt langzaam terug tot stikstof. Na ongeveer 5.700 jaar is de helft verdwenen, na nog eens 5.700 jaar de helft van de rest, enzovoort. Meet je hoeveel koolstof-14 er nog is, dan weet je hoe lang geleden het organisme stierf.\n\n## Een voorbeeld\n\nStel dat archeologen in een Limburgse veenlaag een stuk houtskool vinden. Bevat het nog een kwart van de oorspronkelijke koolstof-14, dan zijn er twee halveringstijden verstreken: ruwweg 11.400 jaar. Het vuur waarin dat hout brandde, dateert dus van het einde van de laatste ijstijd.\n\n## Wat onderzoek zegt\n\nDe Universiteit van Chicago legt uit dat Libby de techniek eind jaren 1940 ontwikkelde met twee studenten, en dat hij er in 1960 de Nobelprijs scheikunde voor kreeg. Volgens het Oxford Radiocarbon Accelerator Unit gebruiken labo's nog altijd Libby's oorspronkelijke halveringstijd van 5.568 jaar, ook al ligt de echte waarde rond 5.700 jaar, zodat oude en nieuwe resultaten vergelijkbaar blijven. Een kalibratiecurve op basis van onder meer jaarringen corrigeert dat. De bovengrens ligt rond 50.000 à 55.000 jaar, omdat er daarna te weinig koolstof-14 overblijft.\n\n## Nuance of misverstand\n\nKoolstofdatering werkt alleen op wat ooit leefde: hout, bot, zaden, textiel. Gesteenten of dinosaurusfossielen van miljoenen jaren oud dateer je met andere radioactieve klokken, zoals uranium-lood. De hoeveelheid koolstof-14 in de lucht schommelde ook door de eeuwen, daarom is die kalibratie onmisbaar. Een ruwe 'radiokoolstofleeftijd' is dus niet meteen een kalenderdatum.\n\n## Wat je ermee doet\n\nLees bij een archeologische vondst of er 'gekalibreerd' staat en hoe groot de foutmarge is. En onthoud de vuistregel: een halve hoeveelheid per 5.700 jaar. Daarmee kun je zelf snel inschatten of een claim van 'een miljoen jaar via koolstofdatering' kan kloppen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 190 L330 190 M40 190 L40 30\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M40 40 C100 110 140 140 180 155 C230 172 280 182 330 186\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"320\" stroke-dashoffset=\"320\"><animate attributeName=\"stroke-dashoffset\" values=\"320;0;0\" keyTimes=\"0;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"48\" y=\"36\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">100% C-14</text><path d=\"M100 110 L100 190\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text x=\"78\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">5.700 j</text><text x=\"106\" y=\"106\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">50%</text><path d=\"M170 152 L170 190\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text x=\"148\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">11.400 j</text><text x=\"176\" y=\"148\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">25%</text><text x=\"220\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">na de dood:</text><text x=\"220\" y=\"78\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">elke 5.700 jaar</text><text x=\"220\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">de helft weg</text></svg>",
+   "quiz": {
+    "q": "Wat kun je NIET met koolstof-14 dateren?",
+    "o": [
+     "Een houten balk uit een middeleeuwse boerderij",
+     "Een dinosaurusbot van 70 miljoen jaar",
+     "Een linnen doek uit een Egyptisch graf"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "University of Chicago",
+     "u": "https://news.uchicago.edu/explainer/what-is-carbon-14-dating"
+    },
+    {
+     "t": "Oxford Radiocarbon Accelerator Unit",
+     "u": "https://radiocarbon.arch.ox.ac.uk/methods"
+    }
+   ],
+   "date": "2026-12-17T05:47:47Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Water is het zwaarst bij vier graden",
+   "body": "De meeste stoffen krimpen als ze afkoelen en zijn vast het dichtst. Water niet: het is het zwaarst rond 4 °C, en ijs is zo'n 8 à 9% lichter dan vloeibaar water. Daarom drijft ijs en bevriezen meren van boven. Op de bodem blijft water van ongeveer 4 graden, waar vissen de winter overleven.",
+   "take": "Zet nooit een volle, gesloten glazen fles water in de diepvries: bevriezend water zet uit en kan het glas doen barsten.",
+   "deep": "## Hoe het werkt\n\nWatermoleculen trekken elkaar aan via waterstofbruggen. In vloeibaar water zijn die bruggen flexibel: ze buigen, breken en herstellen zich voortdurend, waardoor moleculen dicht op elkaar kunnen schuiven. Bij het bevriezen klikken de moleculen vast in een open, zeshoekig rooster met veel lege ruimte. Daardoor neemt ijs meer plaats in dan dezelfde hoeveelheid vloeibaar water. Al boven het vriespunt beginnen zich kleine ijsachtige groepjes te vormen. Twee effecten strijden dan: gewone afkoeling trekt moleculen samen, die groepjes duwen ze uit elkaar. Boven ongeveer 4 °C wint het samentrekken, eronder wint het uitzetten.\n\n## Een voorbeeld\n\nNeem een vijver in een Kempische tuin tijdens een koude week. Het oppervlaktewater koelt af, wordt zwaarder en zakt, tot de hele vijver rond 4 graden zit. Koelt het bovenste laagje nog verder af, dan wordt het lichter en blijft het boven liggen. Daar vormt zich ijs, dat als een deksel de rest isoleert. Op de bodem blijft het water rond 4 graden.\n\n## Wat onderzoek zegt\n\nVolgens chemiecursussen van Penn State heeft ijs een dichtheid van ongeveer 0,917 gram per kubieke centimeter, tegenover 1,000 voor water bij 4 °C: een verschil van zo'n 8 tot 9 procent. Het precieze maximum ligt bij 3,98 °C. Een uitleg op het Europese onderzoeksportaal CORDIS benadrukt dat het populaire verhaal van 'lege ruimte in het kristal' een vereenvoudiging is: de flexibiliteit van waterstofbruggen in vloeibaar water speelt een grote rol.\n\n## Nuance of misverstand\n\nIn zeewater ligt het verhaal anders. Zout verlaagt de temperatuur van maximale dichtheid tot onder het vriespunt, dus in zee zie je die 4-gradenlaag niet zoals in een zoetwatermeer. En niet elk meer bevriest tot op de bodem of blijft net ijsvrij: diepte, wind en stroming spelen mee.\n\n## Wat je ermee doet\n\nDenk eraan bij leidingen en kranen buiten: bevriezend water zet uit en kan ze doen barsten, dus sluit buitenkranen af en laat ze leeglopen voor de vorst. En betreed nooit zomaar een bevroren vijver: dat ijs drijft, maar draagt je niet per se.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"40\" width=\"280\" height=\"150\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"40\" y=\"40\" width=\"280\" height=\"20\" fill=\"#fff\" opacity=\"0.6\"><animate attributeName=\"height\" values=\"0;20;20\" keyTimes=\"0;0.5;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"330\" y=\"54\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">ijs</text><text x=\"60\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">1-3 °C</text><text x=\"60\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">4 °C: zwaarst</text><rect x=\"40\" y=\"150\" width=\"280\" height=\"40\" fill=\"#06d6a0\" opacity=\"0.35\"/><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M200 70 L200 150\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"210\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">koud water zakt</text><path d=\"M260 170 C270 160 290 160 300 170\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"40\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">een vijver in de winter</text></svg>",
+   "quiz": {
+    "q": "Bij welke temperatuur heeft zoet water zijn grootste dichtheid?",
+    "o": [
+     "0 °C",
+     "Ongeveer 4 °C",
+     "100 °C"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Penn State MATSE 81",
+     "u": "https://courses.ems.psu.edu/matse81/node/2119"
+    },
+    {
+     "t": "CORDIS (EU)",
+     "u": "https://cordis.europa.eu/article/id/454697-why-does-ice-float"
+    }
+   ],
+   "date": "2026-12-17T05:47:47Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Je lavabo draait niet door de draaiing van aarde",
+   "body": "Dat water op het noordelijk halfrond altijd tegen de klok in wegloopt, is een mythe. Het corioliseffect is te zwak voor een lavabo: de vorm van de kom en restbewegingen in het water bepalen de draairichting. Ascher Shapiro van MIT kon het effect in 1962 wel aantonen, maar pas na een ronde tank 24 uur te laten rusten.",
+   "take": "Probeer het zelf: draai bij het vullen even met je hand, en je bepaalt zelf de richting van de draaikolk.",
+   "deep": "## Hoe het werkt\n\nDe aarde draait. Daardoor lijkt alles wat over lange afstanden beweegt, zoals luchtstromen, af te buigen: op het noordelijk halfrond naar rechts, op het zuidelijk naar links. Dat is het corioliseffect, en het verklaart waarom stormen en lagedrukgebieden bij ons tegen de klok in draaien. Maar het effect is piepklein over korte afstanden en korte tijden. In een lavabo legt het water maar enkele centimeters af en heeft het een paar seconden. Kleine stromingen van het vullen, de vorm van de kom of de afvoer, of een tikje tegen de rand zijn duizenden keren sterker.\n\n## Een voorbeeld\n\nVul je lavabo, wacht kort en trek de stop. Doe dat een paar keer: de richting wisselt. Rondleiders op de evenaar in Kenia of Ecuador tonen toeristen soms een emmer die links of rechts draait naargelang de kant van de lijn. Dat is een goocheltruc met hoe je de emmer vult en neerzet, geen natuurkunde.\n\n## Wat onderzoek zegt\n\nIn 1962 publiceerde Ascher Shapiro van het MIT in Nature een proef met een grote, platte ronde tank. Hij dekte die af tegen tocht, regelde de temperatuur en liet het water lang tot rust komen. Volgens MIT Technology Review duurde het leeglopen ongeveer 20 minuten, en pas na 12 tot 15 minuten begon een drijvertje zichtbaar tegen de klok in te draaien. Collega's herhaalden de proef op het zuidelijk halfrond en zagen de omgekeerde richting. Het effect bestaat dus, maar alleen onder extreem gecontroleerde omstandigheden.\n\n## Nuance of misverstand\n\nHet corioliseffect is dus geen fabeltje: het stuurt orkanen, oceaanstromen en zelfs de baan van langeafstandsgranaten. De mythe zit in de schaal. Wie zegt dat je toilet op het zuidelijk halfrond 'andersom spoelt', verwart een wereldwijd effect met een badkamerverschijnsel.\n\n## Wat je ermee doet\n\nGebruik dit als test voor elk weetje: klopt de schaal? Een echt effect over duizenden kilometers hoeft niet zichtbaar te zijn in een kom van dertig centimeter. Wie dat onderscheid maakt, prikt veel 'wist je dat'-claims meteen door.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><ellipse cx=\"110\" cy=\"120\" rx=\"80\" ry=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><g><path d=\"M110 100 A20 20 0 1 1 90 120\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M86 112 L90 122 L96 114 Z\" fill=\"#06d6a0\"/><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 110 120\" to=\"-360 110 120\" dur=\"4s\" repeatCount=\"indefinite\"/></g><text x=\"60\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">lavabo: richting toevallig</text><circle cx=\"270\" cy=\"100\" r=\"55\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 270 100\" to=\"-360 270 100\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><text x=\"270\" y=\"104\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">storm</text><text x=\"215\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">storm: coriolis wint</text><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">schaal maakt het verschil</text></svg>",
+   "quiz": {
+    "q": "Wat bepaalt meestal de draairichting in je lavabo?",
+    "o": [
+     "Het corioliseffect",
+     "Het halfrond waarop je woont",
+     "De vorm van de kom en restbewegingen in het water"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "MIT Technology Review",
+     "u": "https://www.technologyreview.com/2012/10/24/183079/verifying-a-vortex/amp/"
+    },
+    {
+     "t": "Live Science",
+     "u": "https://www.livescience.com/physics-mathematics/does-water-drain-in-different-directions-in-the-northern-and-southern-hemispheres"
+    }
+   ],
+   "date": "2026-12-17T05:47:47Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "De leeftijd van de aarde kwam uit een meteoriet",
+   "body": "Geoloog Clair Patterson bepaalde de leeftijd van de aarde op 4,55 miljard jaar, met loodisotopen uit de Canyon Diablo-meteoriet in Arizona. Hij maakte die schatting rond 1953 bekend en publiceerde ze in 1956. Ze staat nog altijd overeind. Daarvoor dacht men aan ongeveer 3,3 miljard jaar. Zijn jacht op loodvervuiling in het labo leidde later tot loodvrije benzine.",
+   "take": "Een goede meting vraagt soms eerst een schone meetomgeving: zoek de vervuiling voor je de uitkomst vertrouwt.",
+   "deep": "## Hoe het werkt\n\nUranium vervalt heel langzaam tot lood, met halveringstijden van honderden miljoenen tot miljarden jaren. Hoe ouder een gesteente, hoe meer van dat 'nieuwe' lood erin zit naast het lood dat er van bij het begin was. Aardse gesteenten zijn echter telkens omgesmolten en vermengd door vulkanisme en platentektoniek, waardoor hun klok verstoord is. Meteorieten zijn brokstukken uit dezelfde tijd als de aarde, maar zonder die geologische geschiedenis. Patterson mat in het sulfidedeel van een ijzermeteoriet, waar bijna geen uranium in zit, het oerlood: de samenstelling van lood bij het ontstaan van het zonnestelsel. Door dat te vergelijken met lood in andere meteorieten en in aardse sedimenten, rekende hij de leeftijd uit.\n\n## Een voorbeeld\n\nVergelijk het met een zandloper die je vindt zonder te weten wanneer hij is omgedraaid. Ken je hoe snel het zand loopt én hoeveel zand er bij de start bovenaan zat, dan kun je terugrekenen. De meteoriet leverde Patterson die beginstand.\n\n## Wat onderzoek zegt\n\nVolgens Caltech publiceerde Patterson zijn waarde van 4,55 miljard jaar in een mijlpaalartikel uit 1956; hij maakte de uitkomst al in 1953 bekend. Hij merkte daarbij dat zijn monsters steeds lood oppikten uit de omgeving: uit lucht, stof en glaswerk. Daarom bouwde hij in 1952 een van de eerste ultraschone labo's. Zijn latere metingen toonden hoe sterk lood uit benzine het milieu had vervuild, wat meehielp aan het verbod op gelode benzine.\n\n## Nuance of misverstand\n\nDe 4,55 miljard jaar is de leeftijd van het zonnestelsel en dus van de bouwstenen van de aarde. De oudste aardse mineralen, zirkoonkristallen uit Australië, zijn iets jonger. Dat is geen tegenspraak: de aarde had tijd nodig om te vormen en af te koelen.\n\n## Wat je ermee doet\n\nOnthoud het verband: wie de aarde dateerde, ontdekte ook hoe vervuild de lucht was. Tankte je vroeger nog 'super met lood'? Dat de pomp vandaag loodvrij is, heeft deels met dit verhaal te maken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"80\" cy=\"110\" r=\"45\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"80\" y=\"114\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">meteoriet</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M80 110 C140 60 200 60 250 100\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M80 110 C140 160 200 160 250 120\" dur=\"4s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"140\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">uranium</text><text x=\"140\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">oerlood</text><rect x=\"250\" y=\"80\" width=\"90\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"295\" y=\"106\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">4,55</text><text x=\"295\" y=\"124\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">miljard jaar</text><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">lood als klok</text></svg>",
+   "quiz": {
+    "q": "Waarom gebruikte Patterson een meteoriet en geen aards gesteente?",
+    "o": [
+     "Aardse gesteenten zijn telkens omgesmolten en vermengd",
+     "Meteorieten bevatten meer goud",
+     "Op aarde bestaat geen lood"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Caltech",
+     "u": "https://www.caltech.edu/news/getting-lead-out-47935"
+    },
+    {
+     "t": "National Academy of Sciences",
+     "u": "https://www.nasonline.org/wp-content/uploads/2024/06/patterson-clair-c.pdf"
+    }
+   ],
+   "date": "2026-12-17T05:47:47Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Je eigen mok lijkt plots twee keer zoveel waard",
+   "body": "In een klassieke proef kreeg de helft van de studenten een mok. Wie hem bezat, vroeg ongeveer 7 dollar om hem te verkopen; wie geen had, wou maar zo'n 3 dollar betalen. Dat is het bezitseffect, beschreven door Richard Thaler en in 1990 getest met Daniel Kahneman en Jack Knetsch. Er werden veel minder mokken verhandeld dan voorspeld.",
+   "take": "Twijfel je om iets te verkopen of weg te doen? Vraag: zou ik dit vandaag aan deze prijs kopen?",
+   "deep": "## Hoe het werkt\n\nZodra iets van jou is, voelt afstand doen ervan als een verlies. En verliezen wegen psychologisch zwaarder dan even grote winsten: dat heet verliesaversie. De verkoper vergelijkt 'mok kwijt' met zijn huidige toestand, de koper vergelijkt 'mok erbij' met de zijne. Hetzelfde voorwerp krijgt zo twee prijzen, afhankelijk van wie het vasthoudt. Het verschil ontstaat al na enkele minuten bezit, zonder dat er herinneringen of emotionele waarde aan vasthangen.\n\n## Een voorbeeld\n\nJe verkoopt je oude fiets op een tweedehandssite. Jij vindt 150 euro redelijk, want 'hij rijdt nog perfect'. Kopers bieden 80. Beide partijen vinden de ander onredelijk. Ook wie een huis verkoopt in een Vlaamse gemeente, vraagt vaak meer dan de schatter verwacht. Het bezitseffect verklaart een deel van die kloof.\n\n## Wat onderzoek zegt\n\nKahneman, Knetsch en Thaler publiceerden hun proeven in 1990 in het Journal of Political Economy. Ze gaven willekeurig de helft van de deelnemers een mok en lieten daarna een markt draaien. Volgens economische theorie zou ongeveer de helft van de mokken van eigenaar moeten wisselen, maar het werkelijke handelsvolume lag telkens duidelijk lager. Verkopers vroegen ruwweg het dubbele van wat kopers boden, ongeveer 7 tegenover 3 dollar. Het effect bleef bestaan, ook toen deelnemers konden oefenen en leren in herhaalde rondes.\n\n## Nuance of misverstand\n\nHet bezitseffect is niet altijd even sterk. Hoe groot het is, hangt af van de situatie en van hoe het gemeten wordt; onderzoekers discussiëren nog over hoe sterk het buiten het labo speelt. Bij spullen die je enkel koopt om door te verkopen, voelt afstand doen minder als verlies. Het is dus geen wet, maar een neiging.\n\n## Wat je ermee doet\n\nDenk bij het opruimen of verkopen als een winkelier: wat is dit waard voor iemand anders? Bij aankopen geldt het omgekeerde. Gratis proefperiodes en 'probeer 30 dagen thuis' werken net omdat je het product na een tijdje als het jouwe gaat voelen. Weet dat, en beslis bewust of je het echt wil houden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"60\" y=\"80\" width=\"50\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M110 95 C130 95 130 125 110 125\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"165\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">dezelfde mok</text><path d=\"M180 180 L340 180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"100\" width=\"50\" height=\"80\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"30;80;80\" keyTimes=\"0;0.5;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"150;100;100\" keyTimes=\"0;0.5;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"225\" y=\"92\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">± $7</text><text x=\"225\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">verkoper</text><rect x=\"280\" y=\"146\" width=\"50\" height=\"34\" fill=\"#06d6a0\"/><text x=\"305\" y=\"138\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">± $3</text><text x=\"305\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">koper</text><text x=\"20\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">bezitten maakt duurder</text></svg>",
+   "quiz": {
+    "q": "Wat toonde de mokkenproef aan?",
+    "o": [
+     "Kopers boden meer dan verkopers vroegen",
+     "Eigenaars vroegen ongeveer het dubbele van wat kopers boden",
+     "Precies de helft van de mokken werd verhandeld"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Kahneman, Knetsch & Thaler 1990 (MIT)",
+     "u": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_et_al_1990_Experimental_tests.pdf"
+    },
+    {
+     "t": "Wikipedia: Endowment effect",
+     "u": "https://en.wikipedia.org/wiki/Endowment_effect"
+    }
+   ],
+   "date": "2026-12-17T05:47:47Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Camerabeelden: omstaanders grijpen in negen op tien ruzies in",
+   "body": "Het 'omstandereffect' zegt dat hoe meer mensen toekijken, hoe kleiner de kans dat iemand helpt. Maar toen onderzoekers 219 echte bewakingsbeelden van ruzies uit het VK, Nederland en Zuid-Afrika bekeken, greep in 9 op de 10 gevallen minstens één omstaander in, gemiddeld bijna vier. Meer omstaanders maakte ingrijpen net waarschijnlijker. Dat verscheen in 2019 in American Psychologist.",
+   "take": "Zie je een conflict op straat? Kijk wie al iets doet en sluit je aan: samen ingrijpen is veiliger en vaak doeltreffend.",
+   "deep": "## Hoe het werkt\n\nHet klassieke omstandereffect komt uit labproeven uit de jaren 1960. Deelnemers hoorden alleen of in groep een noodsituatie, en wie dacht dat anderen meeluisterden, greep minder vaak of trager in. De verklaring: verantwoordelijkheid verdeelt zich over de groep, en iedereen kijkt naar de anderen om te zien of het ernstig is. Maar de kans dat één persoon ingrijpt is iets anders dan de kans dat er iemand ingrijpt. Zelfs als elke omstaander individueel minder geneigd is, kan een grotere groep in totaal toch vaker iemand opleveren die tussenbeide komt.\n\n## Een voorbeeld\n\nOp een zaterdagnacht op de Grote Markt ontstaat een duwpartij. Eén persoon steekt zijn handen tussen de ruziemakers, een tweede trekt iemand weg, een derde praat kalmerend. Dat is precies wat de camera's in het onderzoek zagen: zelden één held, meestal een klein team dat spontaan ontstaat.\n\n## Wat onderzoek zegt\n\nRichard Philpot en collega's analyseerden 219 videobeelden van openbare conflicten in het Verenigd Koninkrijk, Nederland en Zuid-Afrika. In ongeveer 91% van de gevallen deed minstens één omstaander iets om te helpen, met gemiddeld 3,76 tussenkomers per incident. Hoe meer omstaanders aanwezig waren, hoe groter de kans dat iemand ingreep. Het resultaat was vergelijkbaar in de drie landen, ondanks grote verschillen in hoe veilig die steden zijn.\n\n## Nuance of misverstand\n\nHet onderzoek is correlationeel: het toont wat gebeurt, niet waarom. 'Ingrijpen' werd ruim gedefinieerd, ook een kalmerende aanraking telde mee. De beelden hadden geen geluid, dus louter verbale tussenkomsten zijn niet geteld. En het gaat om conflicten in de openbare ruimte, niet om bijvoorbeeld iemand die onwel wordt. Het labo-effect bestaat dus, maar het beeld van de onverschillige massa is te somber.\n\n## Wat je ermee doet\n\nWees niet de enige die twijfelt. Spreek in een noodsituatie één persoon gericht aan: 'U in de blauwe jas, bel 112.' Dat doorbreekt de verdeelde verantwoordelijkheid. En weet dat de kans groot is dat anderen je volgen zodra jij iets doet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"160\" cy=\"110\" r=\"12\" fill=\"#ff6b9d\"/><circle cx=\"200\" cy=\"110\" r=\"12\" fill=\"#ff6b9d\"/><text x=\"180\" y=\"145\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">ruzie</text><circle cx=\"60\" cy=\"60\" r=\"10\" fill=\"#fff\"/><circle cx=\"300\" cy=\"60\" r=\"10\" fill=\"#fff\"/><circle cx=\"60\" cy=\"170\" r=\"10\" fill=\"#fff\"/><circle cx=\"300\" cy=\"170\" r=\"10\" fill=\"#fff\"/><circle r=\"10\" fill=\"#06d6a0\"><animateMotion path=\"M60 60 L165 90\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle r=\"10\" fill=\"#06d6a0\"><animateMotion path=\"M300 60 L195 90\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><circle r=\"10\" fill=\"#06d6a0\"><animateMotion path=\"M300 170 L200 130\" dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">9 op 10 ruzies: iemand grijpt in</text><text x=\"200\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">gemiddeld 3,76 helpers</text></svg>",
+   "quiz": {
+    "q": "Wat vonden onderzoekers op echte bewakingsbeelden?",
+    "o": [
+     "Met meer omstaanders greep er vaker iemand in",
+     "Niemand greep ooit in als er veel mensen waren",
+     "Alleen politie greep in"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "University of Exeter repository",
+     "u": "https://ore.exeter.ac.uk/repository/handle/10871/37604"
+    },
+    {
+     "t": "PsyPost",
+     "u": "https://www.psypost.org/cross-national-cctv-footage-reveals-that-bystanders-intervene-in-9-out-of-10-public-conflicts/"
+    }
+   ],
+   "date": "2026-12-17T05:47:47Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Je eigen naam prikt door het lawaai heen",
+   "body": "Op een druk feest volg je één gesprek en negeer je de rest: het cocktailparty-effect, zo genoemd door Colin Cherry in 1953. Toch hoorde in een proef van Neville Moray (1959) ongeveer een derde van de luisteraars hun eigen naam in de genegeerde boodschap. Latere herhalingen vonden 29 tot 35%. Je brein filtert dus, maar niet blind.",
+   "take": "Wil je iemands aandacht in een rumoerige ruimte? Begin met hun naam, niet met je boodschap.",
+   "deep": "## Hoe het werkt\n\nJe oren vangen alle geluid tegelijk op. Je brein kiest één stroom om te volgen, op basis van richting, toonhoogte en stemkleur. De rest wordt sterk afgezwakt, maar niet helemaal weggegooid. Een deel blijft op de achtergrond verwerkt, zodat belangrijke signalen alsnog kunnen doorbreken. Je eigen naam is zo'n signaal: je hebt hem duizenden keren gehoord en hij is vaak relevant. Toch werkt die doorbraak niet altijd. Of je je naam opvangt, hangt onder meer af van hoeveel aandacht je taak al opslorpt.\n\n## Een voorbeeld\n\nJe staat op een verjaardagsfeest in een volle living en praat met een vriend over voetbal. Achter je hoor je alleen geroezemoes. Plots valt je naam in een ander gesprek en draai je je om, terwijl je van de rest van dat gesprek geen woord weet. Dat is precies het verschijnsel uit het labo.\n\n## Wat onderzoek zegt\n\nColin Cherry liet in 1953 deelnemers twee boodschappen tegelijk horen en er één hardop nazeggen. Van de genegeerde boodschap wisten ze bijna niets, zelfs niet als die van taal wisselde, al merkten ze wel of het een man of vrouw was. Neville Moray stopte in 1959 de naam van de luisteraar in de genegeerde boodschap: ongeveer 33% merkte het. Dat was een kleine groep. Wood en Cowan vonden in 1995 34,6%, en een recentere voorgeregistreerde herhaling van Röer en Cowan kwam op 29%. Een studie van Conway en collega's uit 2001 vond dat vooral mensen met een kleiner werkgeheugen hun naam opmerkten, wellicht omdat ze slechter kunnen negeren.\n\n## Nuance of misverstand\n\nHet beeld dat je je naam 'altijd' hoort, klopt niet: twee op de drie mensen merken hem in die proeven niet op. En wie zijn naam wel hoort, is niet per se aandachtiger; het kan net betekenen dat het filter lekker is.\n\n## Wat je ermee doet\n\nGebruik namen bewust. In een vergadering of klas trekt een naam aandacht beter dan 'mag ik even'. En wil je zelf geconcentreerd werken in een open kantoor: weet dat je filter niet waterdicht is, en kies een stillere plek voor taken die echt focus vragen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"60\" cy=\"110\" r=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"114\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">jij</text><path d=\"M85 110 L300 110\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" from=\"0\" to=\"28\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><text x=\"310\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">gesprek</text><path d=\"M85 70 L300 40 M85 150 L300 180\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.3\"/><text x=\"250\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">geroezemoes</text><text x=\"180\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">je naam!<animate attributeName=\"opacity\" values=\"0;0;1;0\" keyTimes=\"0;0.5;0.6;1\" dur=\"4s\" repeatCount=\"indefinite\"/></text><text x=\"20\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">ongeveer 1 op 3 hoort zijn naam</text></svg>",
+   "quiz": {
+    "q": "Hoeveel luisteraars merkten in Morays proef hun naam op in de genegeerde boodschap?",
+    "o": [
+     "Bijna iedereen",
+     "Ongeveer een derde",
+     "Niemand"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Conway e.a. 2001 (University of Missouri)",
+     "u": "https://memory.psych.missouri.edu/assets/doc/articles/2001/conway-et-al-pbr-2001.pdf"
+    },
+    {
+     "t": "Wikipedia: Cocktail party effect",
+     "u": "https://en.wikipedia.org/wiki/Cocktail_party_effect"
+    }
+   ],
+   "date": "2026-12-17T05:47:47Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Kleuters sloegen een pop omdat ze het zagen",
+   "body": "In 1961 liet Albert Bandura kleuters van de Stanford-kinderopvang kijken hoe een volwassene een opblaasbare Bobo-pop sloeg, schopte en met een hamer bewerkte. Daarna mochten de kinderen zelf spelen. Wie het agressieve voorbeeld had gezien, deed het vaak na. Kinderen leren dus ook door te kijken, zonder beloning of straf.",
+   "take": "Wil je dat kinderen (of collega's) iets anders doen? Toon het gedrag zelf, want je wordt gekopieerd, ook als je het niet zegt.",
+   "deep": "## Hoe het werkt\n\nVoor Bandura dachten veel psychologen dat leren vooral gebeurt via beloning en straf: je doet iets, het levert iets op, en je herhaalt het. Bandura stelde dat mensen ook leren door observatie. Je ziet iemand iets doen, onthoudt hoe het ging, en voert het later zelf uit als de situatie zich voordoet. Of je het doet, hangt mee af van wat je bij het voorbeeld ziet gebeuren: wordt de voorbeeldfiguur beloond of gestraft? Dat idee groeide uit tot de sociale-leertheorie.\n\n## Een voorbeeld\n\nEen peuter die ziet hoe papa vloekt als hij zijn duim raakt met de hamer, gebruikt een week later hetzelfde woord als zijn blokkentoren omvalt. Niemand heeft het hem aangeleerd of beloond. Hij heeft het gewoon gezien, onthouden en toegepast.\n\n## Wat onderzoek zegt\n\nIn de proef van 1961 werden kinderen verdeeld over drie groepen: een agressief voorbeeld, een rustig voorbeeld of geen voorbeeld. In de agressieve groep sloeg een volwassene de pop, gooide ze in de lucht en sloeg met een speelgoedhamer op haar gezicht. Volgens de Association for Psychological Science gedroegen kinderen die dat zagen zich nadien vaak ook agressief tegen Bobo. In een vervolgonderzoek uit 1963 vergeleek Bandura een echt voorbeeld met een gefilmd of tekenfilmvoorbeeld. Zijn werk daagde het behavioristische idee uit dat beloning en straf nodig zijn om te leren.\n\n## Nuance of misverstand\n\nCritici wijzen erop dat een Bobo-pop ontworpen is om tegen te slaan: is dat echt agressie of gewoon spelen zoals bedoeld? Het ging ook om een korte meting meteen na de observatie, in een kunstmatige situatie. De proef bewijst dus niet rechtstreeks dat gewelddadige films of games kinderen gewelddadig maken; dat is een veel complexere vraag.\n\n## Wat je ermee doet\n\nWees je bewust van je rol als voorbeeld, thuis en op het werk. Wie wil dat een team rustig feedback geeft, moet het zelf eerst tonen. En als je een nieuwe vaardigheid wil leren, kijk dan bewust naar iemand die het goed doet, liefst stap voor stap.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"60\" width=\"130\" height=\"110\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"95\" y=\"50\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">1. kijken</text><rect x=\"200\" y=\"60\" width=\"130\" height=\"110\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"265\" y=\"50\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">2. nadoen</text><g><ellipse cx=\"120\" cy=\"125\" rx=\"14\" ry=\"24\" fill=\"#ff6b9d\"/><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 120 150;-15 120 150;0 120 150\" dur=\"2s\" repeatCount=\"indefinite\"/></g><circle cx=\"70\" cy=\"110\" r=\"10\" fill=\"#fff\"/><path d=\"M70 120 L70 150\" stroke=\"#fff\" stroke-width=\"2\"/><g opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.5;0.6;1\" dur=\"4s\" repeatCount=\"indefinite\"/><ellipse cx=\"290\" cy=\"125\" rx=\"14\" ry=\"24\" fill=\"#ff6b9d\"/><circle cx=\"245\" cy=\"120\" r=\"8\" fill=\"#ffd166\"/><path d=\"M245 128 L245 150\" stroke=\"#ffd166\" stroke-width=\"2\"/></g><path d=\"M165 115 L190 115\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M188 110 L198 115 L188 120 Z\" fill=\"#06d6a0\"/><text x=\"20\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">leren zonder beloning of straf</text></svg>",
+   "quiz": {
+    "q": "Wat toonde Bandura's Bobo-proef vooral aan?",
+    "o": [
+     "Kinderen leren alleen door beloning",
+     "Kinderen leren gedrag ook door te observeren",
+     "Agressie is volledig aangeboren"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Association for Psychological Science",
+     "u": "https://www.psychologicalscience.org/publications/observer/obsonline/bandura-and-bobo.html"
+    },
+    {
+     "t": "EBSCO Research Starters",
+     "u": "https://www.ebsco.com/research-starters/health-and-medicine/bobo-doll-experiment"
+    }
+   ],
+   "date": "2026-12-17T05:47:47Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Hoge verwachtingen van leerkrachten doen minder wonderen",
+   "body": "In 1968 beweerden Robert Rosenthal en Lenore Jacobson dat leerlingen die leerkrachten als 'bloeiers' voorgesteld kregen, in IQ vooruitgingen: het Pygmalion-effect. Maar de data kregen zware kritiek. Een overzicht van 18 experimenten (Raudenbush, 1984) vond geen effect als leerkrachten hun klas al twee weken kenden. Verwachtingen werken wel, maar meestal klein en tijdelijk.",
+   "take": "Geef iemand vertrouwen, maar reken niet op een wondermiddel: concrete feedback en oefening doen meer dan alleen geloven in iemand.",
+   "deep": "## Hoe het werkt\n\nHet idee achter het Pygmalion-effect is een zichzelf waarmakende voorspelling. Een leerkracht verwacht veel van een leerling en gaat, vaak onbewust, anders met die leerling om: meer aandacht, warmere reacties, moeilijkere vragen, meer tijd om te antwoorden. De leerling pikt die signalen op en presteert beter, waardoor de verwachting uitkomt. Omgekeerd kunnen lage verwachtingen leerlingen afremmen. Het mechanisme is plausibel en kleine effecten zijn in onderzoek ook teruggevonden.\n\n## Een voorbeeld\n\nIn het eerste studiejaar krijgt een juf te horen dat drie kinderen uit haar klas 'laatbloeiers' zijn die dit jaar gaan openbloeien. Ze roept hen misschien net iets vaker op en geeft net iets meer complimenten. Of dat genoeg is om hun IQ te verhogen, is precies de vraag waar de discussie over gaat.\n\n## Wat onderzoek zegt\n\nRosenthal en Jacobson gaven leerkrachten in een Amerikaanse lagere school namen van zogenaamd veelbelovende leerlingen, die in werkelijkheid willekeurig gekozen waren. In het eerste en tweede leerjaar zagen ze grotere IQ-stijgingen bij die leerlingen. Critici zoals Robert Thorndike en Richard Snow wezen op vreemde testscores en mogelijke regressie naar het gemiddelde. Stephen Raudenbush voegde in 1984 achttien experimenten samen: kenden leerkrachten hun leerlingen al twee weken, dan was het effect van de valse verwachting bijna nul. Een overzicht van 35 jaar onderzoek uit 2005 besloot dat zulke voorspellingen in de klas voorkomen, maar meestal klein en tijdelijk zijn.\n\n## Nuance of misverstand\n\nDat het IQ-effect zwak is, betekent niet dat verwachtingen er niet toe doen. Leerkrachten schatten leerlingen vaak vrij accuraat in, en dan versterken verwachtingen vooral wat er al was. Het verhaal van het 'magische' Pygmalion-effect is ook een vroeg voorbeeld van een replicatieprobleem in de psychologie.\n\n## Wat je ermee doet\n\nToon vertrouwen, maar maak het concreet: duidelijke doelen, uitdagende taken en regelmatige feedback. Ben je zelf leidinggevende of ouder, let dan op hoe je verschillend reageert op wie je 'sterk' of 'zwak' vindt. Kleine verschillen in kansen stapelen zich op, ook als ze geen IQ-wonder opleveren.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 180 L330 180 M40 180 L40 30\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"48\" y=\"36\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">effect</text><rect x=\"80\" y=\"60\" width=\"60\" height=\"120\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"110\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">1968-claim</text><rect x=\"220\" y=\"160\" width=\"60\" height=\"20\" fill=\"#06d6a0\"><animate attributeName=\"height\" values=\"120;20;20\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"60;160;160\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"250\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">latere studies</text><text x=\"170\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">klein en tijdelijk</text></svg>",
+   "quiz": {
+    "q": "Wat vond Raudenbush (1984) als leerkrachten hun klas al twee weken kenden?",
+    "o": [
+     "Een verdubbeling van het effect",
+     "Een effect van ongeveer 20 IQ-punten",
+     "Bijna geen effect van de valse verwachting"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Pygmalion in the Classroom",
+     "u": "https://en.wikipedia.org/wiki/Pygmalion_in_the_Classroom"
+    },
+    {
+     "t": "Raudenbush 1984 (gwern.net)",
+     "u": "https://gwern.net/doc/statistics/bias/1984-raudenbush.pdf"
+    }
+   ],
+   "date": "2026-12-17T05:47:47Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Vijf procent opslag voelt beter dan twee, onterecht",
+   "body": "Ann krijgt 2% loonsverhoging in een jaar zonder inflatie. Barbara krijgt 5% bij 4% inflatie. Economisch gaat Ann erop vooruit, Barbara amper. In een studie van Shafir, Diamond en Tversky (1997) zag 71% dat ook zo, maar 64% dacht dat Barbara gelukkiger was. Die focus op nominale bedragen heet geldillusie.",
+   "take": "Trek bij elke loonsverhoging of spaarrente de inflatie af: alleen wat overblijft, is echte vooruitgang.",
+   "deep": "## Hoe het werkt\n\nGeld heeft twee gezichten. Het nominale bedrag staat op je loonbrief of rekening. De reële waarde is wat je ermee kunt kopen. Als prijzen stijgen, daalt de reële waarde van hetzelfde nominale bedrag. Onze intuïtie kijkt vooral naar het nominale cijfer, omdat dat zichtbaar is en makkelijk te vergelijken. Een stijging van 5% voelt als vooruitgang, ook als de prijzen in je winkelkar met 4% stegen. Economen noemen die neiging geldillusie: je laat je leiden door de getallen in plaats van door de koopkracht.\n\n## Een voorbeeld\n\nJe spaarrekening brengt 2% op en je ziet je saldo groeien. Maar als de inflatie 3,7% is, kun je na een jaar minder kopen met je spaargeld dan vandaag. In België speelt nog iets: de automatische loonindexering. Die beschermt je koopkracht, maar een indexsprong van enkele procenten voelt vaak als 'opslag', terwijl hij vooral de prijsstijging inhaalt.\n\n## Wat onderzoek zegt\n\nEldar Shafir, Peter Diamond en Amos Tversky publiceerden hun studie in 1997 in het Quarterly Journal of Economics. Ze legden mensen het scenario van Ann en Barbara voor. Gevraagd wie er economisch beter aan toe was, koos 71% voor Ann. Een andere groep moest zeggen wie gelukkiger was, en daar koos 64% voor Barbara. De auteurs stellen dat mensen tegelijk nominaal en reëel denken, en dat het nominale beeld vaak de doorslag geeft. Een replicatie door Ziano en collega's uit 2021 met 604 deelnemers bevestigde de belangrijkste resultaten.\n\n## Nuance of misverstand\n\nNiet alle economen vinden geldillusie even belangrijk. Sommigen stellen dat mensen bij grote beslissingen wel in reële termen denken. En nominale bedragen zijn niet onbelangrijk: leningen en huurcontracten staan in vaste euro's. Daardoor maakt onverwachte inflatie je schulden net lichter.\n\n## Wat je ermee doet\n\nVergelijk een spaarrente of loonsverhoging altijd met de inflatie van dat jaar. Bij beleggingen kijk je naar het reële rendement. En bij onderhandelingen over je loon: vraag wat er na indexering overblijft, dat is je echte stap vooruit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"70\" y=\"30\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Ann</text><text x=\"250\" y=\"30\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Barbara</text><path d=\"M20 180 L340 180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"40\" y=\"140\" width=\"60\" height=\"40\" fill=\"#06d6a0\"/><text x=\"70\" y=\"132\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">+2% loon</text><text x=\"70\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">0% inflatie</text><rect x=\"190\" y=\"80\" width=\"50\" height=\"100\" fill=\"#ffd166\"/><text x=\"215\" y=\"72\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">+5% loon</text><rect x=\"250\" y=\"100\" width=\"50\" height=\"80\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"275\" y=\"92\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">-4%</text><text x=\"250\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">reëel: +1%</text><text x=\"140\" y=\"110\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">reëel: +2%</text></svg>",
+   "quiz": {
+    "q": "Wie gaat er reëel het meest op vooruit?",
+    "o": [
+     "Ann, met 2% opslag zonder inflatie",
+     "Barbara, met 5% opslag bij 4% inflatie",
+     "Beiden evenveel"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Shafir, Diamond & Tversky 1997 (IDEAS/RePEc)",
+     "u": "https://ideas.repec.org/a/oup/qjecon/v112y1997i2p341-374..html"
+    },
+    {
+     "t": "Ziano e.a. 2021 (ResearchGate)",
+     "u": "https://www.researchgate.net/publication/347353167_Revisiting_Money_Illusion_Replication_and_Extension_of_Shafir_et_al_1997"
+    }
+   ],
+   "date": "2026-12-17T05:47:47Z"
   }
  ],
  "dives": []
