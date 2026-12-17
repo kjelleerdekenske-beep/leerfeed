@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:55:22Z",
+ "updated": "2026-12-17T06:00:00Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -1120,7 +1120,373 @@
     }
    ],
    "date": "2026-12-17T05:55:22Z"
+  },
+  {
+   "cat": "taal",
+   "title": "De beurs-beer verkocht een huid die hij niet had",
+   "body": "Een 'bear market' is een dalende beurs, een 'bull market' een stijgende. De beer komt van een oud spreekwoord: verkoop de berenhuid niet voor je de beer gevangen hebt. In het 18de-eeuwse Londen heetten speculanten die aandelen verkochten die ze nog niet bezaten 'bearskin jobbers'. De stier kwam er vermoedelijk gewoon bij als tegenhanger.",
+   "take": "Het verhaal van stier die omhoog stoot en beer die omlaag slaat, is een achteraf bedachte ezelsbrug, geen oorsprong.",
+   "deep": "## Hoe het werkt\n\nWie op de beurs gokt op een daling, kan aandelen verkopen die hij nog niet bezit, en ze later goedkoper terugkopen om te leveren. Vandaag heet dat short gaan. In het Londen van de vroege 18de eeuw deden handelaars dat al. Ze verkochten in feite de huid van een beer die ze nog moesten vangen: een verwijzing naar een bekend spreekwoord. Die handelaars heetten 'bearskin jobbers', groothandelaars in berenhuiden. Later werd dat ingekort tot 'bears', en een dalende markt werd een 'bear market'. Waarom de stier de tegenhanger werd, is minder duidelijk. Een gangbare verklaring is dat 'bull' gewoon goed klonk naast 'bear', als alliteratie.\n\n## Een voorbeeld\n\nIn het Nederlands hebben we hetzelfde spreekwoord: 'Je moet de huid niet verkopen voor de beer geschoten is.' Wie dus in het nieuws leest dat beleggers 'bearish' zijn, kan het onthouden als: ze verkopen alvast de huid, ze verwachten lagere prijzen.\n\n## Wat onderzoek zegt\n\nMerriam-Webster legt uit dat de uitdrukking 'to sell the bearskin' en de naam 'bearskin jobber' al in de 18de eeuw in gebruik waren. Volgens dezelfde bron verscheen 'bull' kort na 'bear' in de beurswereld. Een vroege vermelding van de beer wordt toegeschreven aan The Tatler uit 1709, en 'bull' zou rond 1714 opduiken. Het Amerikaanse radioprogramma Marketplace meldt dat er weinig historisch bewijs is voor welke theorie over de stier dan ook. De website Word Origins stelt dat 'bull' wellicht gewoon ontstond als klankpartner van 'bear'.\n\n## Nuance of misverstand\n\nDe populaire uitleg dat een stier zijn hoorns omhoog stoot en een beer met zijn klauw omlaag slaat, is een handige ezelsbrug, maar volgens woordkenners niet de oorsprong. Ook het verhaal dat de termen komen van de banken Barings en Bulteel klopt niet: die banken werden pas opgericht toen de woorden al in gebruik waren.\n\n## Wat je ermee doet\n\nOnthoud: bear is verwachten dat prijzen dalen, bull is verwachten dat ze stijgen. En kijk bij woordverklaringen altijd of ze bewezen zijn of gewoon goed klinken. Een mooi beeld is nog geen bewijs.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 180 L330 180\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M30 60 L90 90 L140 80 L200 140 L250 130 L330 170\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"360\" stroke-dashoffset=\"360\"><animate attributeName=\"stroke-dashoffset\" values=\"360;0;0\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"240\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">bear: daling</text><rect x=\"40\" y=\"120\" width=\"70\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"75\" y=\"138\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">berenhuid</text><text x=\"75\" y=\"152\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">verkocht</text><circle cx=\"160\" cy=\"40\" r=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"><animate attributeName=\"opacity\" values=\"1;0.2;1\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"44\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">beer nog niet gevangen</text><text x=\"30\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">18de-eeuws Londen: bearskin jobbers</text></svg>",
+   "quiz": {
+    "q": "Waar komt de 'beer' in 'bear market' vandaan?",
+    "o": [
+     "Beren slaan met hun klauw naar beneden",
+     "Een bank met de naam Barings",
+     "Het spreekwoord over de berenhuid verkopen voor je de beer hebt"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Merriam-Webster",
+     "u": "https://www.merriam-webster.com/words-at-play/the-origins-of-the-bear-and-bull-in-the-stock-market"
+    },
+    {
+     "t": "Marketplace",
+     "u": "https://www.marketplace.org/story/2014/03/04/bears-bulls-and-bs"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Wie een CAPTCHA oploste, digitaliseerde vroeger een krant",
+   "body": "Een CAPTCHA test of je een mens bent, met kronkelige letters die computers toen slecht lazen. Luis von Ahn van Carnegie Mellon bedacht de term mee. Met reCAPTCHA (2007) toonde hij ook woorden uit ingescande teksten die software niet kon lezen. De New York Times was de eerste klant. Google kocht reCAPTCHA in 2009 en gebruikte het voor boeken.",
+   "take": "Gratis online diensten laten je vaak meewerken: vraag je af welk werk je eigenlijk levert als je een test oplost.",
+   "deep": "## Hoe het werkt\n\nCAPTCHA staat voor Completely Automated Public Turing test to tell Computers and Humans Apart. Het idee: geef een taak die mensen makkelijk vinden en computers moeilijk, zoals vervormde letters lezen. Lukt het, dan ben je waarschijnlijk een mens, en mag je een account aanmaken of een formulier versturen. Zo houd je bots tegen die massaal spam versturen of tickets opkopen. ReCAPTCHA voegde een slimme laag toe. Het toonde twee woorden: één waarvan de computer het antwoord kende, als controle, en één uit een oud ingescand document dat tekstherkenningssoftware niet kon lezen. Als genoeg mensen dat tweede woord op dezelfde manier typten, werd dat het antwoord. Zo werkten miljoenen internetgebruikers, zonder het te weten, mee aan het digitaliseren van archieven.\n\n## Een voorbeeld\n\nJe wil concerttickets kopen en moet eerst twee bibberige woorden overtypen. Het ene was een controlewoord, het andere misschien een woord uit een krant uit 1908 met vlekken en vervaagde inkt. Jouw antwoord hielp mee om die oude pagina doorzoekbaar te maken.\n\n## Wat onderzoek zegt\n\nVolgens Carnegie Mellon University en NPR bedacht Luis von Ahn reCAPTCHA om het gigantische aantal opgeloste CAPTCHA's een nuttig doel te geven. Wikipedia geeft 27 mei 2007 als lanceerdatum. De New York Times werd de eerste klant; een eerste test gebruikte gescande artikels uit 1860, 1865, 1908, 1935 en 1970. Binnen enkele maanden werden twintig jaargangen van de krant gedigitaliseerd. Google kocht reCAPTCHA in september 2009 en zette het in voor het digitaliseren van boeken.\n\n## Nuance of misverstand\n\nVon Ahn was niet de enige die rond die tijd zulke tests ontwikkelde. En moderne versies vragen zelden nog om woorden: ze kijken vaak naar je muisbewegingen en surfgedrag, of laten je foto's van verkeerslichten aanklikken. Computers kunnen intussen vervormde tekst beter lezen dan veel mensen.\n\n## Wat je ermee doet\n\nZie CAPTCHA's als ruilhandel: je krijgt toegang, de aanbieder krijgt bescherming en soms gegevens of werk. Wie een website bouwt, kiest best een toegankelijke variant, want mensen met een visuele beperking struikelen over kronkelige letters.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"50\" width=\"130\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"95\" y=\"80\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">controle</text><rect x=\"190\" y=\"50\" width=\"140\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"260\" y=\"80\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">oud woord</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M260 105 L260 150\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><rect x=\"200\" y=\"150\" width=\"120\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"260\" y=\"175\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">gedigitaliseerd archief</text><text x=\"40\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">juist = je bent mens</text><text x=\"40\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">tweede woord =</text><text x=\"40\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">gratis hulp</text><text x=\"20\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">twee woorden, twee doelen</text></svg>",
+   "quiz": {
+    "q": "Wat deed reCAPTCHA met het tweede woord dat je intypte?",
+    "o": [
+     "Het hielp oude gescande teksten digitaliseren",
+     "Het werd gebruikt als wachtwoord",
+     "Het werd weggegooid"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Carnegie Mellon University",
+     "u": "https://www.cs.cmu.edu/news/2007/carnegie-mellon-project-boosts-book-digitization-effortsystem-improves-internet-security-and"
+    },
+    {
+     "t": "Wikipedia: reCAPTCHA",
+     "u": "https://en.wikipedia.org/wiki/ReCAPTCHA"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je usb-stick bewaart bits als opgesloten elektronen",
+   "body": "Flashgeheugen, in je gsm, usb-stick en SSD, werd bedacht door Fujio Masuoka bij Toshiba en voorgesteld in 1984. Elke cel is een transistor met een extra 'zwevende' poort, volledig omringd door isolatie. Elektronen die je daarop zet, blijven jaren zitten zonder stroom. Het nadeel: elke schrijfbeurt beschadigt de isolatie een beetje, dus cellen slijten.",
+   "take": "Laat op je gsm of laptop wat opslagruimte vrij: zo kan het geheugen schrijfwerk spreiden en slijt het trager.",
+   "deep": "## Hoe het werkt\n\nEen gewone transistor is een schakelaar: een spanning op de stuurpoort laat stroom door of niet. Een flashcel heeft daartussen nog een poort, de zwevende poort, die nergens elektrisch mee verbonden is en volledig omringd is door een dun laagje oxide. Met een hoge spanning duw je elektronen door dat isolerende laagje naar de zwevende poort. Daar zitten ze gevangen. Hun lading verandert hoe makkelijk de transistor schakelt, en dat verschil lees je uit als een 0 of een 1. Omdat de elektronen nergens heen kunnen, blijft de informatie bewaard zonder stroom. Wissen gebeurt in blokken tegelijk, en daar komt de naam 'flash' vandaan: in een flits.\n\n## Een voorbeeld\n\nJe maakt een foto met je gsm. In een fractie van een seconde worden miljarden cellen geladen of ontladen. Zet je je gsm een maand uit, dan is de foto er nog. Bij een oude usb-stick die jaren in een lade lag, kan dat anders zijn: geladen cellen lekken heel traag hun elektronen.\n\n## Wat onderzoek zegt\n\nVolgens IEEE Spectrum en Wikipedia stelde Masuoka zijn ontwerp in 1984 voor op de IEEE International Electron Devices Meeting; de NAND-variant volgde in 1987. Toshiba bracht in 1989 zijn eerste NAND-flash op de markt. Masuoka's vondst was om elke cel tot één transistor te herleiden, wat de oppervlakte per bit ongeveer halveerde. Doordat lading telkens door het oxide gaat, slijt dat. De levensduur varieert van ongeveer 100.000 schrijfcycli voor cellen met één bit tot zo'n 1.000 voor cellen die vier bits opslaan.\n\n## Nuance of misverstand\n\nDat flash slijt, betekent niet dat je SSD snel stuk gaat. Een controller spreidt schrijfwerk over alle cellen, wear leveling, en corrigeert fouten. Voor gewone gebruikers houdt een SSD doorgaans vele jaren. Wie data echt lang wil bewaren, maakt wel back-ups op meerdere plaatsen.\n\n## Wat je ermee doet\n\nBewaar belangrijke foto's nooit alleen op één usb-stick of geheugenkaart in de lade. Zet ze op minstens twee plaatsen, bijvoorbeeld een externe schijf en een cloudopslag, en controleer af en toe of ze nog openen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"60\" y=\"150\" width=\"240\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"170\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">kanaal</text><rect x=\"110\" y=\"110\" width=\"140\" height=\"25\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"270\" y=\"127\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">zwevende poort</text><rect x=\"110\" y=\"60\" width=\"140\" height=\"25\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"270\" y=\"77\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">stuurpoort</text><path d=\"M100 100 L260 100 M100 143 L260 143\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text x=\"20\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">isolatie</text><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M150 165 L150 122\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M200 165 L200 122\" dur=\"2s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><text x=\"20\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">elektronen opgesloten = een bit</text></svg>",
+   "quiz": {
+    "q": "Waarom blijft data in flashgeheugen bewaard zonder stroom?",
+    "o": [
+     "Een kleine batterij houdt de cellen gevoed",
+     "Elektronen zitten opgesloten op een geïsoleerde zwevende poort",
+     "De data wordt magnetisch opgeslagen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "IEEE Spectrum",
+     "u": "https://spectrum.ieee.org/chip-hall-of-fame-toshiba-nand-flash-memory"
+    },
+    {
+     "t": "Wikipedia: Flash memory",
+     "u": "https://en.wikipedia.org/wiki/Flash_memory"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een NFC-sticker heeft geen batterij en toch antwoordt hij",
+   "body": "NFC, waarmee je contactloos betaalt of een sticker uitleest, werkt op 13,56 megahertz via magnetische koppeling tussen twee spoeltjes. De lezer, bijvoorbeeld je gsm, maakt een magnetisch veld. Een passieve tag haalt daar genoeg energie uit om zijn chipje op te starten en te antwoorden, door het veld licht te verstoren. Daarom werkt het maar op enkele centimeters.",
+   "take": "Houd je bankkaart of gsm vlak tegen de terminal en stil: NFC werkt maar over enkele centimeters.",
+   "deep": "## Hoe het werkt\n\nIn de lezer zit een spoel waar wisselstroom door loopt van 13,56 miljoen trillingen per seconde. Die spoel maakt een snel wisselend magnetisch veld rond zich. Komt een tag met een eigen spoeltje in dat veld, dan wekt het veld daar een kleine stroom op, net zoals bij een transformator of een draadloze lader. De spoel van de tag is zo afgestemd dat ze precies op 13,56 megahertz resoneert, om zoveel mogelijk energie op te vangen. Met die stroom start het chipje op. Om te antwoorden zendt het niet zelf, maar verandert het hoeveel energie het uit het veld haalt. De lezer merkt die kleine schommelingen op en leest ze als bits. Omdat magnetische velden heel snel zwakker worden met de afstand, werkt dit enkel van dichtbij.\n\n## Een voorbeeld\n\nJe houdt je bankkaart tegen de betaalterminal in de bakkerij. De terminal is de lezer, je kaart de passieve tag zonder batterij. Je hoort een piepje en de betaling is rond. Met een gsm kun je ook zelf lezen: op sommige museumbordjes of fietsdeelstations zit een NFC-sticker die een webpagina opent.\n\n## Wat onderzoek zegt\n\nTechnische documentatie van STMicroelectronics beschrijft NFC als communicatie via inductieve koppeling op 13,56 MHz, een vrij gebruikte frequentieband. In passieve modus genereert de lezer het veld en antwoordt de tag door belastingsmodulatie, het licht verstoren van dat veld. Leveranciersuitleg van Mouser beschrijft hoe de stroom die het veld in de antenne opwekt genoeg is om de chip te voeden. Het bereik bedraagt typisch enkele centimeters, afhankelijk van de grootte en oriëntatie van de antennes.\n\n## Nuance of misverstand\n\nDat het bereik klein is, maakt NFC veiliger, maar niet onkwetsbaar. Onderzoekers toonden aanvallen met doorgeefapparaten die het signaal over grotere afstand doorsturen. Banken beperken daarom het bedrag dat je zonder pincode kunt betalen.\n\n## Wat je ermee doet\n\nHapert contactloos betalen, haal je kaart dan uit een volle portefeuille met andere kaarten: twee tags tegelijk kunnen elkaar storen. En leg je gsm met de achterkant tegen de lezer, want daar zit meestal de NFC-spoel.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"60\" width=\"90\" height=\"110\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"75\" y=\"190\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">lezer</text><circle cx=\"75\" cy=\"115\" r=\"18\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><g fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><circle cx=\"75\" cy=\"115\" r=\"30\"><animate attributeName=\"r\" values=\"25;90\" dur=\"2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"75\" cy=\"115\" r=\"30\"><animate attributeName=\"r\" values=\"25;90\" dur=\"2s\" begin=\"1s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"2s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle></g><rect x=\"160\" y=\"95\" width=\"60\" height=\"40\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"190\" y=\"155\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">tag</text><text x=\"240\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">geen batterij:</text><text x=\"240\" y=\"116\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">energie uit</text><text x=\"240\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">het veld</text><text x=\"20\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">13,56 MHz, enkele centimeters</text></svg>",
+   "quiz": {
+    "q": "Hoe krijgt een passieve NFC-tag zijn energie?",
+    "o": [
+     "Uit een piepkleine batterij",
+     "Uit zonlicht",
+     "Uit het magnetisch veld van de lezer"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "STMicroelectronics NFC-gids",
+     "u": "https://www.st.com/resource/ja/technical_note/dm00190233-st25-nfc-guide-stmicroelectronics.pdf"
+    },
+    {
+     "t": "Mouser",
+     "u": "https://ar.mouser.com/applications/rfid-gains-traction"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Moore voorspelde eerst een verdubbeling per jaar",
+   "body": "In april 1965 schreef Gordon Moore in het tijdschrift Electronics dat het aantal onderdelen op een chip elk jaar zou verdubbelen, tien jaar lang. Hij voorspelde 65.000 onderdelen per chip in 1975. Dat jaar stelde hij zijn regel bij naar een verdubbeling om de twee jaar. De naam 'wet van Moore' kwam van ingenieur Carver Mead.",
+   "take": "Gebruik de wet van Moore als trend, niet als natuurwet: ze beschrijft wat ingenieurs haalden, niet wat moet gebeuren.",
+   "deep": "## Hoe het werkt\n\nEen chip bestaat uit transistoren: piepkleine schakelaars. Hoe kleiner je ze maakt, hoe meer er op hetzelfde stukje silicium passen, hoe sneller en zuiniger ze vaak werken en hoe goedkoper elke transistor wordt. Moore keek in 1965 naar een handvol datapunten van de jonge chipindustrie en zag dat het aantal onderdelen op de meest geavanceerde chips elk jaar ruwweg verdubbelde. Hij trok die lijn door. Zijn voorspelling werd een doel voor de hele industrie: fabrikanten plannen hun nieuwe productieprocessen zodat ze het tempo bijhouden. Zo werd de 'wet' deels een zichzelf waarmakende voorspelling.\n\n## Een voorbeeld\n\nVerdubbelen gaat snel. Begin met 1 en verdubbel 20 keer: je zit boven een miljoen. Een gsm van vandaag bevat miljarden transistoren, terwijl de eerste microprocessor uit 1971 er een paar duizend had. Dat is waarom je oude computer van vijftien jaar geleden nu traag aanvoelt naast je nieuwe telefoon.\n\n## Wat onderzoek zegt\n\nMoores artikel 'Cramming More Components onto Integrated Circuits' verscheen op 19 april 1965 in Electronics. Volgens het Computer History Museum voorspelde hij een jaarlijkse verdubbeling voor de volgende tien jaar en 65.000 onderdelen per chip in 1975. In 1975 stelde hij op een IEEE-conferentie zijn tempo bij naar een verdubbeling om de twee jaar, onder meer omdat er meer microprocessoren kwamen, die minder dicht gepakt zijn dan geheugenchips. Intel stelt dat een geheugenchip uit 1975 65.536 onderdelen telde; IEEE Spectrum is kritischer en spreekt van zo'n 32.000. De term 'Moore's law' wordt toegeschreven aan Carver Mead.\n\n## Nuance of misverstand\n\nHet is geen natuurwet, maar een waarneming over een industrie. Het tempo is de voorbije jaren vertraagd, omdat transistoren zo klein worden dat natuurkundige grenzen en kosten zwaar doorwegen. Fabrikanten zoeken nu winst via slimme chipontwerpen, gestapelde lagen en gespecialiseerde chips.\n\n## Wat je ermee doet\n\nVerwacht niet dat elke nieuwe gsm of laptop dubbel zo snel is als de vorige: de grote sprongen zijn kleiner geworden. Kijk daarom bij aankopen meer naar wat je echt nodig hebt dan naar het nieuwste model.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 190 L330 190 M40 190 L40 30\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"48\" y=\"36\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">transistoren</text><text x=\"270\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">tijd</text><rect x=\"60\" y=\"182\" width=\"20\" height=\"8\" fill=\"#06d6a0\"/><rect x=\"100\" y=\"174\" width=\"20\" height=\"16\" fill=\"#06d6a0\"/><rect x=\"140\" y=\"158\" width=\"20\" height=\"32\" fill=\"#06d6a0\"/><rect x=\"180\" y=\"126\" width=\"20\" height=\"64\" fill=\"#06d6a0\"/><rect x=\"220\" y=\"62\" width=\"20\" height=\"128\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;128;128\" keyTimes=\"0;0.5;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"190;62;62\" keyTimes=\"0;0.5;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"250\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">x2 per</text><text x=\"250\" y=\"86\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">twee jaar</text><text x=\"20\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">verdubbelen gaat razendsnel</text></svg>",
+   "quiz": {
+    "q": "Wat voorspelde Moore oorspronkelijk in 1965?",
+    "o": [
+     "Een verdubbeling per jaar, tien jaar lang",
+     "Een verdubbeling per tien jaar",
+     "Dat chips nooit kleiner zouden worden"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Computer History Museum",
+     "u": "https://www.computerhistory.org/siliconengine/moores-law-predicts-the-future-of-integrated-circuits/"
+    },
+    {
+     "t": "IEEE Spectrum",
+     "u": "https://spectrum.ieee.org/the-multiple-lives-of-moores-law"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Doe alsof je project al mislukt is",
+   "body": "Bij een pre-mortem stel je je team één vraag: het is een jaar later en ons project is volledig mislukt, wat ging er fout? Psycholoog Gary Klein beschreef de methode in 2007 in Harvard Business Review. Ze steunt op onderzoek uit 1989: wie zich inbeeldt dat iets al gebeurd is, vindt ongeveer 30% meer redenen voor de uitkomst.",
+   "take": "Begin je volgende project met tien minuten: iedereen schrijft stil op waarom het mislukt is. Bespreek daarna de top drie.",
+   "deep": "## Hoe het werkt\n\nTijdens het plannen is een team meestal optimistisch. Wie twijfels heeft, zwijgt vaak om geen spelbreker te zijn, zeker tegenover een enthousiaste leidinggevende. Een gewone risicoanalyse vraagt: wat zou er kunnen misgaan? Een pre-mortem draait dat om: het is misgegaan, vertel waarom. Door de mislukking als feit voor te stellen, wordt kritiek geen negativisme maar een opdracht. Je brein kan bovendien makkelijker een verklaring bedenken voor iets dat 'gebeurd' is dan voor iets dat misschien gebeurt. Iedereen schrijft eerst alleen zijn redenen op, daarna overloopt het team ze en past het plan aan.\n\n## Een voorbeeld\n\nEen Vlaamse sportclub plant een nieuw zomerkamp. In de pre-mortem zegt de penningmeester: 'We hebben te laat geprijsd, de inschrijvingen kwamen pas binnen na de vakantie.' Een trainer: 'Twee begeleiders vielen af en we hadden geen reserve.' Dat zijn concrete risico's die anders niemand had gemeld. De club zet de inschrijvingen vroeger open en zoekt twee reservekrachten.\n\n## Wat onderzoek zegt\n\nGary Klein publiceerde 'Performing a Project Premortem' in september 2007 in Harvard Business Review. Hij baseerde zich op onderzoek van Deborah Mitchell, Jay Russo en Nancy Pennington uit 1989 naar 'prospective hindsight', vooruitblikkend terugkijken. Volgens samenvattingen verhoogde het inbeelden dat een gebeurtenis al plaatsvond het vermogen om redenen te bedenken voor de uitkomst met ongeveer 30%. Klein meldde later dat de pre-mortem overmoed sterker verminderde dan andere kritische technieken die hij testte, al komt dat uit zijn eigen werk.\n\n## Nuance of misverstand\n\nEen pre-mortem garandeert geen succes, en het is geen excuus om eindeloos te piekeren. Het werkt vooral als er nog iets aan het plan kan veranderen. Doe je het pas als alles vastligt, dan levert het weinig op. En de 30% komt uit een specifieke labostudie; in een echt team hangt het af van hoe vrij mensen durven spreken.\n\n## Wat je ermee doet\n\nPlan bij elk groter project, verhuis of verbouwing tien minuten pre-mortem. Laat iedereen eerst stil schrijven, zodat niet de luidste stem domineert. Kies daarna de drie grootste risico's en bedenk voor elk één concrete maatregel.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"80\" width=\"80\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"110\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">vandaag</text><rect x=\"250\" y=\"80\" width=\"80\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"290\" y=\"102\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">mislukt</text><text x=\"290\" y=\"118\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">(ingebeeld)</text><path d=\"M120 105 L240 105\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M232 100 L242 105 L232 110 Z\" fill=\"#fff\"/><path d=\"M290 140 C290 190 70 190 70 140\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M65 148 L70 138 L75 148 Z\" fill=\"#06d6a0\"/><text x=\"120\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">redenen terug naar het plan</text><text x=\"20\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">kijk terug vanuit de toekomst</text></svg>",
+   "quiz": {
+    "q": "Welke vraag staat centraal in een pre-mortem?",
+    "o": [
+     "Wat ging er goed in het vorige project?",
+     "Ons project is mislukt: waarom?",
+     "Wie is verantwoordelijk als het misloopt?"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Klein 2007 (HBR, herdruk)",
+     "u": "https://comprobo24.github.io/assignments/performing_a_project_premortem.pdf"
+    },
+    {
+     "t": "Wikipedia: Premortem",
+     "u": "https://en.wikipedia.org/wiki/Premortem"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Wordt een meting een doel, dan meet ze slecht",
+   "body": "Econoom Charles Goodhart merkte in 1975 op dat een statistisch verband vaak instort zodra je het gebruikt om te sturen. Antropologe Marilyn Strathern vatte het in 1997 samen als: 'Wanneer een maatstaf een doel wordt, is het geen goede maatstaf meer.' Wie op één cijfer wordt afgerekend, gaat dat cijfer optimaliseren, niet het echte doel erachter.",
+   "take": "Volg bij elk doel minstens twee cijfers die elkaar in evenwicht houden, zoals snelheid én klanttevredenheid.",
+   "deep": "## Hoe het werkt\n\nEen cijfer is nuttig zolang het iets weerspiegelt wat je echt belangrijk vindt. Aantal opgeloste tickets zegt iets over hoe hard een helpdesk werkt. Maar wie beloond of gestraft wordt op dat cijfer, vindt manieren om het cijfer te verhogen zonder het onderliggende doel te dienen: moeilijke tickets doorschuiven, problemen in kleine stukjes knippen, of tickets sluiten voor ze echt opgelost zijn. Het cijfer stijgt, de dienstverlening niet. De band tussen meting en werkelijkheid breekt precies omdat iedereen op de meting gaat letten.\n\n## Een voorbeeld\n\nEen school wordt beoordeeld op slaagpercentages. Al snel zie je dat zwakke leerlingen vroeg worden doorverwezen, of dat lessen vooral op de toets voorbereiden. Het percentage stijgt, maar leren de leerlingen meer? Of een callcenter dat gesprekken onder drie minuten moet houden: klanten worden sneller afgewimpeld en bellen gewoon terug.\n\n## Wat onderzoek zegt\n\nVolgens Wikipedia en een wetenschappelijk overzicht op arXiv formuleerde Goodhart zijn oorspronkelijke versie in 1975 in een artikel over Brits monetair beleid: elke waargenomen statistische regelmaat zal de neiging hebben in te storten zodra er druk op wordt gezet voor controledoeleinden. De bekende, algemenere formulering komt van Marilyn Strathern uit 1997. Een vaak gebruikt voorbeeld is het 'cobra-effect': een koloniale premie op dode cobra's in India zou ertoe hebben geleid dat mensen cobra's gingen kweken. De historische juistheid van dat verhaal is echter onzeker.\n\n## Nuance of misverstand\n\nGoodharts wet betekent niet dat je niets mag meten. Metingen zijn onmisbaar om te zien of je vooruitgaat. Het probleem ontstaat vooral als één enkel cijfer zwaar beloond of bestraft wordt en makkelijk te manipuleren is.\n\n## Wat je ermee doet\n\nCombineer cijfers die elkaar controleren: aantal en kwaliteit, snelheid en tevredenheid. Verander af en toe welke maatstaven je bekijkt. En praat met de mensen achter de cijfers: vraag hoe zij het doel zouden meten. Voor persoonlijke doelen geldt hetzelfde: tien kilometer per week lopen is mooi, maar geblesseerd raken om dat cijfer te halen niet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 180 L330 180 M40 180 L40 30\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M40 160 L120 130 L200 90 L330 40\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"250\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">het cijfer</text><path d=\"M40 160 L120 130 L200 120 L330 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"300\" stroke-dashoffset=\"300\"><animate attributeName=\"stroke-dashoffset\" values=\"300;0;0\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"250\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">het echte doel</text><path d=\"M200 50 L200 175\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"150\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">cijfer wordt doel</text></svg>",
+   "quiz": {
+    "q": "Wat zegt de wet van Goodhart in de bekende vorm?",
+    "o": [
+     "Meer meten levert altijd betere resultaten",
+     "Wanneer een maatstaf een doel wordt, is het geen goede maatstaf meer",
+     "Cijfers liegen nooit"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Goodhart's law",
+     "u": "https://en.wikipedia.org/wiki/Goodhart%27s_law"
+    },
+    {
+     "t": "Manheim & Garrabrant (arXiv)",
+     "u": "https://arxiv.org/pdf/1803.04585v4"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Extra tijd verdwijnt vaak in een late start",
+   "body": "Krijg je ruim tijd voor een taak, dan begin je vaak pas op het laatste moment. Eliyahu Goldratt noemde dat in zijn managementroman Critical Chain (1997) het studentensyndroom. De veiligheidsmarge die in de planning zat, wordt opgebruikt door uitstel. Loopt er dan iets mis, dan is er geen buffer meer. Oplossing: verzamel de reservetijd aan het projecteinde.",
+   "take": "Plan je taken krap en zet de reservetijd apart aan het einde, niet verspreid over elke taak.",
+   "deep": "## Hoe het werkt\n\nWie een taak moet inschatten, bouwt uit voorzichtigheid een marge in. Een klus van drie dagen wordt vijf dagen 'voor de zekerheid'. Maar wie weet dat hij vijf dagen heeft, voelt de eerste dagen weinig druk. Andere zaken gaan voor, en het echte werk start pas als de deadline nadert. De marge is dan al opgesoupeerd vóór er iets onverwachts gebeurde. Duikt er dan een probleem op, dan is er geen ruimte meer en loopt de taak toch uit. Goldratt zag dit als een van de redenen waarom projecten bijna altijd te laat zijn, ook al zitten er overal marges in.\n\n## Een voorbeeld\n\nEen student krijgt drie weken voor een paper. Twee en een halve week gebeurt er weinig, het laatste weekend wordt doorgewerkt. Valt dan de laptop uit of is een bron niet beschikbaar, dan is er geen tijd meer om het op te vangen. Hetzelfde gebeurt bij een verbouwing: elke aannemer rekent een marge, maar start pas als de vorige klaar is en de deadline nadert.\n\n## Wat onderzoek zegt\n\nVolgens Wikipedia introduceerde Goldratt de term in zijn roman Critical Chain uit 1997, het boek dat ook critical chain-projectmanagement lanceerde. In die methode plan je elke taak met een krappe schatting, ongeveer de duur die je in de helft van de gevallen haalt. De weggesneden marges worden samengevoegd in één projectbuffer aan het einde. Zo voelen mensen druk om te starten en blijft de reserve beschikbaar voor echte tegenvallers. Wikipedia noemt als oorzaken van het studentensyndroom onder meer slecht tijdsbeheer, perfectionisme, angst om te falen en overbelasting.\n\n## Nuance of misverstand\n\nDe bronnen over de effectiviteit van critical chain komen vaak van mensen die de methode verkopen, dus wees voorzichtig met beloofde tijdswinsten. En krap plannen werkt alleen als mensen niet afgestraft worden wanneer een krappe schatting niet gehaald wordt; anders gaan ze opnieuw marges inbouwen.\n\n## Wat je ermee doet\n\nZet bij je eigen taken een vroege, kleine eerste stap in je agenda, liefst de dag zelf. Houd de reservetijd apart en zichtbaar aan het einde. En vraag in een team niet 'tegen wanneer is het klaar', maar 'wanneer begin je eraan'.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M30 60 L330 60\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">klassiek: marge per taak</text><rect x=\"30\" y=\"70\" width=\"60\" height=\"20\" fill=\"rgba(255,255,255,0.3)\"/><rect x=\"90\" y=\"70\" width=\"40\" height=\"20\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"40;0;40\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"140\" y=\"85\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">marge opgesoupeerd door uitstel</text><path d=\"M30 140 L330 140\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"125\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">critical chain</text><rect x=\"30\" y=\"150\" width=\"50\" height=\"20\" fill=\"#06d6a0\"/><rect x=\"85\" y=\"150\" width=\"50\" height=\"20\" fill=\"#06d6a0\"/><rect x=\"140\" y=\"150\" width=\"50\" height=\"20\" fill=\"#06d6a0\"/><rect x=\"200\" y=\"150\" width=\"90\" height=\"20\" fill=\"#ffd166\"/><text x=\"210\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">buffer aan het einde</text></svg>",
+   "quiz": {
+    "q": "Wat stelt Goldratt voor tegen het studentensyndroom?",
+    "o": [
+     "Elke taak meer marge geven",
+     "Taken krap plannen en de reserve als één buffer aan het einde zetten",
+     "Deadlines volledig afschaffen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Student syndrome",
+     "u": "https://en.wikipedia.org/wiki/Student_syndrome"
+    },
+    {
+     "t": "Wikipedia: Critical chain project management",
+     "u": "https://en.wikipedia.org/wiki/Critical_chain_project_management"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "De beste verkoper wordt niet vanzelf de beste baas",
+   "body": "Laurence Peter stelde in 1969 dat mensen promoveren tot ze hun 'niveau van incompetentie' bereiken: het Peterprincipe. Een studie bij bijna 40.000 verkopers in 131 bedrijven (Benson, Li en Shue, NBER 2018) vond steun: topverkopers werden vaker gepromoveerd, maar hun teams presteerden daarna slechter. Wie ervaring had met teamwerk, werd een betere manager.",
+   "take": "Promoveer niet alleen op prestaties in de huidige job; test eerst de vaardigheden die de nieuwe rol vraagt.",
+   "deep": "## Hoe het werkt\n\nIn veel organisaties word je gepromoveerd omdat je goed bent in je huidige job. Maar de volgende functie vraagt vaak andere vaardigheden. Een uitstekende verkoper moet als manager plots coachen, plannen en conflicten oplossen. Ben je daar goed in, dan promoveer je opnieuw. Ben je daar minder goed in, dan blijf je hangen. Op termijn zit iedereen dus op de plek waar hij minder goed functioneert, volgens het principe dat Peter met humor beschreef. Het mechanisme is eenvoudig: prestaties in de oude rol worden gebruikt als voorspeller voor de nieuwe, terwijl die twee weinig met elkaar te maken hebben.\n\n## Een voorbeeld\n\nIn een Vlaamse kmo wordt de beste technieker ploegleider. Hij herstelt nog altijd liever zelf machines dan zijn ploeg te begeleiden, en de planning loopt in het honderd. De firma verliest zo een topwerkman en wint een matige ploegleider. Had men iemand gekozen die al vaak jongere collega's opleidde, dan was de kans op succes groter.\n\n## Wat onderzoek zegt\n\nAlan Benson, Danielle Li en Kelly Shue analyseerden gegevens over bijna 40.000 verkopers in 131 bedrijven, gepubliceerd als NBER-werkdocument in 2018. Een verdubbeling van de verkoopcijfers verhoogde de kans op promotie met 14,3% tegenover de basiskans. Maar bij wie gepromoveerd werd, hing een betere verkoop vóór de promotie negatief samen met de prestaties van het team daarna. Ervaring met teamverkoop voorspelde wel beter managementsucces. De auteurs benadrukken dat bedrijven er misschien bewust voor kiezen, om verkopers gemotiveerd te houden met een promotie als beloning.\n\n## Nuance of misverstand\n\nPeter schreef zijn boek als satire, niet als wetenschappelijke wet. Niet iedereen eindigt op een plek waar hij faalt, en mensen kunnen groeien in een nieuwe rol. De studie gaat over verkopers en hun managers; in andere sectoren kan het anders liggen.\n\n## Wat je ermee doet\n\nWil je een promotie, vraag dan om de nieuwe vaardigheden eerst uit te proberen, bijvoorbeeld als peter of meter van een nieuwe collega. Ben je leidinggevende, voorzie dan ook een vakloopbaan waarin experten kunnen groeien zonder dat ze moeten leidinggeven.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60 190 L60 160 L130 160 L130 120 L200 120 L200 80 L270 80 L270 40\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle r=\"9\" fill=\"#06d6a0\"><animateMotion path=\"M80 150 L150 110 L220 70\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"fill\" values=\"#06d6a0;#06d6a0;#ff6b9d\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"70\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">topverkoper</text><text x=\"210\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">manager</text><text x=\"230\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">?</text><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">promotie tot het niveau van incompetentie</text></svg>",
+   "quiz": {
+    "q": "Wat voorspelde volgens de NBER-studie beter wie een goede manager werd?",
+    "o": [
+     "Ervaring met werken in teams",
+     "Het hoogste verkoopcijfer",
+     "Het aantal jaren in het bedrijf"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "NBER Digest",
+     "u": "https://www.nber.org/digest/may18/peter-principle-isnt-just-real-its-costly"
+    },
+    {
+     "t": "CEPR VoxEU",
+     "u": "https://cepr.org/voxeu/columns/promotions-and-peter-principle"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Vijf doosjes maken van flitskaarten een slim systeem",
+   "body": "De Duitse wetenschapsjournalist Sebastian Leitner beschreef in 1972 in 'So lernt man lernen' een methode met vijf dozen flitskaarten. Nieuwe kaarten starten in doos 1. Ken je het antwoord, dan schuift de kaart een doos op en zie je ze minder vaak. Fout? Terug naar doos 1. Zo combineer je jezelf overhoren met gespreide herhaling.",
+   "take": "Maak een Leitner-set met drie enveloppen: dagelijks, om de drie dagen en wekelijks. Begin vanavond met tien kaartjes.",
+   "deep": "## Hoe het werkt\n\nVergeten volgt een patroon: wat je net leerde, verdwijnt snel, tenzij je het op het juiste moment opnieuw ophaalt. Elke keer dat je iets succesvol uit je geheugen haalt, wordt het steviger en kan de volgende herhaling langer wachten. Het Leitner-systeem zet dat principe om in doosjes. Doos 1 bekijk je het vaakst, bijvoorbeeld elke dag. Doos 2 om de paar dagen, doos 3 wekelijks, enzovoort. Een kaart die je juist beantwoordt, schuift op naar een doos die je minder vaak opent. Een fout brengt ze terug naar het begin. Zo besteed je je tijd vooral aan wat je nog niet kent, en laat je wat je al beheerst rustig wachten.\n\n## Een voorbeeld\n\nJe leert Spaanse woordjes voor een reis. Op elk kaartje schrijf je het Nederlandse woord voor en het Spaanse achter. Na een week staan 'hola' en 'gracias' al in doos 4, terwijl 'desayuno' telkens weer in doos 1 belandt. Je ziet meteen waar je aandacht naartoe moet. Ook voor anatomie, jaartallen of verkeersborden voor je rijbewijs werkt het.\n\n## Wat onderzoek zegt\n\nVolgens Wikipedia en de studiegids van de Universiteit van York stelde Sebastian Leitner de methode voor in zijn boek uit 1972; sommige bronnen noemen 1973. Het origineel gebruikte vijf dozen, moderne versies soms drie. De methode combineert twee goed onderbouwde leerprincipes: oefentoetsen, waarbij je het antwoord eerst zelf probeert op te halen, en gespreide herhaling, waarbij je de tussentijd telkens verlengt. Leerapps met flitskaarten gebruiken vandaag vaak een computerversie van hetzelfde idee.\n\n## Nuance of misverstand\n\nFlitskaarten zijn goed voor losse feiten, minder voor diep begrip. De gids van York waarschuwt dat een juist antwoord op een kaartje een oppervlakkig begrip kan verbergen. Combineer de methode dus met uitleg in eigen woorden en oefenopgaven.\n\n## Wat je ermee doet\n\nStart klein: tien kaartjes, drie enveloppen, vijf minuten per dag. Schrijf telkens een vraag, geen hele pagina. En wees eerlijk met jezelf: twijfelde je, beschouw het dan als fout. Dat voelt streng, maar net die herhaling zorgt ervoor dat het blijft hangen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><g stroke=\"#fff\" stroke-width=\"2\" fill=\"rgba(255,255,255,0.14)\"><rect x=\"20\" y=\"110\" width=\"56\" height=\"60\"/><rect x=\"86\" y=\"110\" width=\"56\" height=\"60\"/><rect x=\"152\" y=\"110\" width=\"56\" height=\"60\"/><rect x=\"218\" y=\"110\" width=\"56\" height=\"60\"/><rect x=\"284\" y=\"110\" width=\"56\" height=\"60\"/></g><g fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\"><text x=\"48\" y=\"190\">dagelijks</text><text x=\"114\" y=\"190\">2 dagen</text><text x=\"180\" y=\"190\">wekelijks</text><text x=\"246\" y=\"190\">2 weken</text><text x=\"312\" y=\"190\">maand</text></g><rect width=\"24\" height=\"16\" fill=\"#06d6a0\"><animateMotion path=\"M36 90 L102 90 L168 90 L234 90\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"20\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">juist: één doos verder</text><path d=\"M234 60 C180 30 90 30 48 60\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M44 52 L48 62 L54 54 Z\" fill=\"#ff6b9d\"/><text x=\"190\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">fout: terug naar 1</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er in het Leitner-systeem met een kaart die je fout beantwoordt?",
+    "o": [
+     "Ze gaat terug naar de eerste doos",
+     "Ze schuift een doos op",
+     "Ze wordt weggegooid"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Leitner system",
+     "u": "https://en.wikipedia.org/wiki/Leitner_system"
+    },
+    {
+     "t": "University of York",
+     "u": "https://subjectguides.york.ac.uk/study-revision/leitner-system"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
   }
  ],
- "dives": []
+ "dives": [
+  {
+   "id": "2026-12-17",
+   "title": "Hoe wordt papier gemaakt? Van boomstam tot papierrol",
+   "emoji": "📜",
+   "cat": "wetenschap",
+   "chapters": [
+    {
+     "h": "Van boom tot vezel",
+     "text": "Papier is in de kern een vilt van plantenvezels. Die vezels bestaan grotendeels uit cellulose, lange ketens van suikermoleculen die sterk aan elkaar kunnen hechten. In hout zitten ze vastgelijmd door lignine, een stof die bomen stevig maakt maar papier geel en bros doet worden. Papiermakers willen dus de vezels los krijgen en zoveel mogelijk lignine kwijt.\n\nHet idee is oud. De Chinese hofbeambte Cai Lun wordt traditioneel gezien als de uitvinder rond het jaar 105: hij zou boombast, hennepresten, vodden en visnetten tot een pap hebben verwerkt. Archeologische vondsten tonen wel dat er in China al eerder een vorm van papier bestond, dus 105 is eerder een symbolische datum. Via Centraal-Azië en de islamitische wereld bereikte de techniek eeuwen later Europa; in Italië waren er tegen 1275 papiermakerijen.\n\nVandaag komen de meeste vezels uit hout van naaldbomen en loofbomen uit productiebossen, en steeds meer uit oud papier. De stammen worden ontschorst en tot houtsnippers gehakt, zo groot als een postzegel. Daarmee begint de eigenlijke fabriek.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"60\" width=\"30\" height=\"120\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"45\" cy=\"50\" r=\"28\" fill=\"#06d6a0\" opacity=\"0.6\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">boom</text><path d=\"M80 120 L132 120\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M130 115 L140 120 L130 125 Z\" fill=\"#fff\"/><g fill=\"#ffd166\"><rect x=\"150\" y=\"100\" width=\"12\" height=\"8\"/><rect x=\"170\" y=\"115\" width=\"12\" height=\"8\"/><rect x=\"155\" y=\"130\" width=\"12\" height=\"8\"/></g><text x=\"165\" y=\"160\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">snippers</text><path d=\"M200 120 L242 120\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M240 115 L250 120 L240 125 Z\" fill=\"#fff\"/><path d=\"M260 100 C280 110 300 90 330 100 M260 120 C285 130 305 110 330 122 M260 140 C280 148 305 132 330 142\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" repeatCount=\"indefinite\"/></path><text x=\"295\" y=\"170\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">vezels</text><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">cellulose los, lignine weg</text></svg>"
+    },
+    {
+     "h": "Koken of malen: twee soorten pulp",
+     "text": "Om de vezels los te maken, bestaan er twee grote families. Bij mechanische pulp worden houtsnippers tussen draaiende schijven vermalen. Dat levert veel vezelmateriaal op, maar de lignine blijft erin. Daarom vergeelt krantenpapier in het zonlicht: dat is de lignine die reageert met licht en lucht.\n\nDe belangrijkste chemische methode is het kraftproces. De snippers worden onder druk gekookt in 'wit vocht', een oplossing van water, natriumhydroxide en natriumsulfide. Die chemicaliën breken de bindingen tussen lignine en cellulose. De lignine lost op en wordt afgevoerd, terwijl de vezels lang en sterk blijven. Daarom heet het kraft, Duits en Zweeds voor kracht: denk aan stevig bruin inpakpapier en kartonnen dozen.\n\nEen kraftfabriek is bijna een gesloten kringloop voor de anorganische chemicaliën: de gebruikte kookvloeistof wordt ingedikt en verbrand, waarbij de chemicaliën worden teruggewonnen en de opgeloste lignine energie levert. Wil je wit papier, dan wordt de pulp daarna nog gebleekt om de laatste resten lignine te verwijderen.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"50\" width=\"120\" height=\"120\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"90\" y=\"40\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">mechanisch: malen</text><g><circle cx=\"90\" cy=\"110\" r=\"35\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"10 6\"/><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 90 110\" to=\"360 90 110\" dur=\"3s\" repeatCount=\"indefinite\"/></g><text x=\"90\" y=\"190\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">lignine blijft</text><rect x=\"200\" y=\"50\" width=\"120\" height=\"120\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"260\" y=\"40\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">kraft: koken</text><circle cx=\"230\" cy=\"150\" r=\"4\" fill=\"#06d6a0\"><animate attributeName=\"cy\" values=\"150;70\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"260\" cy=\"150\" r=\"4\" fill=\"#06d6a0\"><animate attributeName=\"cy\" values=\"150;70\" dur=\"2s\" begin=\"0.7s\" repeatCount=\"indefinite\"/></circle><circle cx=\"290\" cy=\"150\" r=\"4\" fill=\"#06d6a0\"><animate attributeName=\"cy\" values=\"150;70\" dur=\"2s\" begin=\"1.4s\" repeatCount=\"indefinite\"/></circle><text x=\"260\" y=\"190\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">lignine lost op</text></svg>"
+    },
+    {
+     "h": "Op de zeef: 99,5 procent water",
+     "text": "Pulp gaat niet als een dikke brij de papiermachine in, maar zwaar verdund. Volgens een overzicht van Penn State Extension wordt de pulp verdund tot ongeveer 0,5 procent vezels. De rest, zo'n 99,5 procent, is water. Daarna wordt ze gezeefd om vuil en klonters te verwijderen.\n\nDie dunne vezelsoep komt in de inloopkast, de 'headbox'. Die spuit ze als een gelijkmatig gordijn op een snel bewegende, fijne zeef: de draad of 'wire'. Water loopt door de mazen weg, eerst door de zwaartekracht, daarna geholpen door vacuüm. De vezels blijven liggen en klitten aan elkaar tot een nat vel. Omdat de zeef beweegt, richten veel vezels zich in de looprichting. Daarom scheurt een krant in de ene richting netjes recht en in de andere grillig.\n\nDit principe van een doorlopende zeef komt van de Fourdrinier-machine uit het begin van de 19de eeuw. Daarvoor werd papier vel per vel geschept met een handzeef in een kuip. De Fourdrinier maakte continu papier mogelijk, en vormt nog altijd de basis van moderne papiermachines, die tientallen meters lang zijn.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"50\" width=\"60\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"50\" y=\"40\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">headbox</text><path d=\"M80 100 L340 100\" stroke=\"#fff\" stroke-width=\"3\" stroke-dasharray=\"2 3\"/><text x=\"200\" y=\"90\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">bewegende zeef</text><rect x=\"80\" y=\"94\" width=\"40\" height=\"6\" fill=\"#06d6a0\"><animate attributeName=\"x\" from=\"80\" to=\"300\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><g fill=\"#06d6a0\"><circle cx=\"140\" cy=\"110\" r=\"3\"><animate attributeName=\"cy\" values=\"105;170\" dur=\"1.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"190\" cy=\"110\" r=\"3\"><animate attributeName=\"cy\" values=\"105;170\" dur=\"1.5s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"240\" cy=\"110\" r=\"3\"><animate attributeName=\"cy\" values=\"105;170\" dur=\"1.5s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle></g><text x=\"140\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">water loopt weg</text><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">0,5% vezels, 99,5% water</text></svg>"
+    },
+    {
+     "h": "Persen, drogen en oprollen",
+     "text": "Het natte vel dat van de zeef komt, bevat nog veel water en is zo zwak dat je er met een vinger door kunt prikken. In de perspartij loopt het tussen viltbanden en zware rollen, die er water uitknijpen en de vezels dichter tegen elkaar drukken. Daarna volgt de droogpartij: het vel slingert over een lange reeks verwarmde cilinders, tot er nog maar een paar procent vocht in zit.\n\nTijdens dat drogen gebeurt iets belangrijks. Naarmate het water verdwijnt, komen de cellulosevezels zo dicht bij elkaar dat ze waterstofbruggen vormen. Dat zijn zwakke chemische bindingen, maar met miljarden tegelijk geven ze papier zijn sterkte, zonder dat er lijm nodig is. Daarom valt papier uit elkaar als het lang nat wordt: water verbreekt die bruggen weer.\n\nAan het einde wordt de eindeloze baan papier opgerold op enorme rollen, die in de fabriek tambour heten. Van daaruit wordt het gesneden tot kleinere rollen voor drukkerijen of tot vellen. Afhankelijk van het doel krijgt papier onderweg nog vulstoffen of een laagje dat het gladder of beter bedrukbaar maakt.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 110 L340 110\" stroke=\"#ffd166\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"90\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"130\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"170\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">pers</text><g fill=\"#ff6b9d\" stroke=\"#fff\" stroke-width=\"2\"><circle cx=\"160\" cy=\"85\" r=\"20\"/><circle cx=\"210\" cy=\"135\" r=\"20\"/><circle cx=\"260\" cy=\"85\" r=\"20\"/></g><text x=\"210\" y=\"180\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">droogcilinders</text><g><circle cx=\"320\" cy=\"110\" r=\"22\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\" stroke-dasharray=\"8 4\"/><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 320 110\" to=\"360 320 110\" dur=\"3s\" repeatCount=\"indefinite\"/></g><text x=\"320\" y=\"160\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">rol</text><text x=\"20\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">water eruit, vezels binden</text></svg>"
+    },
+    {
+     "h": "Tweede, derde en zevende leven",
+     "text": "Een groot deel van het papier dat je in de blauwe papiercontainer gooit, wordt opnieuw papier. In de recyclagefabriek gaan balen oud papier in een pulper: een enorme kuip die werkt als een keukenmixer, met water en chemicaliën. Het papier valt weer uiteen in losse vezels. Nietjes, plastic en ander vuil worden eruit gezeefd.\n\nDaarna moet de inkt eruit. In Europa gebeurt dat meestal met schuimflotatie: luchtbellen worden door de pulp geblazen, inktdeeltjes hechten zich eraan en drijven als grijs schuim naar boven, waar ze worden afgeschept. De schone vezels gaan opnieuw naar een papiermachine.\n\nBij elke ronde worden vezels korter en stijver. Het Amerikaanse milieuagentschap EPA noemt vijf tot zeven keer als gangbaar aantal recyclagecycli; andere bronnen geven vier tot acht. De Europese kartonfederatie FEFCO waarschuwt dat dit getal vaak herhaald wordt zonder duidelijke oorspronkelijke bron, en dat de levensduur van een vezel afhangt van de omstandigheden. Te korte vezels belanden in het slib. Daarom mengen fabrieken gerecycleerde pulp vaak met nieuwe vezels: zonder verse aanvoer zou de kringloop vanzelf leeglopen.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"180\" cy=\"110\" r=\"70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 180 110\" to=\"360 180 110\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"35\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">papiercontainer</text><text x=\"275\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">pulper</text><text x=\"180\" y=\"195\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">ontinkten</text><text x=\"40\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">nieuw</text><text x=\"40\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">papier</text><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M180 40 A70 70 0 1 1 179.9 40\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"r\" values=\"7;3\" dur=\"8s\" repeatCount=\"indefinite\"/></circle><text x=\"140\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">5 à 7 keer</text></svg>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Welke stof in hout maakt papier geel en willen papiermakers kwijt?",
+     "o": [
+      "Cellulose",
+      "Lignine",
+      "Zetmeel"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Hoeveel vezels zitten er ongeveer in de pulp die de papiermachine ingaat?",
+     "o": [
+      "Ongeveer 0,5 procent",
+      "Ongeveer 50 procent",
+      "Ongeveer 95 procent"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Wat houdt de vezels in droog papier vooral bij elkaar?",
+     "o": [
+      "Een laagje lijm",
+      "Metaaldraadjes",
+      "Waterstofbruggen tussen cellulosevezels"
+     ],
+     "a": 2
+    }
+   ],
+   "src": [
+    {
+     "t": "Penn State Extension",
+     "u": "https://extension.psu.edu/from-the-woods-paper"
+    },
+    {
+     "t": "Wikipedia: Kraft process",
+     "u": "https://en.wikipedia.com/wiki/Kraft_process"
+    },
+    {
+     "t": "US EPA (archief)",
+     "u": "https://archive.epa.gov/wastes/conserve/materials/paper/web/html/papermaking.html"
+    },
+    {
+     "t": "FEFCO",
+     "u": "https://www.fefco.org/sites/default/files/2022/Myth_of_Limited_Fibre_Cycles.pdf"
+    },
+    {
+     "t": "EBSCO: Cai Lun",
+     "u": "https://ebsco.com/research-starters/history/cai-lun-invents-paper"
+    }
+   ],
+   "date": "2026-12-17T06:00:00Z"
+  }
+ ]
 }
