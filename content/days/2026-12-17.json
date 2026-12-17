@@ -1,0 +1,286 @@
+{
+ "updated": "2026-12-17T05:43:30Z",
+ "cards": [
+  {
+   "cat": "wetenschap",
+   "title": "Op Titan zweeft een opstapje naar aminozuren",
+   "body": "De ALMA-telescoop in Chili heeft methanimine rechtstreeks gemeten in de atmosfeer van Titan, de grootste maan van Saturnus. Dat molecuul (CH2NH) geldt als tussenstap naar glycine, het eenvoudigste aminozuur. De Cassini-sonde vond eerder alleen indirecte sporen. Het NRAO maakte de vondst op 14 december bekend.",
+   "take": "Lees 'bouwsteen van leven' in een kop als 'scheikundige tussenstap', niet als 'leven gevonden'.",
+   "deep": "## Hoe het werkt\n\nElke molecuulsoort draait en trilt op eigen vaste frequenties. Daardoor zendt hij straling uit op heel specifieke golflengtes, een soort streepjescode in het spectrum. ALMA, een netwerk van 66 schotelantennes op een hoogvlakte in Chili, vangt die zwakke millimeterstraling op. Door het licht van Titan uit te rafelen in duizenden smalle kanaaltjes, zien astronomen pieken op precies de plekken waar methanimine hoort te 'zingen'. Methanimine is klein: één koolstofatoom, één stikstofatoom en een paar waterstofatomen. In Titans dikke stikstof-methaanatmosfeer breekt zonlicht moleculen af en bouwt het nieuwe, en methanimine is één van de tussenproducten. Uit methanimine kan via verdere reacties glycine ontstaan, het eenvoudigste aminozuur.\n\n## Een voorbeeld\n\nVergelijk het met een volle Vlaamse kerstmarkt waar je één bekende stem probeert te herkennen. Je hoort niet het gezicht, maar de klankkleur. ALMA doet hetzelfde met moleculen: het herkent methanimine aan zijn 'stemgeluid', van op meer dan een miljard kilometer.\n\n## Wat onderzoek zegt\n\nHet National Radio Astronomy Observatory (NRAO) maakte de detectie op 14 december 2026 bekend. Onderzoeker Alexander Thelen van Caltech benadrukt dat de spectroscopie van ALMA toelaat om met grote zekerheid te zeggen welk molecuul je ziet. Eerder had de Cassini-sonde alleen een onrechtstreeks spoor gevonden: geprotoneerde methanimine in de bovenste atmosfeer, gemeten met haar massaspectrometer. Nu is het neutrale molecuul zelf vanaf de aarde gemeten. Methanimine wordt gezien als voorloper van glycine.\n\n## Nuance of misverstand\n\nDit is geen aanwijzing dat er leven op Titan is. Het toont dat de chemie op Titan ver genoeg gaat om bouwstenen te maken die op aarde nodig waren voor leven. Titan is bovendien ijskoud, rond min 180 graden, dus reacties verlopen er heel traag. Sommige berichten noemen concentraties van een fractie van een deeltje per miljard; die cijfers staan niet in het persbericht van het NRAO zelf, dus wees daar voorzichtig mee.\n\n## Wat je ermee doet\n\nWil je in 2034 meevolgen: NASA stuurt dan de Dragonfly-drone naar Titan. Metingen zoals deze helpen beslissen waar die moet zoeken. En als je nog eens leest dat 'bouwstenen van leven' gevonden zijn, vraag dan: is het het molecuul zelf, of een indirect spoor? Hier is het voor het eerst het molecuul zelf.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"110\" cy=\"115\" r=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"115\" r=\"72\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/><text x=\"110\" y=\"119\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Titan</text><path d=\"M182 115 L300 115\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M300 109 L310 115 L300 121 Z\" fill=\"#06d6a0\"/><text x=\"240\" y=\"104\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">straling</text><text x=\"318\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">ALMA</text><path d=\"M252 180 L262 160 L272 190 L282 150 L292 180\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"3s\" repeatCount=\"indefinite\"/></path><text x=\"272\" y=\"208\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">piek = CH2NH</text><circle cx=\"90\" cy=\"100\" r=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"100;80;100\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"20\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">methanimine in de atmosfeer</text></svg>",
+   "quiz": {
+    "q": "Waarom is methanimine op Titan interessant?",
+    "o": [
+     "Het is een tussenstap naar het aminozuur glycine",
+     "Het bewijst dat er bacteriën op Titan leven",
+     "Het maakt Titan warm genoeg voor vloeibaar water"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "NRAO",
+     "u": "https://public.nrao.edu/news/stepping-stone-to-amino-acids-discovered-on-titan/"
+    },
+    {
+     "t": "Astrobiology.com",
+     "u": "https://astrobiology.com/2026/12/15/prebiotic-molecule-methanimine-discovered-on-titan/"
+    }
+   ],
+   "date": "2026-12-17T05:43:30Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Penisworm bewaarde zijn genoom 540 miljoen jaar",
+   "body": "Priapuliden, bijgenaamd penisworms, zien er al sinds het Cambrium hetzelfde uit. Een team van de Universiteit van St Andrews toont in Nature (16 december) dat ook hun chromosomen opvallend weinig veranderd zijn. Bij insecten en rondwormen is die oude genvolgorde door elkaar gegooid; bij twee priapulidensoorten is ze grotendeels bewaard. Toch verdubbelde hun genoom ooit volledig.",
+   "take": "Een 'levend fossiel' is ook in het lab nuttig: het toont hoe de voorouder van insecten eruitzag.",
+   "deep": "## Hoe het werkt\n\nGenen liggen op chromosomen in een bepaalde volgorde. Doorheen de evolutie kunnen stukken breken, omdraaien of verhuizen naar een ander chromosoom. Bij de meeste dieren gebeurt dat langzaam, bij sommige groepen razendsnel. Wie wil weten hoe het genoom van een verre voorouder eruitzag, zoekt daarom een nazaat die weinig 'herschikt' heeft. De onderzoekers lazen het volledige DNA van twee priapulidensoorten, Priapulus caudatus en Halicryptus spinulosus, tot op chromosoomniveau. Ze vergeleken de genvolgorde met die van andere vervellende dieren, de groep die ecdysozoa heet en waartoe ook insecten, spinnen en rondwormen horen.\n\n## Een voorbeeld\n\nDenk aan een oude kookboekreeks. De ene familie kopieert de recepten generatie na generatie in dezelfde volgorde; de andere knipt, plakt en herschikt alles. Wil je het originele boek reconstrueren, dan heb je het meest aan de familie die niets veranderde. Priapuliden zijn die trouwe familie; fruitvliegjes en rondwormen zijn de knippers.\n\n## Wat onderzoek zegt\n\nDe studie verscheen op 16 december 2026 in Nature. Volgens de Universiteit van St Andrews behouden priapulidenchromosomen een voorouderlijke genvolgorde die bij insecten en rondwormen grotendeels verloren is. De twee soorten hebben 13 en 14 chromosomen, en acht ervan komen één op één overeen. Opvallend: ondanks die stabiliteit verdubbelde het volledige genoom van de voorouder van priapuliden ooit. Zo'n verdubbeling kennen we ook van het ontstaan van gewervelde dieren en van spinnen en schorpioenen.\n\n## Nuance of misverstand\n\nDe 540 miljoen jaar slaat vooral op de fossielen: de lichaamsvorm van priapuliden is al zo oud. De twee onderzochte soorten gingen volgens berichtgeving zo'n 450 miljoen jaar geleden uit elkaar. 'Levend fossiel' betekent ook niet dat er niets veranderde: ze bleven evolueren, alleen hun chromosoomindeling bleef opvallend stabiel. En de bijnaam slaat op de vorm, niet op enige verwantschap.\n\n## Wat je ermee doet\n\nOnthoud dat 'oud' en 'primitief' iets anders zijn: elk levend dier heeft even lang geëvolueerd. Maar sommige soorten bewaren sporen die bij andere gewist zijn, en daarom zijn obscure zeewormen goud waard voor wie de stamboom van insecten wil begrijpen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">genvolgorde op een chromosoom</text><text x=\"20\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">voorouder</text><g stroke=\"#fff\" stroke-width=\"2\"><rect x=\"110\" y=\"58\" width=\"220\" height=\"20\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\"/></g><rect x=\"120\" y=\"62\" width=\"30\" height=\"12\" fill=\"#ffd166\"/><rect x=\"160\" y=\"62\" width=\"30\" height=\"12\" fill=\"#06d6a0\"/><rect x=\"200\" y=\"62\" width=\"30\" height=\"12\" fill=\"#ff6b9d\"/><rect x=\"240\" y=\"62\" width=\"30\" height=\"12\" fill=\"#fff\"/><text x=\"20\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">penisworm</text><rect x=\"110\" y=\"108\" width=\"220\" height=\"20\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"120\" y=\"112\" width=\"30\" height=\"12\" fill=\"#ffd166\"/><rect x=\"160\" y=\"112\" width=\"30\" height=\"12\" fill=\"#06d6a0\"/><rect x=\"200\" y=\"112\" width=\"30\" height=\"12\" fill=\"#ff6b9d\"/><rect x=\"240\" y=\"112\" width=\"30\" height=\"12\" fill=\"#fff\"/><text x=\"20\" y=\"172\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">insect</text><rect x=\"110\" y=\"158\" width=\"220\" height=\"20\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"120\" y=\"162\" width=\"30\" height=\"12\" fill=\"#ff6b9d\"><animate attributeName=\"x\" values=\"120;240;120\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"160\" y=\"162\" width=\"30\" height=\"12\" fill=\"#fff\"/><rect x=\"200\" y=\"162\" width=\"30\" height=\"12\" fill=\"#ffd166\"><animate attributeName=\"x\" values=\"200;120;200\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"280\" y=\"162\" width=\"30\" height=\"12\" fill=\"#06d6a0\"/><text x=\"220\" y=\"205\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">bewaard bij worm, door elkaar bij insect</text></svg>",
+   "quiz": {
+    "q": "Wat maakt het genoom van priapuliden zo bijzonder?",
+    "o": [
+     "Ze hebben geen chromosomen",
+     "Hun oude genvolgorde bleef grotendeels bewaard",
+     "Ze hebben meer genen dan de mens"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nature News & Views",
+     "u": "https://www.nature.com/articles/d41586-026-03701-z"
+    },
+    {
+     "t": "Phys.org",
+     "u": "https://phys.org/news/2026-12-evolutionary-machines-fossil-worms-genome.html"
+    }
+   ],
+   "date": "2026-12-17T05:43:30Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "NASA-sonde IMAP ziet nieuwe sliert aan zonnestelselrand",
+   "body": "NASA's sonde IMAP brengt de heliosfeer in kaart, de bel van zonnewind rond ons zonnestelsel. Op 8 december toonde NASA de eerste resultaten: een voorspelde 'filament' aan de rand, een 'lint' dat smaller is dan gedacht en een onbekende structuur in de staart. Ons zonnestelsel blijkt te liggen waar twee interstellaire wolken elkaar overlappen.",
+   "take": "Kijk op een heldere nacht omhoog: ook buiten Pluto zit nog 'zon', een bel die kosmische straling afremt.",
+   "deep": "## Hoe het werkt\n\nDe zon blaast voortdurend geladen deeltjes uit, de zonnewind. Die vormt een enorme bel rond het zonnestelsel, de heliosfeer. Waar de zonnewind botst op het gas tussen de sterren, ontstaat een grens. Daar kun je niet zomaar naartoe vliegen: de Voyagers deden er tientallen jaren over. IMAP gebruikt een slimme omweg. Aan die grens wisselen geladen deeltjes soms een elektron uit met neutrale atomen. Zo ontstaan snelle neutrale atomen die zich niets meer aantrekken van magneetvelden en in een rechte lijn terugvliegen, tot bij IMAP. Door die atomen uit alle richtingen te tellen, bouwt de sonde een kaart van de rand, zoals een fotograaf die een donkere zaal fotografeert met een lange belichting.\n\n## Een voorbeeld\n\nStel je de bel voor als een windzak op een vliegveld: bol aan de kant waar de wind tegen blaast, lang uitgerekt aan de andere kant. IMAP ziet nu details op die windzak, zoals een dunne sliert en een strak lint, waar oudere toestellen alleen een vage vlek zagen.\n\n## Wat onderzoek zegt\n\nNASA stelde de eerste zes maanden resultaten voor op 8 december 2026 op de jaarvergadering van de American Geophysical Union in San Francisco. Het 'lint', al bekend van de oudere IBEX-sonde, is veel smaller dan gedacht. Een eerder voorgestelde 'gordel' blijkt uit meerdere losse structuren te bestaan. In het midden van de staart zit een nieuwe structuur waarvan de oorsprong nog onbekend is. En het zonnestelsel ligt in een overlapgebied van de Lokale Interstellaire Wolk en de G-wolk.\n\n## Nuance of misverstand\n\nDe filament is nog niet zeker: volgens de onderzoekers zijn meer metingen nodig om hem te bevestigen. Het gaat bovendien om conferentieresultaten, nog niet om uitgebreid nagekeken publicaties. En 'rand van het zonnestelsel' is relatief: de Oortwolk met kometen ligt nog veel verder.\n\n## Wat je ermee doet\n\nDe heliosfeer schermt een deel van de kosmische straling af. Beter begrijpen hoe die bel ademt met de zonnecyclus helpt om de stralingsrisico's voor astronauten te voorspellen. Volg dus de volgende IMAP-kaarten: ze worden telkens scherper.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M90 110 C90 50 170 40 230 70 L340 90 L340 130 L230 150 C170 180 90 170 90 110 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"110\" r=\"10\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"9;12;9\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"130\" y=\"140\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">zon</text><path d=\"M30 60 L80 80 M30 110 L80 110 M30 160 L80 140\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"16\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">interstellaire wind</text><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M95 80 L135 105\" dur=\"2.5s\" repeatCount=\"indefinite\"/></circle><path d=\"M180 58 C200 75 205 95 200 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"><animate attributeName=\"stroke-dashoffset\" from=\"16\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"210\" y=\"56\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">filament?</text><text x=\"250\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">staart</text><text x=\"40\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">IMAP telt neutrale atomen</text></svg>",
+   "quiz": {
+    "q": "Hoe 'ziet' IMAP de rand van de heliosfeer?",
+    "o": [
+     "Met een gewone camera die licht van de rand fotografeert",
+     "Door een sonde tot aan de rand te sturen",
+     "Door neutrale atomen te tellen die van de rand terugvliegen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "NASA Science",
+     "u": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+    },
+    {
+     "t": "Live Science",
+     "u": "https://www.livescience.com/space/astronomy/nasa-may-have-just-discovered-an-unknown-structure-at-the-edge-of-the-solar-system-and-its-protecting-us-from-deep-space"
+    }
+   ],
+   "date": "2026-12-17T05:43:30Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Onaangeroerd graf van Egyptische gouverneur in Luxor ontdekt",
+   "body": "Bij de tempel van koningin Hatsjepsoet in Luxor vonden Egyptische archeologen het intacte graf van Tetinefer, een lokale gouverneur uit de 17de dynastie, zo'n 3.500 jaar oud. In de grafkamer: zijn mummie in een 'rishi'-kist met veermotief, vier canopenvazen, een stoel, een offertafel en een zeldzame houten badstoel. Het ministerie maakte de vondst op 12 december bekend.",
+   "take": "Een intact graf vertelt meer dan goud: de plaats van elk voorwerp toont hoe een begrafenis echt verliep.",
+   "deep": "## Hoe het werkt\n\nIn het oude Egypte kreeg een belangrijke persoon een graf met alles wat hij in het hiernamaals nodig zou hebben. Bij dit graf leidt een diepe, in de rots uitgehakte schacht naar een vierkante kamer voor grafmeubilair. Vanuit de westwand van die kamer gaat het verder naar de grafkamer. Daar lag Tetinefer in een zogenaamde rishi-kist: een mensvormige kist versierd met vleugels of veren, typisch voor de 17de dynastie, ruwweg de periode rond 1600 voor Christus. Naast hem stond een houten kist met vier canopenvazen, waarin de ingewanden bewaard werden die bij het balsemen waren verwijderd.\n\n## Een voorbeeld\n\nVergelijk het met een plaats delict die niemand betreden heeft. Elke tas, stoel of kopje staat waar het stond. Bij de meeste Egyptische graven zijn grafrovers al eeuwen geleden langsgekomen, waardoor archeologen alleen losse brokstukken vinden. Hier staat de volledige uitzet nog op zijn oorspronkelijke plek.\n\n## Wat onderzoek zegt\n\nHet Egyptische ministerie van Toerisme en Oudheden maakte de vondst op 12 december 2026 bekend. Het graf ligt in het gebied Oost-Assasif op de westoever van Luxor, vlak bij Deir el-Bahari, en werd opgegraven door een gezamenlijke missie van de Hoge Raad voor Oudheden en de Zahi Hawass Foundation. Op voorwerpen staan zijn naam en een titel die als lokale gouverneur wordt gelezen. Het ministerie wijst vooral op een houten badstoel, zeldzaam voor die periode, en een offertafel met een gevlochten mat.\n\n## Nuance of misverstand\n\nDe mummie en de kist zijn door eeuwenlange vochtigheid zwaar beschadigd. En dit zijn eerste persberichten: hoe de datering precies onderbouwd is en wat de inscripties verder vertellen, moet nog gepubliceerd worden. Details kunnen dus nog wijzigen. 'Intact' betekent ook niet 'vol goud': het is het grafmeubilair van een regionale bestuurder, geen farao.\n\n## Wat je ermee doet\n\nBezoek je ooit Luxor of het Jubelparkmuseum in Brussel, kijk dan naar canopenvazen en rishi-kisten met deze kennis: elk object had een vaste rol in een ritueel. En wees bij spectaculaire koppen geduldig: de echte kennis komt pas met de wetenschappelijke publicatie.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 40 L340 40\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"20\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">rotsoppervlak</text><rect x=\"70\" y=\"40\" width=\"30\" height=\"120\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"40\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">schacht</text><rect x=\"100\" y=\"120\" width=\"90\" height=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"110\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">meubelkamer</text><rect x=\"190\" y=\"125\" width=\"130\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"220\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">grafkamer</text><ellipse cx=\"255\" cy=\"150\" rx=\"40\" ry=\"10\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"4s\" repeatCount=\"indefinite\"/></ellipse><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M85 50 L85 150 L140 150 L230 150\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"200\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">rishi-kist</text></svg>",
+   "quiz": {
+    "q": "Wat zat er in canopenvazen?",
+    "o": [
+     "Wijn voor het hiernamaals",
+     "De ingewanden die bij het balsemen werden verwijderd",
+     "Juwelen van de familie"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Archaeology Magazine",
+     "u": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/"
+    },
+    {
+     "t": "Forbes Middle East",
+     "u": "https://forbesmiddleeast.com/lifestyle/travel-hospitality/egypt-to-display-rare-17th-dynasty-artifacts-from-newly-discovered-luxor-tomb"
+    }
+   ],
+   "date": "2026-12-17T05:43:30Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Apple koopt geheugen voor eigen modems in Virginia",
+   "body": "Apple en Micron sloten op 16 december een deal van zo'n 8,5 miljard dollar. Micron gaat vanaf 2028 in Manassas, Virginia, LPDDR5X-geheugen maken voor Apples eigen gsm-modems, de eerste LPDDR5X-productie in de VS. Micron investeert ruim 1 miljard dollar in de fabriek. Het gaat om gespecialiseerd modemgeheugen, niet om het hoofdgeheugen dat nu schaars is.",
+   "take": "Zie je 'eigen modem' bij een nieuwe gsm: dat is de chip die met de zendmast praat, los van de hoofdprocessor.",
+   "deep": "## Hoe het werkt\n\nIn je smartphone zit naast de hoofdprocessor een aparte modemchip. Die zet digitale data om in radiosignalen voor 4G en 5G en omgekeerd. Zo'n modem heeft zijn eigen werkgeheugen nodig om pakketjes tijdelijk op te slaan en te verwerken. LPDDR5X is een zuinige soort DRAM-geheugen, ontworpen voor toestellen op batterij: 'LP' staat voor low power. Apple maakte jarenlang gebruik van modems van Qualcomm, maar ontwikkelt nu zijn eigen modemchips. Met deze deal legt het bedrijf ook het geheugen voor die modems vast bij één leverancier, in een fabriek op Amerikaanse bodem.\n\n## Een voorbeeld\n\nZie de modem als het postkantoor van je gsm. De hoofdprocessor schrijft de brieven, de modem sorteert en verstuurt ze via de zendmast. Het modemgeheugen is de sorteertafel: zonder voldoende en snelle tafelruimte stapelen de pakjes zich op en hapert je verbinding, bijvoorbeeld als je in de trein naar Gent een video streamt.\n\n## Wat onderzoek zegt\n\nVolgens Apple's eigen persbericht van 16 december 2026 gaat het om ongeveer 8,5 miljard dollar aan rechtstreekse financiële engagementen voor geheugen uit Microns vestiging in Manassas. Micron gebruikt daarvoor zijn 1-alpha-productieproces en spreekt van de eerste LPDDR5X-productie in de Verenigde Staten. De productie start naar verwachting in 2028 en loopt tot na 2030. Micron investeert meer dan 1 miljard dollar in de uitbreiding, waarmee zijn totale investering in Virginia boven 3,5 miljard dollar komt.\n\n## Nuance of misverstand\n\nDe deal lost de huidige krapte aan geheugen niet op: die zit vooral bij het hoofdgeheugen, mee opgedreven door de vraag van AI-datacenters. Geen van beide bedrijven zegt in welk toestel het geheugen eerst komt, of wat het oplevert aan batterijduur of snelheid. Hoe de 8,5 miljard verdeeld is tussen aankopen en ontwikkeling, is ook niet duidelijk.\n\n## Wat je ermee doet\n\nLees techdeals als een verhaal over leveringszekerheid: grote bedrijven betalen vooruit om zeker te zijn van onderdelen. Wil je een gsm lang gebruiken, dan zijn modem en geheugen even belangrijk als de camera, ook al staan ze zelden op de doos.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"70\" width=\"90\" height=\"80\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"75\" y=\"114\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">processor</text><rect x=\"160\" y=\"70\" width=\"80\" height=\"80\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"200\" y=\"114\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">modem</text><rect x=\"165\" y=\"160\" width=\"70\" height=\"30\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"200\" y=\"180\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">LPDDR5X</text><path d=\"M120 110 L160 110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" from=\"20\" to=\"0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M300 60 L300 150 M285 70 L300 50 L315 70\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/><text x=\"300\" y=\"170\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">zendmast</text><path d=\"M245 100 C260 90 270 90 285 80\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"20\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Virginia-geheugen voor de modem</text></svg>",
+   "quiz": {
+    "q": "Waarvoor dient het geheugen uit de Apple-Microndeal?",
+    "o": [
+     "Voor Apples eigen gsm-modems",
+     "Voor de opslag van je foto's",
+     "Voor AI-datacenters van Apple"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Apple Newsroom",
+     "u": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+    },
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+    }
+   ],
+   "date": "2026-12-17T05:43:30Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Nationale Bank: Belgische groei zakt naar 0,2 procent",
+   "body": "De Nationale Bank van België verwacht dat de Belgische economie in het vierde kwartaal met 0,2% groeit tegenover het derde, na 0,3% in het derde kwartaal. Dat staat in haar conjunctuurmonitor van 9 december. Oorzaken: zwakker vertrouwen bij gezinnen en bedrijven, en hogere energieprijzen die de koopkracht aantasten. De modellen geven een vork van 0,0 tot 0,2%.",
+   "take": "Kwartaalgroei is geen jaargroei: 0,2% per kwartaal is op jaarbasis ongeveer 0,8%.",
+   "deep": "## Hoe het werkt\n\nHet bruto binnenlands product (bbp) meet alles wat een land in een periode produceert. Officiële cijfers komen pas weken na het kwartaal, daarom maakt de Nationale Bank een 'nowcast': een schatting van het lopende kwartaal op basis van snellere signalen. Denk aan enquêtes bij bedrijven en consumenten, betaalkaartgegevens, industriële productie en uitvoer. Statistische modellen vertalen die signalen naar een verwachte groei. Omdat elk model iets anders zegt, geeft de bank een vork en een centrale schatting.\n\n## Een voorbeeld\n\nStel: de economie maakt dit kwartaal 100 euro aan goederen en diensten. Groeit ze met 0,2%, dan wordt dat 100,20 euro. Herhaal dat vier kwartalen en je komt op ongeveer 100,80 euro: zo'n 0,8% op jaarbasis. Vergelijk met een tuinier in de Kempen die zijn groentebed meet: per week zie je amper verschil, maar na een seizoen wel.\n\n## Wat onderzoek zegt\n\nIn de conjunctuurmonitor van 9 december 2026 verwacht de Nationale Bank dat de reële bbp-groei vertraagt van 0,3% in het derde kwartaal naar 0,2% in het vierde. De nowcastmodellen geven tussen 0,0 en 0,2%. De bank wijst op zwakker vertrouwen bij consumenten en bedrijven. Gezinnen geven minder snel uit omdat duurdere energie hun koopkracht drukt, en bedrijfsinvesteringen vallen terug na een sterke stijging in het derde kwartaal. De overheidsconsumptie daalde in het derde kwartaal met 0,4%. De risico's rond de schatting noemt de bank evenwichtig.\n\n## Nuance of misverstand\n\nTrage groei is geen krimp en zeker geen recessie. Een nowcast is ook geen definitief cijfer: het officiële cijfer kan nog afwijken. En kwartaalgroei wordt vaak verward met jaargroei, waardoor 0,2% somberder klinkt dan het is, of net rooskleuriger als iemand het verkeerd optelt.\n\n## Wat je ermee doet\n\nKijk bij elk groeicijfer naar drie dingen: tegenover welke periode, reëel of nominaal, en voorlopig of definitief. Dan lees je economisch nieuws zonder schrikken. Voor je eigen budget zegt de inflatie en je loonindexering meestal meer dan het bbp-cijfer.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 180 L330 180 M40 180 L40 30\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">groei per kwartaal</text><rect x=\"90\" y=\"80\" width=\"60\" height=\"100\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">0,3%</text><text x=\"120\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Q3</text><rect x=\"210\" y=\"113\" width=\"60\" height=\"67\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;67;67\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;113;113\" keyTimes=\"0;0.5;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"240\" y=\"104\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">0,2%</text><text x=\"240\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Q4 (schatting)</text></svg>",
+   "quiz": {
+    "q": "Wat betekent 0,2% kwartaalgroei ongeveer op jaarbasis?",
+    "o": [
+     "0,2%",
+     "Ongeveer 0,8%",
+     "Ongeveer 2%"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nationale Bank van België",
+     "u": "https://www.nbb.be/en"
+    },
+    {
+     "t": "Investing.com",
+     "u": "https://www.investing.com/news/economic-indicators/belgium-gdp-growth-set-to-slow-to-02-in-q4-central-bank-says-93CH-5075817"
+    }
+   ],
+   "date": "2026-12-17T05:43:30Z"
+  },
+  {
+   "cat": "taal",
+   "title": "'Koeltekaart' is het Van Dale Woord van 2026",
+   "body": "Van Dale koos 'koeltekaart' als Woord van het Jaar 2026 in België en Nederland. Het betekent een kaart met plekken waar je tijdens hittegolven verkoeling vindt. De redactie koos zelf, zonder publieksstemming. Na de warmste zomer ooit gemeten in beide landen zag Van Dale vooral woorden opduiken over koelte zoeken, niet over de hitte zelf.",
+   "take": "Zoek bij de volgende hittegolf de koeltekaart van je stad of gemeente op vóór je ze nodig hebt.",
+   "deep": "## Hoe het werkt\n\nVan Dale volgt het hele jaar welke nieuwe woorden opduiken in kranten, op sociale media en in gesprekken. Een woord van het jaar hoeft niet helemaal nieuw te zijn, maar moet iets zeggen over wat dat jaar speelde. 'Koeltekaart' is een samenstelling van 'koelte' en 'kaart', gebouwd zoals 'fietskaart' of 'wandelkaart'. Het Nederlands laat zulke samenstellingen moeiteloos toe, waardoor nieuwe begrippen snel een naam krijgen. Volgens Van Dale werd het woord afgelopen zomer voor het eerst breed gebruikt in nationale media in beide landen.\n\n## Een voorbeeld\n\nWie vorige zomer tijdens een hittegolf in Antwerpen of Brussel op zoek ging naar een koele plek, kwam kaarten tegen met bibliotheken, parken, kerken en fonteinen waar je kon afkoelen. Precies dat is een koeltekaart: geen weerkaart met temperaturen, maar een plattegrond met plekken waar het draaglijk blijft.\n\n## Wat onderzoek zegt\n\nVan Dale omschrijft een koeltekaart als 'de plattegrond of topografische kaart met locaties waar mensen tijdens hittegolven verkoeling kunnen vinden'. De redactie wijst erop dat het de warmste zomer ooit gemeten was in Nederland en België, en dat ze een toename zag van woorden over koelte vinden, vasthouden of maken, eerder dan woorden die de hitte beschrijven. Net als in 2025 koos de redactie het woord zelf, zonder verkiezing. Voor kinderen werd een apart woord gekozen.\n\n## Nuance of misverstand\n\nWoord van het Jaar betekent niet dat het woord meteen in het woordenboek staat of dat iedereen het gebruikt. Niet iedereen was enthousiast: een columnist van De Telegraaf noemde het 'het saaiste woord van het jaar ooit'. Een woord van het jaar is een momentopname, geen eindoordeel over de taal.\n\n## Wat je ermee doet\n\nGebruik nieuwe woorden als venster op een jaar. Wie later 'koeltekaart' leest, weet meteen: dit gaat over een tijd waarin hitte een gezondheidsprobleem werd. En praktisch: zoek uit of jouw gemeente zo'n kaart heeft, zodat je weet waar oudere buren of kleine kinderen terechtkunnen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"30\" width=\"200\" height=\"160\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M30 110 L230 90 M110 30 L130 190\" stroke=\"#fff\" stroke-width=\"2\" opacity=\"0.5\"/><circle cx=\"80\" cy=\"70\" r=\"8\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"6;10;6\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"180\" cy=\"60\" r=\"8\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"6;10;6\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><circle cx=\"160\" cy=\"150\" r=\"8\" fill=\"#06d6a0\"><animate attributeName=\"r\" values=\"6;10;6\" dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"250\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">koelte</text><text x=\"250\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">+ kaart</text><text x=\"250\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">park</text><text x=\"250\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">bibliotheek</text><text x=\"250\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">fontein</text><circle cx=\"320\" cy=\"40\" r=\"14\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"30\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Woord van het Jaar 2026</text></svg>",
+   "quiz": {
+    "q": "Hoe werd 'koeltekaart' gekozen?",
+    "o": [
+     "Door een publieksstemming online",
+     "Door de Van Dale-redactie zelf",
+     "Door de Nederlandse Taalunie"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nederlands Dagblad",
+     "u": "https://nd.nl/cultuur/cultuur/1342647/koeltekaart-gekozen-tot-van-dale-woord-van-het-jaar-2026-vzdc78"
+    },
+    {
+     "t": "Hart van Nederland",
+     "u": "https://www.hartvannederland.nl/entertainment/evenementen/artikelen/van-dale-woord-van-het-jaar-2026-koeltekaart"
+    }
+   ],
+   "date": "2026-12-17T05:43:30Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Eerste cholesterolpil die PCSK9 remt, krijgt Europees groen licht",
+   "body": "Het geneesmiddelencomité van het Europees Geneesmiddelenbureau (EMA) adviseerde op 11 december om Lipfendra (enlicitide) van Merck toe te laten. Het is de eerste PCSK9-remmer als dagelijkse pil; tot nu bestonden alleen spuitjes. In de fase 3-studies daalde de LDL-cholesterol met ongeveer 57 tot 65%. De Europese Commissie neemt nog de definitieve beslissing.",
+   "take": "Heb je een hoog LDL ondanks statines? Vraag je arts of nieuwe opties zoals een PCSK9-remmer voor jou zinvol zijn.",
+   "deep": "## Hoe het werkt\n\nJe lever haalt LDL-cholesterol uit je bloed met receptoren aan haar oppervlak, een soort vangarmen. Het eiwit PCSK9 hecht zich aan die receptoren en zorgt dat ze afgebroken worden. Minder vangarmen betekent meer LDL in je bloed. PCSK9-remmers blokkeren dat eiwit, zodat de receptoren langer meegaan en de lever meer LDL wegvangt. Tot nu toe waren dat antistoffen of andere middelen die je moest inspuiten. Enlicitide is een klein, ringvormig molecuul dat als tablet werkt en zich toch aan PCSK9 bindt.\n\n## Een voorbeeld\n\nDenk aan een parking met slagbomen. LDL zijn de auto's, de receptoren zijn de slagbomen die ze binnenlaten. PCSK9 komt elke dag slagbomen slopen. Een PCSK9-remmer houdt die sloper tegen, zodat er meer slagbomen open blijven en de straat vrijer wordt.\n\n## Wat onderzoek zegt\n\nVolgens Merck adviseerde het CHMP, het wetenschappelijk comité van het EMA, op 11 december 2026 positief over Lipfendra 20 mg, eenmaal daags, bij volwassenen met primaire hypercholesterolemie of gemengde dyslipidemie, als aanvulling op een dieet. Het advies steunt op drie fase 3-studies uit het CORALreef-programma. Vakblad AJMC meldt een LDL-daling van 57 tot 65% in die drie studies. In de CORALreef AddOn-studie daalde LDL na acht weken met 64,6% wanneer enlicitide werd toegevoegd aan een statine. In de Verenigde Staten werd het middel in juli 2026 al goedgekeurd.\n\n## Nuance of misverstand\n\nEen lagere LDL is een tussendoel. Of de pil ook hartinfarcten en beroertes vermindert, moet nog blijken uit lopende uitkomststudies; voor de spuitbare PCSK9-remmers is dat wel aangetoond. Een positief CHMP-advies is bovendien nog geen toelating: de Europese Commissie beslist, meestal binnen twee à drie maanden. En of en wanneer het middel in België terugbetaald wordt, is een aparte beslissing.\n\n## Wat je ermee doet\n\nKen je LDL-waarde, niet alleen je 'totale cholesterol'. Bespreek met je huisarts wat jouw streefwaarde is. Nieuwe pillen veranderen niets aan de basis: beweging, niet roken en een vezelrijk dieet blijven werken naast elke medicatie.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"150\" width=\"280\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"175\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">levercel</text><path d=\"M100 150 L100 120 M90 110 L100 120 L110 110\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"/><path d=\"M180 150 L180 120 M170 110 L180 120 L190 110\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"/><path d=\"M260 150 L260 120 M250 110 L260 120 L270 110\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"/><text x=\"20\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">receptor</text><circle r=\"7\" fill=\"#ffd166\"><animateMotion path=\"M100 30 L100 110\" dur=\"2.5s\" repeatCount=\"indefinite\"/></circle><circle r=\"7\" fill=\"#ffd166\"><animateMotion path=\"M180 30 L180 110\" dur=\"2.5s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></circle><text x=\"200\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">LDL wordt weggevangen</text><rect x=\"240\" y=\"60\" width=\"40\" height=\"18\" rx=\"9\" fill=\"#ff6b9d\"/><text x=\"290\" y=\"74\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">pil</text><path d=\"M262 80 L262 100\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"3 3\"><animate attributeName=\"stroke-dashoffset\" from=\"12\" to=\"0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">PCSK9 geremd = meer vangarmen</text></svg>",
+   "quiz": {
+    "q": "Wat doet het eiwit PCSK9?",
+    "o": [
+     "Het maakt LDL-cholesterol aan in de darm",
+     "Het zet HDL om in LDL",
+     "Het laat LDL-receptoren op de lever afbreken"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Merck",
+     "u": "https://www.merck.com/news/merck-receives-positive-eu-chmp-opinion-for-lipfendra-enlicitide-to-reduce-ldl-c-in-adults-with-primary-hypercholesterolemia-or-mixed-dyslipidemia/"
+    },
+    {
+     "t": "AJMC",
+     "u": "https://www.ajmc.com/view/chmp-recommends-eu-approval-of-oral-pcsk9-inhibitor-enlicitide"
+    }
+   ],
+   "date": "2026-12-17T05:43:30Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Eerste mRNA-griepvaccin krijgt positief Europees advies",
+   "body": "Het EMA-comité CHMP adviseerde op 10 december om mFlusiva van Moderna toe te laten, voor volwassenen vanaf 50 jaar. Het is het eerste mRNA-griepvaccin met zo'n advies. In een studie met 40.805 deelnemers in 11 landen beschermde het 26,6% beter tegen griep dan een gewoon standaardvaccin. De Europese Commissie beslist nog definitief.",
+   "take": "Let bij vaccinnieuws op 'relatieve' werkzaamheid: dat is de winst bovenop een bestaand vaccin, niet tegenover niets.",
+   "deep": "## Hoe het werkt\n\nKlassieke griepvaccins bevatten stukjes of verzwakte vormen van het griepvirus, vaak gekweekt in kippeneieren. Dat kweken duurt maanden, en het virus kan onderweg licht veranderen. Een mRNA-vaccin bevat geen virus, maar een recept: een stukje boodschapper-RNA met de bouwinstructie voor het hemagglutinine-eiwit van het virus. Je cellen lezen dat recept, maken het eiwit en tonen het aan je afweer. Daarna wordt het mRNA afgebroken. Omdat je alleen de code moet aanpassen, kan een fabrikant sneller overschakelen op de griepstammen die de WHO elk jaar kiest.\n\n## Een voorbeeld\n\nVergelijk het met een opsporingsbericht. Het klassieke vaccin toont een foto van de dader; het mRNA-vaccin geeft je eigen cellen de compositietekening om zelf zo'n foto te maken. Is de dader van kapsel veranderd, dan pas je sneller de tekening aan dan dat je een nieuwe foto laat ontwikkelen.\n\n## Wat onderzoek zegt\n\nHet CHMP-advies steunt op een gerandomiseerde fase 3-studie met 40.805 volwassenen van 50 jaar en ouder in 11 landen. mFlusiva werd vergeleken met een erkend standaarddosis-griepvaccin. De relatieve werkzaamheid was 26,6%, met een betrouwbaarheidsinterval van 16,7 tot 35,4%. Bij 65-plussers was dat 27,4%. Moderna spreekt van een aanvaardbaar veiligheidsprofiel. In de VS werd het vaccin in augustus 2026 goedgekeurd, in Canada in november.\n\n## Nuance of misverstand\n\n26,6% betekent niet dat het vaccin maar een kwart van de mensen beschermt. Het betekent dat er in de mRNA-groep ongeveer een kwart minder griepgevallen waren dan in de groep die al een gewoon griepvaccin kreeg. Ook dat gewone vaccin beschermt al. Een positief advies is nog geen toelating, en of het vaccin in België gebruikt of terugbetaald wordt, beslissen de Belgische instanties.\n\n## Wat je ermee doet\n\nBen je 65-plusser, zwanger of chronisch ziek, laat je dan jaarlijks vaccineren met wat je arts of apotheker aanbiedt. Nieuwe vaccins vergroten de keuze, maar de belangrijkste stap blijft: vaccineren in het najaar, vóór het griepseizoen piekt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"40\" width=\"90\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"65\" y=\"65\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">mRNA</text><path d=\"M110 60 L150 60\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M146 55 L156 60 L146 65 Z\" fill=\"#fff\"/><circle cx=\"200\" cy=\"60\" r=\"38\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"200\" y=\"64\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">jouw cel</text><circle r=\"6\" fill=\"#06d6a0\"><animateMotion path=\"M220 80 L280 130\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"250\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">viruseiwit</text><text x=\"250\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">getoond aan</text><text x=\"250\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">afweer</text><rect x=\"30\" y=\"140\" width=\"40\" height=\"60\" fill=\"#ff6b9d\" opacity=\"0.8\"/><rect x=\"90\" y=\"155\" width=\"40\" height=\"45\" fill=\"#06d6a0\"><animate attributeName=\"opacity\" values=\"0.4;1;0.4\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"20\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">griepgevallen</text><text x=\"20\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">gewoon</text><text x=\"92\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">mRNA</text></svg>",
+   "quiz": {
+    "q": "Wat betekent '26,6% relatieve werkzaamheid' hier?",
+    "o": [
+     "26,6% minder griep dan met een gewoon griepvaccin",
+     "Slechts 26,6% van de mensen is beschermd",
+     "Het vaccin werkt 26,6 dagen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "EMA",
+     "u": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+     "t": "MedPath",
+     "u": "https://trial.medpath.com/news/eu-chmp-backs-moderna-mrna-flu-vaccine-merck-cholesterol-drug-and-first-ever-fop-therapy"
+    }
+   ],
+   "date": "2026-12-17T05:43:30Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Eratosthenes mat de aarde met een schaduw",
+   "body": "Rond 240 voor Christus wist Eratosthenes, bibliothecaris in Alexandrië, dat in Syene (nu Aswan) de middagzon op de langste dag recht in een put scheen. In Alexandrië wierp een stok tegelijk een schaduw van ongeveer 7,2 graden: een vijftigste van een cirkel. Syene lag 5.000 stadiën verder, dus kwam hij op 250.000 stadiën omtrek.",
+   "take": "Een rekenvoorbeeld: kende je één hoek en één afstand, dan kun je iets enorms meten zonder het te omcirkelen.",
+   "deep": "## Hoe het werkt\n\nZonlicht komt bij ons binnen als bijna evenwijdige stralen, omdat de zon zo ver weg staat. Is de aarde plat, dan zouden twee stokken op verschillende plaatsen dezelfde schaduw werpen. Is ze rond, dan staan die stokken onder een andere hoek ten opzichte van de zon, en verschillen de schaduwen. Eratosthenes redeneerde: het hoekverschil tussen de schaduwen is gelijk aan de hoek tussen beide steden, gemeten vanuit het middelpunt van de aarde. In Syene was die schaduw nul, in Alexandrië ongeveer 7,2 graden. Dat is 1/50 van 360 graden. Dus is de afstand tussen beide steden 1/50 van de omtrek. Afstand maal 50, en klaar.\n\n## Een voorbeeld\n\nProbeer het in gedachten met Oostende en Arlon. Ze liggen grofweg 250 kilometer uit elkaar, maar niet pal noord-zuid, wat het lastiger maakt. Daarom doen scholen het vaak samen met een school ver naar het noorden of zuiden: elk meet op hetzelfde moment de schaduw van een stok, en met de afstand tussen de scholen reken je de omtrek uit.\n\n## Wat onderzoek zegt\n\nVolgens de American Physical Society liet Eratosthenes de afstand naar Syene bepalen, wat ongeveer 5.000 stadiën gaf; vermenigvuldigd met 50 werd dat 250.000 stadiën. Hoe dicht hij bij de werkelijke omtrek van zo'n 40.000 kilometer zat, hangt af van welke lengte je voor een stadion neemt. Moderne historici stellen waarden voor die zijn resultaat tussen enkele procenten en ongeveer tien procent naast de werkelijkheid leggen.\n\n## Nuance of misverstand\n\nHet hardnekkige idee dat men in de Middeleeuwen dacht dat de aarde plat was, klopt niet: geleerden kenden de bolvorm al sinds de Grieken. Eratosthenes maakte ook fouten: Syene ligt niet precies ten zuiden van Alexandrië, maar een paar lengtegraden oostelijker. Dat zijn methode toch zo goed werkte, is het mooie eraan.\n\n## Wat je ermee doet\n\nGebruik het als denkoefening: grote vragen worden soms klein als je de juiste verhouding vindt. Wil je het zelf proberen, zoek dan een partnerschool of familielid ver noordelijk of zuidelijk en meet rond 21 juni op hetzelfde middaguur.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"110\" cy=\"130\" r=\"80\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M110 130 L110 50 M110 130 L138 55\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><path d=\"M110 50 L110 35\" stroke=\"#ffd166\" stroke-width=\"3\"/><path d=\"M138 55 L144 40\" stroke=\"#ffd166\" stroke-width=\"3\"/><path d=\"M110 105 A25 25 0 0 1 119 107\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"122\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">7,2°</text><g stroke=\"#ffd166\" stroke-width=\"2\"><path d=\"M260 10 L260 120\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" repeatCount=\"indefinite\"/></path><path d=\"M300 10 L300 120\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M340 10 L340 120\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\"/></path></g><text x=\"250\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">zonnestralen</text><text x=\"250\" y=\"156\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">evenwijdig</text><text x=\"60\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Syene</text><text x=\"150\" y=\"38\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Alexandrië</text><text x=\"200\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">50 × afstand = omtrek</text></svg>",
+   "quiz": {
+    "q": "Welk deel van een cirkel is 7,2 graden?",
+    "o": [
+     "Een tiende",
+     "Een vijftigste",
+     "Een honderdste"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "APS News",
+     "u": "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth"
+    },
+    {
+     "t": "Linda Hall Library",
+     "u": "https://www.lindahall.org/about/news/scientist-of-the-day/eratosthenes-of-cyrene"
+    }
+   ],
+   "date": "2026-12-17T05:43:30Z"
+  }
+ ],
+ "dives": []
+}
