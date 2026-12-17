@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:47:47Z",
+ "updated": "2026-12-17T05:51:32Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -560,6 +560,286 @@
     }
    ],
    "date": "2026-12-17T05:47:47Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Wie de volle prijs betaalde, ging vaker naar toneel",
+   "body": "In 1982 kregen de eerste 60 kopers van een theaterabonnement aan de Ohio University willekeurig de volle prijs, 2 dollar korting of 7 dollar korting. Wie de volle prijs betaalde, zag in het eerste halfjaar gemiddeld 4,11 voorstellingen, tegenover zo'n 3,3 bij de kortingsgroepen. Geld dat al weg is, stuurt dus je gedrag: het sunkcost-effect.",
+   "take": "Vraag bij twijfel om door te gaan: zou ik hier vandaag aan beginnen, los van wat ik al betaald heb?",
+   "deep": "## Hoe het werkt\n\nVerzonken kosten zijn uitgaven die je niet meer terugkrijgt, wat je ook beslist. Volgens de economische logica horen ze dus niet mee te tellen: alleen toekomstige kosten en baten zijn relevant. Toch voelen mensen dat stoppen 'verspilling' is van wat ze al investeerden. We willen niet erkennen dat het geld verloren is, en we willen consequent lijken. Daardoor gaan we soms door met iets wat ons niets meer oplevert: een saaie film uitkijken, een slecht project blijven financieren, een kapotte auto blijven herstellen.\n\n## Een voorbeeld\n\nJe kocht een abonnement van 600 euro voor de fitness, maar na drie maanden ga je er met tegenzin heen terwijl je liever zou gaan lopen in het park. 'Ik heb ervoor betaald, dus ik moet gaan' is het verzonken-kostendenken. Die 600 euro ben je kwijt, of je nu gaat of niet. De echte vraag is welke beweging je de komende maanden het meest oplevert.\n\n## Wat onderzoek zegt\n\nHal Arkes en Catherine Blumer publiceerden in 1985 'The Psychology of Sunk Cost'. In hun tweede experiment kregen de eerste 60 mensen aan het loket van het Ohio University Theater voor het seizoen 1982-1983 willekeurig geen korting, 2 dollar of 7 dollar korting. De groep zonder korting gebruikte in de eerste helft van het seizoen gemiddeld 4,11 tickets, de kortingsgroepen 3,32 en 3,29. In de tweede helft van het seizoen verdween het verschil. Bioloog Richard Dawkins en T.R. Carlisle noemden dit gedrag in 1976 het Concorde-effect, naar het Brits-Franse supersonische vliegtuig waarin bleef geïnvesteerd worden.\n\n## Nuance of misverstand\n\nNiet elk doorzetten is een denkfout. Soms heeft wat je al deed echte waarde voor de toekomst: je bent halfweg een opleiding en de rest is korter dan opnieuw beginnen. Dat is geen sunk cost, maar een rationele afweging. Het effect in de theaterproef was ook tijdelijk: na een half jaar was het weg.\n\n## Wat je ermee doet\n\nMaak het een vaste vraag bij projecten en aankopen: als ik vandaag opnieuw moest kiezen, met wat ik nu weet, zou ik dit dan doen? Zo niet, stop dan zonder schuldgevoel. Het geld was al weg; je tijd kun je nog redden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 180 L330 180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"62\" width=\"60\" height=\"118\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"0;118;118\" keyTimes=\"0;0.5;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"180;62;62\" keyTimes=\"0;0.5;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"90\" y=\"55\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">4,11</text><text x=\"90\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">volle prijs</text><rect x=\"150\" y=\"85\" width=\"60\" height=\"95\" fill=\"#06d6a0\"/><text x=\"180\" y=\"78\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">3,32</text><text x=\"180\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">$2 korting</text><rect x=\"240\" y=\"86\" width=\"60\" height=\"94\" fill=\"#06d6a0\"/><text x=\"270\" y=\"78\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">3,29</text><text x=\"270\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">$7 korting</text><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">voorstellingen bezocht (eerste halfjaar)</text></svg>",
+   "quiz": {
+    "q": "Wat is een 'sunk cost'?",
+    "o": [
+     "Een uitgave die je niet meer terugkrijgt",
+     "Een korting bij vroeg boeken",
+     "Een kost die je later terugbetaald krijgt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Arkes & Blumer 1985 (PDF)",
+     "u": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf"
+    },
+    {
+     "t": "Arkes & Ayton 1999",
+     "u": "https://www.researchgate.net/profile/Hal-Arkes/publication/228471310_The_Sunk_Cost_and_Concorde_Effects_Are_Humans_Less_Rational_Than_Lower_Animals/links/0c96051dac2e285464000000/The-Sunk-Cost-and-Concorde-Effects-Are-Humans-Less-Rational-Than-Lower-Animals.pdf"
+    }
+   ],
+   "date": "2026-12-17T05:51:32Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Kwijt ticket of kwijt briefje: zelfde verlies, andere keuze",
+   "body": "Je verliest een theaterticket van 10 dollar: koop je een nieuw? Maar 46% zei ja. Verlies je in plaats daarvan een briefje van 10 dollar vóór je het ticket koopt? Dan zei 88% ja. Het verlies is identiek. Richard Thaler noemt dit mentale boekhouding: we steken geld in aparte potjes in ons hoofd.",
+   "take": "Behandel elke euro als inwisselbaar: een teruggave van de belastingen is gewoon loon, geen 'speelgeld'.",
+   "deep": "## Hoe het werkt\n\nGeld is volgens de economie volledig inwisselbaar: een euro is een euro, waar hij ook vandaan komt. In ons hoofd werkt het anders. We maken onzichtbare rekeningen: boodschappengeld, vakantiegeld, uitjesbudget. Een uitgave wordt geboekt op één van die rekeningen. Verlies je een ticket, dan staat de rekening 'theateravond' al op min 10, en een nieuw ticket brengt die avond op 20 dollar: dat voelt te duur. Verlies je cash, dan boek je dat op een algemene rekening, en blijft het theater 10 dollar kosten. De uitkomst voor je portemonnee is dezelfde, maar het gevoel en de beslissing verschillen.\n\n## Een voorbeeld\n\nIn december krijg je je eindejaarspremie. Veel mensen geven die makkelijker uit aan cadeaus of een citytrip dan hetzelfde bedrag van hun gewone loon, omdat het voelt als 'extra'. Of je houdt een spaarrekening aan voor 'later' met 1% rente, terwijl je tegelijk een kredietkaartschuld met veel hogere rente afbetaalt.\n\n## Wat onderzoek zegt\n\nDe ticketvraag werd bekend via Daniel Kahneman en Amos Tversky. Volgens samenvattingen van hun werk uit 1984 zei 46% een nieuw ticket te kopen na het verlies van het ticket, en 88% na het verlies van een briefje van evenveel waarde. Richard Thaler bouwde het idee uit tot 'mental accounting', onder meer in een artikel uit 1985 in Marketing Science en in 'Mental Accounting Matters' uit 1999. Thaler kreeg in 2017 de Nobelprijs economie, mee voor dit werk.\n\n## Nuance of misverstand\n\nMentale potjes zijn niet altijd slecht. Wie een aparte spaarrekening voor de verwarmingsketel aanlegt, beschermt dat geld tegen impulsaankopen. Het probleem ontstaat pas als potjes je slechtere keuzes doen maken, zoals sparen aan lage rente terwijl je duur leent.\n\n## Wat je ermee doet\n\nGebruik potjes bewust als hulpmiddel om te sparen, maar kijk één keer per jaar naar het geheel: waar staat geld laag te renderen terwijl elders een dure schuld loopt? En bij een meevaller: beslis vooraf welk deel naar sparen gaat, voor het als 'speelgeld' voelt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"60\" width=\"90\" height=\"100\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"75\" y=\"52\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">potje theater</text><rect x=\"240\" y=\"60\" width=\"90\" height=\"100\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"285\" y=\"52\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">potje algemeen</text><rect x=\"45\" y=\"120\" width=\"60\" height=\"25\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"75\" y=\"137\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">ticket kwijt</text><rect x=\"255\" y=\"120\" width=\"60\" height=\"25\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"5s\" begin=\"2.5s\" repeatCount=\"indefinite\"/></rect><text x=\"285\" y=\"137\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">$10 kwijt</text><text x=\"75\" y=\"185\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">46% koopt</text><text x=\"285\" y=\"185\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">88% koopt</text><text x=\"180\" y=\"110\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">=</text><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">zelfde verlies, ander potje</text></svg>",
+   "quiz": {
+    "q": "Waarom kopen minder mensen een nieuw ticket na verlies van het ticket?",
+    "o": [
+     "Omdat tickets dan duurder worden",
+     "Omdat theaters geen tweede ticket verkopen",
+     "Omdat de theateravond dan in hun hoofd dubbel kost"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Thaler 1999 (University of Bath)",
+     "u": "https://people.bath.ac.uk/mnsrf/Teaching 2011/Thaler-99.pdf"
+    },
+    {
+     "t": "Jason Collins, Mental accounting",
+     "u": "https://cfdm.jasoncollins.blog/mental-accounting"
+    }
+   ],
+   "date": "2026-12-17T05:51:32Z"
+  },
+  {
+   "cat": "geld",
+   "title": "De Nationale Bank houdt al je leningen bij",
+   "body": "Elke lening op afbetaling, hypotheek of kredietopening van een Belg staat in de Centrale voor Kredieten aan Particulieren van de Nationale Bank. Een kredietgever moet die raadplegen voor hij leent. Betalingsachterstanden blijven geregistreerd, tot een jaar na de terugbetaling. Je kunt je eigen gegevens gratis inkijken, bijvoorbeeld online met je eID, en fouten laten rechtzetten.",
+   "take": "Kijk je gegevens in de Centrale na vóór je een woonkrediet aanvraagt, zodat een oude fout je niet verrast.",
+   "deep": "## Hoe het werkt\n\nDe Centrale voor Kredieten aan Particulieren is een register bij de Nationale Bank van België. Kredietgevers melden er elk consumentenkrediet en hypothecair krediet dat ze toekennen: wie leende, hoeveel en hoe lang. Daarnaast komen er betalingsachterstanden in, als iemand een afbetaling niet volgens de regels betaalt. Voor een bank of kredietverstrekker je een lening geeft, moet ze dat register raadplegen. Zo ziet ze of je al veel schulden hebt of eerder in de problemen kwam. Het doel is overmatige schuldenlast voorkomen, zowel voor jou als voor de kredietgever.\n\n## Een voorbeeld\n\nJe wil een autolening afsluiten. De verkoper bij de garage geeft je aanvraag door aan een kredietmaatschappij. Die ziet in de Centrale dat je nog een woonkrediet en een kredietopening van 2.500 euro hebt, en een achterstand van twee jaar geleden die intussen betaald is. Op basis daarvan beslist ze, samen met je inkomen, of ze leent en aan welke voorwaarden.\n\n## Wat onderzoek zegt\n\nVolgens Wikifin, het financiële-educatieplatform van de FSMA, kun je kosteloos opvragen welke gegevens op jouw naam staan, onder meer online met je elektronische identiteitskaart of per brief met een kopie van je identiteitskaart. Gegevens over betalingsproblemen blijven bewaard, en na regularisatie van de schuld nog een jaar. Wikifin vermeldt een maximale bewaartermijn tot tien jaar vanaf de eerste wanbetaling. Volgens het Vlaamse consumentenportaal kun je een rechtzetting vragen als er foute gegevens over je in staan.\n\n## Nuance of misverstand\n\nHet is geen 'zwarte lijst' van slechte mensen, en ook geen Amerikaanse kredietscore. Ook gewone, keurig afbetaalde kredieten staan erin. Een registratie betekent niet automatisch dat je geen lening meer krijgt: de kredietgever beslist zelf, maar moet wel verantwoord lenen. Bedrijven die beloven je 'van de lijst te halen' tegen betaling, kunnen niets wat je niet zelf gratis kunt doen.\n\n## Wat je ermee doet\n\nVraag je overzicht op voor een grote lening, zoals voor een huis. Klopt er iets niet, contacteer dan eerst de kredietgever die het meldde. En denk na over kleine kredietopeningen die je niet gebruikt: ook die tellen mee in wat een bank ziet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"130\" y=\"70\" width=\"100\" height=\"80\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"105\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Centrale</text><text x=\"180\" y=\"122\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Nationale Bank</text><rect x=\"20\" y=\"40\" width=\"80\" height=\"30\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"60\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">lening</text><rect x=\"20\" y=\"150\" width=\"80\" height=\"30\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"170\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">achterstand</text><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M100 55 L130 90\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M100 165 L130 130\" dur=\"2s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><rect x=\"270\" y=\"95\" width=\"70\" height=\"30\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"305\" y=\"115\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">bank</text><path d=\"M268 110 L235 110\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"4 4\"><animate attributeName=\"stroke-dashoffset\" from=\"0\" to=\"16\" dur=\"1s\" repeatCount=\"indefinite\"/></path><text x=\"240\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">raadpleegt eerst</text><text x=\"20\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">jij: gratis inkijken met eID</text></svg>",
+   "quiz": {
+    "q": "Wat moet een kredietgever doen vóór hij je een lening geeft?",
+    "o": [
+     "De Centrale voor Kredieten aan Particulieren raadplegen",
+     "Je werkgever bellen",
+     "Je kredietscore bij een Amerikaans bureau opvragen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Wikifin (FSMA)",
+     "u": "https://www.wikifin.be/nl/budget-betalen-lenen-en-verzekeren/lening-en-krediet/hoe-sluit-je-een-lening-af-praktische-6"
+    },
+    {
+     "t": "Vlaanderen.be Consumentenzaken",
+     "u": "https://www.vlaanderen.be/consumentenzaken/zwarte-lijst-van-wanbetalers"
+    }
+   ],
+   "date": "2026-12-17T05:51:32Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Eén nieuwe kamerjas kostte Diderot zijn hele interieur",
+   "body": "Filosoof Denis Diderot kreeg een prachtige scharlakenrode kamerjas cadeau. In een essay uit 1769 beschrijft hij hoe zijn oude spullen daarnaast plots armoedig leken, waarna hij stuk voor stuk zijn meubels verving. Antropoloog Grant McCracken noemde dat in de jaren 1980 het Diderot-effect: één aankoop lokt een reeks bijpassende aankopen uit.",
+   "take": "Kocht je iets nieuws? Wacht 30 dagen voor je 'bijpassende' spullen koopt, en kijk of de drang blijft.",
+   "deep": "## Hoe het werkt\n\nSpullen staan niet los van elkaar. We zien ze als een geheel dat bij onze levensstijl past: de jas, de schoenen, de tas. McCracken sprak van 'Diderot-eenheden', groepen voorwerpen die cultureel bij elkaar horen. Zolang alles op elkaar is afgestemd, voelt het juist. Komt er één duidelijk luxueuzer of moderner stuk bij, dan verstoort dat de eenheid. De rest lijkt plots verouderd, en je voelt de drang om alles op hetzelfde niveau te brengen. Volgens McCracken werkt die kracht meestal remmend: we weigeren spullen die niet passen. Maar als er toch één binnenkomt, kan ze een spiraal van aankopen starten.\n\n## Een voorbeeld\n\nJe koopt een nieuwe zetel voor je living. Plots lijkt de salontafel te oud, het tapijt te vaal, de lamp niet meer passend. Een half jaar later is de hele living vernieuwd, terwijl je alleen een zetel wilde. Of: een nieuwe racefiets, en daarna volgen een nieuwe helm, schoenen, kleding en een fietscomputer.\n\n## Wat onderzoek zegt\n\nDiderot schreef in 1769 het essay 'Regrets sur ma vieille robe de chambre'. Hij vertelt hoe zijn versleten zwarte kamerjas, waarin hij jaren werkte, vervangen werd door een schitterende scharlakenrode, en hoe hij daarna zijn studeerkamer helemaal opnieuw inrichtte. Hij miste uiteindelijk zijn oude jas. McCracken definieerde het effect in zijn boek Culture and Consumption uit 1988 als de kracht die mensen aanzet om hun bezittingen cultureel consistent te houden. Sommige bronnen dateren de term op 1986.\n\n## Nuance of misverstand\n\nHet Diderot-effect is een beschrijvend begrip uit de antropologie, geen precies gemeten wet. Het verklaart een patroon, maar niet iedereen valt erin. En soms is vervangen gewoon terecht: als je oude spullen echt versleten zijn.\n\n## Wat je ermee doet\n\nZie het als een waarschuwing bij grote aankopen: reken het budget voor 'alles wat erbij moet passen' mee voor je beslist. Winkels weten dit goed, daarom tonen showrooms complete kamers. Een wachttijd voor elke vervolgaankoop helpt om te zien of het om nood of om het gevoel van harmonie gaat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"150\" y=\"60\" width=\"60\" height=\"90\" rx=\"10\" fill=\"#ff6b9d\"/><text x=\"180\" y=\"170\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">nieuwe jas</text><rect x=\"40\" y=\"80\" width=\"50\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#ffd166;#ffd166\" keyTimes=\"0;0.3;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"65\" y=\"145\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">bureau</text><rect x=\"270\" y=\"80\" width=\"50\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#fff;#ffd166;#ffd166\" keyTimes=\"0;0.4;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"295\" y=\"145\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">stoel</text><rect x=\"155\" y=\"180\" width=\"50\" height=\"25\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"stroke\" values=\"#fff;#fff;#fff;#ffd166\" keyTimes=\"0;0.5;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"250\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">tapijt</text><text x=\"20\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">één aankoop, een hele reeks</text></svg>",
+   "quiz": {
+    "q": "Wat beschrijft het Diderot-effect?",
+    "o": [
+     "Spullen worden goedkoper als je er meer koopt",
+     "Eén nieuwe aankoop lokt bijpassende aankopen uit",
+     "Oude spullen worden met de tijd meer waard"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Diderot effect",
+     "u": "https://en.wikipedia.org/wiki/Diderot_effect"
+    },
+    {
+     "t": "Goethe-Institut",
+     "u": "https://www.goethe.de/prj/geg/en/thm/gg1/25128670.html"
+    }
+   ],
+   "date": "2026-12-17T05:51:32Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Wat je vaker ziet, vind je stilaan mooier",
+   "body": "Psycholoog Robert Zajonc toonde in 1968 dat mensen onbekende woorden, tekens en gezichten leuker vinden naarmate ze die vaker te zien kregen, zonder dat er iets aan veranderde. Dat heet het mere-exposure-effect. Een overzicht van 208 experimenten door Robert Bornstein (1989) vond een matig effect, het sterkst bij korte, onbekende prikkels. Herhaling bouwt dus sympathie.",
+   "take": "Herhaal je logo, kleur en slogan consequent: wie je merk vaak tegenkomt, gaat het onbewust vertrouwder en sympathieker vinden.",
+   "deep": "## Hoe het werkt\n\nWanneer je iets voor het eerst ziet, moet je brein het verwerken: wat is dit, is het gevaarlijk? Bij elke volgende ontmoeting gaat die verwerking vlotter. Dat gemak voelt aangenaam, en dat gevoel schrijven we toe aan het ding zelf. Daarnaast leert herhaling ons dat iets ongevaarlijk is: het was er al vaak, en er gebeurde niets ergs. Het effect werkt zelfs als mensen zich niet herinneren dat ze iets eerder zagen. Dat maakt het zo krachtig voor reclame die je half afwezig voorbij scrolt.\n\n## Een voorbeeld\n\nEen nieuw lied op Radio 2 vind je de eerste keer misschien gewoon. Na tien keer neurie je het mee, zonder dat het lied veranderde. Hetzelfde geldt voor een nieuw logo van een bank of een gemeente: eerst klaagt iedereen, een jaar later vindt men het normaal en soms zelfs mooi.\n\n## Wat onderzoek zegt\n\nZajonc publiceerde in 1968 een monografie met vier soorten bewijs, waaronder experimenten waarin hij het aantal keren dat mensen onzinwoorden en symbolen zagen, zelf varieerde. Hoe vaker gezien, hoe positiever beoordeeld. Harrison en Crandall gebruikten later complexe Chinese tekens als prikkels en vonden hetzelfde. Robert Bornstein bundelde in 1989 208 experimenten in een meta-analyse en vond een gemiddelde effectgrootte van r = 0,26, een matig effect. Het effect was het sterkst bij onbekende prikkels die kort werden getoond.\n\n## Nuance of misverstand\n\nHerhaling werkt niet eindeloos. Na een bepaald aantal blootstellingen treedt verveling op, en wie iets van bij het begin onaangenaam vindt, gaat het door herhaling niet per se leuker vinden. Een irritante reclamespot kan dus net irritanter worden. Variatie in de uitvoering, met dezelfde herkenbare elementen, houdt het effect langer goed.\n\n## Wat je ermee doet\n\nVoor wie een merk of project in de kijker zet: kies vaste herkenningspunten zoals kleur, logo en geluid, en gebruik ze overal hetzelfde. Wissel wel de inhoud af om verveling te vermijden. En als consument: vraag je af of je een merk echt beter vindt, of het alleen vaker zag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 180 L330 180 M40 180 L40 30\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"250\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">aantal keer gezien</text><text x=\"48\" y=\"36\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">sympathie</text><path d=\"M40 160 C100 110 170 80 330 70\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"300\" stroke-dashoffset=\"300\"><animate attributeName=\"stroke-dashoffset\" values=\"300;0;0\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><circle r=\"10\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animateMotion path=\"M40 160 C100 110 170 80 330 70\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"r\" values=\"6;12\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"200\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">vlakt af: verveling</text></svg>",
+   "quiz": {
+    "q": "Wanneer is het mere-exposure-effect volgens Bornstein het sterkst?",
+    "o": [
+     "Bij onbekende prikkels die kort getoond worden",
+     "Bij prikkels die je al heel goed kent",
+     "Alleen bij geluid, niet bij beelden"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Mere-exposure effect",
+     "u": "https://en.wikipedia.org/wiki/Mere-exposure_effect"
+    },
+    {
+     "t": "LMU München (overzicht)",
+     "u": "https://www.psy.lmu.de/allg2/download/audriemmo/ws1011/mere_exposure_effect.pdf"
+    }
+   ],
+   "date": "2026-12-17T05:51:32Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Het woord freemium kwam uit een blogreactie",
+   "body": "In maart 2006 beschreef durfinvesteerder Fred Wilson op zijn blog AVC een businessmodel: geef de basisdienst gratis weg en laat een kleine groep betalen voor extra's. Hij vroeg zijn lezers om een naam. Jarid Lukin van Alacra stelde 'freemium' voor, van free en premium. Wilson nam het over. Het idee zelf bestond al, onder meer als shareware.",
+   "take": "Ontwerp je een gratis versie? Bepaal eerst welke extra's zo nuttig zijn dat een klein deel van je gebruikers wil betalen.",
+   "deep": "## Hoe het werkt\n\nEen freemiummodel splitst een product in twee lagen. De gratis laag trekt zoveel mogelijk gebruikers aan, kost per gebruiker weinig en zorgt voor naamsbekendheid via mond-tot-mondreclame. De premiumlaag levert het geld op: meer opslag, geen reclame, extra functies of zakelijke opties. Omdat digitale producten bijna niets kosten per extra gebruiker, kan een bedrijf het zich veroorloven om de meerderheid gratis te bedienen, zolang een kleine minderheid betaalt. De kunst is de grens trekken: de gratis versie moet goed genoeg zijn om mensen te boeien, maar niet zo goed dat niemand nog upgradet.\n\n## Een voorbeeld\n\nDenk aan muziekdiensten, opslagdiensten of apps om talen te leren. Je kunt gratis luisteren, een paar gigabyte opslaan of één les per dag volgen. Wie zonder reclame wil luisteren, meer opslag nodig heeft of onbeperkt wil oefenen, betaalt een maandabonnement. De gratis gebruikers zijn tegelijk de etalage en de wachtrij voor toekomstige betalers.\n\n## Wat onderzoek zegt\n\nFred Wilson beschreef het model in maart 2006 op zijn blog AVC en vroeg naar een naam. Volgens Wordspy dateert de eerste gedocumenteerde vermelding van 'freemium' van de reactie van Jarid Lukin op 23 maart 2006. Wilson zei zelf dat het woord niet van hem kwam, maar van Lukin, die werkte bij Alacra, een bedrijf uit Wilsons portefeuille. Het onderliggende principe is ouder: software die je gratis kon proberen en daarna moest kopen, circuleerde al in de jaren 1980.\n\n## Nuance of misverstand\n\nFreemium is geen gratis geschenk. Je betaalt vaak met aandacht voor reclame of met gegevens. En voor bedrijven werkt het niet altijd: als de kost per gratis gebruiker hoog is, of als bijna niemand upgradet, kan een freemiummodel veel geld verliezen. Het werkt vooral bij producten met lage extra kosten en een duidelijk zichtbare meerwaarde van de betaalversie.\n\n## Wat je ermee doet\n\nAls gebruiker: vraag je af hoe de gratis dienst geld verdient, dan weet je wat je inlevert. Als ondernemer: test welke ene functie het verschil maakt tussen gratis en betalend, en meet hoeveel gebruikers echt overstappen voor je groot inzet op gratis.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60 40 L300 40 L230 150 L130 150 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"70\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">gratis gebruikers</text><rect x=\"150\" y=\"160\" width=\"60\" height=\"40\" fill=\"#ffd166\"/><text x=\"180\" y=\"185\" text-anchor=\"middle\" fill=\"#000\" font-family=\"Inter,sans-serif\" font-size=\"11\">betalers</text><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M120 50 L180 170\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#fff\"><animateMotion path=\"M240 50 L250 110\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#fff\"><animateMotion path=\"M180 50 L140 110\" dur=\"3s\" begin=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"230\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">kleine groep</text><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">free + premium</text></svg>",
+   "quiz": {
+    "q": "Wie bedacht het woord 'freemium'?",
+    "o": [
+     "Fred Wilson in een boek",
+     "Een reclamebureau in de jaren 1980",
+     "Jarid Lukin, in een reactie op Wilsons blog"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "AVC (Fred Wilson)",
+     "u": "https://avc.com/?p=1683"
+    },
+    {
+     "t": "Wordspy",
+     "u": "https://wordspy.com/words/freemium"
+    }
+   ],
+   "date": "2026-12-17T05:51:32Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "De eerste radiojingle redde een ontbijtgraan",
+   "body": "Op kerstavond 1926 zong een barbershopkwartet op radiozender WCCO in Minneapolis 'Have You Tried Wheaties?'. Het geldt als een van de eerste gezongen radioreclames. De Wheaties-verkoop liep slecht, maar volgens General Mills werd in 1929 meer dan de helft verkocht in Minneapolis-Saint Paul, net waar de jingle te horen was. Daarna ging hij nationaal.",
+   "take": "Een kort, herkenbaar deuntje blijft langer hangen dan een slogan: test of mensen je jingle na drie keer meezingen.",
+   "deep": "## Hoe het werkt\n\nMuziek helpt het geheugen. Een melodie geeft woorden een vaste structuur, ritme en rijm maken ze voorspelbaar, en herhaling slijpt ze in. Daardoor onthoud je een gezongen boodschap makkelijker dan een gesproken. Bovendien koppelt muziek een gevoel aan een merk: vrolijk, gezellig, vertrouwd. In de begindagen van de radio was dat nieuw. Reclame op de radio bestond toen vooral uit gesproken aankondigingen of gesponsorde programma's. Een speciaal gecomponeerd liedje over één product was een slimme vondst.\n\n## Een voorbeeld\n\nWie in Vlaanderen opgroeide, kan waarschijnlijk zo een paar reclamedeuntjes meezingen van producten die hij al jaren niet meer kocht. Dat is precies het effect: de jingle zit in je hoofd, ook als je er niet om vroeg. Op het moment dat je in de winkel staat, kiest je brein dan sneller voor de naam die je kent.\n\n## Wat onderzoek zegt\n\nVolgens General Mills werd een barbershopkwartet ingehuurd om het liedje te zingen, en debuteerde het op kerstavond 1926 op WCCO, de radiozender van het bedrijf, toen nog Washburn-Crosby. De verkoop van Wheaties bleef aanvankelijk vlak. In 1929 overwoog het bedrijf het merk te schrappen, tot de reclamechef aantoonde dat 30.000 van de 53.000 verkochte dozen in de regio Minneapolis waren verkocht, de enige plek waar de jingle geregeld op de radio kwam. De reclame ging daarna nationaal en de verkoop steeg sterk.\n\n## Nuance of misverstand\n\nOf het echt de allereerste jingle ooit was, staat niet vast: er bestonden al eerder muzikale reclames rond 1923. En de verkoopcijfers komen vooral uit het archief van General Mills zelf, dus het is een bedrijfsverhaal. Het verband tussen jingle en verkoop in Minneapolis is suggestief, geen gecontroleerd experiment.\n\n## Wat je ermee doet\n\nGebruik geluid als merkelement: een kort, herkenbaar motief werkt op radio, in video en zelfs in een app. Houd het eenvoudig en consequent. En meet het effect regionaal, zoals de reclamechef van Wheaties: vergelijk waar de reclame wel en niet liep.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"70\" width=\"90\" height=\"70\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"105\" r=\"15\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"160\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">WCCO 1926</text><path d=\"M140 90 C160 80 160 130 140 120\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M155 80 C185 70 185 140 155 130\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"2s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></path><text x=\"200\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">♪ Have you</text><text x=\"200\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">tried Wheaties? ♪</text><rect x=\"230\" y=\"110\" width=\"40\" height=\"70\" fill=\"#ffd166\"/><text x=\"250\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">30.000</text><rect x=\"290\" y=\"150\" width=\"40\" height=\"30\" fill=\"rgba(255,255,255,0.4)\"/><text x=\"310\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">23.000</text><text x=\"200\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Minneapolis vs rest</text></svg>",
+   "quiz": {
+    "q": "Wat toonde de verkoop van Wheaties in 1929?",
+    "o": [
+     "Het merk verkocht overal even goed",
+     "Het merk verkocht vooral in Europa",
+     "Meer dan de helft werd verkocht waar de jingle te horen was"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "General Mills",
+     "u": "https://www.generalmills.com/news/stories/what-wheaties-did-to-jumpstart-our-cereal-success"
+    },
+    {
+     "t": "Smithsonian Magazine",
+     "u": "https://www.smithsonianmag.com/videos/what-the-first-radio-commercial-jingle-sounded/"
+    }
+   ],
+   "date": "2026-12-17T05:51:32Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een buitenaards wezen maakte Reese's Pieces beroemd",
+   "body": "In de film E.T. (1982) lokt een jongen het buitenaardse wezen met een spoor van Reese's Pieces. Mars had volgens berichten geweigerd om M&M's te laten gebruiken. Hershey betaalde niet voor de plaatsing, maar beloofde de film te promoten met 1 miljoen dollar reclame. De verkoop van het snoepje schoot omhoog: bronnen spreken van een verdrievoudiging.",
+   "take": "Een product dat een rol speelt in het verhaal, blijft beter hangen dan een merk dat toevallig in beeld staat.",
+   "deep": "## Hoe het werkt\n\nProductplaatsing zet een merk in een film, serie of video, zonder dat het als reclame aanvoelt. Het werkt het best als het product een functie heeft in het verhaal: de kijker beleeft het mee, in plaats van het te negeren als een advertentie. Emoties rond een geliefde scène kleuren af op het merk. Bovendien bereikt een succesvolle film miljoenen mensen, vaak ook jaren later via tv en streaming. Bij E.T. was het snoepje zelfs een sleutelmoment: zo wordt de vriendschap tussen Elliott en het wezen gesmeed.\n\n## Een voorbeeld\n\nKijk naar hoe vaak in series een bepaald merk gsm, auto of frisdrank duidelijk in beeld komt. Soms is dat betaald, soms ruilhandel: het merk levert producten of promotie, de productie krijgt iets terug. Bij Vlaamse fictie op commerciële zenders gelden daarvoor regels, en moet de kijker gewaarschuwd worden met een melding in beeld.\n\n## Wat onderzoek zegt\n\nVolgens Snopes betaalde Hershey niets om Reese's Pieces in E.T. te krijgen, maar ging het bedrijf akkoord om de film te promoten met 1 miljoen dollar aan reclame. Wikipedia meldt dat Mars in 1982 een aanbod om M&M's in de film te gebruiken afwees. Het snoepje verkocht voor de film middelmatig en zelfs dalend. Over de stijging erna lopen de cijfers uiteen: People sprak van een verdrievoudiging binnen twee weken, andere bronnen noemen 65% of 85% meer verkoop. Over de richting zijn ze het eens: een flinke sprong.\n\n## Nuance of misverstand\n\nHet verhaal wordt vaak voorgesteld als 'het eerste product placement ooit', maar merken verschenen al veel langer in films. En de precieze verkoopcijfers zijn onzeker, omdat ze vooral uit latere verhalen komen.\n\n## Wat je ermee doet\n\nWil je een product in andermans content krijgen, zorg dan dat het iets doet in het verhaal, in plaats van gewoon in beeld te staan. En als kijker: let eens bewust op merken in je favoriete serie, je zult er meer zien dan je dacht.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"300\" cy=\"80\" r=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"300\" y=\"125\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">bezoeker</text><circle cx=\"60\" cy=\"170\" r=\"5\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0;1;1\" keyTimes=\"0;0.1;1\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"110\" cy=\"150\" r=\"5\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.2;0.3;1\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"160\" cy=\"135\" r=\"5\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.4;0.5;1\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"210\" cy=\"115\" r=\"5\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.6;0.7;1\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><circle cx=\"255\" cy=\"100\" r=\"5\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.8;0.9;1\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"30\" y=\"205\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">snoepspoor als lokmiddel</text><text x=\"20\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">product met een rol in het verhaal</text></svg>",
+   "quiz": {
+    "q": "Wat gaf Hershey in ruil voor de plaatsing in E.T.?",
+    "o": [
+     "Het beloofde de film te promoten met 1 miljoen dollar reclame",
+     "Het betaalde 10 miljoen dollar aan de studio",
+     "Het gaf de regisseur aandelen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Snopes",
+     "u": "https://www.snopes.com/fact-check/say-no-to-et/"
+    },
+    {
+     "t": "Wikipedia: Reese's Pieces",
+     "u": "https://en.wikipedia.org/wiki/Reese%27s_Pieces"
+    }
+   ],
+   "date": "2026-12-17T05:51:32Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Avis won klanten met: wij zijn maar tweede",
+   "body": "In 1962 lanceerde reclamebureau Doyle Dane Bernbach voor autoverhuurder Avis de slogan 'We try harder', met als boodschap: we zijn maar nummer twee, dus doen we meer ons best. Binnen een jaar ging Avis van 3,2 miljoen dollar verlies naar 1,2 miljoen winst, de eerste winst in meer dan tien jaar. Concurrent Hertz moest reageren.",
+   "take": "Ben je niet de grootste? Maak van je zwakte een belofte: kleiner kan betekenen persoonlijker, sneller of beter verzorgd.",
+   "deep": "## Hoe het werkt\n\nDe meeste merken roepen dat ze de beste of grootste zijn. Avis deed het omgekeerde: het gaf toe dat Hertz groter was. Dat werkte om drie redenen. Eerlijkheid maakt een merk geloofwaardig, omdat het iets negatiefs over zichzelf zegt. Het verhaal van de underdog wekt sympathie: mensen gunnen wie harder moet werken een kans. En de zwakte werd meteen een belofte: omdat we tweede zijn, zijn onze auto's properder, is de asbak leeg en is de wachtrij korter. Zo plaatste Avis zichzelf naast de marktleider in het hoofd van de klant, als het enige echte alternatief.\n\n## Een voorbeeld\n\nEen kleine Vlaamse bakkerij naast een grote supermarkt kan niet winnen op prijs of keuze. Maar 'Wij zijn klein, dus kennen we je naam en bakken we elke ochtend vers' maakt van de beperking een voordeel. Precies wat Avis deed, maar dan met huurauto's.\n\n## Wat onderzoek zegt\n\nVolgens bronnen als de Star Tribune en WARC liep de campagne vanaf 1962 in Amerikaanse tijdschriften en kranten. Avis ging binnen twaalf maanden van een verlies van 3,2 miljoen dollar naar een winst van 1,2 miljoen, de eerste winst in meer dan tien jaar. Het marktaandeel steeg; volgens één bron van 29 naar 36% in drie jaar, al lopen de cijfers in bronnen uiteen. Hertz antwoordde in 1966 met eigen advertenties die de Avis-boodschap omdraaiden. Volgens verslagen scoorde de campagne slecht in vooraf testen, maar zette men toch door.\n\n## Nuance of misverstand\n\nDe campagne viel samen met de komst van een nieuwe topman, Robert Townsend, in 1962. Hoeveel van de ommekeer aan de reclame lag en hoeveel aan de bedrijfsvoering, is moeilijk te scheiden. Een eerlijke slogan zonder betere service levert wellicht weinig op. En de precieze marktaandelen verschillen per bron.\n\n## Wat je ermee doet\n\nZoek wat je onderscheidt, ook als dat begint met een beperking. Maak er een concrete belofte van die klanten kunnen controleren. En zorg dat je organisatie die belofte elke dag waarmaakt: reclame vergroot alleen wat er al is.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M40 190 L320 190\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"70\" y=\"50\" width=\"70\" height=\"140\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"105\" y=\"40\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">nr. 1</text><rect x=\"200\" y=\"110\" width=\"70\" height=\"80\" fill=\"#ff6b9d\"><animate attributeName=\"height\" values=\"60;100;100\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"130;90;90\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"235\" y=\"80\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">nr. 2</text><text x=\"235\" y=\"210\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">we try harder</text><text x=\"20\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">zwakte omgezet in belofte</text></svg>",
+   "quiz": {
+    "q": "Wat was de kern van de Avis-campagne?",
+    "o": [
+     "Avis is de goedkoopste",
+     "Avis is nummer twee en doet daarom meer moeite",
+     "Avis heeft de snelste auto's"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Star Tribune",
+     "u": "https://www.startribune.com/avis-we-try-harder-most-brilliant-ad-slogan-of-20th-century/223173541/"
+    },
+    {
+     "t": "WARC",
+     "u": "https://www.warc.com/content/article/gale-emmc/avis-rent-a-car-inc-we-try-harder-campaign/en-gb/84352"
+    }
+   ],
+   "date": "2026-12-17T05:51:32Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Een Luikse schrijnwerker bouwde de eerste bruikbare dynamo",
+   "body": "Zénobe Gramme, een Belg uit de provincie Luik die begon als schrijnwerker, stelde in 1871 aan de Parijse Academie van Wetenschappen een dynamo voor met een draadgewikkelde ring. Het was de eerste commercieel gebruikte gelijkstroomgenerator. Op de wereldtentoonstelling van Wenen in 1873 bleek dat dezelfde machine, omgekeerd aangesloten, ook als elektrische motor werkte.",
+   "take": "Dezelfde machine kan stroom maken of beweging leveren: zo remt een elektrische auto en laadt hij tegelijk bij.",
+   "deep": "## Hoe het werkt\n\nAls je een geleider door een magnetisch veld beweegt, ontstaat er een elektrische spanning. Dat principe kende men sinds Michael Faraday. Het probleem was een machine bouwen die zo een gelijkmatige, bruikbare stroom leverde. Gramme gebruikte een ring van ijzer, rondom omwonden met koperdraad, die tussen de polen van een magneet draaide. Een collector met sleepcontacten zorgde dat de stroom telkens in dezelfde richting naar buiten ging: gelijkstroom. Omdat er altijd een deel van de wikkeling actief was, was de stroom veel gelijkmatiger dan bij eerdere toestellen. Draai je het proces om, en stuur je stroom in de machine, dan gaat de ring draaien: een motor.\n\n## Een voorbeeld\n\nElke elektrische fiets, tram of auto gebruikt vandaag dat omkeerbare principe. Remt een elektrische auto af op een afdaling in de Ardennen, dan werkt de motor als generator en laadt hij de batterij op. Dat recupereren van remenergie rust op hetzelfde idee dat in 1873 in Wenen getoond werd.\n\n## Wat onderzoek zegt\n\nVolgens de Amerikaanse National Inventors Hall of Fame vond Gramme de eerste succesvolle gelijkstroomdynamo uit, de eerste elektrische generator die commercieel werd gebruikt. Hij stelde zijn ring in 1871 voor aan de Académie des sciences in Parijs. Het idee van een gewikkelde ring was geïnspireerd door een machine van de Italiaan Antonio Pacinotti uit 1860. Op de tentoonstelling in Wenen in 1873 werd aangetoond dat de dynamo ook als motor kon werken.\n\n## Nuance of misverstand\n\nWie die omkeerbaarheid ontdekte, is niet helemaal duidelijk. Sommige bronnen noemen Gramme, andere zijn compagnon Hippolyte Fontaine, die de klemmen van een machine per ongeluk aan een andere draaiende dynamo zou hebben gekoppeld. Ook de datering van het idee verschilt: 1869 of 1871. En Gramme vond elektriciteit niet uit; hij maakte ze praktisch bruikbaar.\n\n## Wat je ermee doet\n\nZie een elektrische motor en een generator als twee kanten van dezelfde munt. En als je ooit in Luik of omstreken bent: Gramme is daar een lokale held, met standbeelden en een school naar hem genoemd.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"60\" width=\"40\" height=\"100\" fill=\"#ff6b9d\"/><text x=\"60\" y=\"180\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">N</text><rect x=\"200\" y=\"60\" width=\"40\" height=\"100\" fill=\"#06d6a0\"/><text x=\"220\" y=\"180\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Z</text><g><circle cx=\"140\" cy=\"110\" r=\"40\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-dasharray=\"6 4\"/><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 140 110\" to=\"360 140 110\" dur=\"4s\" repeatCount=\"indefinite\"/></g><text x=\"140\" y=\"114\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">ring</text><path d=\"M250 110 L330 110\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M322 105 L332 110 L322 115 Z\" fill=\"#fff\"/><text x=\"260\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">gelijkstroom</text><text x=\"20\" y=\"30\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">draaien maakt stroom, stroom maakt draaien</text></svg>",
+   "quiz": {
+    "q": "Wat bleek in 1873 in Wenen over de Gramme-machine?",
+    "o": [
+     "Ze kon ook als elektrische motor werken",
+     "Ze maakte wisselstroom",
+     "Ze werkte op stoom zonder magneten"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "National Inventors Hall of Fame",
+     "u": "https://www.invent.org/inductees/zenobe-theophile-gramme"
+    },
+    {
+     "t": "Musée des Arts et Métiers",
+     "u": "https://fee.mam.paris.fr/pois/grammes-direct-current-machine-1871/?lang=en"
+    }
+   ],
+   "date": "2026-12-17T05:51:32Z"
   }
  ],
  "dives": []
