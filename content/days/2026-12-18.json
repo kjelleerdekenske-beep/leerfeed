@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:58:58Z",
+ "updated": "2026-12-18T06:00:34Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -1462,5 +1462,91 @@
    "date": "2026-12-18T05:58:58Z"
   }
  ],
- "dives": []
+ "dives": [
+  {
+   "id": "2026-12-18",
+   "title": "Hoe komt drinkwater uit je kraan? Van bron tot glas",
+   "emoji": "💧",
+   "cat": "wetenschap",
+   "date": "2026-12-18T06:00:34Z",
+   "chapters": [
+    {
+     "h": "1. Waar komt je kraanwater vandaan?",
+     "text": "Elke liter die uit je kraan komt, begon als 'ruwwater': water uit de grond of uit een rivier, kanaal of spaarbekken. In 2024 wonnen de Vlaamse waterbedrijven samen 344 miljoen kubieke meter ruwwater, volgens de Drinkwaterbalans van de Vlaamse Milieumaatschappij (VMM). Daarvan kwam 45,7% uit grondwater en 54,3% uit oppervlaktewater.\n\n## Twee soorten bronnen\n\nGrondwater zit in zandlagen diep onder je voeten en is al op natuurlijke wijze gefilterd door de bodem. Het is meestal helder, maar kan veel ijzer, mangaan of kalk bevatten. Oppervlaktewater, zoals het water van de Maas of het Albertkanaal, is makkelijker te bereiken in grote hoeveelheden, maar bevat meer deeltjes, bacteriën en sporen van landbouw en industrie. Het vraagt dus meer zuiveringsstappen.\n\n## Wie levert het?\n\nVlaanderen telt een handvol drinkwaterbedrijven, zoals De Watergroep, Water-link in Antwerpen en Farys in Oost-Vlaanderen. De Watergroep is het grootste en combineert beide bronnen. Omdat Vlaanderen relatief weinig eigen water heeft, koopt het ook water aan, onder meer bij het Waalse SWDE. Een deel van het Vlaamse kraanwater komt dus uit Wallonië.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Ruwwater 2024: twee bronnen</text><path d=\"M20 120 L340 120\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M30 100 Q60 90 90 100 Q120 110 150 100\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"90\" y=\"80\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">rivier/kanaal 54,3%</text><rect x=\"200\" y=\"150\" width=\"120\" height=\"40\" fill=\"rgba(255,209,102,0.2)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"260\" y=\"205\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\">grondwater 45,7%</text><path d=\"M260 120 L260 150\" stroke=\"#fff\" stroke-width=\"2\"/><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M260 170 L260 120\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><rect x=\"130\" y=\"40\" width=\"100\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"None\" stroke-width=\"2\"></rect><text x=\"180.0\" y=\"59.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">waterbedrijf</text><path d=\"M150 100 L162.2 77.3\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"></path><path d=\"M165 72 L164.6 81.0 L157.7 77.3 Z\" fill=\"#06d6a0\"/><path d=\"M255 118 L218.9 76.5\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\"></path><path d=\"M215 72 L223.3 75.5 L217.4 80.7 Z\" fill=\"#ffd166\"/></svg>"
+    },
+    {
+     "h": "2. Van ruw naar drinkbaar",
+     "text": "Ruwwater is nog geen drinkwater. In een productiecentrum doorloopt het een reeks stappen, afhankelijk van de bron.\n\n## Beluchten\n\nGrondwater bevat vaak opgelost ijzer en mangaan. Door er lucht doorheen te blazen of het over cascades te laten vallen, komt er zuurstof bij. Volgens Wageningen University heeft beluchting twee functies: zuurstof toevoegen zodat ijzer oxideert, en ongewenste gassen zoals koolzuurgas en zwavelwaterstof verwijderen. Het opgeloste ijzer wordt zo omgezet in kleine roestvlokjes.\n\n## Filteren\n\nDaarna stroomt het water door zandfilters. De vlokjes blijven tussen de zandkorrels hangen, en bacteriën in het filter helpen bij het afbreken van ammonium en mangaan. Het RIVM wijst erop dat een slecht onderhouden zandfilter het ijzer en mangaan minder goed verwijdert; filters worden daarom regelmatig teruggespoeld.\n\n## Extra stappen en ontsmetten\n\nVoor oppervlaktewater zijn er meer stappen, zoals vlokvorming en actieve koolfiltratie, die bestrijdingsmiddelen en geur- en smaakstoffen opvangt. Volgens een schema van TU Delft volgt daarna desinfectie met uv-licht tegen micro-organismen. Soms wordt ook een kleine dosis chloor toegevoegd, zodat het water onderweg in het leidingnet beschermd blijft.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Zuiveringsstraat</text><rect x=\"10\" y=\"80\" width=\"70\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"None\" stroke-width=\"2\"></rect><text x=\"45.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">beluchten</text><rect x=\"98\" y=\"80\" width=\"70\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"None\" stroke-width=\"2\"></rect><text x=\"133.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">zandfilter</text><rect x=\"186\" y=\"80\" width=\"74\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"None\" stroke-width=\"2\"></rect><text x=\"223.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">actieve kool</text><rect x=\"278\" y=\"80\" width=\"72\" height=\"44\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"314.0\" y=\"106.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">uv-licht</text><path d=\"M80 102 L91.0 102.0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"></path><path d=\"M97 102 L88.9 105.9 L88.9 98.1 Z\" fill=\"#fff\"/><path d=\"M168 102 L179.0 102.0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"></path><path d=\"M185 102 L176.9 105.9 L176.9 98.1 Z\" fill=\"#fff\"/><path d=\"M260 102 L271.0 102.0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"></path><path d=\"M277 102 L268.9 105.9 L268.9 98.1 Z\" fill=\"#fff\"/><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M20 160 L340 160\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><path d=\"M20 160 L340 160\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 5\"/><text x=\"45\" y=\"145\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\">ijzer -> roest</text><text x=\"133\" y=\"145\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\">vlokjes eruit</text><text x=\"223\" y=\"145\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\">pesticiden</text><text x=\"314\" y=\"145\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"10\">kiemen</text><text x=\"180\" y=\"200\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">ruw water wordt drinkwater</text></svg>"
+    },
+    {
+     "h": "3. De watertoren: druk uit hoogte",
+     "text": "Zuiver water moet nog bij jou thuis geraken, en liefst met genoeg druk om de douche op de tweede verdieping te laten werken. Daar dienen watertorens en hoge reservoirs voor.\n\n## Hoogte is druk\n\nWater in een hoog reservoir drukt door zijn eigen gewicht op alles wat eronder ligt. Elke tien meter waterkolom levert ongeveer één bar druk op. Staat het water in een toren dertig meter hoger dan je kraan, dan staat er dus ongeveer drie bar op je leiding, zonder dat er een pomp moet draaien op het moment dat je de kraan opendraait. Volgens De Watergroep zorgen watertorens zo voor voldoende en constante druk, vooral in streken met reliëf.\n\n## Een buffer voor de piek\n\nWatertorens werken ook als buffer. 's Nachts, als iedereen slaapt, pompt het waterbedrijf de toren vol. 's Ochtends, als half Vlaanderen tegelijk douchet, en op warme zomerdagen, als tuinslangen en zwembadjes draaien, levert de toren extra water zonder dat de productie meteen moet volgen. Daardoor kunnen de pompen gelijkmatiger werken. In vlakke gebieden zie je ze als herkenningspunt in het landschap; sommige oude torens kregen een nieuw leven als woning of uitkijkpunt.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">10 meter water = ongeveer 1 bar</text><path d=\"M60 200 L60 120 L40 120 L40 60 L120 60 L120 120 L100 120 L100 200\" fill=\"rgba(255,255,255,0.08)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"42\" y=\"75\" width=\"76\" height=\"43\" fill=\"rgba(6,214,160,0.35)\"><animate attributeName=\"y\" values=\"95;70;95\" dur=\"8s\" repeatCount=\"indefinite\"/><animate attributeName=\"height\" values=\"23;48;23\" dur=\"8s\" repeatCount=\"indefinite\"/></rect><path d=\"M100 195 L300 195 L300 150\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><rect x=\"270\" y=\"110\" width=\"60\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"None\" stroke-width=\"2\"></rect><text x=\"300.0\" y=\"134.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">huis</text><text x=\"80\" y=\"50\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">toren</text><text x=\"200\" y=\"185\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">druk door hoogte</text><text x=\"80\" y=\"215\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">nacht vullen, dag leveren</text></svg>"
+    },
+    {
+     "h": "4. Onder de straat: leidingen, lekken en controle",
+     "text": "Van de watertoren loopt het water door een fijnmazig net van leidingen onder straten en voetpaden naar elke woning. Volgens het activiteitenverslag van koepelorganisatie AquaFlanders is 99,27% van de Vlaamse woningen aangesloten op het drinkwaternet.\n\n## Lekken\n\nEen leidingnet onder druk lekt altijd een beetje: door oude buizen, verzakkingen, wortels of een graafmachine die een leiding raakt. In 2017 berichtte VRT NWS op basis van een eerste studie van AquaFlanders dat er dagelijks zo'n 180 miljoen liter drinkwater verloren ging via lekken en leidingbreuken, met een virtuele waarde van 280 miljoen euro per jaar. Waterbedrijven zoeken lekken met geluidsensoren, die het sissen van een lek kunnen horen, en door het verbruik in afgebakende zones 's nachts te meten: als niemand water gebruikt en er toch water stroomt, zit er ergens een lek.\n\n## Controle\n\nDrinkwater is een van de strengst gecontroleerde voedingsmiddelen. Volgens Aquaflanders worden monsters genomen doorheen het hele productie- en distributieproces, van de bron tot in het net. Labo's controleren op bacteriën, metalen, nitraat en tal van andere stoffen. Het waterbedrijf is verantwoordelijk tot aan je watermeter; de leidingen in je huis zijn jouw verantwoordelijkheid.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Nachtmeting verraadt lekken</text><path d=\"M20 120 L340 120\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M20 120 L340 120\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"8 8\"><animate attributeName=\"stroke-dashoffset\" from=\"32\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><circle cx=\"220\" cy=\"128\" r=\"4\" fill=\"#ff6b9d\"><animate attributeName=\"cy\" values=\"128;160;128\" dur=\"2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0;1\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"220\" y=\"180\" text-anchor=\"middle\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\">lek</text><path d=\"M220 60 L220 100\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"55\" r=\"8\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"6;14;6\" dur=\"1.5s\" repeatCount=\"indefinite\"/></circle><text x=\"270\" y=\"58\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\">geluidsensor</text><text x=\"80\" y=\"100\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">meter</text><rect x=\"70\" y=\"110\" width=\"20\" height=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/></svg>"
+    },
+    {
+     "h": "5. Wat jij ermee doet",
+     "text": "Uiteindelijk komt al dat werk samen bij je kraan. Volgens de VMM gebruikte een Vlaming in 2024 gemiddeld 80,3 liter drinkwater per dag, ongeveer 29 kubieke meter per jaar. In 2014 was dat nog 89,3 liter: een daling van zo'n tien procent in tien jaar, dankzij zuinigere toestellen en meer regenwatergebruik.\n\n## Waar gaat het heen?\n\nSlechts een klein deel drink je echt op. Het grootste deel gaat naar douchen, het toilet doorspoelen, de was en de afwas. Het VMM-waterboek toont dat een alleenstaande gemiddeld 103 liter kraanwater per dag gebruikt, terwijl in een gezin van vijf het verbruik per persoon rond 71 liter ligt: veel toestellen worden gedeeld.\n\n## Slimme keuzes\n\nVoor het toilet en de wasmachine is regenwater perfect geschikt; in Vlaanderen is een regenwaterput bij nieuwbouw verplicht. Een spaardouchekop en een toilet met spaarknop maken een groot verschil. Controleer af en toe je watermeter 's nachts: draait hij terwijl alles dicht is, dan heb je een lek. En drink gerust kraanwater: het is streng gecontroleerd, vele keren goedkoper dan flessenwater en je hoeft geen flessen te sjouwen.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">80,3 liter per persoon per dag (2024)</text><path d=\"M120 50 L120 80 L160 80\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M160 85 L160 140\" dur=\"1s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M160 85 L160 140\" dur=\"1s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></circle><path d=\"M130 140 L190 140 L185 195 L135 195 Z\" fill=\"rgba(255,255,255,0.08)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"137\" y=\"170\" width=\"46\" height=\"23\" fill=\"rgba(6,214,160,0.4)\"><animate attributeName=\"y\" values=\"190;160;190\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"height\" values=\"3;33;3\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"270\" y=\"80\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">2014: 89,3 l</text><text x=\"270\" y=\"105\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\">2024: 80,3 l</text><text x=\"270\" y=\"150\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">wc + was:</text><text x=\"270\" y=\"166\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\">regenwater!</text></svg>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Waar kwam in 2024 het grootste deel van het Vlaamse ruwwater vandaan?",
+     "o": [
+      "Uit grondwater",
+      "Uit oppervlaktewater zoals rivieren en kanalen",
+      "Uit regenwater"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Hoeveel druk levert ongeveer elke tien meter waterkolom in een watertoren?",
+     "o": [
+      "0,1 bar",
+      "1 bar",
+      "10 bar"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Waarom is beluchting een belangrijke stap bij grondwater?",
+     "o": [
+      "Zuurstof laat ijzer oxideren zodat het eruit gefilterd kan worden",
+      "Het water wordt er warmer van",
+      "Het voegt bubbels toe voor de smaak"
+     ],
+     "a": 0
+    }
+   ],
+   "src": [
+    {
+     "t": "VMM – Drinkwaterbalans",
+     "u": "https://www.vlaanderen.be/publicaties/drinkwaterbalans-voor-vlaanderen"
+    },
+    {
+     "t": "VMM – kraanwaterverbruik gezinnen",
+     "u": "https://vmm.be/data/gemiddeld-leidingwaterverbruik-gezinnen/gemiddeld-kraanwaterverbruik-gezinnen"
+    },
+    {
+     "t": "De Watergroep – watertorenboek",
+     "u": "https://www.dewatergroep.be/-/media/de-watergroep/publicationspdf/watertorenboek-def-web.pdf"
+    },
+    {
+     "t": "RIVM – checklist behandeling",
+     "u": "https://www.rivm.nl/drinkwater/eigen-winningen/risicoanalyse/checklist-behandeling"
+    },
+    {
+     "t": "VRT NWS – lekverliezen",
+     "u": "https://www.vrt.be/vrtnws/nl/2017/09/19/elke-dag-lekt-180-miljoen-liter-drinkwater-weg/"
+    }
+   ]
+  }
+ ]
 }
