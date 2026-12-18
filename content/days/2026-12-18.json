@@ -1,0 +1,286 @@
+{
+ "updated": "2026-12-18T05:40:22Z",
+ "cards": [
+  {
+   "cat": "wetenschap",
+   "title": "Honderden studies verraden zich door het getal 42",
+   "body": "Het bedrijf Blacklight Science scande meer dan een miljoen wetenschappelijke artikels en vond zo'n 500 papers met 'meetwaarden' die exact overeenkomen met de toevalsgenerator van NumPy met startgetal 42, tot op 14 decimalen. Onder meer 168 papers in Nature Communications en 20 in Nature. Ook een paper uit het lab van Nobelprijswinnaar David Baker werd geflagd.",
+   "take": "Gebruik je testdata in Excel of Python? Label ze meteen duidelijk als 'NEP', zodat ze nooit in een rapport belanden.",
+   "deep": "## Hoe het werkt\n\nComputers maken geen echt toeval. Ze gebruiken een rekenrecept dat vanuit een startgetal, de 'seed', een lange reeks getallen maakt die er willekeurig uitzien. Wie hetzelfde startgetal gebruikt, krijgt altijd exact dezelfde reeks. Programmeurs kiezen daarvoor heel vaak 42, een knipoog naar het boek The Hitchhiker's Guide to the Galaxy. Blacklight Science draaide die bekende generators met de populaire seeds na en vergeleek de uitkomst met de ruwe data die wetenschappers bij hun artikel publiceren. Als een reeks 'metingen' tot op 14 cijfers na de komma samenvalt met wat de computer uitspuwt, is het vrijwel uitgesloten dat dat toeval is.\n\n## Een voorbeeld\n\nIn één PLOS One-paper bleken de geplotte waarden precies te passen bij de formule 3,58 plus 0,25 keer vijftien toevalsgetallen met seed 42. Vergelijk het met een leerling die 'zelf' een rekenoefening oplost, maar exact dezelfde tussenstappen en afrondingsfouten heeft als het antwoordenboekje.\n\n## Wat onderzoek zegt\n\nSTAT News en Science berichtten midden december 2026 over de scan. Van de ongeveer 500 papers stonden er 168 in Nature Communications, 47 in PLOS One en 20 in Nature. Blacklight wijst erop dat die tijdschriften auteurs verplichten de data achter hun figuren te delen, waardoor ze makkelijker te controleren zijn. Een tweede, aparte zoektocht van onderzoeker Dan Elton vond nog honderden andere gevallen. David Baker liet weten 'heel bezorgd' te zijn over de geflagde paper uit zijn lab. Een andere onderzoeker gaf aan dat een medewerker tijdelijke testcijfers per ongeluk over echte data had gezet.\n\n## Nuance of misverstand\n\nEen treffer is nog geen bewezen fraude. Wetenschappers gebruiken gesimuleerde data heel normaal, bijvoorbeeld om analysesoftware te testen. Het probleem ontstaat pas als die nepgetallen als echte metingen in een figuur of tabel terechtkomen. Blacklight zelf noemt de vondsten 'afwijkingen die verder onderzoek vragen'. De schatting dat meer dan 1 procent van alle empirische papers getroffen zou zijn, is nog niet bevestigd.\n\n## Wat je ermee doet\n\nWerk je met spreadsheets of dashboards, dan geldt dezelfde les: houd testdata strikt gescheiden van echte cijfers, geef ze een opvallende naam en verwijder ze voor je iets deelt. En als je een opvallend resultaat leest, is de vraag 'zijn de ruwe data beschikbaar?' een prima eerste kwaliteitstest.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"40\" width=\"110\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"75.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">seed 42</text><path d=\"M130 65 L194.0 65.0\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M200 65 L191.9 68.9 L191.9 61.1 Z\" fill=\"#ffd166\"/><rect x=\"200\" y=\"40\" width=\"140\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"270.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">0,49 1,12 ...</text><text x=\"75\" y=\"120\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">toevalsgenerator</text><text x=\"270\" y=\"120\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">\"metingen\" in paper</text><rect x=\"20\" y=\"145\" width=\"320\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"180\" y=\"170\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">14 decimalen identiek = geen toeval</text><rect x=\"22\" y=\"147\" width=\"0\" height=\"36\" rx=\"6\" fill=\"rgba(6,214,160,0.3)\"><animate attributeName=\"width\" values=\"0;316;316\" keyTimes=\"0;0.7;1\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"25\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Zo vond de scan nepdata</text></svg>",
+   "quiz": {
+    "q": "Hoe herkende de scan de verdachte data?",
+    "o": [
+     "De getallen waren allemaal rond",
+     "Ze kwamen exact overeen met een toevalsgenerator met seed 42",
+     "De auteurs gaven het zelf toe in een enquête"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "STAT News",
+     "u": "https://statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/"
+    },
+    {
+     "t": "Gizmodo",
+     "u": "https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018"
+    }
+   ],
+   "date": "2026-12-18T05:40:22Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "AppLovin wil Criteo kopen voor 1,5 miljard dollar",
+   "body": "Op 16 december deed AppLovin, groot in advertenties voor mobiele games, een bindend bod op de Franse advertentietechnoloog Criteo: 27,50 dollar per aandeel, samen zo'n 1,5 miljard dollar. Dat is 55% meer dan de gemiddelde koers in de maand voor de eerste geruchten in juli. Criteo moet eerst zijn Franse ondernemingsraad raadplegen; afronding wordt midden 2027 verwacht.",
+   "take": "Zie je een advertentie voor iets wat je net bekeek? Dat is retargeting, de kernactiviteit van Criteo.",
+   "deep": "## Hoe het werkt\n\nCriteo werd in Parijs opgericht en groeide groot met retargeting: advertenties tonen aan mensen die al eens op een webshop waren. Het bedrijf zit tussen honderden adverteerders en duizenden websites en beslist in een fractie van een seconde welke advertentie je te zien krijgt. AppLovin verdient vooral geld met advertenties in mobiele apps en games. Door Criteo over te nemen, krijgt het in één klap toegang tot een netwerk van webwinkels en merken, en volgens CEO Adam Foroughi een 'route naar de Europese Unie'.\n\n## Een voorbeeld\n\nJe bekijkt op een webshop een paar wandelschoenen en koopt niet. Een uur later zie je diezelfde schoenen op een nieuwssite. Dat is het type advertentie dat Criteo levert. AppLovin wil zulke advertenties ook in de spelletjes en apps op je smartphone plaatsen, met zijn eigen voorspellingsmodellen.\n\n## Wat onderzoek zegt\n\nVolgens de documenten die beide bedrijven op 16 december 2026 bij de Amerikaanse beurswaakhond SEC indienden, bedraagt het bod 27,50 dollar per aandeel in cash. Dat waardeert Criteo op ongeveer 1,5 miljard dollar, of 1,2 miljard na aftrek van de eigen kaspositie. De premie is ongeveer 55% ten opzichte van de gemiddelde koers in de dertig handelsdagen tot 2 juli 2026, de laatste dag voor de media over een mogelijke overname berichtten. De betaling gebeurt volledig uit de eigen kas van AppLovin.\n\n## Nuance of misverstand\n\nHet is nog geen afgeronde overname. Het bod is opgezet met een 'put-optie': Criteo mag het bindende bod pas aanvaarden nadat de Franse ondernemingsraad geïnformeerd en geraadpleegd is, zoals de Franse wet vereist. Daarna volgen nog goedkeuringen van aandeelhouders en mededingingsautoriteiten. Afronding wordt pas midden 2027 verwacht. Een premie van 55% klinkt hoog, maar zegt vooral iets over hoe laag de koers vooraf stond.\n\n## Wat je ermee doet\n\nVoor marketeers betekent consolidatie in advertentietechnologie vaak nieuwe tools, maar ook minder keuze en meer afhankelijkheid van een paar grote spelers. Houd je eigen klantdata (nieuwsbrief, klantenkaart) daarom goed op orde, zodat je niet volledig afhangt van één advertentieplatform. En als consument: in je browserinstellingen kun je tracking door derden beperken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"75.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">AppLovin</text><rect x=\"230\" y=\"70\" width=\"110\" height=\"60\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"285.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Criteo</text><text x=\"75\" y=\"150\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">apps en games</text><text x=\"285\" y=\"150\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">webshops</text><path d=\"M135 100 L219.0 100.0\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M225 100 L216.9 103.9 L216.9 96.1 Z\" fill=\"#ffd166\"/><text x=\"180\" y=\"90\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\">$27,50</text><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M180 200 L180 140\" dur=\"2.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"35\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">bod: 55% premie, afronding 2027</text><text x=\"180\" y=\"212\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">ondernemingsraad eerst</text></svg>",
+   "quiz": {
+    "q": "Wat moet Criteo doen voor het het bod mag aanvaarden?",
+    "o": [
+     "Een nieuwe CEO aanstellen",
+     "Zijn beursnotering stopzetten",
+     "De Franse ondernemingsraad raadplegen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "SEC – AppLovin 8-K",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm"
+    },
+    {
+     "t": "SEC – Criteo 8-K",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001576427/000119312526498526/d169843dex991.htm"
+    }
+   ],
+   "date": "2026-12-18T05:40:22Z"
+  },
+  {
+   "cat": "geld",
+   "title": "ECB trekt de rente op naar 2,75%",
+   "body": "Op 17 december verhoogde de Europese Centrale Bank haar belangrijkste rente van 2,5 naar 2,75%, de derde verhoging van 2026. De reden: de energieschok die in maart begon, bleek hardnekkiger. De ECB-economen verwachten nu 3,1% inflatie in 2026 en 2027, en pas 2,0% in 2029. Het was wellicht de laatste beslissing onder Christine Lagarde.",
+   "take": "Een vaste rente afsluiten of een termijnrekening openen? Vergelijk nu, want spaar- en leenrentes volgen de ECB met wat vertraging.",
+   "deep": "## Hoe het werkt\n\nDe ECB bepaalt tegen welke rente banken geld kunnen parkeren bij de centrale bank: de depositorente. Stijgt die, dan kunnen banken veilig meer verdienen, en moeten ze ook meer vragen als ze geld uitlenen. Lenen wordt duurder, sparen iets aantrekkelijker. Gezinnen en bedrijven geven daardoor wat minder uit en investeren minder, waardoor de vraag afkoelt en prijzen trager stijgen. Dat effect zie je pas na maanden tot een paar jaar.\n\n## Een voorbeeld\n\nStel dat je in 2027 een woonlening van 200.000 euro wil afsluiten. Een kwart procentpunt hogere rente lijkt weinig, maar over twintig jaar betaal je al snel enkele duizenden euro's meer interest. Omgekeerd kan de rente op een spaarrekening of staatsbon stijgen, al passen Belgische banken hun spaarrente vaak traag aan.\n\n## Wat onderzoek zegt\n\nVolgens CNBC verhoogde de ECB op 17 december 2026 haar rente van 2,5 naar 2,75%, een verhoging die markten al grotendeels hadden verwacht. De ECB zei dat de energieschok die in maart begon 'hardnekkiger is gebleken' en de inflatie vooral op korte termijn hoger duwt. Haar economen ramen de inflatie nu op 3,1% in 2026 en 2027, 2,3% in 2028 en 2,0% in 2029. De groei zou 1,1% bedragen in 2026 en daarna 1,4% per jaar. Christine Lagarde stopt op 7 februari als voorzitter; analisten van Deutsche Bank zien dit als de laatste verhoging van deze cyclus.\n\n## Nuance of misverstand\n\nDe ECB 'maakt' geen inflatie en kan een energieschok niet ongedaan maken: ze kan alleen de vraag afremmen zodat hoge prijzen niet doorsijpelen naar lonen en alle andere prijzen. In België speelt ook de automatische loonindexering mee, waardoor inflatie langer kan doorwerken. En wat de ECB beslist, is niet meteen de rente op je bankrekening: banken bepalen die zelf.\n\n## Wat je ermee doet\n\nHeb je een lening met variabele rente, kijk dan wanneer je rente herzien wordt en hoeveel ze maximaal mag stijgen. Spaar je, vergelijk dan termijnrekeningen en staatsbons met je gewone spaarrekening. En kijk naar het verschil tussen rente en inflatie: dat is wat je echt wint of verliest.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"25\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">Hogere rente remt de vraag af</text><rect x=\"40\" y=\"150\" width=\"40\" height=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"90\" y=\"140\" width=\"40\" height=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"140\" y=\"120\" width=\"40\" height=\"70\" fill=\"rgba(255,209,102,0.4)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"60;70;70\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"130;120;120\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"60\" y=\"205\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">2,25</text><text x=\"110\" y=\"205\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">2,5</text><text x=\"160\" y=\"205\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">2,75%</text><path d=\"M200 120 L234.0 120.0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M240 120 L231.9 123.9 L231.9 116.1 Z\" fill=\"#fff\"/><rect x=\"245\" y=\"60\" width=\"100\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"None\" stroke-width=\"2\"></rect><text x=\"295.0\" y=\"84.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">lenen duurder</text><rect x=\"245\" y=\"140\" width=\"100\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"None\" stroke-width=\"2\"></rect><text x=\"295.0\" y=\"164.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">minder vraag</text><path d=\"M295 100 L295.0 129.0\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\"></path><path d=\"M295 135 L291.1 126.9 L298.9 126.9 Z\" fill=\"#06d6a0\"/><text x=\"295\" y=\"205\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">inflatie remt</text></svg>",
+   "quiz": {
+    "q": "Waarom verhoogde de ECB in december 2026 de rente?",
+    "o": [
+     "De energieschok hield de inflatie langer hoog",
+     "De economie groeide te snel door AI",
+     "Om de euro goedkoper te maken"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+     "t": "StockAnalysis",
+     "u": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+    }
+   ],
+   "date": "2026-12-18T05:40:22Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Creatine gaf vijftigers meer spier, ook zonder sporten",
+   "body": "In een studie van Texas A&M kregen 64 gezonde volwassenen van 45 tot 65 jaar twaalf weken creatine of een placebo. Wie niet aan een trainingsprogramma deelnam, won met creatine gemiddeld 1,1 kilo vetvrije massa, tegenover 0,16 kilo verlies met placebo. Hun maximale bankdruk steeg met 4 kilo, terwijl de placebogroep 3 kilo verloor.",
+   "take": "Overweeg je creatine na je 45ste, combineer het dan met krachttraining en bespreek het eerst met je huisarts.",
+   "deep": "## Hoe het werkt\n\nSpieren halen hun snelste energie uit ATP. Dat raakt binnen enkele seconden op bij zware inspanning. Creatinefosfaat, opgeslagen in de spier, levert dan snel een fosfaatgroep om ATP opnieuw op te bouwen. Met extra creatine raken die voorraden voller, waardoor je net een herhaling meer kunt doen of iets zwaarder kunt tillen. Over weken kan dat leiden tot meer kracht en spiermassa. Creatine trekt ook water aan in de spiercellen.\n\n## Een voorbeeld\n\nVanaf ongeveer je veertigste verlies je geleidelijk spiermassa. Dat merk je pas later: een zware boodschappentas of een bak bier de trap op dragen voelt zwaarder. Deze studie keek net naar die middenleeftijd, de periode waarin je die achteruitgang nog makkelijk kunt afremmen.\n\n## Wat onderzoek zegt\n\nDe twaalfweekse studie van Texas A&M verscheen in het Journal of the International Society of Sports Nutrition. Deelnemers kozen zelf of ze aan een begeleid trainings- en afslankprogramma deelnamen. Zonder programma steeg de vetvrije massa met 1,10 kilo bij creatine, tegenover een daling van 0,16 kilo bij placebo. De maximale bankdruk ging met 4,02 kilo omhoog met creatine, en 2,96 kilo omlaag met placebo. Wie wel trainde en de voeding aanpaste, won met creatine bijna anderhalve kilo vetvrije massa en verloor vet. Een oudere studie uit 2014 bij mannen van 55 tot 70 vond geen extra voordeel van creatine na de training, al vergeleek die vooral het tijdstip van inname.\n\n## Nuance of misverstand\n\n'Vetvrije massa' is niet hetzelfde als spier. Creatine doet je extra vocht vasthouden, dus een deel van de winst kan water zijn. De studie was klein, duurde maar twaalf weken en liep enkel bij gezonde volwassenen. Of de voordelen standhouden op lange termijn, is onbekend. Mensen met nierproblemen moeten extra voorzichtig zijn met supplementen.\n\n## Wat je ermee doet\n\nKrachttraining blijft de basis: twee keer per week de grote spiergroepen belasten, en voldoende eiwitten eten. Een supplement is hoogstens een extraatje bovenop die basis. Twijfel je, vraag dan advies aan je huisarts of een sportarts, zeker als je medicatie neemt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"25\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Creatine vult de snelle energievoorraad</text><rect x=\"30\" y=\"70\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"75.0\" y=\"99.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">creatine</text><path d=\"M120 95 L164.0 95.0\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M170 95 L161.9 98.9 L161.9 91.1 Z\" fill=\"#ffd166\"/><circle cx=\"225\" cy=\"95\" r=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"34;44;34\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"225\" y=\"99\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\">spier</text><text x=\"75\" y=\"145\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">supplement</text><text x=\"225\" y=\"160\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">+1,1 kg vetvrij</text><text x=\"225\" y=\"180\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">(deels water)</text><text x=\"80\" y=\"200\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">12 weken, 45-65 jaar</text></svg>",
+   "quiz": {
+    "q": "Waarom is 'vetvrije massa' bij creatine niet helemaal hetzelfde als spier?",
+    "o": [
+     "Creatine wordt omgezet in vet",
+     "Creatine doet spieren meer water vasthouden",
+     "Vetvrije massa meet alleen botten"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "ScienceDaily",
+     "u": "https://sciencedaily.com/releases/2026/12/261212222006.htm"
+    },
+    {
+     "t": "FoundMyFitness",
+     "u": "https://www.foundmyfitness.com/stories/pgdwjr/creatine_improved_bench-press_strength_and_increased_lean_mass_even_without_structured_exercise_in_middle-aged_adults"
+    }
+   ],
+   "date": "2026-12-18T05:40:22Z"
+  },
+  {
+   "cat": "taal",
+   "title": "'Agency' is het Engelse woord van 2026",
+   "body": "Merriam-Webster koos op 14 december 'agency' als woord van het jaar. Het betekent onder meer 'het vermogen en de vrijheid om je eigen wil uit te oefenen'. Redacteur Peter Sokolowski koppelt het aan onrust over AI: de vraag of we die zelfbeschikking straks moeten delen met machines. Ook 'prompt', 'maxxing' en 'trillionaire' haalden de top tien.",
+   "take": "Zoek een Nederlands woord voor 'agency': 'handelingsvermogen' of 'eigen regie' werkt vaak beter dan een anglicisme.",
+   "deep": "## Hoe het werkt\n\nMerriam-Webster kiest zijn woord van het jaar niet via een stemming, maar op basis van wat mensen opzoeken in het online woordenboek. De redactie kijkt naar woorden die in een jaar opvallend vaker opgezocht worden dan normaal, en zoekt dan uit waarom. Meestal is dat een grote nieuwsgebeurtenis. Volgens Peter Sokolowski past 'agency' net in geen enkel van die gebruikelijke vakjes: het is een abstract woord dat het hele jaar door opduikt in gesprekken over werk, technologie en zelfstandigheid.\n\n## Een voorbeeld\n\nHet Engelse 'agency' heeft twee betekenissen die in het Nederlands heel verschillend klinken: een 'agentschap' of bureau (zoals een reclamebureau) en 'handelingsvermogen'. Als een AI-assistent zelf je mails beantwoordt of een vlucht boekt, spreekt men in het Engels van 'agentic AI'. De vraag wie dan nog beslist, is precies waarover 'agency' gaat.\n\n## Wat onderzoek zegt\n\nMerriam-Webster maakte de lijst op maandag 14 december 2026 bekend, zo meldde persbureau AP. Sokolowski zei dat we 'duidelijk leven in een moment van cultureel onbehagen'. Andere woorden in de top tien waren onder meer 'Odyssey', 'trillionaire', 'rebuke', 'maxxing', 'verity', 'prompt', 'Artemis' en 'cyclospora'. In het Nederlandse taalgebied koos Van Dale dit jaar 'koeltekaart' als woord van het jaar.\n\n## Nuance of misverstand\n\nEen woord van het jaar is geen nieuw woord. 'Agency' gaat terug op het Latijnse werkwoord 'agere', doen of handelen, dat je ook terugvindt in 'agent' en 'agenda' (letterlijk: 'wat gedaan moet worden'). Het wordt gekozen omdat het iets zegt over de tijdgeest, niet omdat het populair of mooi is. Verschillende woordenboeken kiezen bovendien elk hun eigen woord, met eigen methodes.\n\n## Wat je ermee doet\n\nLet eens op hoe vaak je in een vergadering 'agency' of 'ownership' hoort. Een Nederlands alternatief maakt je boodschap vaak duidelijker: 'je eigen keuzes maken', 'zelf beslissen', 'handelingsruimte'. En als je met AI-tools werkt, is het een goede vraag om te stellen: welke beslissingen wil ik zelf blijven nemen?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"25\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Woord van het jaar = piek in opzoekingen</text><path d=\"M30 180 L80 175 L130 178 L180 170 L230 168\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M230 168 L260 80 L290 150 L330 160\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"200\" stroke-dashoffset=\"200\"><animate attributeName=\"stroke-dashoffset\" values=\"200;0;0\" keyTimes=\"0;0.6;1\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"260\" y=\"68\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\">agency</text><path d=\"M30 190 L340 190\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"60\" y=\"208\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">jan</text><text x=\"310\" y=\"208\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">dec</text><text x=\"110\" y=\"120\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\">agere = doen</text></svg>",
+   "quiz": {
+    "q": "Waarop baseert Merriam-Webster zijn woord van het jaar?",
+    "o": [
+     "Een publieke stemming",
+     "Hoe vaak een woord in songteksten staat",
+     "Opvallende pieken in opzoekingen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "AP via WCAX",
+     "u": "https://www.wcax.com/2026/12/14/agency-is-merriam-websters-2026-word-year-ai-played-role/?outputType=amp"
+    },
+    {
+     "t": "FOX – top 10",
+     "u": "https://www.fox9.com/news/merriam-webster-top-10-words-2026"
+    }
+   ],
+   "date": "2026-12-18T05:40:22Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Sahures grafkamer lag 190 jaar achter de verkeerde muur",
+   "body": "In de piramide van farao Sahure in Abusir (5de dynastie, ruim 4.400 jaar oud) bleek de kamer die John Perring in 1837 als grafkamer beschreef een voorkamer. Een Egyptisch-Duits team van de universiteit van Würzburg vond erachter de echte grafkamer: 8,85 bij 3,65 meter, met brokstukken van een basalten sarcofaag en een put voor de canopenkruiken.",
+   "take": "Lees bij 'ontdekt!'-koppen wat er precies nieuw is: hier is het een herinterpretatie plus nieuwe vondsten.",
+   "deep": "## Hoe het werkt\n\nPiramides uit het Oude Rijk hebben meestal een gang die naar een voorkamer leidt, met daarachter de eigenlijke grafkamer. Bij Sahure was het binnenste zwaar beschadigd: de kalkstenen dakbalken waren ingestort en grafrovers hadden alles overhoop gehaald. In 1837 kroop de Britse ingenieur John Perring naar binnen, zag brokken basalt liggen en concludeerde dat hij in de grafkamer stond. Pas toen het Egyptisch-Duitse team de ruimte systematisch vrijmaakte en stutte, bleek er achter de westmuur nog een kamer te liggen.\n\n## Een voorbeeld\n\nVergelijk het met een oud Vlaams herenhuis waar je denkt dat de achterkamer de laatste kamer is, tot je bij een verbouwing achter een dichtgemetselde deur nog een ruimte vindt. De brokstukken die Perring zag, lagen in de 'gang', niet in de slaapkamer.\n\n## Wat onderzoek zegt\n\nHet team van de universiteit van Würzburg en de Egyptische oudheidsdienst meldde begin december 2026 dat de nieuw geïdentificeerde grafkamer 8,85 meter lang en 3,65 meter breed is, ongeveer 32 vierkante meter. Ze vonden twee grote stukken van de basalten sarcofaag van Sahure, waaronder een deel van het deksel, plus een put die oorspronkelijk de canopenkruiken met de ingewanden van de koning bevatte. Tien basaltscherven uit de voorkamer zijn mogelijk dezelfde die Perring in 1837 noteerde. Sporen tonen dat het deksel bewust in stukken is geslagen, vermoedelijk door grafrovers in de oudheid.\n\n## Nuance of misverstand\n\nEr is geen mummie of schat gevonden. De waarde zit in het begrijpen van de bouw: hoe piramides van de 5de dynastie van binnen georganiseerd waren. Verschillende media gaven ook verschillende data voor de aankondiging, tussen 8 en 14 december. En sommige sites illustreerden het nieuws met AI-beelden: let op wat echte foto's zijn.\n\n## Wat je ermee doet\n\nGa je naar Egypte, dan ligt Abusir vlak bij Sakkara en is het veel rustiger dan Gizeh. En het verhaal is een mooie herinnering dat wetenschap zichzelf corrigeert: een conclusie van 1837 kan tweehonderd jaar later toch verkeerd blijken. Durf je eigen 'vaststaande' aannames af en toe opnieuw te bekijken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"25\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Doorsnede: gang, voorkamer, echte grafkamer</text><path d=\"M20 190 L180 40 L340 190 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M60 170 L140 150\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><rect x=\"140\" y=\"135\" width=\"50\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"165\" y=\"183\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">voorkamer</text><rect x=\"200\" y=\"135\" width=\"60\" height=\"30\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"stroke-opacity\" values=\"0.2;1;0.2\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"230\" y=\"183\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\">grafkamer</text><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M60 170 L140 150 L230 150\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"70\" y=\"210\" text-anchor=\"start\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Perring 1837 stopte hier</text></svg>",
+   "quiz": {
+    "q": "Wat bleek de 'grafkamer' die Perring in 1837 beschreef?",
+    "o": [
+     "Een voorkamer",
+     "Een vervalste kamer uit de 19de eeuw",
+     "De grafkamer van zijn vrouw"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Archaeology Magazine",
+     "u": "https://archaeology.org/news/2026/12/14/old-kingdom-pharaohs-tomb-explored-in-abusir/"
+    },
+    {
+     "t": "Euronews",
+     "u": "https://euronews.com/2026/12/13/egyptian-german-team-discovers-pharaoh-sahures-original-burial-chamber-after-nearly-190-ye"
+    }
+   ],
+   "date": "2026-12-18T05:40:22Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Supergeleider hield vol tot de diamanten braken",
+   "body": "Onderzoekers van Stanford en SLAC persten een flinterdunne laag van een nikkeloxide (een 'nikkelaat') samen tussen twee diamanten. Hoe hoger de druk, hoe warmer het materiaal nog stroom zonder weerstand geleidde, tot rond het kookpunt van vloeibare stikstof (-196 °C). Toen braken de diamanten. Met röntgenstraling zagen ze hoe de atomen verschoven.",
+   "take": "Hoor je 'supergeleider bij kamertemperatuur'? Vraag altijd: bij welke druk, en is het onafhankelijk herhaald?",
+   "deep": "## Hoe het werkt\n\nIn een gewone draad botsen elektronen tegen trillende atomen, waardoor er warmte en energieverlies ontstaat. In een supergeleider vormen elektronen onder een bepaalde temperatuur paren die zonder weerstand bewegen. Hoe hoger die overgangstemperatuur, hoe makkelijker en goedkoper het materiaal te gebruiken is. Druk kan helpen: door atomen dichter op elkaar te duwen verandert de structuur, en daarmee hoe elektronen zich gedragen. Onderzoekers gebruiken daarvoor een diamantstempelcel: twee piepkleine diamantpunten die het monster samenknijpen met enorme kracht.\n\n## Een voorbeeld\n\nEen MRI-scanner in een Vlaams ziekenhuis gebruikt supergeleidende spoelen die gekoeld worden met vloeibaar helium, ongeveer -269 °C. Helium is duur en schaars. Een materiaal dat al supergeleidt bij de temperatuur van vloeibare stikstof (-196 °C) is veel goedkoper te koelen: stikstof haal je gewoon uit de lucht.\n\n## Wat onderzoek zegt\n\nVolgens Stanford Report werkte het team van Wendy Mao (Stanford) en Yu Lin (SLAC) met een ultradunne film van een nikkelaat. Eerder lukte het SLAC al om zo'n film supergeleidend te maken bij gewone druk, door hem op een ondergrond te laten groeien die hem 'uitrekt'. Dat effect bleek zwakker dan echte, externe druk. Nu combineerden ze beide. Met röntgendiffractie volgden ze tijdens het samendrukken hoe de atomen verschoven, en zagen ze welke structuurveranderingen samengingen met supergeleiding. De supergeleiding bleef bestaan tot rond het kookpunt van vloeibare stikstof, tot de diamanten het begaven.\n\n## Nuance of misverstand\n\nDit is geen bruikbare kabel. Het werkt enkel onder extreme druk en in een laagje dat dunner is dan een duizendste haar. De waarde zit in het begrijpen: welke atoomstructuur maakt supergeleiding mogelijk? Die kennis kan later helpen om materialen te ontwerpen die het bij gewone druk doen. Claims van supergeleiding bij kamertemperatuur zijn de voorbije jaren meermaals niet herhaalbaar gebleken.\n\n## Wat je ermee doet\n\nLees nieuws over supergeleiders met drie vragen in je hoofd: bij welke temperatuur, bij welke druk, en wie heeft het herhaald? Dat filtert het meeste overdreven nieuws weg. En wie in de techniek werkt: let op nikkelaten, ze zijn een van de meest besproken nieuwe families.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"25\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Diamantstempelcel: meer druk, hogere temperatuur</text><path d=\"M150 40 L210 40 L190 95 L170 95 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 8;0 0\" dur=\"3s\" repeatCount=\"indefinite\"/></path><path d=\"M150 180 L210 180 L190 125 L170 125 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -8;0 0\" dur=\"3s\" repeatCount=\"indefinite\"/></path><rect x=\"160\" y=\"106\" width=\"40\" height=\"8\" fill=\"#ffd166\"/><text x=\"255\" y=\"113\" text-anchor=\"start\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">nikkelaatfilm</text><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M40 110 L150 110\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M210 110 L320 110\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"70\" y=\"140\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">stroom zonder</text><text x=\"70\" y=\"154\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">weerstand</text><text x=\"180\" y=\"205\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">tot ca. -196 °C, dan barstten de diamanten</text></svg>",
+   "quiz": {
+    "q": "Waarom is supergeleiding bij -196 °C interessant?",
+    "o": [
+     "Dan kan je koelen met goedkope vloeibare stikstof",
+     "Dan werkt het in een gewone diepvries",
+     "Dan heb je geen elektriciteit meer nodig"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Stanford Report",
+     "u": "https://news.stanford.edu/stories/2026/12/pressure-nickelate-superconductors-research"
+    },
+    {
+     "t": "Quantum Zeitgeist",
+     "u": "https://quantumzeitgeist.com/slac-push-stanford-nickelate-superconductivity-pressure/"
+    }
+   ],
+   "date": "2026-12-18T05:40:22Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Verkeerscamera's zien aan wiegende bomen dat ze dorst hebben",
+   "body": "Op het AGU-congres (7-11 december) toonden onderzoekers hoe bestaande camera's langs snelwegen en in skigebieden droogte bij bomen kunnen meten. Een boom zwiept in de wind met een eigen ritme. Bij watertekort veranderen massa en stijfheid van de boom, en daarmee dat ritme. Software haalt die zwiepfrequentie uit gewone videobeelden.",
+   "take": "Kijk naar je hangplant: slappe bladeren zijn ook 'minder stijfheid' door watertekort.",
+   "deep": "## Hoe het werkt\n\nEen boom is een veer met een gewicht. Als de wind hem duwt, slingert hij heen en weer met een natuurlijke frequentie, net zoals een gitaarsnaar een eigen toon heeft. Die frequentie hangt af van twee dingen: hoe zwaar de boom is en hoe stijf hij is. Bij droogte verliest een boom water, dus hij wordt lichter, wat de frequentie verhoogt. Maar hij wordt ook minder stijf, wat de frequentie verlaagt. Welk effect wint en hoe het over de dag verandert, verraadt de watertoestand. Algoritmes volgen in videobeelden de kleine bewegingen van de kruin en rekenen daar de frequentie uit.\n\n## Een voorbeeld\n\nOp de E40 of E314 hangen tientallen verkeerscamera's die toch al de hele dag filmen. Staan daar bomen in beeld, dan kunnen die beelden in principe dienen als gratis droogtesensor, zonder dat iemand een meetapparaat aan een stam hoeft te hangen.\n\n## Wat onderzoek zegt\n\nEos, het nieuwsblad van de American Geophysical Union, beschreef in december 2026 het werk van Joe Ammatelli, die de methode op het AGU26-congres in San Francisco voorstelde. In een publicatie uit 2025 in Agricultural and Forest Meteorology toonden hij en collega's al aan dat videocamera's veranderingen in het zwiepen van bomen betrouwbaar kunnen meten. Het Desert Research Institute ziet toepassingen voor het inschatten van bosbrandrisico. Al in 2018 toonden Loheide en Ciruzzi met versnellingsmeters dat de schommelingen over de dag een aanwijzing zijn voor waterstress.\n\n## Nuance of misverstand\n\nDe camera ziet geen 'dorst' rechtstreeks: hij meet beweging, en die hangt ook af van wind, bladval, sneeuw en de soort boom. Daarom moet het systeem eerst geijkt worden. Het is een aanvulling op metingen van bodemvocht en satellieten, geen vervanging.\n\n## Wat je ermee doet\n\nHet idee 'gebruik bestaande data voor een nieuwe vraag' is breed toepasbaar. Voor je een nieuwe meting opzet op je werk of thuis, vraag je af: welke gegevens worden er al verzameld die me het antwoord indirect kunnen geven? Vaak ligt er meer klaar dan je denkt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"25\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Zwiepritme verandert bij watertekort</text><path d=\"M110 200 L110 120\" stroke=\"#fff\" stroke-width=\"2\"/><g><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"-6 110 200;6 110 200;-6 110 200\" dur=\"2s\" repeatCount=\"indefinite\"/><circle cx=\"110\" cy=\"95\" r=\"35\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"/></g><rect x=\"240\" y=\"70\" width=\"90\" height=\"55\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><circle cx=\"285\" cy=\"97\" r=\"12\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"285\" y=\"145\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">camera</text><path d=\"M235 97 L166.0 97.0\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M160 97 L168.1 93.1 L168.1 100.9 Z\" fill=\"#ffd166\"/><text x=\"110\" y=\"215\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">massa + stijfheid</text><text x=\"285\" y=\"170\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">frequentie meten</text></svg>",
+   "quiz": {
+    "q": "Welke twee eigenschappen van een boom veranderen bij watertekort en beïnvloeden het zwiepen?",
+    "o": [
+     "Kleur en hoogte",
+     "Massa en stijfheid",
+     "Leeftijd en wortellengte"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Eos (AGU)",
+     "u": "https://eos.org/articles/what-swaying-trees-can-tell-us-about-drought"
+    },
+    {
+     "t": "UCAR – publicatie",
+     "u": "https://ral.ucar.edu/opensky-publications/articles:44014/measuring-tree-sway-frequency-with-videos-for-ecohydrologic-applications-assessing-the-efficacy-of-eulerian-processing-algorithms"
+    }
+   ],
+   "date": "2026-12-18T05:40:22Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Zonnepanelen op een auto haalden 28% rendement",
+   "body": "Een team rond Tsinghua University publiceerde op 9 december in Nature tandem-zonnepanelen voor elektrische auto's: een perovskietlaag bovenop silicium. Een kleine cel haalde gecertificeerd 34,63% rendement, een automodule 28,01% (133 watt op ongeveer 0,48 m²). Na 51 dagen op een rijdende auto in Ordos, China, behield de module 91,5% van haar rendement.",
+   "take": "Vergelijk zonnepanelen op 'rendement' én op 'degradatie per jaar': het tweede bepaalt hoeveel je over 20 jaar overhoudt.",
+   "deep": "## Hoe het werkt\n\nZonlicht bestaat uit veel kleuren met verschillende energie. Een siliciumcel benut vooral het rode en nabij-infrarode deel goed, maar verspilt een deel van de energie van blauw licht als warmte. Een tandemcel legt er een tweede laag bovenop, van perovskiet, die net het energierijke blauwe licht efficiënt omzet en het rode doorlaat naar het silicium eronder. Zo haal je samen meer stroom uit hetzelfde oppervlak. Voor een auto is dat belangrijk, want het dak en de motorkap zijn klein.\n\n## Een voorbeeld\n\nEen gemiddeld Vlaams dak met gewone zonnepanelen haalt rendementen rond 20 tot 22%. Een auto heeft maar een paar vierkante meter bruikbaar oppervlak. Met 28% rendement levert 0,48 m² zo'n 133 watt bij laboratoriumlicht. Een volledig autodak kan op een zonnige dag dus enkele kilometers extra bereik opleveren, geen honderden.\n\n## Wat onderzoek zegt\n\nVolgens berichtgeving over de Nature-studie van 9 december 2026, met onderzoekers van Tsinghua, Beihang en andere Chinese instellingen, haalde een kleine laboratoriumcel een gecertificeerd rendement van 34,63%. Een grotere automodule kwam op 28,01%. De onderzoekers testten de modules ook op een echte elektrische auto in Ordos, in Binnen-Mongolië. Na 51 dagen behield de grote module 91,5% van haar beginrendement; een kleinere module zo'n 90%. Ze noemen het de eerste verificatie van dit type op een rijdend voertuig.\n\n## Nuance of misverstand\n\nPerovskiet is bekend om zijn snelle veroudering door vocht, hitte en uv-licht. Na 51 dagen al 8,5% verlies is een belangrijk signaal: dat tempo mag niet doorgaan voor een product dat jaren mee moet. Tandemcellen zijn ook complexer om te maken dan gewone siliciumpanelen. Het rendement van een laboratoriumcel ligt bovendien altijd hoger dan dat van een groter paneel.\n\n## Wat je ermee doet\n\nZie zonnepanelen op een auto als een kleine aanvulling, niet als vervanging van de laadpaal. Wie thuis panelen koopt, kan wel kijken naar de garantie op vermogensbehoud: degelijke fabrikanten garanderen vaak rond 80 tot 90% na 25 jaar. Dat zegt meer over je opbrengst dan het rendement op dag één.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Tandemcel: twee lagen, twee kleuren licht</text><rect x=\"110\" y=\"90\" width=\"140\" height=\"22\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"180.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">perovskiet</text><rect x=\"110\" y=\"114\" width=\"140\" height=\"22\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"180.0\" y=\"129.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">silicium</text><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M60 20 L150 98\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M60 20 L200 124\" dur=\"2.5s\" begin=\"0.6s\" repeatCount=\"indefinite\"/></circle><text x=\"55\" y=\"40\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">licht</text><text x=\"320\" y=\"104\" text-anchor=\"middle\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\">blauw</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">rood</text><path d=\"M90 170 Q180 140 270 170\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"180\" r=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"180\" r=\"10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"210\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">module 28% · na 51 dagen 91,5%</text></svg>",
+   "quiz": {
+    "q": "Waarom combineert een tandemcel perovskiet met silicium?",
+    "o": [
+     "Om het paneel lichter te maken",
+     "Elke laag zet een ander deel van het zonlicht efficiënt om",
+     "Perovskiet beschermt silicium tegen regen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Tom's Hardware Italia",
+     "u": "https://www.tomshw.it/scienze/un-pannello-solare-per-auto-elettriche-raggiunge-il-28-di-efficienza"
+    },
+    {
+     "t": "ElectronicsForU",
+     "u": "https://www.electronicsforu.com/news/solar-cells-could-extend-electric-vehicle-range"
+    }
+   ],
+   "date": "2026-12-18T05:40:22Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Na een slapeloze nacht: dutje of 20 minuten sporten",
+   "body": "McGill-onderzoekers hielden 54 jonge volwassenen 30 uur wakker. Daarna deed een groep 20 minuten stevig sporten, een tweede groep sliep 90 minuten, een derde deed niets. Drie dagen later herkenden de sporters 56% en de dutters 57% van eerder geleerde beelden, tegenover 46% in de controlegroep. Volgens hersenmetingen werken beide via een ander mechanisme.",
+   "take": "Moet je na een korte nacht iets leren? Ga eerst 20 minuten stevig fietsen of wandelen, of doe een dutje.",
+   "deep": "## Hoe het werkt\n\nSlaaptekort maakt de hippocampus, de 'ingang' van je geheugen, minder ontvankelijk. Nieuwe informatie blijft slechter hangen. Een dutje geeft het brein een korte herstelperiode, waardoor het daarna beter klaarstaat om nieuwe dingen op te slaan. Matig tot intensief sporten werkt anders: het verhoogt de opwinding en de doorbloeding, en maakt de verwerking van informatie efficiënter. Twee verschillende wegen, maar met een vergelijkbaar effect op het onthouden.\n\n## Een voorbeeld\n\nJe hebt een nacht slecht geslapen door een huilende baby of een nachtdienst, en in de namiddag staat er een opleiding gepland. Een snelle fietstocht van twintig minuten over de middag, of een dutje als dat kan, kan het verschil maken tussen een opleiding die blijft hangen en eentje die je na drie dagen vergeten bent.\n\n## Wat onderzoek zegt\n\nDe studie van Lotlikar, Roig en collega's van McGill University verscheen begin december 2026 in PNAS. 54 gezonde jonge volwassenen bleven 30 uur wakker onder toezicht in het labo. Daarna werden ze verdeeld over drie groepen: 20 minuten matig tot intensief sporten, 90 minuten slapen, of geen van beide. Vervolgens leerden ze beelden, en drie dagen later werd hun geheugen getest. De sportgroep herkende 56%, de dutgroep 57% en de controlegroep 46%, ongeveer 22% beter. EEG-metingen wezen erop dat sporten de verwerking efficiënter maakt, terwijl het dutje de hersentoestand gunstiger maakt om te leren.\n\n## Nuance of misverstand\n\nDe onderzoekers benadrukken zelf: sporten vervangt slaap niet. Het gaat om een noodoplossing na één slechte nacht, niet om een excuus om structureel te weinig te slapen. Alle deelnemers waren gezonde jonge volwassenen; bij ouderen of mensen met hartproblemen kan intensief sporten na slaaptekort anders uitvallen. Eén bron spreekt van 53 deelnemers in plaats van 54.\n\n## Wat je ermee doet\n\nPlan na een korte nacht je moeilijkste leerwerk na een beweegmoment. Een stevige wandeling, de fiets naar het werk of de trappen op en af doen al iets. Heb je de kans, dan is een dutje een even goed alternatief. En zorg dat de volgende nacht wel goed is: daar haal je de echte winst.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Geheugenscore 3 dagen later</text><path d=\"M40 190 L330 190\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"60\" y=\"98\" width=\"60\" height=\"92\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"150\" y=\"78\" width=\"60\" height=\"112\" fill=\"rgba(255,209,102,0.35)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"92;112;112\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"98;78;78\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><rect x=\"240\" y=\"76\" width=\"60\" height=\"114\" fill=\"rgba(6,214,160,0.35)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"92;114;114\" dur=\"4s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"98;76;76\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"90\" y=\"90\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">46%</text><text x=\"180\" y=\"70\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">56%</text><text x=\"270\" y=\"68\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">57%</text><text x=\"90\" y=\"207\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">niets</text><text x=\"180\" y=\"207\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">20 min sport</text><text x=\"270\" y=\"207\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">90 min dutje</text></svg>",
+   "quiz": {
+    "q": "Wat zeggen de onderzoekers zelf over sporten na slaaptekort?",
+    "o": [
+     "Het vervangt slaap volledig",
+     "Het werkt alleen bij ouderen",
+     "Het helpt het geheugen, maar vervangt slaap niet"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "McGill University",
+     "u": "https://www.mcgill.ca/newsroom/channels/news/workout-or-nap-either-can-help-your-sleepless-brain-study-finds-373881"
+    },
+    {
+     "t": "PsyPost",
+     "u": "https://www.psypost.org/a-20-minute-workout-protects-memory-after-sleep-loss-just-as-well-as-a-90-minute-nap/"
+    }
+   ],
+   "date": "2026-12-18T05:40:22Z"
+  }
+ ],
+ "dives": []
+}
