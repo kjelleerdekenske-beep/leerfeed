@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:55:15Z",
+ "updated": "2026-12-18T05:58:58Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -1160,6 +1160,306 @@
     }
    ],
    "date": "2026-12-18T05:55:15Z"
+  },
+  {
+   "cat": "taal",
+   "title": "De sandwich draagt de naam van een Engelse graaf",
+   "body": "Het woord 'sandwich' verwijst naar John Montagu, de vierde graaf van Sandwich. Het oudste bekende gebruik staat in het dagboek van historicus Edward Gibbon uit 1762. Het beroemde verhaal dat de graaf aan de speeltafel vlees tussen brood at om niet te hoeven stoppen, komt van de Fransman Grosley en is nooit bevestigd.",
+   "take": "Hoor je een sappig ontstaansverhaal bij een woord? Zoek het oudste bewijs: het woord is vaak ouder dan de anekdote.",
+   "deep": "## Hoe het werkt\n\nEen eponiem is een woord dat van een persoonsnaam komt. Vaak gebeurt dat omdat iemand bekend was voor een gewoonte of een product, en anderen zijn naam begonnen te gebruiken als korte aanduiding. Bij de sandwich ging het om een gerecht dat al bestond: brood met iets ertussen at men al eeuwen. Nieuw was dat het in de chique Londense kringen van de 18de eeuw een naam kreeg, gekoppeld aan een bekende edelman.\n\n## Een voorbeeld\n\nIn Vlaanderen zeggen we 'een broodje' of 'een sandwich', en een 'sandwich' is bij ons vaak het zachte, ovale broodje van de bakker of de belegde boterham uit de broodjeszaak. In Engeland is een sandwich meestal twee sneden brood met beleg ertussen. Hetzelfde woord, maar een iets ander gerecht.\n\n## Wat onderzoek zegt\n\nVolgens etymologen bij Word Histories en Grammarphobia is de oudste bekende vermelding van 'sandwich' als gerecht te vinden in het dagboek van Edward Gibbon uit 1762. Het bekende verhaal over de gokkende graaf komt van de Franse schrijver Pierre-Jean Grosley, die Londen in 1765 bezocht en er later over schreef. Grosley noemt de graaf niet eens bij naam. Historicus Nicholas Rodger, die een biografie van Montagu schreef, vond geen enkel bewijs voor dat roddelverhaal. Hij suggereert dat de graaf, die hard werkte als bestuurder bij de marine, eerder aan zijn bureau zo'n snelle maaltijd at.\n\n## Nuance of misverstand\n\nDe graaf heeft de sandwich niet 'uitgevonden'. Brood met beleg is veel ouder, van het Joodse paasfeest tot de Nederlandse boterham. Wat hij leverde, was een modieuze naam. Of hij nu gokte of werkte toen hij zijn broodje at, weten we niet zeker; de gokversie is gewoon het leukere verhaal.\n\n## Wat je ermee doet\n\nEen goede gewoonte bij woordverhalen: kijk of de anekdote ouder is dan het woord. Als het woord al bestond voor het verhaal opdook, is het verhaal waarschijnlijk achteraf bedacht om het woord te verklaren. Dat geldt voor veel 'grappige oorsprongen' die op sociale media rondgaan. En een tip voor op café: het stadje Sandwich in Kent bestaat nog altijd.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Woord eerst, anekdote later</text><path d=\"M40 120 L320 120\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"120\" r=\"8\" fill=\"#06d6a0\"/><text x=\"110\" y=\"100\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\">1762</text><text x=\"110\" y=\"148\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Gibbon</text><text x=\"110\" y=\"163\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">noteert het woord</text><circle cx=\"250\" cy=\"120\" r=\"8\" fill=\"#ff6b9d\"/><text x=\"250\" y=\"100\" text-anchor=\"middle\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\">1765</text><text x=\"250\" y=\"148\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">Grosley</text><text x=\"250\" y=\"163\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">gokverhaal</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M40 120 L320 120\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><path d=\"M150 190 L210 190 M150 198 L210 198\" stroke=\"#ffd166\" stroke-width=\"3\"/><path d=\"M155 194 L205 194\" stroke=\"#06d6a0\" stroke-width=\"3\"/></svg>",
+   "quiz": {
+    "q": "Waarom twijfelen historici aan het gokverhaal over de graaf van Sandwich?",
+    "o": [
+     "Het woord dook al op voor het verhaal en er is geen bewijs",
+     "De graaf was vegetariër",
+     "Kaartspelen was toen verboden in Londen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Word Histories",
+     "u": "https://wordhistories.net/2017/03/23/sandwich/"
+    },
+    {
+     "t": "Grammarphobia",
+     "u": "https://www.grammarphobia.com/blog/2013/11/sandwich.html"
+    },
+    {
+     "t": "Wordorigins.org",
+     "u": "https://www.wordorigins.org/big-list-entries/sandwich"
+    }
+   ],
+   "date": "2026-12-18T05:58:58Z"
+  },
+  {
+   "cat": "tech",
+   "title": "ASML schiet 50.000 tindruppels per seconde voor één lichtkleur",
+   "body": "De chipmachines van het Nederlandse ASML gebruiken extreem ultraviolet licht met een golflengte van 13,5 nanometer. Dat maken ze door gesmolten tindruppels van zo'n 25 micrometer met een laser te raken: eerst plat, dan verdampt tot plasma. Dat gebeurt 50.000 keer per seconde. Omdat alle materie dat licht opslorpt, werkt alles in vacuüm, met spiegels.",
+   "take": "Lees je over 'chips van 2 nanometer'? Weet dat het licht zelf 13,5 nanometer is: kleiner gaat met slimme trucs.",
+   "deep": "## Hoe het werkt\n\nEen chip wordt gemaakt door een patroon met licht op een siliciumschijf te projecteren, zoals een dia op een scherm. Hoe kleiner de golflengte van het licht, hoe fijner de lijntjes die je kunt tekenen. Extreem ultraviolet licht van 13,5 nanometer is veel korter dan het licht van oudere machines. Maar het is moeilijk te maken. ASML laat druppeltjes gesmolten tin vallen. Een eerste, zwakke laserpuls slaat elke druppel plat als een pannenkoek. Een tweede, krachtige puls verdampt hem tot een heet plasma dat EUV-licht uitstraalt. Spiegels vangen dat licht op en sturen het via een masker naar de wafer.\n\n## Een voorbeeld\n\nDe chip in je nieuwste smartphone of in de servers achter een AI-chatbot is vrijwel zeker gemaakt met zo'n EUV-machine. ASML, gevestigd in Veldhoven, vlak over de grens, is de enige fabrikant ter wereld van deze machines. Ook het Leuvense onderzoekscentrum imec werkt nauw samen met ASML aan de volgende generaties.\n\n## Wat onderzoek zegt\n\nVolgens ASML zelf gebruiken de EUV-systemen licht van 13,5 nanometer, gemaakt in een laser-geproduceerd plasma. Gesmolten tindruppels van ongeveer 25 micrometer worden met 70 meter per seconde afgevuurd en 50.000 keer per seconde geraakt. Omdat alle materie EUV-licht absorbeert, moet de hele machine in vacuüm werken en zijn er geen lenzen, maar spiegels met speciale meerlaagse coatings. Elke spiegel slorpt een groot deel van het licht op, dus de bron moet extreem fel zijn. Het Duitse Heise meldt dat ASML in onderzoeksystemen werkt aan 100.000 druppels per seconde.\n\n## Nuance of misverstand\n\n'2 nanometer' of '3 nanometer' in chipnamen is vandaag vooral een marketingnaam voor een generatie, geen letterlijke afmeting van een onderdeel. En EUV is niet de enige stap: een chip doorloopt honderden processtappen, en oudere machines met langere golflengtes doen nog altijd veel van het werk.\n\n## Wat je ermee doet\n\nAls je nieuws leest over chiptekorten of exportregels naar China, weet dan dat deze machines een cruciaal knelpunt zijn: weinig landen kunnen zonder. En voor wie technologie volgt: Vlaanderen speelt met imec een belangrijke rol in die keten, ook al staat de bekendste machine net over de grens.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Tindruppel, twee laserpulsen, EUV-licht</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M60 40 L60 110\" dur=\"1s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><path d=\"M20 110 L50 110\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><circle cx=\"60\" cy=\"112\" r=\"10\" fill=\"rgba(255,107,157,0.4)\"><animate attributeName=\"r\" values=\"2;14;2\" dur=\"1s\" repeatCount=\"indefinite\"/></circle><path d=\"M90 70 Q120 110 90 150\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"110\" y=\"170\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">spiegel</text><path d=\"M95 110 L184.0 110.0\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M190 110 L181.9 113.9 L181.9 106.1 Z\" fill=\"#06d6a0\"/><rect x=\"195\" y=\"85\" width=\"70\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"None\" stroke-width=\"2\"></rect><text x=\"230.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">masker</text><path d=\"M265 110 L295.4 136.1\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><path d=\"M300 140 L291.3 137.7 L296.4 131.8 Z\" fill=\"#06d6a0\"/><rect x=\"290\" y=\"145\" width=\"55\" height=\"10\" fill=\"rgba(255,255,255,0.3)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"318\" y=\"175\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">wafer</text><text x=\"60\" y=\"190\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\">50.000/s</text></svg>",
+   "quiz": {
+    "q": "Waarom werkt een EUV-machine met spiegels in vacuüm?",
+    "o": [
+     "Omdat glas te duur is",
+     "Omdat alle materie EUV-licht absorbeert",
+     "Omdat de machine anders te warm wordt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "ASML – hot machines",
+     "u": "https://www.asml.com/en/discover/hot-machines"
+    },
+    {
+     "t": "ASML – light and lasers",
+     "u": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers"
+    },
+    {
+     "t": "Heise",
+     "u": "https://heise.de/-11187649"
+    }
+   ],
+   "date": "2026-12-18T05:58:58Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je camera weet meteen hoe ver hij moet scherpstellen",
+   "body": "Oudere camera's zochten scherpte door de lens heen en weer te schuiven tot het contrast maximaal was: contrastdetectie. Moderne gsm's gebruiken ook fasedetectie: speciale pixels vergelijken licht dat via de linker- en rechterkant van de lens binnenkomt. Uit het verschil tussen die twee beelden berekent de camera meteen hoe ver en in welke richting de lens moet.",
+   "take": "Foto van een bewegend kind? Tik op het gezicht en houd vast: dan blijft je gsm de scherpte volgen.",
+   "deep": "## Hoe het werkt\n\nBij contrastdetectie kijkt de camera naar het beeld en meet hoe scherp de randen zijn. Hij verschuift de lens een beetje, meet opnieuw, en blijft zoeken tot het contrast niet meer stijgt. Dat is nauwkeurig, maar traag: de camera weet niet in welke richting hij moet, en schiet vaak even voorbij het punt. Bij fasedetectie vangen speciale pixels licht op dat via twee verschillende kanten van de lens binnenkomt. Als het onderwerp scherp is, vallen die twee beelden precies op elkaar. Is het onscherp, dan zijn ze verschoven. Uit de grootte en richting van die verschuiving berekent de camera in één keer de juiste lensstand.\n\n## Een voorbeeld\n\nJe fotografeert je hond die door de tuin rent. Met contrastdetectie zie je het beeld 'pompen': even wazig, dan scherp, dan weer wazig. Met fasedetectie springt de focus vrijwel meteen goed en kan de camera het onderwerp blijven volgen terwijl het beweegt.\n\n## Wat onderzoek zegt\n\nVolgens uitleg van PetaPixel en Android Authority vergelijkt fasedetectie twee beelden van het binnenkomende licht en berekent het systeem zo hoe ver het onderwerp uit focus is, waardoor het de lens bijna onmiddellijk de juiste afstand kan laten verschuiven. Contrastdetectie is goedkoper en kan zeer precies zijn, maar is trager en heeft het moeilijk met bewegende onderwerpen. In de meeste moderne smartphones zitten de fasedetectiepixels in de beeldsensor zelf, met varianten zoals Dual Pixel, waarbij elke pixel in twee helften gesplitst is. Veel camera's combineren beide: eerst snel met fasedetectie, dan fijn bijregelen met contrast.\n\n## Nuance of misverstand\n\nFasedetectie is niet altijd beter. Bij weinig licht of bij vlakken zonder structuur, zoals een witte muur of een blauwe lucht, heeft elk systeem moeite. Sommige gsm's gebruiken daarom ook een laser of een dieptesensor om de afstand te meten.\n\n## Wat je ermee doet\n\nBij moeilijke foto's: geef je camera iets met contrast om op scherp te stellen, zoals een rand of een oog. Tik op het onderwerp om de focus te kiezen. En bij weinig licht helpt het om even een randje met meer licht te zoeken, scherp te stellen, en dan je compositie te maken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Twee beelden schuiven samen = scherp</text><ellipse cx=\"70\" cy=\"110\" rx=\"12\" ry=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"70\" y=\"180\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">lens</text><path d=\"M82 75 L230 110 M82 145 L230 110\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><circle cx=\"250\" cy=\"110\" r=\"14\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"cx\" values=\"230;250;250\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"250\" cy=\"110\" r=\"14\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"cx\" values=\"270;250;250\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"70\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\">links</text><text x=\"300\" y=\"150\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">rechts</text><text x=\"180\" y=\"205\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">verschil = hoe ver de lens moet</text></svg>",
+   "quiz": {
+    "q": "Wat meet fasedetectie-autofocus?",
+    "o": [
+     "Hoe fel het licht is",
+     "Het verschil tussen twee beelden van het binnenkomende licht",
+     "De temperatuur van de sensor"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PetaPixel",
+     "u": "https://petapixel.com/2018/10/16/camera-autofocus-systems-explained-phase-contrast-hybrid-dfd"
+    },
+    {
+     "t": "Android Authority",
+     "u": "https://www.androidauthority.com/how-pdaf-works-1102272/"
+    }
+   ],
+   "date": "2026-12-18T05:58:58Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een 3D-printer begon met een lijmpistool en een speelgoedkikker",
+   "body": "De bekendste 3D-printtechniek smelt een plastic draad en legt hem laag na laag neer. Ingenieur Scott Crump bedacht ze eind jaren tachtig toen hij een speelgoedkikker voor zijn dochter wilde maken met een lijmpistool. Hij liet de techniek in 1989 patenteren en richtte Stratasys op. 'FDM' is hun merknaam; anderen zeggen FFF.",
+   "take": "Wil je 3D-printen proberen? Veel bibliotheken en FabLabs in Vlaanderen hebben een printer die je mag gebruiken.",
+   "deep": "## Hoe het werkt\n\nEerst maak je een 3D-model op de computer. Snijsoftware, de 'slicer', hakt dat model in honderden dunne horizontale plakjes en berekent per laag de route van de printkop. Een spoel plastic draad, het filament, wordt naar een verwarmd mondstuk geduwd, waar het smelt. De printkop 'tekent' de eerste laag op het bed, waar het plastic meteen afkoelt en hard wordt. Daarna zakt het bed een laagdikte, vaak 0,1 tot 0,3 millimeter, of stijgt de kop, en volgt de volgende laag. Voor overhangende delen print de machine tijdelijke steunstructuren die je achteraf wegbreekt.\n\n## Een voorbeeld\n\nEr breekt een plastic klemmetje van je vaatwasser of een knopje van je fornuis. In een FabLab of bibliotheek print je in een uurtje een nieuw onderdeel, op basis van een gratis ontwerp of een eigen opmeting. Ook prothesehandjes voor kinderen en prototypes van ondernemers worden zo gemaakt.\n\n## Wat onderzoek zegt\n\nVolgens Live Science en Wikipedia ontwikkelden S. Scott Crump en zijn vrouw Lisa Crump de techniek eind jaren tachtig; Crump vroeg in 1989 een patent aan en richtte samen met haar Stratasys op. Het verhaal wil dat hij een speelgoedkikker voor zijn dochter wilde maken en daarbij een lijmpistool gebruikte om laagjes kunststof op elkaar te leggen. Fused Deposition Modeling en de afkorting FDM zijn handelsmerken van Stratasys. Toen het basispatent rond 2009 verliep, verspreidde de techniek zich via het open RepRap-project onder de naam Fused Filament Fabrication, wat goedkope thuisprinters mogelijk maakte.\n\n## Nuance of misverstand\n\nEen 3D-printer is geen magische fabriek: hij is traag, en geprinte stukken zijn zwakker in de richting tussen de lagen. Niet elk plastic is voedselveilig of hittebestendig. Er bestaan ook heel andere 3D-printtechnieken, zoals printers die vloeibare hars met licht uitharden of metaalpoeder met een laser samensmelten.\n\n## Wat je ermee doet\n\nWil je het proberen, zoek dan een FabLab of een bibliotheek met een makerspace in je buurt. Begin met een bestaand ontwerp van een gratis platform, en leer daarna eenvoudige vormen tekenen in gratis software. En denk bij het ontwerpen aan de laagrichting: leg een onderdeel zo dat de kracht langs de lagen loopt, niet ertussen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Laag per laag</text><g><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;140 0;0 0\" dur=\"4s\" repeatCount=\"indefinite\"/><rect x=\"100\" y=\"60\" width=\"40\" height=\"30\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M114 90 L120 102 L126 90\" fill=\"#ffd166\"/></g><path d=\"M120 30 L120 60\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text x=\"160\" y=\"45\" text-anchor=\"start\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">filament</text><rect x=\"110\" y=\"170\" width=\"160\" height=\"8\" fill=\"#06d6a0\"/><rect x=\"110\" y=\"160\" width=\"160\" height=\"8\" fill=\"#06d6a0\" opacity=\"0.8\"/><rect x=\"110\" y=\"150\" width=\"160\" height=\"8\" fill=\"#06d6a0\" opacity=\"0.6\"/><rect x=\"110\" y=\"140\" width=\"0\" height=\"8\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;160;0\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><path d=\"M80 182 L300 182\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"190\" y=\"205\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">bed zakt één laag na elke ronde</text></svg>",
+   "quiz": {
+    "q": "Wat doet de 'slicer'-software bij 3D-printen?",
+    "o": [
+     "Ze snijdt het model in dunne horizontale lagen",
+     "Ze koelt het plastic af",
+     "Ze snijdt de steunstructuren weg"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Live Science",
+     "u": "https://www.livescience.com/39810-fused-deposition-modeling.html"
+    },
+    {
+     "t": "Materialise",
+     "u": "https://i.materialise.com/en/3d-printing-technologies/fused-deposition-modeling"
+    },
+    {
+     "t": "Wikipedia – S. Scott Crump",
+     "u": "https://en.wikipedia.org/wiki/S._Scott_Crump"
+    }
+   ],
+   "date": "2026-12-18T05:58:58Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een VPN verbergt je surfen, maar niet voor iedereen",
+   "body": "Een VPN legt een versleutelde tunnel tussen je toestel en een VPN-server. Je internetprovider ziet dan alleen dat je met die server verbonden bent en hoeveel data je verstuurt, niet welke sites je bezoekt. Websites zien het IP-adres van de VPN-server. Maar het VPN-bedrijf zelf kan nu wel zien waar je verkeer heen gaat.",
+   "take": "Gebruik je openbare wifi in een station of hotel? Een betrouwbare VPN is dan een goede extra laag.",
+   "deep": "## Hoe het werkt\n\nNormaal gaat je internetverkeer van je toestel via je provider rechtstreeks naar de website. Zelfs als de inhoud via https versleuteld is, kan je provider zien met welke websites je verbinding maakt. Met een VPN verpakt je toestel al je verkeer eerst in een versleuteld pakketje en stuurt het naar een server van het VPN-bedrijf. Die pakt het uit en stuurt het verder naar de website. Het antwoord komt via dezelfde weg terug. Ook de 'telefoonboekvragen' (DNS) gaan door de tunnel.\n\n## Een voorbeeld\n\nJe zit in een hotel in het buitenland en logt in op het open wifinetwerk. Zonder VPN kan de beheerder van dat netwerk zien welke sites je opzoekt. Met VPN ziet hij enkel een versleutelde verbinding naar één server. Ook als je thuis surft, ziet je provider bij een VPN geen lijst van je websites meer, alleen dat je een VPN gebruikt.\n\n## Wat onderzoek zegt\n\nCloudflare legt uit dat een VPN het verkeer verbergt voor de internetprovider, maar niet voor de VPN-aanbieder. Windscribe beschrijft de tunnel als een versleutelde verbinding tussen je toestel en de VPN-server, verpakt in gewone internetpakketten over dezelfde kabels en wifi. Je provider kan zien dat je een VPN gebruikt, en hoeveel data je wanneer verstuurt, maar niet wat je doet. Websites zien nog altijd alles wat je op hun site doet, zeker als je inlogt. Een DNS-lek kan bovendien je opzoekingen buiten de tunnel laten lekken.\n\n## Nuance of misverstand\n\nEen VPN maakt je niet anoniem. Log je in op Facebook of Google, dan weten die nog steeds wie je bent. Cookies en browservingerafdrukken blijven werken. Je verplaatst je vertrouwen van je provider naar het VPN-bedrijf: kies dus een aanbieder met een onafhankelijk geauditeerd beleid om geen logs bij te houden. Gratis VPN's verdienen hun geld soms net met je gegevens.\n\n## Wat je ermee doet\n\nGebruik een VPN vooral op openbare wifi, of als je niet wil dat je provider je surfgedrag ziet. Kies een betaalde aanbieder met een audit, en test op een website of je DNS niet lekt. Voor je werk heeft je werkgever vaak een eigen VPN om veilig bij interne systemen te kunnen. En vergeet niet: sterke wachtwoorden en tweestapsverificatie beschermen je accounts beter dan eender welke VPN.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Versleutelde tunnel</text><rect x=\"10\" y=\"90\" width=\"60\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"None\" stroke-width=\"2\"></rect><text x=\"40.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">jij</text><rect x=\"150\" y=\"90\" width=\"70\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"185.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">VPN</text><rect x=\"290\" y=\"90\" width=\"60\" height=\"40\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"None\" stroke-width=\"2\"></rect><text x=\"320.0\" y=\"114.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">site</text><rect x=\"70\" y=\"100\" width=\"80\" height=\"20\" rx=\"10\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M70 110 L150 110\" dur=\"1.2s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><path d=\"M220 110 L282.0 110.0\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><path d=\"M288 110 L279.9 113.9 L279.9 106.1 Z\" fill=\"#fff\"/><text x=\"110\" y=\"150\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">provider ziet</text><text x=\"110\" y=\"164\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">enkel ruis</text><text x=\"255\" y=\"150\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">site ziet</text><text x=\"255\" y=\"164\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">VPN-adres</text><text x=\"185\" y=\"70\" text-anchor=\"middle\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\">ziet wél alles</text></svg>",
+   "quiz": {
+    "q": "Wie kan bij gebruik van een VPN wel zien naar welke sites je verkeer gaat?",
+    "o": [
+     "Je internetprovider",
+     "Niemand",
+     "Het VPN-bedrijf"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Cloudflare",
+     "u": "https://developers.cloudflare.com/learning-paths/replace-vpn/concepts/vpn-overview"
+    },
+    {
+     "t": "Windscribe",
+     "u": "https://windscribe.com/blog/what-is-a-vpn-tunnel/"
+    },
+    {
+     "t": "Proton",
+     "u": "https://protonvpn.com/blog/how-does-a-vpn-work"
+    }
+   ],
+   "date": "2026-12-18T05:58:58Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Eén a-capellalied van Suzanne Vega vormde de mp3",
+   "body": "De mp3 werd vooral ontwikkeld bij het Duitse Fraunhofer-instituut, onder leiding van Karlheinz Brandenburg. De truc: geluid weglaten dat je oor toch niet hoort, omdat een luidere klank het maskeert. Brandenburg testte zijn systeem met 'Tom's Diner' van Suzanne Vega, een kale a-capellaopname. Die klonk eerst vreselijk, wat het team dwong de techniek te verbeteren.",
+   "take": "Test je eigen werk op het moeilijkste geval, niet op het makkelijkste: daar zie je de zwakke plekken.",
+   "deep": "## Hoe het werkt\n\nJe oor hoort niet alles wat in een geluid zit. Een luide toon maakt een zachtere toon met een gelijkaardige toonhoogte onhoorbaar, en vlak na een harde klap hoor je een tel minder. Dat heet maskering. Een mp3-encoder splitst muziek in kleine stukjes en frequentiebanden, en berekent met een psychoakoestisch model wat je in elk stukje wel en niet kunt horen. Wat onder de hoordrempel valt, krijgt weinig of geen data. Zo wordt een liedje ongeveer tien keer kleiner dan op een cd, terwijl het voor de meeste luisteraars bijna hetzelfde klinkt.\n\n## Een voorbeeld\n\nIn de jaren 2000 paste een hele cd-collectie plots op een mp3-speler zo groot als een luciferdoosje. Het gaf het begin van muziek downloaden, en later van streamingdiensten. Ook de audio van video's en podcasts gebruikt vandaag technieken die op hetzelfde principe steunen.\n\n## Wat onderzoek zegt\n\nVolgens NPR en het Fraunhofer-instituut werd de mp3 grotendeels ontwikkeld bij Fraunhofer in Erlangen, onder leiding van Karlheinz Brandenburg. Hij koos in 1988 'Tom's Diner' van Suzanne Vega als testlied: alleen een stem, zonder instrumenten die fouten konden verbergen. Brandenburg noemde het later het slechtst mogelijke geval voor het systeem zoals het toen was. Volgens Fraunhofer zou het algoritme voor dat lied vier keer de beschikbare bitrate nodig hebben gehad. Het team verbeterde zijn psychoakoestische modellen, onder meer samen met Jim Johnston van AT&T. Suzanne Vega werd later de 'moeder van de mp3' genoemd en bezocht het instituut.\n\n## Nuance of misverstand\n\nEen mp3 is niet 'verliesvrij': de weggelaten informatie is echt weg. Bij lage bitrates hoor je dat aan een metalige klank of 'gesuis' in cimbalen. Brandenburg was ook niet de enige uitvinder: het was teamwerk binnen een internationaal standaardisatieproces. En het Tom's Diner-verhaal is grotendeels zijn eigen herinnering.\n\n## Wat je ermee doet\n\nBij streamingdiensten kun je vaak de geluidskwaliteit kiezen; voor je koptelefoon thuis loont een hogere instelling, voor onderweg spaart een lagere data. En de bredere les: wie een product test, kiest best het moeilijkste geval, zoals Brandenburg met een kale stem. Daar komen de fouten aan het licht.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Maskering: luid verbergt zacht</text><path d=\"M30 190 L330 190\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"150\" y=\"50\" width=\"20\" height=\"140\" fill=\"rgba(255,209,102,0.5)\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M90 190 Q160 30 230 190\" fill=\"rgba(255,255,255,0.1)\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><rect x=\"195\" y=\"150\" width=\"14\" height=\"40\" fill=\"#ff6b9d\"><animate attributeName=\"opacity\" values=\"1;0.15;1\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><rect x=\"270\" y=\"140\" width=\"14\" height=\"50\" fill=\"#06d6a0\"/><text x=\"160\" y=\"42\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">luide toon</text><text x=\"202\" y=\"140\" text-anchor=\"middle\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\">weg</text><text x=\"277\" y=\"130\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">blijft</text><text x=\"110\" y=\"207\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">maskeerzone</text></svg>",
+   "quiz": {
+    "q": "Waarom was 'Tom's Diner' een goed testlied voor de mp3?",
+    "o": [
+     "Het was het populairste lied van 1988",
+     "Een kale stem zonder instrumenten liet fouten duidelijk horen",
+     "Het was heel kort"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "NPR",
+     "u": "https://www.npr.org/sections/therecord/2011/03/23/134622940/the-mp3-a-history-of-innovation-and-betrayal"
+    },
+    {
+     "t": "Fraunhofer",
+     "u": "https://fraunhofer.de/en/quick-links/alumni/news/mp3-inventor-brandenburg-interview.html"
+    },
+    {
+     "t": "Internet Hall of Fame",
+     "u": "https://internethalloffame.org/blog/2014/08/13/how-mp3-got-its-groove"
+    }
+   ],
+   "date": "2026-12-18T05:58:58Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Werk zet uit tot alle beschikbare tijd vol is",
+   "body": "'Werk zet uit om de beschikbare tijd te vullen.' Die zin opende een satirisch essay van historicus C. Northcote Parkinson in The Economist van 19 november 1955. Hij spotte vooral met bureaucratie: het Britse ministerie van Koloniën kreeg meer personeel terwijl het rijk kromp. Vandaag wordt de 'wet van Parkinson' vooral persoonlijk gebruikt.",
+   "take": "Geef jezelf een strakke maar haalbare tijdslimiet: zet 45 minuten op een timer in plaats van 'vanmiddag'.",
+   "deep": "## Hoe het werkt\n\nAls je veel tijd hebt voor een taak, vul je die tijd: je denkt langer na, voegt extraatjes toe, controleert opnieuw, of begint gewoon later. Een taak heeft dus geen vaste duur; ze past zich aan het kader aan dat je haar geeft. Parkinson illustreerde het met een oudere dame die een hele dag nodig heeft om een kaartje naar haar nichtje te sturen: het kaartje kiezen, haar bril zoeken, het adres opzoeken, twijfelen over de tekst, naar de brievenbus wandelen. Een drukbezette persoon doet hetzelfde in drie minuten.\n\n## Een voorbeeld\n\nJe krijgt een week voor een rapport, en je werkt er een week aan. Je krijgt twee dagen, en het is in twee dagen klaar, met een vergelijkbaar resultaat. Of een vergadering van een uur duurt een uur, ook als de vraag in een kwartier beantwoord kon worden. Hetzelfde met je verbouwingsbudget: het geld raakt bijna altijd op.\n\n## Wat onderzoek zegt\n\nParkinson publiceerde zijn humoristische essay op 19 november 1955 anoniem in The Economist. Het opende met de zin over werk dat uitzet, maar ging vooral over organisaties: ambtenaren creëren werk voor elkaar en willen ondergeschikten, geen rivalen. Als 'bewijs' gebruikte hij half serieuze cijfers, zoals de groei van het personeel op het ministerie van Koloniën terwijl er steeds minder kolonies waren. Het essay verscheen later in boekvorm. Wikipedia maakt een onderscheid tussen de 'persoonlijke versie' en de 'organisatorische versie' van de wet.\n\n## Nuance of misverstand\n\nHet is een satirische observatie, geen wetenschappelijke wet. Te krappe deadlines hebben ook een prijs: stress, fouten en uitgestelde kwaliteit. En sommige taken hebben echt meer tijd nodig om goed te gebeuren, zoals creatief werk of een moeilijke beslissing die moet rijpen.\n\n## Wat je ermee doet\n\nGeef taken een eigen, korte tijdsblok in je agenda en zet een timer. Plan vergaderingen standaard op 25 of 50 minuten in plaats van 30 of 60. Spreek vooraf af wat 'af' betekent, zodat je niet blijft bijschaven. En bij geld: zet een deel van je budget meteen apart, zodat de rest niet automatisch opgaat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Taak vult het kader</text><rect x=\"40\" y=\"60\" width=\"120\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"44\" y=\"64\" width=\"112\" height=\"92\" rx=\"6\" fill=\"rgba(255,209,102,0.35)\"/><rect x=\"200\" y=\"60\" width=\"120\" height=\"100\" rx=\"8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"width\" values=\"120;60;120\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><rect x=\"204\" y=\"64\" width=\"112\" height=\"92\" rx=\"6\" fill=\"rgba(6,214,160,0.35)\"><animate attributeName=\"width\" values=\"112;52;112\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"100\" y=\"185\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">1 week = 1 week</text><text x=\"260\" y=\"185\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">2 dagen = 2 dagen</text><text x=\"180\" y=\"207\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\">zelfde rapport</text></svg>",
+   "quiz": {
+    "q": "Waar spotte Parkinson in zijn essay uit 1955 vooral mee?",
+    "o": [
+     "Met luie studenten",
+     "Met bureaucratie en groeiende ambtenarij",
+     "Met trage treinen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia – Parkinson's law",
+     "u": "https://en.wikipedia.org/wiki/Parkinson%27s_law"
+    },
+    {
+     "t": "World Economic Forum",
+     "u": "https://www.weforum.org/stories/2015/11/this-is-why-work-will-always-fill-up-your-time/"
+    }
+   ],
+   "date": "2026-12-18T05:58:58Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Het duurt langer dan je denkt, zelfs ingecalculeerd",
+   "body": "In 'Gödel, Escher, Bach' uit 1979 formuleerde Douglas Hofstadter een wet die naar zichzelf verwijst: 'Het duurt altijd langer dan je verwacht, zelfs als je rekening houdt met de wet van Hofstadter.' Hij schreef het over computers die toen nog niet konden winnen van topschakers. De boodschap: extra marge inbouwen is niet genoeg als je opnieuw te optimistisch schat.",
+   "take": "Schat je planning op basis van hoe lang vergelijkbare projecten echt duurden, niet op basis van hoe dit project zou moeten lopen.",
+   "deep": "## Hoe het werkt\n\nBij een planning stel je je het project voor zoals het zou moeten verlopen: stap na stap, zonder ziekte, vertraging of wijzigingen. Die mentale film heeft geen ruimte voor onverwachte problemen, en die komen er bijna altijd. Wie dat weet en marge toevoegt, schat de marge vaak ook weer optimistisch in. Hofstadter verwoordde dat met een knipoog: zelfs als je weet dat je te optimistisch bent, blijf je het. Psychologen noemen het verwante patroon de planningsdrogreden.\n\n## Een voorbeeld\n\nJe plant de renovatie van je badkamer op drie weken. Je bent gewaarschuwd en rekent vijf. Dan blijkt de leiding achter de tegels verroest, is de tegelzetter ziek en is je douchekraan pas na vier weken leverbaar. Het wordt acht weken. Iedereen die al eens verbouwd heeft in Vlaanderen, herkent dit.\n\n## Wat onderzoek zegt\n\nDouglas Hofstadter introduceerde de wet in zijn boek Gödel, Escher, Bach uit 1979, dat later de Pulitzerprijs won. Volgens Wikipedia schreef hij het in een passage over schaakcomputers, die volgens voorspellingen 'binnen tien jaar' de wereldkampioen zouden verslaan, wat telkens niet lukte. De wet is bewust zelfverwijzend, net zoals veel thema's in het boek. TechTarget beschrijft haar als een vorm van de planningsdrogreden, die Kahneman en Tversky in diezelfde periode wetenschappelijk beschreven.\n\n## Nuance of misverstand\n\nHet is een humoristische vuistregel, geen meetbare wet. Niet elk project loopt uit: routinetaken die je al vaak deed, schat je vaak goed in. De wet slaat vooral op complexe, nieuwe projecten met veel onzekerheid en veel afhankelijkheden van anderen.\n\n## Wat je ermee doet\n\nGebruik het 'buitenperspectief': vraag niet 'hoe lang gaat dit duren?', maar 'hoe lang duurden vergelijkbare projecten, bij mij of bij anderen?'. Vraag een vriend die al verbouwd heeft hoe lang het echt duurde. Knip grote projecten op in kleine stukken met eigen tussentijdse controles, zodat je vroeg ziet dat je uitloopt. En communiceer een deadline met een bereik, bijvoorbeeld 'tussen zes en tien weken', in plaats van één datum.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Planning vs werkelijkheid</text><rect x=\"40\" y=\"70\" width=\"90\" height=\"26\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"85\" y=\"88\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">plan</text><rect x=\"40\" y=\"110\" width=\"140\" height=\"26\" rx=\"6\" fill=\"rgba(255,209,102,0.3)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"110\" y=\"128\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">plan + marge</text><rect x=\"40\" y=\"150\" width=\"140\" height=\"26\" rx=\"6\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"width\" values=\"140;280;280\" keyTimes=\"0;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"110\" y=\"168\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">werkelijkheid</text><text x=\"180\" y=\"205\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">en toch nog langer</text></svg>",
+   "quiz": {
+    "q": "Wat maakt de wet van Hofstadter bijzonder?",
+    "o": [
+     "Ze geldt alleen voor computers",
+     "Ze verwijst naar zichzelf: ook rekening houden met de wet helpt niet",
+     "Ze werd bewezen met een grote studie"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia – Hofstadter's law",
+     "u": "https://en.wikipedia.org/wiki/Hofstadter%27s_law"
+    },
+    {
+     "t": "TechTarget",
+     "u": "https://www.techtarget.com/whatis/definition/Hofstadters-law"
+    }
+   ],
+   "date": "2026-12-18T05:58:58Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Bind jezelf vast aan de mast, zoals Odysseus",
+   "body": "Odysseus liet zich vastbinden om de sirenen te weerstaan. Economen Ashraf, Karlan en Yin testten dat idee in 2006 op de Filipijnen: een spaarrekening waarvan je het geld pas mocht opnemen bij een zelf gekozen datum of bedrag. 28% van wie het aanbod kreeg, opende zo'n rekening; na een jaar lag het gemiddelde spaarsaldo 81% hoger.",
+   "take": "Zet geld voor een doel op een aparte rekening die je moeilijk kunt aanspreken, zoals een termijnrekening.",
+   "deep": "## Hoe het werkt\n\nJe huidige ik en je toekomstige ik willen niet altijd hetzelfde. Nu wil je sparen, maar volgende week lokt een uitverkoop. Een verbintenis vooraf, een 'commitment device', maakt de verleiding later moeilijker of duurder. Je beslist op een rustig moment en beperkt bewust je eigen keuzevrijheid op het moment dat je zwak bent. Net zoals Odysseus zijn bemanning vroeg om hem niet los te maken, hoe hij ook zou smeken.\n\n## Een voorbeeld\n\nJe wil sparen voor een reis. In plaats van het geld op je gewone spaarrekening te laten staan, zet je het op een termijnrekening die pas na negen maanden vrijkomt. Of je spreekt met een vriend af dat je hem 50 euro betaalt als je je sportdoel niet haalt. Ook je smartphone in een andere kamer leggen tijdens het werk is een kleine versie van vastbinden aan de mast.\n\n## Wat onderzoek zegt\n\nNava Ashraf, Dean Karlan en Wesley Yin publiceerden in 2006 'Tying Odysseus to the Mast' in het Quarterly Journal of Economics. Ze werkten met een plattelandsbank op Mindanao in de Filipijnen. Van 1.777 bevraagde klanten kreeg een willekeurige groep het SEED-product aangeboden: een rekening zonder extra rente, waarvan je pas kon opnemen na een gekozen datum of bij een gekozen bedrag. 28% van wie het aanbod kreeg, opende een rekening. Volgens J-PAL lag het gemiddelde spaarsaldo in die groep na zes maanden 42% en na een jaar ongeveer 81% hoger dan in de controlegroep. Er was geen aanwijzing dat mensen elders minder spaarden.\n\n## Nuance of misverstand\n\nEen verbintenis werkt alleen voor wie zijn eigen zwakte herkent: de meerderheid opende de rekening niet. En te strenge verbintenissen kunnen pijn doen als er echt een noodgeval is; daarom is een gewone spaarbuffer ernaast belangrijk.\n\n## Wat je ermee doet\n\nKies één doel waar je telkens faalt door verleiding. Bedenk een verbintenis die het moeilijker maakt: een aparte rekening, een automatische overschrijving op loondag, een app-blokker, of een afspraak met een vriend. Houd ze klein genoeg om vol te houden, maar stevig genoeg om je toekomstige ik tegen te houden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Nu beslissen, later beschermd</text><path d=\"M180 50 L180 190\" stroke=\"#fff\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"80\" r=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M166 110 L194 110 M166 125 L194 125\" stroke=\"#ffd166\" stroke-width=\"3\"/><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M330 90 Q260 100 205 100\" dur=\"2.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M330 130 Q260 120 205 118\" dur=\"3s\" begin=\"1s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"75\" text-anchor=\"middle\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\">verleiding</text><text x=\"110\" y=\"118\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">touw =</text><text x=\"110\" y=\"133\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\">verbintenis</text><path d=\"M110 195 Q180 175 250 195\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"180\" y=\"212\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">+81% spaarsaldo</text></svg>",
+   "quiz": {
+    "q": "Welk deel van de mensen die het SEED-aanbod kregen, opende effectief een rekening?",
+    "o": [
+     "Bijna iedereen",
+     "Ongeveer de helft",
+     "28%"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "J-PAL",
+     "u": "https://www.povertyactionlab.org/evaluation/commitment-savings-products-philippines?lang=en"
+    },
+    {
+     "t": "NBER – paper (pdf)",
+     "u": "https://users.nber.org/~rdehejia/!@$devo/Lecture%2007%20Savings/supplemental/Ashraff_Karland_Yinn_SEED.pdf"
+    }
+   ],
+   "date": "2026-12-18T05:58:58Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Luister je favoriete luisterboek alleen in de fitness",
+   "body": "Katherine Milkman en collega's gaven in 2014 studenten en personeel spannende luisterboeken die ze alleen in de fitness mochten beluisteren. Het idee: koppel iets wat je wil met iets wat je moet. Dat heet 'temptation bundling'. De deelnemers gingen in het begin vaker sporten. Na de studie wilde 61% er zelfs voor betalen.",
+   "take": "Kies één guilty pleasure, zoals een serie of podcast, en sta het jezelf alleen toe tijdens strijken, sporten of opruimen.",
+   "deep": "## Hoe het werkt\n\nSommige dingen zijn nu leuk maar op termijn weinig nuttig: een spannend boek, een serie, een lekkere koffie. Andere dingen zijn nuttig maar nu weinig leuk: sporten, de afwas, administratie. Door ze te koppelen, krijgt de nuttige taak een onmiddellijke beloning. En omdat je de leuke activiteit alleen dan krijgt, ga je er zelfs naar uitkijken. Tegelijk voel je je minder schuldig over het genieten, omdat het samengaat met iets nuttigs.\n\n## Een voorbeeld\n\nJe volgt een spannende thrillerpodcast, maar je luistert enkel als je gaat lopen. Wil je weten hoe het afloopt, dan trek je je loopschoenen aan. Of je kijkt je favoriete serie alleen terwijl je op de hometrainer fietst, of je laat je lievelingsplaylist alleen spelen tijdens het poetsen.\n\n## Wat onderzoek zegt\n\nKatherine Milkman, Julia Minson en Kevin Volpp publiceerden in 2014 in Management Science een veldexperiment met 226 studenten en personeelsleden van een universitaire fitness, over negen weken. Eén groep kreeg iPods met verslavende luisterboeken die ze alleen in de fitness mochten gebruiken. Die groep ging in het begin vaker sporten dan de controlegroep. Het effect nam af na de Thanksgivingvakantie. Na afloop koos 61% van de deelnemers ervoor te betalen voor toegang tot luisterboeken die alleen in de fitness beschikbaar waren, een teken dat mensen zo'n verbintenis echt willen. Een latere grote studie van Milkman en collega's vond dat het aanmoedigen van temptation bundling maandenlang tot meer fitnessbezoeken leidde.\n\n## Nuance of misverstand\n\nHet werkt niet als je de 'verleiding' ook buiten de koppeling toelaat: wie zijn serie ook gewoon in de zetel kijkt, verliest de motivatie. En het effect kan na een onderbreking, zoals een vakantie, wegzakken. Herstart het dan bewust.\n\n## Wat je ermee doet\n\nMaak een lijstje met twee kolommen: dingen die je graag doet en dingen die je uitstelt. Zoek koppels die samen kunnen: luisteren en bewegen, kijken en strijken, koffie en administratie. Spreek met jezelf af dat de leuke kant alleen bij de nuttige hoort. En geef het een paar weken; het werkt het best als het een vaste gewoonte wordt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">Willen + moeten = doen</text><rect x=\"20\" y=\"80\" width=\"110\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"75.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">luisterboek</text><text x=\"75\" y=\"150\" text-anchor=\"middle\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\">wil ik</text><rect x=\"230\" y=\"80\" width=\"110\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"285.0\" y=\"109.0\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\">fitness</text><text x=\"285\" y=\"150\" text-anchor=\"middle\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\">moet ik</text><path d=\"M130 105 L230 105\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" from=\"28\" to=\"0\" dur=\"1.2s\" repeatCount=\"indefinite\"/></path><circle cx=\"180\" cy=\"105\" r=\"10\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"8;14;8\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"195\" text-anchor=\"middle\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\">alleen samen toegestaan</text></svg>",
+   "quiz": {
+    "q": "Wat deden de deelnemers met de luisterboeken in het experiment van Milkman?",
+    "o": [
+     "Ze mochten ze alleen in de fitness beluisteren",
+     "Ze kregen ze als beloning na tien bezoeken",
+     "Ze moesten er een samenvatting van schrijven"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "PubMed – Milkman e.a. 2014",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/25843979/"
+    },
+    {
+     "t": "Knowledge at Wharton",
+     "u": "https://knowledge.wharton.upenn.edu/article/researchers-used-hunger-games-encourage-healthier-choices/"
+    }
+   ],
+   "date": "2026-12-18T05:58:58Z"
   }
  ],
  "dives": []
