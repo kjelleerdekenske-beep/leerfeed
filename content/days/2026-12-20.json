@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:50:52Z",
+ "updated": "2026-12-20T05:51:13Z",
  "cards": [
   {
    "cat": "tech",
@@ -1404,6 +1404,94 @@
     }
    ],
    "date": "2026-12-20T05:50:52Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Je huur stijgt niet vanzelf: de verhuurder moet vragen",
+   "body": "In Vlaanderen mag een verhuurder de huur één keer per jaar indexeren, op de verjaardag van het contract. De formule: basishuur maal nieuw gezondheidsindexcijfer, gedeeld door het aanvangsindexcijfer. Bij 900 euro en indexen van 125 naar 130 wordt dat 936 euro. Indexering gebeurt niet automatisch: de verhuurder moet het schriftelijk vragen, en kan hoogstens drie maanden terugwerkend innen.",
+   "take": "Krijg je een indexatiebrief? Reken de formule zelf na met de gezondheidsindex van Statbel of de huurcalculator van de overheid.",
+   "deep": "## Hoe het werkt\n\nHet Vlaams Woninghuurdecreet laat de huurprijs meebewegen met de kosten van levensonderhoud. De maatstaf is de gezondheidsindex, de consumptieprijsindex zonder alcohol, tabak en motorbrandstoffen, die Statbel elke maand publiceert. De formule heeft drie delen. De basishuur is de huur uit het contract, zonder kosten en lasten. Het nieuwe indexcijfer is dat van de maand vóór de verjaardag van het contract. Het aanvangsindexcijfer is dat van de maand vóór de start van het contract (voor contracten sinds 2019). Nieuwe huur = basishuur x nieuw indexcijfer / aanvangsindexcijfer. Je rekent dus altijd vanaf de oorspronkelijke huur, niet vanaf de huur van vorig jaar.\n\n## Een voorbeeld\n\nJe huurt sinds maart 2024 een appartement in Gent voor 900 euro. Stel dat de gezondheidsindex in de maand vóór de start 125 was, en in de maand vóór de verjaardag dit jaar 130. Dan mag de verhuurder 900 x 130 / 125 = 936 euro vragen. Vergeet hij het een jaar, dan mag hij pas indexeren vanaf zijn schriftelijke vraag, met hoogstens drie maanden terugwerkende kracht. Wat ervoor lag, is verloren.\n\n## Wat onderzoek zegt\n\nDe regels staan in het Vlaams Woninghuurdecreet van 2018, dat geldt voor huurcontracten in Vlaanderen sinds 1 januari 2019. Indexatie mag één keer per huurjaar, op de verjaardag van de inwerkingtreding, behalve als het contract dat uitsluit. Het decreet bepaalt ook dat een te hoog geïndexeerde huur kan worden teruggebracht tot wat de formule toelaat. In 2022 beperkte een apart decreet tijdelijk de indexatie voor woningen met een slecht energielabel, als reactie op de energiecrisis.\n\n## Nuance of misverstand\n\nVeel huurders denken dat indexering automatisch ingaat of dat de verhuurder de huur jaarlijks mag verhogen zoals hij wil. Geen van beide klopt. Omgekeerd denken sommige verhuurders dat ze gemiste jaren later volledig kunnen recupereren: ook dat mag niet, alleen drie maanden terug. Let op: Brussel en Wallonië hebben eigen huurregels, met andere details. En de indexcijfers moeten van hetzelfde basisjaar komen, anders klopt de breuk niet.\n\n## Wat je ermee doet\n\nBewaar je huurcontract en noteer de startmaand. Krijg je een brief met een nieuwe huur, zoek dan de twee juiste indexcijfers op bij Statbel of gebruik de huurcalculator van de federale overheid, en reken na. Ben je verhuurder, stuur dan elk jaar op tijd een korte, schriftelijke vraag met de berekening erbij.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"26\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nieuwe huur = basishuur x nieuw / aanvangsindex</text><rect x=\"20\" y=\"60\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">basishuur</text><text x=\"65\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">900 euro</text><rect x=\"135\" y=\"60\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">x 130 / 125</text><text x=\"180\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">index</text><rect x=\"250\" y=\"60\" width=\"90\" height=\"50\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"295\" y=\"82\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">nieuwe huur</text><text x=\"295\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">936 euro</text><path d=\"M110 85 L135 85 M225 85 L250 85\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 4\"><animate attributeName=\"stroke-dashoffset\" values=\"18;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><line x1=\"40\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"160\" r=\"5\" fill=\"#fff\"/><circle cx=\"180\" cy=\"160\" r=\"5\" fill=\"#fff\"/><circle cx=\"300\" cy=\"160\" r=\"5\" fill=\"#fff\"/><text x=\"60\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">start</text><text x=\"180\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verjaardag</text><text x=\"300\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">brief</text><circle cx=\"60\" cy=\"160\" r=\"7\" fill=\"#06d6a0\"><animate attributeName=\"cx\" values=\"60;180;300;300\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"208\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">max. 3 maanden terug te vragen</text></svg>",
+   "quiz": {
+    "q": "Je verhuurder vergat twee jaar lang te indexeren. Wat mag hij nu?",
+    "o": [
+     "Alle gemiste indexeringen van twee jaar terugvragen",
+     "Indexeren vanaf zijn schriftelijke vraag, hoogstens drie maanden terug",
+     "Niets meer: wie één jaar vergeet, verliest het recht"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Vlaams Woninghuurdecreet (Codex Vlaanderen)",
+     "u": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1029963&datum=&geannoteerd=false&print=false"
+    },
+    {
+     "t": "Huurindexatie en gezondheidsindex (loonindex.be)",
+     "u": "https://www.loonindex.be/huurindexatie"
+    }
+   ],
+   "date": "2026-12-20T05:51:13Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Hoeveel mag je jaarlijks van je spaarpot opeten?",
+   "body": "Financieel planner William Bengen rekende in 1994 met Amerikaanse cijfers sinds 1926: hoeveel kan een gepensioneerde met half aandelen, half obligaties jaarlijks opnemen? Neem je het eerste jaar 4 procent van de pot en verhoog je dat bedrag daarna met de inflatie, dan raakte de pot in geen enkele historische periode binnen 30 jaar leeg. Zo ontstond de 4%-regel.",
+   "take": "Wil je weten hoeveel spaargeld een maandelijkse aanvulling vraagt? Vermenigvuldig het jaarbedrag met 25 als ruwe eerste schatting.",
+   "deep": "## Hoe het werkt\n\nDe regel draait om een vast startbedrag dat met de inflatie meegroeit. Heb je bij je pensioen 300.000 euro, dan neem je het eerste jaar 4 procent op: 12.000 euro. Het jaar daarna neem je 12.000 euro plus de inflatie, ongeacht hoe de beurs het deed. Het bedrag hangt dus niet af van de stand van je portefeuille, maar alleen van de start en de prijsstijging. Omdraaien kan ook: deel het bedrag dat je per jaar wil bijpassen door 4 procent, of vermenigvuldig het met 25, en je weet ruwweg hoeveel kapitaal je nodig hebt.\n\n## Een voorbeeld\n\nEen Vlaams koppel verwacht na het wettelijk pensioen jaarlijks 6.000 euro te kort te komen voor reizen en kleinkinderen. Volgens de vuistregel hebben ze dan ongeveer 25 x 6.000 = 150.000 euro aan beleggingen nodig, gespreid over aandelen en obligaties. Met minder geld moeten ze minder opnemen of de opname flexibel maken.\n\n## Wat onderzoek zegt\n\nBengen publiceerde zijn artikel in oktober 1994 in het Journal of Financial Planning. Hij testte een portefeuille van 50 procent aandelen en 50 procent obligaties over alle periodes van 30 jaar met startjaren van 1926 tot 1963, met echte historische rendementen en inflatie. Volgens Bengen zelf lag het precieze cijfer op 4,15 procent; de slechtste start was voor wie eind jaren zestig met pensioen ging, net voor jaren van hoge inflatie en zwakke beurzen. In 1998 bevestigde de zogenoemde Trinity-studie van drie professoren aan Trinity University het beeld. Bengen trok zijn eigen cijfer later op tot ongeveer 4,5 procent.\n\n## Nuance of misverstand\n\nDe regel is geen garantie. Hij komt uit Amerikaanse historische cijfers; onderzoek met gegevens uit andere landen gaf vaak minder rooskleurige resultaten. Kosten en belastingen zitten er niet in: wie 1 procent fondskosten betaalt, moet de opname daarmee verlagen. Het grootste gevaar is een beurscrash in de eerste jaren, het volgorderisico. En wie langer dan 30 jaar met pensioen is, of veel voorzichtiger belegt, moet lager mikken.\n\n## Wat je ermee doet\n\nGebruik 4 procent als vertrekpunt voor een gesprek, niet als eindpunt. Reken uit hoeveel je per jaar extra wil, vermenigvuldig met 25 en vergelijk met wat je opbouwt. Plan flexibiliteit in: in slechte beursjaren wat minder opnemen maakt de pot veel robuuster. En laat een concrete pensioenplanning nakijken door een onafhankelijk adviseur.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">pensioenpot met jaarlijkse opname</text><line x1=\"30\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"30\" y1=\"40\" x2=\"30\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M40 60 L100 70 L160 84 L220 104 L280 130 L330 160\" stroke=\"#ffd166\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"400\" stroke-dashoffset=\"400\"><animate attributeName=\"stroke-dashoffset\" values=\"400;0;0\" keyTimes=\"0;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"36\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">jaar 1</text><text x=\"340\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">jaar 30</text><text x=\"70\" y=\"52\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">4% van de start</text><text x=\"250\" y=\"165\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">pot nog niet leeg</text><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M60 120 L60 178\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"70\" y=\"124\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">opname + inflatie</text></svg>",
+   "quiz": {
+    "q": "Wat houdt de 4%-regel van Bengen in?",
+    "o": [
+     "Elk jaar 4 procent van wat er op dat moment nog in de pot zit",
+     "Altijd 4 procent rendement verwachten op je spaarrekening",
+     "Het eerste jaar 4 procent van de startpot, daarna dat bedrag plus inflatie"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Neuberger Berman: The four percent rule revisited",
+     "u": "https://www.nb.com/-/media/NB/Article-Assets/the_four_percent_rule_revisited.pdf"
+    },
+    {
+     "t": "Bengen Financial: The 4 percent rule",
+     "u": "https://www.bengenfs.com/the-4-percent-rule/"
+    }
+   ],
+   "date": "2026-12-20T05:51:13Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Op de maan vielen een hamer en veer gelijk",
+   "body": "Op 2 augustus 1971 liet astronaut David Scott van Apollo 15 op de maan tegelijk een geologische hamer van 1,32 kilo en een valkenveer vallen, van zo'n 1,6 meter hoog. Ze raakten de grond op hetzelfde moment. Zonder lucht valt alles even snel, ongeacht de massa. Scott droeg de proef op aan Galileo Galilei, die dat voorspeld had.",
+   "take": "Laat een vel papier en een boek vallen. Leg het papier dan plat op het boek: zonder luchtweerstand vallen ze samen.",
+   "deep": "## Hoe het werkt\n\nZwaartekracht trekt harder aan een zwaar voorwerp, maar een zwaar voorwerp is ook moeilijker in beweging te krijgen. Die twee effecten heffen elkaar precies op: elk voorwerp krijgt dezelfde valversnelling. Op aarde zien we dat zelden, omdat lucht een veer, een blad of een vel papier sterk afremt. Hoe groter het oppervlak in verhouding tot het gewicht, hoe meer luchtweerstand telt. Op de maan is er praktisch geen lucht, dus valt die rem weg. Dan zie je het zuivere principe: een hamer en een veer versnellen precies even snel.\n\n## Een voorbeeld\n\nProbeer het aan de keukentafel. Laat een boek en een los vel papier tegelijk vallen: het boek is veel sneller beneden. Prop het papier nu tot een strakke bal en herhaal: het verschil is bijna weg. Of leg het vlakke vel bovenop het boek: het boek duwt de lucht weg en het papier valt netjes mee. Het gewicht van het papier veranderde nooit, alleen de luchtweerstand.\n\n## Wat onderzoek zegt\n\nOp 2 augustus 1971, aan het eind van de derde maanwandeling van Apollo 15, voerde commandant David Scott de proef uit voor de tv-camera. Volgens het wetenschappelijke rapport van NASA ging het om een aluminium geologische hamer van 1,32 kilo en een valkenveer, losgelaten van ongeveer 1,6 meter. Ze raakten het oppervlak tegelijk. Scott eerde Galileo, die betoogde dat vallende voorwerpen in vacuüm even snel vallen. Een Vlaams detail: de Brugse wiskundige Simon Stevin liet al in 1586 in Delft twee voorwerpen van verschillend gewicht naast elkaar vallen, en die kwamen samen beneden.\n\n## Nuance of misverstand\n\nHet bekende verhaal dat Galileo kogels van de scheve toren van Pisa liet vallen, komt alleen uit een biografie van zijn latere secretaris Vincenzo Viviani. Historici twijfelen of die proef ooit zo plaatsvond. NASA merkt ook op dat de massa van de veer in het oorspronkelijke rapport, 0,03 kilo, wellicht een tikfout is: een gewone veer weegt hooguit enkele grammen.\n\n## Wat je ermee doet\n\nZoek de video van Apollo 15 op bij NASA: het zijn enkele seconden die je niet vergeet. Doe met kinderen de proef met boek en papier, en laat ze eerst voorspellen wat er gebeurt. Zo zien ze dat 'zware dingen vallen sneller' een indruk is die door lucht ontstaat, niet door zwaartekracht.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 190 L340 190\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maanoppervlak: geen lucht</text><g><rect x=\"96\" y=\"40\" width=\"28\" height=\"8\" fill=\"#ffd166\"/><rect x=\"106\" y=\"48\" width=\"8\" height=\"22\" fill=\"#ffd166\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 0;0 116;0 116\" keyTimes=\"0;0.2;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></g><g><path d=\"M246 40 Q256 55 250 72 Q240 55 246 40 Z\" fill=\"#06d6a0\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 0;0 116;0 116\" keyTimes=\"0;0.2;0.6;1\" dur=\"5s\" repeatCount=\"indefinite\"/></g><text x=\"110\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">hamer 1,32 kg</text><text x=\"250\" y=\"30\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">valkenveer</text><text x=\"180\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zelfde</text><text x=\"180\" y=\"136\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">versnelling</text></svg>",
+   "quiz": {
+    "q": "Waarom valt een veer op aarde trager dan een hamer?",
+    "o": [
+     "Door de luchtweerstand",
+     "Omdat de zwaartekracht op lichte dingen zwakker werkt",
+     "Omdat de aarde sneller draait dan de maan"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "NASA NSSDC: Apollo 15 Hammer-Feather Drop",
+     "u": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"
+    },
+    {
+     "t": "NASA APOD: Hammer versus feather",
+     "u": "https://apod.nasa.gov/apod/ap111101.html"
+    },
+    {
+     "t": "Physics World: The legend of the leaning tower",
+     "u": "https://physicsworld.com/a/the-legend-of-the-leaning-tower/"
+    }
+   ],
+   "date": "2026-12-20T05:51:13Z"
   }
  ],
  "dives": [
