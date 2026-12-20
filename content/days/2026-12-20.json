@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:46:35Z",
+ "updated": "2026-12-20T05:47:52Z",
  "cards": [
   {
    "cat": "tech",
@@ -268,6 +268,470 @@
     }
    ],
    "date": "2026-12-20T05:46:35Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Liever niets dan een oneerlijk stukje van de koek",
+   "body": "In het ultimatumspel krijgt speler A geld en doet hij één bod aan speler B. Weigert B, dan krijgen beiden niets. Puur rationeel zou B elk bod aanvaarden, maar in westerse proeven bieden mensen meestal 40 tot 50 procent, en worden biedingen onder 20 procent vaak geweigerd. Werner Güth en collega's testten het spel als eersten, in 1982.",
+   "take": "Doe je een voorstel in een onderhandeling, onthoud dan: een bod dat oneerlijk aanvoelt, kan geweigerd worden, ook als 'ja' de ander meer oplevert.",
+   "deep": "## Hoe het werkt\n\nHet ultimatumspel is eenvoudig. Speler A krijgt een bedrag, bijvoorbeeld 10 euro, en stelt voor hoe het verdeeld wordt. Speler B kan maar twee dingen doen: aanvaarden, dan krijgt iedereen zijn deel, of weigeren, dan gaan beiden met lege handen naar huis. Er wordt niet onderhandeld en de spelers zien elkaar meestal niet. Volgens de klassieke economische logica moet B elk bod boven nul aanvaarden: één euro is meer dan niets. En A, die dat weet, zou dus het kleinst mogelijke bod moeten doen. In de praktijk gebeurt dat zelden.\n\n## Een voorbeeld\n\nJe collega krijgt een bonus van 100 euro om te delen met jou, op voorwaarde dat jij akkoord gaat. Biedt die je 10 euro, dan voelt het voor veel mensen beter om te weigeren en de collega ook niets te gunnen, dan om het kruimeltje aan te nemen. Bij 40 of 50 euro zeggen bijna alle mensen meteen ja.\n\n## Wat onderzoek zegt\n\nWerner Güth, Rolf Schmittberger en Bernd Schwarze publiceerden in 1982 de eerste experimentele analyse van het spel. Een meta-analyse vermeldt dat de bieders in die studie gemiddeld 36,7 procent aanboden. Een meta-analyse van 37 artikelen vond een gemiddeld bod van 40 procent. Antropoloog Joseph Henrich en collega's speelden het spel in 15 kleinschalige samenlevingen. Daar lagen de gemiddelde biedingen tussen 26 en 58 procent, tegenover ongeveer 44 procent in industriële landen. In industriële samenlevingen worden biedingen onder 20 procent in 40 tot 60 procent van de gevallen geweigerd. Bij de Tsimane, Aché en Achuar werd in het onderzoek geen enkel bod geweigerd, ook geen laag bod.\n\n## Nuance of misverstand\n\nHet spel toont niet dat mensen 'irrationeel' zijn. Wie een oneerlijk bod weigert, betaalt iets om oneerlijkheid af te straffen, en dat kan in het echte leven, waar je mensen opnieuw tegenkomt, wel degelijk lonen. Ook zijn hoge biedingen niet altijd pure vriendelijkheid: wie bang is voor een weigering, biedt strategisch meer. En de cijfers verschillen sterk per cultuur, dus 'de mens' bestaat hier niet.\n\n## Wat je ermee doet\n\nBij een onderhandeling, een verdeling van werk of een gedeelde rekening: denk niet alleen na over wat de ander rationeel zou moeten aanvaarden, maar over wat eerlijk aanvoelt. Leg uit waarom je verdeling klopt. En merk je bij jezelf dat je een redelijk voorstel wil afwijzen uit principe, vraag je dan af of die straf jou meer kost dan de ander.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">10 euro verdelen: A biedt, B beslist</text><text x=\"20\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">A houdt 8, biedt 2</text><rect x=\"170\" y=\"58\" width=\"160\" height=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"170\" y=\"58\" width=\"32\" height=\"20\" fill=\"#ff6b9d\"/><g opacity=\"0\"><text x=\"250\" y=\"100\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">B weigert: beiden 0</text><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.2;0.3;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"20\" y=\"142\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">A houdt 6, biedt 4</text><rect x=\"170\" y=\"128\" width=\"160\" height=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"170\" y=\"128\" width=\"64\" height=\"20\" fill=\"#06d6a0\"/><g opacity=\"0\"><text x=\"250\" y=\"170\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">B aanvaardt</text><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.5;0.6;0.9;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">we betalen om oneerlijkheid te straffen</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurt er in het ultimatumspel als speler B het bod weigert?",
+    "o": [
+     "B krijgt alles",
+     "Beide spelers krijgen niets",
+     "A moet een nieuw bod doen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Henrich – kleinschalige samenlevingen (BBS)",
+     "u": "https://www.cambridge.org/core/product/6EFFD9263D9A5F2FE5DE9DE8FBBA4988"
+    },
+    {
+     "t": "Henrich 2000 (Harvard)",
+     "u": "https://henrich.fas.harvard.edu/sites/scholar.harvard.edu/files/henrich/files/henrich_2000.pdf"
+    },
+    {
+     "t": "Meta-analyse ultimatumspel (LMU)",
+     "u": "https://econwpa.ub.uni-muenchen.de/econ-wp/exp/papers/0401/0401003.pdf"
+    }
+   ],
+   "date": "2026-12-20T05:47:35Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Eén klein minpunt kan je product net beter verkopen",
+   "body": "Danit Ein-Gar, Baba Shiv en Zakary Tormala toonden in 2012 dat een klein nadeel na een rij voordelen een product aantrekkelijker kan maken. Afgeleide lezers van een beschrijving van wandelschoenen met zo'n minpuntje gaven een koopintentie van 4,26 op 7, tegenover 3,29 zonder. Bij aandachtige lezers keerde het effect om, en een groot of eerst vermeld nadeel werkte niet.",
+   "take": "Schrijf je een advertentie of zoekertje? Noem eerst de sterke punten en sluit eerlijk af met één klein, onschuldig minpunt.",
+   "deep": "## Hoe het werkt\n\nEen beschrijving met alleen maar voordelen klinkt al snel als reclame. Voeg je er na de positieve punten een klein, onbelangrijk nadeel aan toe, dan gebeuren twee dingen. Het minpunt maakt de tekst geloofwaardiger: blijkbaar wordt hier niets verzwegen. En omdat het nadeel zo klein is, steekt het de voordelen eerder in de verf dan dat het ze ondergraaft. Het effect werkt vooral bij mensen die snel en oppervlakkig lezen. Wie aandachtig leest, weegt het nadeel echt af en vindt het product dan juist iets minder goed.\n\n## Een voorbeeld\n\nJe verkoopt een fiets op een tweedehandssite. Je somt op: lichte aluminium frame, nieuwe banden, versnellingen net afgesteld. Daarna schrijf je: 'Klein krasje op het spatbord.' Veel kopers scrollen snel door advertenties. Dat ene kleine minpunt maakt je advertentie eerlijker en geloofwaardiger dan de tien andere die alleen superlatieven bevatten. Een melding als 'remmen slijten snel' werkt dan weer niet: dat is geen klein schoonheidsfoutje meer.\n\n## Wat onderzoek zegt\n\nEin-Gar (Tel Aviv University), Shiv (Stanford) en Tormala (Stanford) publiceerden hun vier studies in 2012 in het Journal of Consumer Research. In één studie lazen deelnemers een beschrijving van wandelschoenen. Wie afgeleid was en een klein nadeel te zien kreeg, scoorde een koopintentie van 4,26 op een schaal van 7, tegenover 3,29 zonder dat nadeel. Bij lezers die er goed bij nadachten, zakte de score juist van 4,24 naar 3,36. In een veldstudie kochten afgeleide studenten meer chocolade toen ze hoorden dat de repen gebroken waren. Het effect verdween als het nadeel vóór de voordelen kwam.\n\n## Nuance of misverstand\n\nDit is geen vrijbrief om echte gebreken te bagatelliseren of om nep-minpunten te verzinnen. Het effect geldt alleen voor kleine, onschuldige nadelen. Ernstige gebreken of veiligheidsproblemen maken een product gewoon minder aantrekkelijk. En de volgorde telt: begin je met het nadeel, dan kleurt dat de rest van de tekst negatief.\n\n## Wat je ermee doet\n\nSchrijf je een productbeschrijving, vacature of zoekertje? Zet eerst drie sterke, concrete punten. Sluit af met één eerlijk, klein minpunt dat er echt is: 'alleen in twee kleuren', 'levertijd van een week'. Je wint aan geloofwaardigheid, vooral bij lezers die op hun gsm snel scrollen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">productbeschrijving</text><rect x=\"20\" y=\"36\" width=\"160\" height=\"130\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"32\" y=\"62\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">+ waterdicht</text><text x=\"32\" y=\"86\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">+ lichte zool</text><text x=\"32\" y=\"110\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">+ stevige veters</text><g opacity=\"0\"><text x=\"32\" y=\"140\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">- maar 2 kleuren</text><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.35;0.45;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><line x1=\"200\" y1=\"100\" x2=\"236\" y2=\"100\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M236 94 L246 100 L236 106 Z\" fill=\"#fff\"/><text x=\"300\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">koopintentie</text><line x1=\"260\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"280\" y=\"110\" width=\"40\" height=\"70\" fill=\"#ffd166\"><animate attributeName=\"height\" values=\"54;54;70;70\" keyTimes=\"0;0.4;0.55;1\" dur=\"6s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"126;126;110;110\" keyTimes=\"0;0.4;0.55;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"300\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3,3 naar 4,3</text><text x=\"180\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bij lezers die vlug of afgeleid lezen</text></svg>",
+   "quiz": {
+    "q": "Wanneer werkte het 'blemishing'-effect in de studie van Ein-Gar en collega's?",
+    "o": [
+     "Als het nadeel als eerste vermeld werd",
+     "Bij aandachtige lezers die alles afwogen",
+     "Bij een klein nadeel na de voordelen, bij snelle lezers"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Ein-Gar, Shiv & Tormala, JCR 2012 (pdf)",
+     "u": "https://en-coller.tau.ac.il/sites/nihul_en.tau.ac.il/files/RP_222_Ein-Gar.pdf"
+    },
+    {
+     "t": "Stanford GSB Insights",
+     "u": "https://www.gsb.stanford.edu/insights/positive-effect-negative-information"
+    },
+    {
+     "t": "strategy+business",
+     "u": "https://www.strategy-business.com/article/re00156"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "75 procent mager klinkt beter dan 25 procent vet",
+   "body": "Irwin Levin en Gary Gaeth lieten in 1988 proefpersonen hetzelfde rundergehakt beoordelen. Op het ene etiket stond '75% mager', op het andere '25% vet'. Het 'magere' gehakt kreeg betere scores, bijvoorbeeld als minder vettig en lekkerder. Na het proeven werd het verschil kleiner, maar het etiket bleef meewegen. Marketeers noemen dat attribuutframing: hetzelfde feit, een ander accent.",
+   "take": "Zie je '95% vetvrij' of '90% slaagkans'? Reken het meteen om naar het omgekeerde: 5% vet, 10% faalkans. Oordeel dan pas.",
+   "deep": "## Hoe het werkt\n\nElk percentage heeft twee kanten: 75 procent mager is precies hetzelfde als 25 procent vet. Toch reageren we anders. Het woord dat op het etiket staat, stuurt welke associaties in je hoofd opkomen. 'Mager' roept gezond en licht op, 'vet' roept zwaar en ongezond op. Je brein gebruikt die eerste indruk als vertrekpunt en past het oordeel daarna maar beperkt aan. Dat heet attribuutframing: niet de keuze zelf, maar één eigenschap wordt positief of negatief ingekaderd.\n\n## Een voorbeeld\n\nIn de supermarkt zie je yoghurt met '0% vet' groot op het potje, maar zelden 'bevat 12% suiker'. Een fitnessclub belooft dat '9 op de 10 leden tevreden zijn', niet dat '1 op de 10 ontevreden is'. En een arts die zegt dat een operatie '90 procent overlevingskans' heeft, klinkt geruststellender dan '10 procent sterftekans', al is het dezelfde informatie.\n\n## Wat onderzoek zegt\n\nIrwin Levin en Gary Gaeth publiceerden hun studie in 1988 in het Journal of Consumer Research. Proefpersonen beoordeelden rundergehakt dat als '75% lean' of '25% fat' gelabeld was. Het gehakt met het positieve etiket werd gunstiger beoordeeld op eigenschappen zoals smaak, vettigheid en kwaliteit. Wanneer de deelnemers het vlees ook echt proefden, werd het verschil kleiner: de eigen ervaring verdunde het effect van het etiket, maar deed het niet helemaal verdwijnen. Later onderzoek naar framing, onder meer rond medische keuzes, vond gelijkaardige patronen.\n\n## Nuance of misverstand\n\nFraming is iets anders dan liegen: beide etiketten zijn waar. Dat maakt het juist zo verraderlijk. Het effect is ook niet onbeperkt. Wie het product echt kent, proeft of vergelijkt, laat zich minder leiden. En in de EU zijn sommige claims over voedingswaarde wettelijk geregeld, zodat niet elk percentage zomaar op een verpakking mag.\n\n## Wat je ermee doet\n\nDraai elk percentage dat je ziet bewust om. '95% vetvrij' wordt '5% vet', '80% van de klanten tevreden' wordt 'één op de vijf ontevreden'. Vergelijk producten op de voedingstabel per 100 gram, niet op de slogans op de voorkant. En wie zelf iets moet verkopen of uitleggen, weet nu dat de keuze van het accent het oordeel mee bepaalt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"70\" width=\"120\" height=\"80\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zelfde gehakt</text><g><text x=\"100\" y=\"116\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">75% mager</text><animate attributeName=\"opacity\" values=\"1;1;0;0;1\" keyTimes=\"0;0.45;0.5;0.95;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g opacity=\"0\"><text x=\"100\" y=\"116\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">25% vet</text><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" keyTimes=\"0;0.45;0.5;0.95;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><line x1=\"175\" y1=\"110\" x2=\"210\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M210 104 L220 110 L210 116 Z\" fill=\"#fff\"/><text x=\"285\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">oordeel</text><rect x=\"240\" y=\"100\" width=\"100\" height=\"20\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"240\" y=\"100\" width=\"80\" height=\"20\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"80;80;45;45;80\" keyTimes=\"0;0.45;0.5;0.95;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"290\" y=\"146\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lekkerder, minder vet</text><text x=\"180\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">het etiket kiest het accent</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er in de studie van Levin en Gaeth toen proefpersonen het gehakt ook proefden?",
+    "o": [
+     "Het effect van het etiket werd groter",
+     "Het verschil werd kleiner, maar het etiket bleef meewegen",
+     "Het '25% vet'-gehakt scoorde plots beter"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Levin & Gaeth (1988), Journal of Consumer Research",
+     "u": "https://doi.org/10.1086/209174"
+    },
+    {
+     "t": "Simply Psychology: framing effect",
+     "u": "https://www.simplypsychology.org/framing-effect.html"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Een proeflezer uit Duffel bracht het Nederlands in kaart",
+   "body": "Cornelis Kiliaan (circa 1528-1607) uit Duffel was proeflezer bij de drukkerij van Plantin in Antwerpen. In 1574 verscheen zijn Nederlands-Latijns woordenboek; de derde druk uit 1599 heette Etymologicum Teutonicae Linguae. Hij vertrok van het Brabants, maar gaf woorden uit andere streken labels als 'Fland.' of 'Holl.', en oude woorden 'vet.'. Zo zie je de taal van rond 1600.",
+   "take": "Twijfel je of een woord typisch Vlaams of oud is? Zoek het op in Kiliaans Etymologicum, gratis online in de DBNL.",
+   "deep": "## Hoe het werkt\n\nEen woordenboek rond 1600 had geen redactie van tientallen mensen. Kiliaan werkte bij de Officina Plantiniana, de drukkerij die Christoffel Plantin in Antwerpen had opgericht. Als corrector las hij dag in dag uit drukproeven in verschillende talen. Daarnaast verzamelde hij Nederlandse woorden en zette hij er Latijnse vertalingen en verwante woorden uit andere talen naast. Zijn uitgangspunt was de taal van Brabant. Kwam een woord vooral uit een andere streek, dan kreeg het een label: Fland. voor Vlaanderen, Holl. voor Holland, Sicamb. voor de oostelijke streken rond Gelderland en Kleef, en vet. voor woorden die al ouderwets klonken.\n\n## Een voorbeeld\n\nWie vandaag wil weten of een woord in de zestiende eeuw al bestond en waar het gebruikt werd, kan het opzoeken in het Etymologicum. Je ziet dan bijvoorbeeld of een woord als Vlaams werd aangeduid of als algemeen Brabants gold. Voor wie de oude teksten van Antwerpse rederijkers of de Bijbelvertalingen uit die tijd leest, is het een venster op wat woorden toen betekenden.\n\n## Wat onderzoek zegt\n\nKiliaan werd rond 1528-1529 in Duffel geboren. Volgens de DBNL dook hij in 1565 op in de rekeningen van Plantin als corrector, een functie die hij onder Plantin en later onder diens schoonzoon Jan Moretus hield tot 1604. Zijn woordenboek verscheen voor het eerst in 1574 en groeide in de derde druk van 1599 uit tot het Etymologicum Teutonicae Linguae. In het voorwoord schrijft hij dat hij vooral Brabantse woorden opnam, en daarnaast veel uit Vlaanderen, Zeeland, Holland, Friesland en het oosten. Ook na 1599 bleef hij aantekeningen en verbeteringen in zijn eigen exemplaar schrijven; taalkundige Frans Claes gaf die later uit.\n\n## Nuance of misverstand\n\n'Etymologicum' doet denken aan woordherkomst, maar Kiliaan was geen etymoloog in de moderne zin. Zijn verklaringen van herkomst zijn vaak gissingen en sommige kloppen niet. De kracht van het boek ligt elders: het toont welke woorden rond 1600 in gebruik waren en waar. En het was geen voorschrift: het beschreef de taal, het legde geen standaard op.\n\n## Wat je ermee doet\n\nZoek in de DBNL eens een woord uit je eigen dialect op in Kiliaan. Staat het erin met 'Fland.', dan weet je dat het al meer dan vier eeuwen als Vlaams gold. Wie in Antwerpen het Museum Plantin-Moretus bezoekt, staat bovendien in het huis waar Kiliaan aan zijn woordenboek werkte.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M180 50 L180 180\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M60 50 Q120 40 180 50 L180 180 Q120 170 60 180 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M300 50 Q240 40 180 50 L180 180 Q240 170 300 180 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"120\" y=\"36\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Antwerpen, 1599</text><text x=\"240\" y=\"36\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Etymologicum</text><text x=\"76\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">basis:</text><text x=\"76\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"start\">Brabants</text><g opacity=\"0.2\"><text x=\"200\" y=\"84\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"start\">Fland.</text><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.2\"><text x=\"200\" y=\"110\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"start\">Holl.</text><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"6s\" begin=\"1.5s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.2\"><text x=\"200\" y=\"136\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"start\">Sicamb.</text><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"6s\" begin=\"3s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.2\"><text x=\"200\" y=\"162\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"start\">vet. (oud)</text><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"6s\" begin=\"4.5s\" repeatCount=\"indefinite\"/></g><text x=\"76\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">Latijnse</text><text x=\"76\" y=\"156\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">vertaling</text><text x=\"180\" y=\"206\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">labels tonen waar een woord leeft</text></svg>",
+   "quiz": {
+    "q": "Welke streektaal nam Kiliaan als uitgangspunt voor zijn woordenboek?",
+    "o": [
+     "Het Hollands",
+     "Het Vlaams",
+     "Het Brabants"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "DBNL: Kiliaans Etymologicum Teutonicae Linguae",
+     "u": "https://www.dbnl.org/tekst/kili001etym01_01/kili001etym01_01_0001.php"
+    },
+    {
+     "t": "DBNL: Hoe kwam Kiliaans Etymologicum tot stand?",
+     "u": "https://www.dbnl.org/tekst/kili001etym01_01/kili001etym01_01_0002.php"
+    },
+    {
+     "t": "KNAW: Kilianus, Cornelis",
+     "u": "https://dwc.knaw.nl/kilianus-cornelis-15289-1607/"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Eén toets per letter: zo raadde T9 je woord",
+   "body": "Op een oude gsm deelden drie of vier letters een toets. T9, 'text on 9 keys', liet je elke letter één keer intikken en zocht in een ingebouwd woordenboek welke woorden bij die toetsenreeks passen, het vaakst gebruikte eerst. Tik 5-2-7 en je krijgt jas, kas of las. Het Amerikaanse Tegic verkocht T9; AOL kocht Tegic in 1999.",
+   "take": "Herken je het nog: je typte 'jas' en kreeg 'kas'? Dan zag je T9 de meest waarschijnlijke kandidaat uit zijn woordenboek kiezen.",
+   "deep": "## Hoe het werkt\n\nEen klassiek telefoontoetsenbord heeft letters op de toetsen 2 tot 9: abc op de 2, def op de 3, enzovoort. Zonder hulp moest je meermaals tikken: drie keer de 7 voor een r. T9 deed het anders. Je drukte elke toets maar één keer, en de software keek welke woorden met die reeks overeenkomen. Een woordenboek in het geheugen van de gsm gaf elke kandidaat een rangorde op basis van hoe vaak het woord gebruikt wordt. Het populairste woord verscheen eerst; met een 'volgende'-toets kon je naar het tweede of derde. Woorden die niet in het woordenboek stonden, typte je één keer letter per letter in, waarna T9 ze onthield.\n\n## Een voorbeeld\n\nTik 5-2-7. De 5 staat voor j, k of l, de 2 voor a, b of c en de 7 voor p, q, r of s. Er zijn tientallen combinaties, maar maar een paar echte woorden: jas, kas, las. Zulke woorden die dezelfde toetsenreeks delen, heten textoniemen. In het Engels werd 4663 berucht: good, home en gone delen die reeks. Wie niet oplette, stuurde 'Are you good?' in plaats van 'Are you home?'.\n\n## Wat onderzoek zegt\n\nT9 werd ontwikkeld door onder meer Cliff Kushler en Martin King. Ze richtten in 1996 Tegic Communications op in Seattle om de techniek in licenties aan gsm-makers te verkopen. In december 1999 kocht internetbedrijf AOL Tegic, om chatten en berichten op gsm's makkelijker te maken. Vakblad RCR Wireless schreef toen dat T9 elke invoer vergeleek met een woordenboek van zo'n 60.000 Engelse woorden. In 2007 verkocht AOL Tegic voor ongeveer 265 miljoen dollar aan spraaktechnologiebedrijf Nuance.\n\n## Nuance of misverstand\n\nT9 begreep geen zinnen: het rangschikte woorden vooral op hoe vaak ze voorkomen, niet op wat je bedoelde. Daarom kwamen er soms grappige fouten uit. Latere versies leerden van je eigen gebruik: typte je vaak 'home', dan schoof dat woord op naar de eerste plaats. Het toetsenbord op je smartphone gaat verder, met modellen die ook naar de vorige woorden kijken, maar het basisidee, raden uit een woordenlijst met kansen, is hetzelfde.\n\n## Wat je ermee doet\n\nMerk je dat je smartphone steeds hetzelfde verkeerde woord voorstelt? Dan heeft hij het verkeerde woord vaak gezien. Verwijder het uit het woordenboek van je toetsenbord via de instellingen of houd de suggestie lang ingedrukt. En leer eens kinderen hoe een 3310 werkte: het is een mooie introductie in hoe software met kansen gokt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"40\" width=\"50\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"55\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1</text><rect x=\"88\" y=\"40\" width=\"50\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14);rgba(255,255,255,0.14)\" keyTimes=\"0;0.08;0.16;1\" dur=\"6s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><text x=\"113\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2</text><text x=\"113\" y=\"76\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">abc</text><rect x=\"146\" y=\"40\" width=\"50\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"171\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">3</text><text x=\"171\" y=\"76\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">def</text><rect x=\"30\" y=\"92\" width=\"50\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"55\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">4</text><text x=\"55\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ghi</text><rect x=\"88\" y=\"92\" width=\"50\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14);rgba(255,255,255,0.14)\" keyTimes=\"0;0.08;0.16;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"113\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">5</text><text x=\"113\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jkl</text><rect x=\"146\" y=\"92\" width=\"50\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"171\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">6</text><text x=\"171\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mno</text><rect x=\"30\" y=\"144\" width=\"50\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ffd166;rgba(255,255,255,0.14);rgba(255,255,255,0.14)\" keyTimes=\"0;0.08;0.16;1\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></rect><text x=\"55\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">7</text><text x=\"55\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pqrs</text><rect x=\"88\" y=\"144\" width=\"50\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"113\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">8</text><text x=\"113\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tuv</text><rect x=\"146\" y=\"144\" width=\"50\" height=\"44\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"171\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">9</text><text x=\"171\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wxyz</text><line x1=\"212\" y1=\"106\" x2=\"240\" y2=\"106\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M240 100 L250 106 L240 112 Z\" fill=\"#fff\"/><text x=\"300\" y=\"40\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">5-2-7</text><g opacity=\"0\"><text x=\"300\" y=\"90\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1. jas</text><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.5;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g opacity=\"0\"><text x=\"300\" y=\"116\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2. kas</text><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.5;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g opacity=\"0\"><text x=\"300\" y=\"142\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">3. las</text><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.5;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"300\" y=\"200\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">woordenboek kiest</text></svg>",
+   "quiz": {
+    "q": "Hoe besliste T9 welk woord het eerst toonde bij een toetsenreeks?",
+    "o": [
+     "Het koos het kortste woord",
+     "Het toonde het vaakst gebruikte woord uit zijn woordenboek",
+     "Het koos willekeurig"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "RCR Wireless: AOL buys Tegic (1999)",
+     "u": "https://www.rcrwireless.com/19991206/archived-articles/aol-buys-tegic"
+    },
+    {
+     "t": "BetaNews: Nuance buys AOL's Tegic",
+     "u": "https://betanews.com/article/nuance-buys-aol-mobile-unit-tegic/"
+    },
+    {
+     "t": "Samsung: What is T9?",
+     "u": "https://ushl.samsung.com/africa_en/support/mobile-devices/what-is-t9"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Must, Should, Could, Won't: beslis vooraf wat sneuvelt",
+   "body": "De MoSCoW-methode verdeelt taken in vier bakken: must have, should have, could have en won't have (deze keer niet). Ze wordt meestal toegeschreven aan Dai Clegg van Oracle, 1994, en werd een kernpraktijk van het projectraamwerk DSDM. Dat raadt aan hooguit 60 procent van de inspanning aan musts te besteden en zo'n 20 procent aan coulds, als buffer.",
+   "take": "Zet naast elke taak van je volgende project M, S, C of W. Meer dan zes op tien M's? Schrap of stel uit.",
+   "deep": "## Hoe het werkt\n\nJe begint met een lijst van alles wat in een project of week zou moeten gebeuren. Dan geef je elke taak één label. Must have: zonder dit is het resultaat onbruikbaar of onwettig. Should have: belangrijk, maar er is een omweg als het niet lukt. Could have: leuk, maar weinig schade als het wegvalt. Won't have this time: expliciet afgesproken dat het nu niet gebeurt. Het slimme zit in de verhouding. Als alles een must is, heb je geen ruimte meer wanneer iets tegenvalt. De coulds werken als buffer: loopt het mis, dan vallen die eerst weg, en blijven de musts overeind.\n\n## Een voorbeeld\n\nJe organiseert een eetfestijn voor de jeugdbeweging. Must: zaal, eten, kassa en voldoende helpers. Should: versiering en een tombola. Could: een fotobooth en gedrukte menukaarten. Won't: live muziek, dit jaar niet. Wordt de drukker ziek, dan schrap je zonder stress de menukaarten, want dat was vooraf zo afgesproken.\n\n## Wat onderzoek zegt\n\nDe techniek wordt meestal toegeschreven aan Dai Clegg, die in 1994 bij Oracle UK werkte aan snelle softwareontwikkeling. Ze werd daarna een vaste praktijk in DSDM, een agile projectraamwerk dat vandaag door het Agile Business Consortium wordt beheerd. Dat consortium adviseert om op een typisch project niet meer dan 60 procent van de inspanning aan must haves te besteden, en een pool van could haves van ongeveer 20 procent aan te houden. Boven 60 procent musts stijgt volgens hen het risico op mislukking, tenzij de schattingen heel betrouwbaar zijn en het team de aanpak goed kent. Over de effectiviteit in vergelijking met andere prioriteringsmethodes bestaat weinig hard experimenteel onderzoek.\n\n## Nuance of misverstand\n\nDe naam suggereert iets met Moskou, maar de o's zijn er alleen ingezet om het uitspreekbaar te maken. De grootste valkuil is dat iedereen zijn eigen taken als must labelt. Spreek daarom een strenge test af: 'Is het project mislukt als dit ontbreekt?' Alleen bij ja is het een must. En 'won't' betekent niet 'nooit', maar 'niet in deze ronde'.\n\n## Wat je ermee doet\n\nNeem je takenlijst voor de komende week en zet een letter voor elke taak. Tel de musts. Zijn het er meer dan zes op tien, dan plan je te krap: maak er een should van of verschuif. Bespreek in een team de won'ts luidop: wat je samen bewust laat liggen, zorgt later niet voor discussie.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">inspanning in één project</text><rect x=\"20\" y=\"60\" width=\"320\" height=\"50\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"20\" y=\"60\" width=\"192\" height=\"50\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;192;192\" keyTimes=\"0;0.3;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"212\" y=\"60\" width=\"64\" height=\"50\" fill=\"#06d6a0\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.35;0.5;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><rect x=\"276\" y=\"60\" width=\"64\" height=\"50\" fill=\"#ff6b9d\" opacity=\"0\"><animate attributeName=\"opacity\" values=\"0;0;1;1\" keyTimes=\"0;0.55;0.7;1\" dur=\"7s\" repeatCount=\"indefinite\"/></rect><text x=\"116\" y=\"132\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Must: max 60%</text><text x=\"244\" y=\"132\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Should</text><text x=\"308\" y=\"132\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Could ~20%</text><path d=\"M308 140 L308 160\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M302 156 L308 166 L314 156 Z\" fill=\"#fff\"/><text x=\"250\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">buffer: valt eerst weg</text><text x=\"20\" y=\"206\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">Won't: bewust niet deze keer</text></svg>",
+   "quiz": {
+    "q": "Welk aandeel van de inspanning raadt DSDM hoogstens aan voor must haves?",
+    "o": [
+     "Ongeveer 60 procent",
+     "Ongeveer 90 procent",
+     "Precies de helft, 50 procent"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Agile Business Consortium: MoSCoW",
+     "u": "https://www.agilebusiness.org/resource/what-is-moscow-prioritization/"
+    },
+    {
+     "t": "Survey prioriteringsmethodes (arXiv)",
+     "u": "https://arxiv.org/pdf/2402.13149"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Raketbouwer Rocket Lab heeft nu een eigen satellietnetwerk",
+   "body": "Op 17 december 2026 rondde Rocket Lab de overname van Iridium af, twee dagen nadat de Amerikaanse FCC groen licht gaf. Iridium heeft 66 actieve satellieten in een lage baan die berichten aan elkaar doorgeven, en ruim 2,6 miljoen abonnees. De deal, in juni aangekondigd voor zo'n 8 miljard dollar, werd eerst pas medio 2027 verwacht.",
+   "take": "Zie je 'Iridium' op een satelliettelefoon? Dan weet je nu dat het netwerk voortaan van een raketbouwer is.",
+   "deep": "## Hoe het werkt\n\nIridium bestaat uit 66 actieve satellieten, verdeeld over zes banen van elk elf satellieten, op zo'n 780 kilometer hoogte. Bijzonder is dat ze met elkaar praten. Elke satelliet heeft verbindingen met zijn buren voor en achter in dezelfde baan, en met satellieten in de banen ernaast. Een bericht van een satelliettelefoon op zee kan zo van satelliet naar satelliet springen tot het boven een grondstation of een andere gebruiker is. Daardoor werkt het netwerk ook boven oceanen en aan de polen, waar geen gsm-masten staan. De naam komt van het element iridium: het oorspronkelijke plan telde 77 satellieten, het atoomnummer van iridium.\n\n## Een voorbeeld\n\nEen zeilboot midden op de Atlantische Oceaan, een poolexpeditie of een vrachtschip gebruikt vaak Iridium om te bellen, korte berichten te sturen of de positie door te geven. Rocket Lab, bekend van zijn kleine Electron-raket, bouwt al raketten en satellieten. Met Iridium beheert het nu ook zelf een werkend netwerk dat geld opbrengt. Het bedrijf noemt zichzelf voortaan een ruimtebedrijf dat constellaties bouwt, lanceert én uitbaat.\n\n## Wat onderzoek zegt\n\nVolgens het persbericht van Rocket Lab van 17 december 2026 gaat het bedrijf verder als 'Iridium, a Rocket Lab Company'. Iridium-aandeelhouders krijgen per aandeel 27 dollar in cash plus 0,4 aandeel Rocket Lab. Light Reading noteerde dat Iridium in 2025 871,7 miljoen dollar omzet haalde. De overname werd op 29 juni 2026 aangekondigd voor een ondernemingswaarde van ongeveer 8 miljard dollar. De huidige satellieten, Iridium NEXT, werden tussen 2017 en 2019 met raketten van SpaceX gelanceerd.\n\n## Nuance of misverstand\n\nEen afgeronde overname is nog geen succes. Rocket Lab moet twee heel verschillende bedrijven samenvoegen, en het haalde er miljarden dollars aan financiering voor op. De concurrentie is stevig: SpaceX met Starlink en Amazon bouwen grote eigen netwerken. Iridium is ook geen snel internet voor thuis: het blinkt uit in betrouwbare, wereldwijde dekking voor spraak en data met lage snelheid.\n\n## Wat je ermee doet\n\nVolg dit als voorbeeld van 'verticale integratie': één bedrijf dat de hele keten in handen neemt, van raket tot dienst. Je ziet hetzelfde bij SpaceX, dat zijn eigen Starlink-satellieten lanceert. Wie over ruimtevaartbedrijven leest, kan zich telkens afvragen: verdienen ze geld met lanceren, met bouwen, of met de dienst die de satellieten leveren?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M20 210 Q180 140 340 210\" stroke=\"#fff\" stroke-width=\"2\" fill=\"rgba(255,255,255,0.14)\"/><text x=\"180\" y=\"204\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aarde</text><path d=\"M20 100 Q180 30 340 100\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"4 4\" fill=\"none\"/><rect x=\"53\" y=\"77\" width=\"14\" height=\"10\" fill=\"#ffd166\"/><rect x=\"123\" y=\"57\" width=\"14\" height=\"10\" fill=\"#ffd166\"/><rect x=\"223\" y=\"57\" width=\"14\" height=\"10\" fill=\"#ffd166\"/><rect x=\"293\" y=\"77\" width=\"14\" height=\"10\" fill=\"#ffd166\"/><path d=\"M45 186 L60 87 L130 67 L230 67 L300 87 L315 186\" stroke=\"#06d6a0\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"56;0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M45 186 L60 87 L130 67 L230 67 L300 87 L315 186\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"45\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">zender</text><text x=\"298\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">ontvanger</text><text x=\"180\" y=\"28\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">66 satellieten geven door</text><text x=\"180\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">satelliet naar satelliet</text></svg>",
+   "quiz": {
+    "q": "Waarom werkt Iridium ook boven oceanen en aan de polen?",
+    "o": [
+     "Omdat het sterke gsm-masten op schepen gebruikt",
+     "Omdat de satellieten stilstaan boven de evenaar",
+     "Omdat de satellieten berichten onderling aan elkaar doorgeven"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Rocket Lab: Iridium-overname afgerond (17/12/2026)",
+     "u": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space"
+    },
+    {
+     "t": "Light Reading: Rocket Lab wraps Iridium deal",
+     "u": "https://www.lightreading.com/satellite/rocket-lab-wraps-iridium-deal"
+    },
+    {
+     "t": "Space.com: Rocket Lab koopt Iridium",
+     "u": "https://www.space.com/space-exploration/launches-spacecraft/the-start-of-a-new-era-rocket-lab-buying-satellite-communications-company-iridium-for-usd8-billion"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Psychologen gebruiken zelf AI, maar raden chatbots zelden aan",
+   "body": "De American Psychological Association bevroeg in september 2026 1.083 Amerikaanse psychologen; de resultaten verschenen half december (vakblad Behavioral Health Business, 16 december). 43 procent gebruikt minstens maandelijks AI in het werk, vooral om te schrijven. 70 procent raadde cliënten een digitaal hulpmiddel aan, maar slechts 4 procent een AI-chatbot. Zorgen gaan over veiligheid en privacy.",
+   "take": "Praat je met een chatbot over hoe je je voelt? Vertel het aan je huisarts of therapeut, zodat die het mee kan bekijken.",
+   "deep": "## Hoe het werkt\n\nDe APA houdt elk jaar een 'Practitioner Pulse Survey' bij erkende psychologen in de Verenigde Staten. Dit jaar werd de vragenlijst in september 2026 online afgenomen bij een willekeurige steekproef. Van wie werd aangeschreven, vulde 5,1 procent de lijst volledig in, goed voor 1.083 psychologen. Ze kregen vragen over welke technologie ze zelf gebruiken, wat ze cliënten aanraden en waar ze zich zorgen over maken. Zo zie je hoe het vak omgaat met AI: niet in een labo, maar in de praktijk.\n\n## Een voorbeeld\n\nEen psycholoog laat een AI-hulp een eerste versie van een verslag of een e-mail schrijven, en leest die na. Dat is het meest genoemde gebruik: schrijfhulp en administratie. Aan een cliënt met slaapproblemen raadt dezelfde psycholoog misschien een app met slaapdagboek of ademhalingsoefeningen aan. Maar een chatbot als gesprekspartner voor moeilijke gevoelens? Daar zijn de meesten voorzichtig mee.\n\n## Wat onderzoek zegt\n\nVolgens het APA-rapport 'Balancing innovation and caution in psychological care' gebruikt 43 procent van de psychologen minstens maandelijks AI-tools in het werk. Zeven op de tien raadden het afgelopen jaar een digitaal hulpmiddel aan cliënten aan, maar slechts 4 procent koos daarbij een AI-chatbot. Respondenten noemden zorgen over de veiligheid van patiënten, gegevensbescherming en hun eigen jobzekerheid. Behavioral Health Business en Medical Xpress berichtten er half december 2026 over.\n\n## Nuance of misverstand\n\nDit is een bevraging, geen effectstudie: ze meet wat psychologen doen en denken, niet of chatbots helpen of schaden. De respons was laag, ook al werd een willekeurige steekproef aangeschreven, dus de cijfers zijn een indicatie. En het gaat om de Verenigde Staten; in België gelden andere regels, bijvoorbeeld voor terugbetaalde eerstelijnspsychologie. Dat psychologen chatbots zelden aanraden, betekent ook niet dat ze AI afwijzen: ze gebruiken het zelf, maar vooral achter de schermen.\n\n## Wat je ermee doet\n\nGebruik je een chatbot om over je gevoelens te praten, behandel het dan als een dagboek dat terugpraat, niet als een behandeling. Deel geen gegevens die je niet zou willen zien uitlekken. Bespreek het met je huisarts of psycholoog. En in acute nood bel je in België Tele-Onthaal op 106 of de Zelfmoordlijn op 1813, waar een mens opneemt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"26\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1.083 Amerikaanse psychologen</text><rect x=\"100\" y=\"46\" width=\"240\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"46\" width=\"168\" height=\"22\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"0;168;168\" keyTimes=\"0;0.3;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"92\" y=\"62\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">digitale tool</text><text x=\"274\" y=\"62\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">70%</text><rect x=\"100\" y=\"92\" width=\"240\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"92\" width=\"103\" height=\"22\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;103;103\" keyTimes=\"0;0.3;1\" dur=\"6s\" begin=\"0.5s\" repeatCount=\"indefinite\"/></rect><text x=\"92\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">AI zelf</text><text x=\"209\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">43%</text><rect x=\"100\" y=\"138\" width=\"240\" height=\"22\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"100\" y=\"138\" width=\"10\" height=\"22\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"0;10;10\" keyTimes=\"0;0.3;1\" dur=\"6s\" begin=\"1s\" repeatCount=\"indefinite\"/></rect><text x=\"92\" y=\"154\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">AI-chatbot</text><text x=\"116\" y=\"154\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">4%</text><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aanbevolen of gebruikt in hun werk</text><text x=\"180\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">APA-enquête, september 2026</text></svg>",
+   "quiz": {
+    "q": "Hoeveel procent van de bevraagde psychologen raadde cliënten een AI-chatbot aan?",
+    "o": [
+     "43 procent",
+     "4 procent",
+     "70 procent"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "APA: Practitioner Pulse Survey 2026",
+     "u": "https://www.apa.org/pubs/reports/practitioner/2026"
+    },
+    {
+     "t": "Medical Xpress (december 2026)",
+     "u": "https://medicalxpress.com/news/2026-12-psychologists-embrace-technology-mental-health.html"
+    },
+    {
+     "t": "Behavioral Health Business (16/12/2026)",
+     "u": "https://bhbusiness.com/2026/12/16/ai-contributing-to-psychologists-growing-job-security-fears/"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Je neus loopt in de kou omdat hij overwerkt",
+   "body": "Je neus maakt ingeademde lucht warm en vochtig voor je longen. Bij koude, droge lucht zetten zenuwen en klieren daarom extra slijmproductie aan, en het neusslijmvlies krijgt meer bloed. Ook condenseert vocht uit je warme uitademing tegen het koude puntje van je neus. Volgens onderzoekers krijgt 50 tot 90 procent van de mensen een druppelneus in de kou.",
+   "take": "Loop je buiten in de vrieskou, trek dan een sjaal over neus en mond: de lucht eronder is al wat warmer en vochtiger.",
+   "deep": "## Hoe het werkt\n\nJe longen verdragen geen ijskoude, droge lucht. Daarom is je neus een soort airco: hij warmt ingeademde lucht op en maakt hij ze vochtig. Daarvoor zit het neusslijmvlies vol bloedvaten en klieren. Wordt de lucht kouder en droger, dan moet de neus harder werken. Zenuwen in het slijmvlies reageren op de kou en geven via een reflex het signaal om meer vocht en slijm aan te maken. Tegelijk stroomt er meer bloed naar de neus, omdat het opwarmen van de lucht dan voorrang krijgt op warmteverlies. Komt er meer vocht vrij dan de lucht opneemt, dan loopt het overschot naar buiten. Daarbovenop speelt gewone natuurkunde: je uitgeademde lucht is warm en vochtig, en tegen het koude puntje van je neus condenseert een deel ervan tot druppels.\n\n## Een voorbeeld\n\nJe fietst op een heldere decemberochtend bij min drie naar het werk of de school. Na een paar minuten moet je zakdoek al boven. Je bent niet ziek: binnen, in de warmte, droogt het druppen meestal snel op. Dat verschil met een verkoudheid is handig om te onthouden.\n\n## Wat onderzoek zegt\n\nArtsen noemen dit koudelucht-rinitis of, ludiek, skiërsneus. Een overzicht in de medische literatuur beschrijft dat koude lucht zenuwen en mestcellen in het neusslijmvlies prikkelt en zo via het parasympathische zenuwstelsel klieren aanzet. Middelen die die zenuwroute (acetylcholine) blokkeren, werken goed tegen deze vorm van loopneus, wat de route ondersteunt. Een stuk van de University of Queensland vermeldt dat 50 tot 90 procent van de mensen het herkent. Mensen met astma, eczeem of hooikoorts lijken er meer last van te hebben. Het precieze mechanisme is nog niet volledig opgehelderd.\n\n## Nuance of misverstand\n\nVaak hoor je dat koud weer je verkouden maakt en dat de loopneus het eerste teken is. Een loopneus door kou is geen infectie: het vocht is helder en dun, en het stopt als je weer binnen bent. Blijft je neus dagen lopen, met keelpijn of koorts, dan is er wellicht wel een virus in het spel.\n\n## Wat je ermee doet\n\nNeem in de winter altijd een zakdoek mee als je gaat wandelen of fietsen. Een sjaal of buff over neus en mond helpt, omdat je dan lucht inademt die al wat opgewarmd en bevochtigd is. Heb je er veel last van, bijvoorbeeld bij wintersport, vraag dan je huisarts of apotheker naar een neusspray die de zenuwprikkel afremt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Koude lucht in, je neus werkt harder</text><path d=\"M60 150 Q60 70 120 60 L150 60 Q140 110 170 150 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"40\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">kou</text><path d=\"M20 120 L150 120\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"8 8\" fill=\"none\"><animate attributeName=\"stroke-dashoffset\" from=\"32\" to=\"0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><circle cx=\"105\" cy=\"105\" r=\"10\" fill=\"#ff6b9d\" opacity=\"0.6\"><animate attributeName=\"r\" values=\"8;14;8\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"105\" y=\"180\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">meer bloed + slijm</text><circle cx=\"160\" cy=\"152\" r=\"4\" fill=\"#ffd166\"><animate attributeName=\"cy\" values=\"152;205\" dur=\"2.5s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"2.5s\" repeatCount=\"indefinite\"/></circle><line x1=\"200\" y1=\"110\" x2=\"250\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M250 110 L243.7 113.0 L243.7 107.0 Z\" fill=\"#fff\"/><rect x=\"258\" y=\"70\" width=\"90\" height=\"80\" rx=\"10\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"303\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">longen</text><text x=\"303\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">warm en</text><text x=\"303\" y=\"133\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vochtig</text><text x=\"250\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">druppel = teveel vocht</text></svg>",
+   "quiz": {
+    "q": "Wat is een belangrijke reden dat je neus loopt in de kou?",
+    "o": [
+     "Koude lucht doet virussen sneller groeien in je neus",
+     "Je neus maakt extra vocht om koude, droge lucht te bevochtigen",
+     "Je neusbloedvaten krimpen en persen vocht naar buiten"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PubMed: Upper airways reactions to cold air",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/18417052/"
+    },
+    {
+     "t": "University of Queensland",
+     "u": "https://medicine.uq.edu.au/node/7537"
+    },
+    {
+     "t": "NPR: Why does cold weather cause runny noses",
+     "u": "https://www.npr.org/2009/01/24/99844567/why-does-cold-weather-cause-runny-noses"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Een Belgisch schip overwinterde als eerste in Antarctica",
+   "body": "Op 16 augustus 1897 vertrok de Belgica uit Antwerpen onder Adrien de Gerlache. Begin maart 1898 vroor het schip vast in het pakijs. De bemanning, uit vijf landen, werd zo de eerste die een Antarctische winter doorbracht. Pas op 14 maart 1899 kwam het schip los. Aan boord: Roald Amundsen, later de eerste op de Zuidpool.",
+   "take": "Lees gratis het reisverslag van scheepsarts Frederick Cook, Through the First Antarctic Night, via Project Gutenberg.",
+   "deep": "## Hoe het werkt\n\nDe Belgische marineofficier Adrien de Gerlache wilde met de Belgica wetenschappelijk onderzoek doen in de zeeën rond Antarctica. Hij vertrok op 16 augustus 1897 uit Antwerpen met een kleine bemanning van zo'n negentien man, vooral Belgen en Noren, aangevuld met onder meer de Roemeense bioloog Emil Racoviță en de Poolse wetenschapper Henryk Arctowski. Na metingen en kaarten van de Antarctische kust ging het schip dieper het pakijs in. Begin maart 1898 vroor het vast en dreef ruim een jaar mee met het ijs. Medio mei begon de poolnacht: wekenlang kwam de zon niet boven de horizon.\n\n## Een voorbeeld\n\nDe tocht eiste levens. Op 22 januari 1898 sloeg de Noorse matroos Carl Wiencke overboord en verdronk. Op 5 juni 1898 stierf luitenant Émile Danco aan boord aan een hartkwaal. Scheurbuik verzwakte de mannen; ook De Gerlache en zijn tweede man Georges Lecointe werden ziek. De Amerikaanse scheepsarts Frederick Cook liet de bemanning vers vlees van pinguïns en zeehonden eten. Dat hielp, al wist toen nog niemand dat scheurbuik door een tekort aan vitamine C komt.\n\n## Wat onderzoek zegt\n\nCook beschreef de tocht in zijn boek Through the First Antarctic Night (1900). Op 15 februari 1899 begon het ijs te bewegen, en op 14 maart 1899 was de Belgica vrij. Op 5 november 1899 meerde ze opnieuw aan in Antwerpen. De expeditie leverde metingen, kaarten en verzamelingen op. Eerste stuurman Roald Amundsen zou in 1911 als eerste de Zuidpool bereiken.\n\n## Nuance of misverstand\n\nBronnen verschillen over de rol van Cook: nam hij echt het bevel over, of vooral de 'morele leiding'? 'Eerste overwintering' betekent ook niet de eerste mensen op het continent; het gaat om de eerste groep die een volledige Antarctische winter in het zuidpoolgebied doorbracht.\n\n## Wat je ermee doet\n\nWil je meer weten, lees dan het vrij beschikbare boek van Cook via Project Gutenberg of zoek de Belgica op in de collecties van Belgische musea. En op een kaart van Antarctica vind je het Wiencke-eiland, genoemd naar de verdronken matroos.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Belgica: dertien maanden vast in het ijs</text><path d=\"M20 150 L340 150\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"20\" y=\"150\" width=\"320\" height=\"18\" fill=\"rgba(255,255,255,0.14)\"/><g opacity=\"0.25\"><circle cx=\"50\" cy=\"150\" r=\"7\" fill=\"#ffd166\"/><text x=\"50\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aug 1897</text><text x=\"50\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Antwerpen</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.45\" dur=\"8s\" begin=\"0.00s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><circle cx=\"140\" cy=\"150\" r=\"7\" fill=\"#ffd166\"/><text x=\"140\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mrt 1898</text><text x=\"140\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vast</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.45\" dur=\"8s\" begin=\"2.00s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><circle cx=\"220\" cy=\"150\" r=\"7\" fill=\"#ffd166\"/><text x=\"220\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mei</text><text x=\"220\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">poolnacht</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.45\" dur=\"8s\" begin=\"4.00s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><circle cx=\"310\" cy=\"150\" r=\"7\" fill=\"#ffd166\"/><text x=\"310\" y=\"130\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mrt 1899</text><text x=\"310\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">los</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.45\" dur=\"8s\" begin=\"6.00s\" repeatCount=\"indefinite\"/></g><path d=\"M0 0 L16 0 L12 6 L4 6 Z M8 0 L8 -12 L14 -6 L8 -6\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"1.5\"><animateMotion path=\"M50 146 L140 146 L140 146 L310 146\" keyPoints=\"0;0.33;0.85;1\" keyTimes=\"0;0.25;0.85;1\" calcMode=\"linear\" dur=\"8s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"60\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">eerste overwintering</text><text x=\"180\" y=\"78\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">in Antarctica</text></svg>",
+   "quiz": {
+    "q": "Wie zat als stuurman aan boord van de Belgica en bereikte later als eerste de Zuidpool?",
+    "o": [
+     "Roald Amundsen",
+     "Ernest Shackleton",
+     "Robert Falcon Scott"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Project Gutenberg: Cook, Through the First Antarctic Night",
+     "u": "https://gutenberg.org/files/72211/72211-h/72211-h.htm"
+    },
+    {
+     "t": "Ohio State University Libraries: Belgian Antarctic Expedition",
+     "u": "https://library.osu.edu/site/frederickcook/belgian-antarctic-expedition/"
+    },
+    {
+     "t": "VLIZ",
+     "u": "https://www.vliz.be/imisdocs/publications/ocrd/375359.pdf"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Een Gentenaar smokkelde de industriële revolutie naar Vlaanderen",
+   "body": "Engeland verbood de uitvoer van zijn textielmachines. Toch bracht de Gentse ondernemer Lieven Bauwens (1769-1822) rond 1798 de technologie van de mule jenny, een spinmachine, het land uit, volgens de overlevering in onderdelen verstopt in zakken koffie en meel. Vanaf 1800 bouwde hij in Gent een katoenspinnerij uit, de start van Gent als textielstad.",
+   "take": "Ga in het Industriemuseum in Gent kijken naar de mule jenny van rond 1810, de oudst bewaarde ter wereld.",
+   "deep": "## Hoe het werkt\n\nRond 1800 was katoen hét groeiproduct. In Engeland draaiden al spinmachines die veel sneller garen maakten dan handspinners. Een daarvan was de mule jenny. Engeland wilde die voorsprong houden en verbood de uitvoer van machines en het vertrek van vakmensen. Lieven Bauwens reisde als handelaar naar Engeland. Rond 1798 slaagde hij erin de techniek naar het vasteland te halen: volgens het verhaal in onderdelen, verstopt tussen koffie en meel. Zijn eerste spinnerij stond in Passy bij Parijs. Vanaf 1800 legde hij zich toe op zijn geboortestad Gent.\n\n## Een voorbeeld\n\nIn Gent kopieerden en verbeterden werkplaatsen de machines. Rond 1812 telde de streek al zo'n 25 spinnerijen en 15 weverijen. Gent kreeg de bijnaam 'het Manchester van het vasteland'. Bauwens werd zelfs burgemeester van Gent, al was hij volgens VRT NWS niet bijzonder populair. Vandaag heeft hij een plein met een standbeeld in de stad.\n\n## Wat onderzoek zegt\n\nHet Industriemuseum in Gent bezit een mule jenny die onderzoekers van het Koninklijk Instituut voor het Kunstpatrimonium (KIK-IRPA) dateren in het begin van de negentiende eeuw, wellicht rond 1810. Het is het oudst bewaarde en meest complete houten exemplaar ter wereld. Of het om de gesmokkelde machine gaat, is onzeker: de onderzoekers sluiten het niet uit, maar noemen het geen bewezen feit.\n\n## Nuance of misverstand\n\nHet smokkelverhaal is deels legende geworden. Bronnen verschillen over details, zoals waar de eerste machines precies draaiden en welk jaar telt. Bovendien eindigde het verhaal minder glansrijk: Bauwens ging in 1814 failliet nadat de Franse overheid een lening terugeiste, en zijn fabrieken werden in beslag genomen. Hij stierf in 1822 in Parijs.\n\n## Wat je ermee doet\n\nBezoek het Industriemuseum (MIAT) in Gent, waar de mule jenny staat, en wandel daarna langs het Lieven Bauwensplein. Kijk bij oude fabrieksgebouwen langs de Gentse waterwegen en je ziet hoe één gesmokkelde techniek een hele stad veranderde.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Engelse machine, Gentse fabriek</text><rect x=\"20\" y=\"70\" width=\"90\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"65\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Engeland</text><text x=\"65\" y=\"120\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mule jenny</text><rect x=\"250\" y=\"70\" width=\"90\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"295\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Gent</text><text x=\"295\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vanaf 1800</text><path d=\"M110 105 Q180 40 250 105\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"5 6\" fill=\"none\"/><path d=\"M250 105 L240 101 L245 95 Z\" fill=\"#fff\"/><rect x=\"-8\" y=\"-6\" width=\"16\" height=\"12\" rx=\"2\" fill=\"#ffd166\"><animateMotion path=\"M110 105 Q180 40 250 105\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"62\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">onderdelen in zakken</text><g transform=\"translate(295 175)\"><circle r=\"16\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 4\"><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0\" to=\"360\" dur=\"4s\" repeatCount=\"indefinite\"/></circle></g><text x=\"225\" y=\"205\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">katoenspinnerij draait</text></svg>",
+   "quiz": {
+    "q": "Welke machine haalde Lieven Bauwens volgens de overlevering uit Engeland?",
+    "o": [
+     "Een stoomlocomotief",
+     "Een drukpers",
+     "De mule jenny, een spinmachine"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Canon van Vlaanderen: de mule jenny",
+     "u": "https://www.canonvanvlaanderen.be/en/events/the-mule-jenny/"
+    },
+    {
+     "t": "KIK-IRPA: textielmachines",
+     "u": "https://www.kikirpa.be/en/projects/textile-machines-are-the-oldest-in-the-world?lang=en"
+    },
+    {
+     "t": "VRT NWS",
+     "u": "https://www.vrt.be/vrtnws/nl/2020/12/12/achter-de-muren-van-dit-klooster-werd-de-industriele-revolutie-i/"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "taal",
+   "title": "In Xmas staat de X gewoon voor Christus",
+   "body": "Xmas lijkt een moderne, commerciële manier om Christus weg te laten. Toch is de X de Griekse letter chi, de eerste letter van Christos. Christenen gebruikten die al eeuwen als afkorting voor Christus. Het Engels kende al 'X'temmas' in 1551; 'Xmas' zelf is volgens Merriam-Webster sinds 1721 bekend.",
+   "take": "Hoor je iemand klagen dat Xmas Christus uit Kerstmis haalt, leg dan uit dat de X juist de Griekse beginletter van Christus is.",
+   "deep": "## Hoe het werkt\n\nIn het Grieks schrijf je Christus als ΧΡΙΣΤΟΣ, Christos. De eerste letter, Χ, heet chi en klinkt als de 'ch'. In vorm lijkt ze op onze X. Al in de vroege kerk gebruikten christenen die letter als afkorting of symbool voor Christus, vaak samen met de rho (Ρ) als het monogram XP, het chi-rho-teken. Middeleeuwse schrijvers in Engeland gebruikten zulke afkortingen geregeld in religieuze teksten, onder meer omdat perkament duur was en schrijven traag ging. Xmas is dus een samenstelling van X, als teken voor Christus, en '-mas', het stuk van Christmas dat van 'mis' komt.\n\n## Een voorbeeld\n\nIn Vlaamse etalages en op reclamefolders zie je 'X-mas sale' of 'Xmas deals'. Dat oogt modern en kort, en daarom gebruiken reclamemakers het graag. Maar dezelfde X stond eeuwen eerder al in kerkelijke handschriften. Ook 'Xian' als oude Engelse afkorting voor christian werkt zo.\n\n## Wat onderzoek zegt\n\nWoordenboeken volgen de geschiedenis van zulke vormen nauwkeurig. Het Online Etymology Dictionary vermeldt de vorm X'temmas al in 1551, met de X voor Christus. Merriam-Webster geeft 1721 als eerste bekende gebruik van Xmas en legt uit dat het symbool voor Christus van de Griekse chi komt. Volgens Merriam-Webster wordt Xmas vandaag vooral gebruikt omdat het kort is, in reclame, koppen en op kaartjes.\n\n## Nuance of misverstand\n\nDe populaire klacht dat 'Xmas' Christus bewust schrapt, klopt historisch niet. Toch begrijpen veel mensen de X vandaag als een onbekende of weggelaten waarde, zoals in een wiskundige formule. Daardoor voelt het voor sommigen respectloos. Stijlgidsen raden het daarom vaak af in formele teksten, al is het geen nieuw of goddeloos woord.\n\n## Wat je ermee doet\n\nGebruik 'Xmas' gerust in een sms'je of op een cadeaulabel, maar kies in een formele brief of uitnodiging voor 'Kerstmis' of 'Christmas'. En let eens op andere oude afkortingen met chi, zoals het XP-teken dat je in kerken en op misgewaden kunt terugvinden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De X is de Griekse letter chi</text><text x=\"90\" y=\"125\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"64\" text-anchor=\"middle\">Χ<animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"4s\" repeatCount=\"indefinite\"/></text><text x=\"90\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">chi = ch</text><line x1=\"130\" y1=\"105\" x2=\"180\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M180 105 L173.7 108.0 L173.7 102.0 Z\" fill=\"#fff\"/><text x=\"270\" y=\"95\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"16\" text-anchor=\"middle\">ΧΡΙΣΤΟΣ</text><text x=\"270\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Christos</text><rect x=\"205\" y=\"76\" width=\"18\" height=\"26\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">X + mas = Xmas</text><text x=\"180\" y=\"207\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1551: X'temmas  ·  1721: Xmas</text></svg>",
+   "quiz": {
+    "q": "Waar staat de X in 'Xmas' voor?",
+    "o": [
+     "Een onbekende, zoals in een wiskundige formule",
+     "De Griekse letter chi, de eerste letter van Christos",
+     "Het Romeinse cijfer tien"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Merriam-Webster: Xmas",
+     "u": "https://www.merriam-webster.com/dictionary/Xmas"
+    },
+    {
+     "t": "Online Etymology Dictionary: Xmas",
+     "u": "https://www.etymonline.com/word/xmas"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Niets is zo belangrijk als wanneer je eraan denkt",
+   "body": "David Schkade en Daniel Kahneman vroegen in 1998 studenten in het Midwesten en in Zuid-Californië hoe tevreden ze waren met hun leven. Beide groepen scoorden even hoog. Toch dachten studenten dat Californiërs gelukkiger zouden zijn, vanwege het zonnige klimaat. Dat heet de focusillusie: wat je aandacht trekt, krijgt te veel gewicht in je oordeel.",
+   "take": "Twijfel je over een grote aankoop of verhuis? Schrijf op hoe een gewone dinsdag eruitziet, niet alleen wat er beter wordt.",
+   "deep": "## Hoe het werkt\n\nAls je een oordeel geeft over iets groots, zoals je leven, een woonplaats of een auto, kun je niet alles tegelijk bekijken. Je aandacht valt op wat opvalt en verschilt: het klimaat, de prijs, die ene extra functie. Dat ene aspect krijgt dan veel meer gewicht dan het in het dagelijkse leven echt heeft. In werkelijkheid denk je het grootste deel van de dag niet aan het weer of aan je nieuwe auto: je denkt aan je werk, je vrienden, je zorgen. Kahneman vatte het samen in één zin: niets in het leven is zo belangrijk als je denkt, terwijl je eraan denkt.\n\n## Een voorbeeld\n\nJe droomt van een huis met een tuin in een dorp buiten Gent. Je ziet zomeravonden op het terras. Wat je niet ziet, is de dagelijkse file naar het werk en het grasmaaien. Na een tijd went de tuin en blijft de file. Wie vooraf ook aan de gewone dagen denkt, maakt een beter oordeel.\n\n## Wat onderzoek zegt\n\nSchkade en Kahneman publiceerden hun studie in 1998 in Psychological Science, onder de titel 'Does living in California make people happy?'. De gerapporteerde levenstevredenheid was in beide regio's vrijwel gelijk. Maar wie zich in een gelijkaardige student in de andere regio inleefde, voorspelde meer tevredenheid in Californië. Die voorspelling werd gedreven door klimaat en cultureel aanbod: opvallende verschillen die in het dagelijkse leven weinig doorwegen. In 2011 schreef Kahneman voor Edge dat zelfs als iedereen hetzelfde inkomen had, de verschillen in levenstevredenheid met minder dan 5 procent zouden krimpen.\n\n## Nuance of misverstand\n\nDe focusillusie betekent niet dat klimaat, geld of een tuin onbelangrijk zijn. Ze zijn alleen minder doorslaggevend dan je denkt op het moment dat je erover nadenkt. Andere onderzoekers vonden met andere maten wel verschillen tussen regio's, dus de exacte cijfers hangen af van hoe je geluk meet.\n\n## Wat je ermee doet\n\nBij een grote beslissing: vraag jezelf niet alleen 'wat wordt beter?', maar 'hoeveel minuten per dag merk ik dat nog, over een jaar?'. Schrijf een gewone werkdag uit in je nieuwe situatie. Je merkt snel welke voordelen echt tellen en welke vooral in je hoofd zo groot lijken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Waar je aan denkt, lijkt groter dan het is</text><path d=\"M180 190 L180 175\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M60 175 L300 175\" stroke=\"#fff\" stroke-width=\"2\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 180 175;-12 180 175;-12 180 175;0 180 175;0 180 175\" keyTimes=\"0;0.25;0.5;0.75;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><path d=\"M165 200 L195 200 L180 178 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"120\" r=\"22\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"22;36;36;22;22\" keyTimes=\"0;0.25;0.5;0.75;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"124\" fill=\"#000\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zon</text><circle cx=\"220\" cy=\"140\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"140\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"140\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"260\" y=\"112\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de rest van je leven</text><text x=\"90\" y=\"70\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">in je focus</text></svg>",
+   "quiz": {
+    "q": "Wat vonden Schkade en Kahneman over studenten in Californië en het Midwesten?",
+    "o": [
+     "Ze waren even tevreden, maar men voorspelde dat Californiërs gelukkiger waren",
+     "Californiërs waren duidelijk gelukkiger door het zonnige weer",
+     "Studenten uit het Midwesten waren veel tevredener"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Schkade & Kahneman (1998), Psychological Science",
+     "u": "https://web.mit.edu/curhan/www/docs/Articles/biases/9_Psychological_Science_340_%28Schkade%29.pdf"
+    },
+    {
+     "t": "Edge (2011): Kahneman, Focusing illusion",
+     "u": "https://www.edge.org/response-detail/11984"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een fan bedacht World Nutella Day, niet Ferrero",
+   "body": "Op 5 februari 2007 lanceerde de Amerikaanse blogger Sara Rosso, die in Italië woonde, World Nutella Day: een feestdag voor fans van de hazelnootpasta. In 2013 stuurden de advocaten van Ferrero haar een ingebrekestelling. Na kritiek online krabbelde het bedrijf binnen enkele dagen terug. In 2015 droeg Rosso de dag over aan Ferrero.",
+   "take": "Heeft je merk of vereniging enthousiaste fans die iets op eigen houtje organiseren? Werk met hen samen in plaats van hen af te remmen.",
+   "deep": "## Hoe het werkt\n\nMerken besteden veel geld aan reclame, maar de sterkste promotie komt vaak van klanten zelf. Sara Rosso, een Amerikaanse blogger in Italië, was zo'n fan. Op 5 februari 2007 riep ze World Nutella Day uit: een dag om recepten, foto's en verhalen over Nutella te delen. Het idee verspreidde zich jaar na jaar via blogs en sociale media. Voor Ferrero was dat gratis aandacht. Tegelijk wil een merk zijn naam en logo beschermen. Juristen sturen daarom routinematig brieven naar iedereen die een merknaam gebruikt, ook naar fans.\n\n## Een voorbeeld\n\nIn het voorjaar van 2013 kreeg Rosso zo'n ingebrekestelling: ze moest stoppen met de naam, het logo en de beeltenis van Nutella te gebruiken. Ze kondigde aan dat ze haar website en sociale media zou stilleggen. Het nieuws ging rond en veel mensen reageerden boos op het merk. Binnen enkele dagen trok Ferrero de actie in en noemde de brief een routineprocedure. Rosso mocht verder, met de afspraak duidelijker te maken dat de dag niet officieel van Ferrero was.\n\n## Wat onderzoek zegt\n\nMarketingvakbladen zoals Marketing Week en The Drum gebruikten de zaak als schoolvoorbeeld van hoe merkbescherming kan botsen met de waarde van fans. Volgens Nutella zelf droeg Rosso de dag in 2015 over aan Ferrero, 'zodat hij kon blijven bestaan en groeien'. Vandaag promoot Nutella elk jaar op 5 februari World Nutella Day op zijn eigen sites.\n\n## Nuance of misverstand\n\nHet is geen verhaal van een slecht bedrijf tegen een goede fan. Merkbescherming is een echte zorg, en een fanevenement kan een merk ook schade berokkenen als er iets misloopt. Het punt is de toon en de timing: een standaardbrief naar je grootste fan schaadt meer dan hij beschermt.\n\n## Wat je ermee doet\n\nLeid je een merk, een club of een webshop? Breng in kaart waar fans zelf iets rond jouw naam doen. Neem eerst contact op met een vriendelijk gesprek en duidelijke afspraken over logo en naam, voor je juristen inschakelt. Zo hou je de energie van je fans en je merk allebei veilig.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van fanfeest naar merkfeest</text><g opacity=\"0.25\"><circle cx=\"60\" cy=\"100\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"60\" y=\"105\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">2007</text><text x=\"60\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">fan start</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.45\" dur=\"6s\" begin=\"0.00s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><circle cx=\"180\" cy=\"100\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"180\" y=\"105\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">2013</text><text x=\"180\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">brief advocaten</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.45\" dur=\"6s\" begin=\"2.00s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.25\"><circle cx=\"300\" cy=\"100\" r=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"300\" y=\"105\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">2015</text><text x=\"300\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">naar Ferrero</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.1;0.3;0.45\" dur=\"6s\" begin=\"4.00s\" repeatCount=\"indefinite\"/></g><line x1=\"92\" y1=\"100\" x2=\"146\" y2=\"100\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M146 100 L139.7 103.0 L139.7 97.0 Z\" fill=\"#fff\"/><line x1=\"212\" y1=\"100\" x2=\"266\" y2=\"100\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M266 100 L259.7 103.0 L259.7 97.0 Z\" fill=\"#fff\"/><text x=\"180\" y=\"195\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">5 februari: World Nutella Day</text></svg>",
+   "quiz": {
+    "q": "Wie bedacht World Nutella Day in 2007?",
+    "o": [
+     "Het marketingteam van Ferrero",
+     "Een Italiaanse supermarktketen",
+     "De Amerikaanse blogger Sara Rosso"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Marketing Week (2013)",
+     "u": "https://www.marketingweek.com/2013/05/22/world-nutella-day-saved-after-ferrero-caves/"
+    },
+    {
+     "t": "Nutella: World Nutella Day",
+     "u": "https://www.nutella.com/uk/en/world-nutella-day"
+    },
+    {
+     "t": "The Drum (2013)",
+     "u": "https://www.thedrum.com/news/2013/05/22/nutella-backs-down-and-embraces-fan-s-world-nutella-day"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "De lijst van de Kerstman maakt drie statistische fouten",
+   "body": "In het kerstnummer van The BMJ (december 2026) simuleerden Britse statistici de lijst van de Kerstman. Die lijst maakt drie fouten die ook in medisch onderzoek opduiken. Een ja-neeverdeling gooit zo'n derde van de informatie weg. En van de 61 'stoutste' van 400 kinderen stonden er een jaar later 30 als lief genoteerd, zonder dat hun gedrag veranderde.",
+   "take": "Lees je dat een behandeling 'de slechtste patiënten' verbeterde, vraag dan: was er een vergelijkingsgroep? Anders kan het toeval zijn.",
+   "deep": "## Hoe het werkt\n\nDe Kerstman verdeelt kinderen in twee hokjes, terwijl gedrag een glijdende schaal is. Dat heet dichotomiseren. Kinderen net links en net rechts van de grens krijgen een tegengesteld label, terwijl ze bijna hetzelfde doen. Kinderen aan beide uiteinden van één hokje krijgen hetzelfde label, terwijl ze heel verschillend zijn. In de geneeskunde gebeurt hetzelfde met afkappunten, zoals 'hoge bloeddruk ja of nee'. De tweede fout: de lijst 'twee keer nakijken' met dezelfde gegevens. Dat lijkt op een herhaling van een onderzoek, maar het is alleen dezelfde analyse opnieuw. De derde fout is regressie naar het gemiddelde.\n\n## Een voorbeeld\n\nStel dat een klas kinderen elk jaar ongeveer even braaf is, maar dat er op elke meting wat toeval zit. Wie dit jaar extreem stout scoorde, had vaak ook pech bij de meting. Volgend jaar zit die pech er meestal niet in, en lijkt het kind 'verbeterd'. Een kerstman die stoute kinderen een waarschuwing gaf, denkt dan onterecht dat zijn waarschuwing werkte. Precies zo kan een nieuwe therapie bij de 'ergste' patiënten beter lijken dan ze is.\n\n## Wat onderzoek zegt\n\nDe auteurs, met steun van het NIHR Oxford Biomedical Research Centre, simuleerden 400 kinderen met een gedrag dat nooit veranderde. Van de 61 als stoutst beoordeelde kinderen werden er 30 het jaar erop als lief ingeschat. Een gelijke verdeling in stout en lief gooide ongeveer een derde van de statistische informatie weg. Een tweede elf die hetzelfde logboek nalas, was het vaak eens met de eerste, maar verhoogde de juistheid nauwelijks: van 63 naar 65 procent. Een onafhankelijke tweede waarneming bracht minder overeenstemming, maar wel meer juistheid: 72 procent.\n\n## Nuance of misverstand\n\nHet is een knipoog in het traditioneel ludieke kerstnummer, met verzonnen kinderen. De boodschap is wel ernstig: deze fouten komen echt voor in medisch onderzoek. Het betekent niet dat afkappunten altijd fout zijn; artsen hebben ze nodig om te beslissen. Maar wie onderzoek doet, kan beter met de volledige schaal rekenen.\n\n## Wat je ermee doet\n\nZie je in het nieuws dat een behandeling vooral de 'slechtste' gevallen hielp, kijk dan of er een controlegroep was. En vraag bij een testresultaat net boven of onder een grens je arts gerust hoe dicht je bij die grens zit.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Stout of lief: een lijn door een glijdende schaal</text><rect x=\"30\" y=\"70\" width=\"300\" height=\"16\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"180\" y1=\"58\" x2=\"180\" y2=\"98\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"105\" y=\"60\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">stout</text><text x=\"255\" y=\"60\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lief</text><circle cx=\"172\" cy=\"78\" r=\"6\" fill=\"#ffd166\"/><circle cx=\"188\" cy=\"78\" r=\"6\" fill=\"#ffd166\"/><text x=\"180\" y=\"120\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bijna gelijk, toch tegengesteld</text><circle cx=\"60\" cy=\"170\" r=\"8\" fill=\"#ff6b9d\"><animate attributeName=\"cx\" values=\"60;150;60\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><line x1=\"80\" y1=\"190\" x2=\"140\" y2=\"190\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M140 190 L133.7 193.0 L133.7 187.0 Z\" fill=\"#fff\"/><text x=\"260\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jaar later: 30 van 61</text><text x=\"260\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">'stoutste' kinderen lief</text><text x=\"260\" y=\"205\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zonder echte verandering</text></svg>",
+   "quiz": {
+    "q": "Waarom leken 'stoute' kinderen in de simulatie een jaar later vaak braver?",
+    "o": [
+     "Door regressie naar het gemiddelde, niet door echte verandering",
+     "Omdat ze schrik hadden van de Kerstman",
+     "Omdat een tweede elf de lijst nakeek"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "BMJ Group: Santa's annual classification",
+     "u": "https://bmjgroup.com/how-accurate-is-santas-annual-classification-of-children/"
+    },
+    {
+     "t": "Medical Xpress",
+     "u": "https://medicalxpress.com/news/2026-12-accurate-santa-annual-classification-children.html"
+    },
+    {
+     "t": "EurekAlert!",
+     "u": "https://www.eurekalert.org/news-releases/1155863"
+    }
+   ],
+   "date": "2026-12-20T05:47:52Z"
   }
  ],
  "dives": [
