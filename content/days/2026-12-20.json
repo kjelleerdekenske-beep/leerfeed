@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:47:52Z",
+ "updated": "2026-12-20T05:48:04Z",
  "cards": [
   {
    "cat": "tech",
@@ -732,6 +732,286 @@
     }
    ],
    "date": "2026-12-20T05:47:52Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "IJspegels krijgen ribbels alleen door een snuifje zout",
+   "body": "Een ijspegel groeit doordat een flinterdun laagje water over het ijs naar beneden stroomt en bevriest. Fysici Antony Chen en Stephen Morris (University of Toronto) kweekten 67 ijspegels in het lab. Die van gedestilleerd water bleven glad. Met kraantjeswater of een beetje zout kregen ze ribbels van ongeveer een centimeter, al vanaf zo'n 20 milligram zout per liter.",
+   "take": "Kijk deze winter naar ijspegels aan een dakgoot: zie je ribbels, dan zat er wat opgelost in dat smeltwater.",
+   "deep": "## Hoe het werkt\n\nEen ijspegel is geen bevroren straal water. Smeltwater van een dak of goot loopt als een heel dun laagje over het bestaande ijs naar beneden. Waar dat water bevriest, komt warmte vrij: de stollingswarmte. Die warmte moet weg naar de koude lucht eromheen, anders bevriest er niets. Onderaan hangt een druppel die af en toe valt. Dat ronde druppeloppervlak verliest veel warmte, en daarom groeit een ijspegel vooral in lengte en veel trager in dikte. Volgens een klassiek model groeit de punt eerst als een dun buisje ijs met vloeibaar water erin. Op de zijkant kunnen zich golvende ribbels vormen die rond de pegel lopen, met een vaste afstand van ongeveer een centimeter.\n\n## Een voorbeeld\n\nNa een koude nacht met wat zon overdag hangen onder Vlaamse dakgoten vaak rijen ijspegels. Bekijk ze van dichtbij: veel pegels buiten hebben ringvormige ribbels, terwijl een pegel die je in de diepvries maakt uit gedestilleerd water er veel gladder uitziet. Het verschil zit niet in de kou, maar in wat er in het water zit.\n\n## Wat onderzoek zegt\n\nAan de University of Toronto bouwde de groep van Stephen Morris rond 2010 een toestel dat ijspegels kweekt bij geregelde temperatuur en wind. In 2013 meldden Morris en doctoraatsstudent Antony Chen dat ze 67 ijspegels hadden gekweekt uit gedestilleerd water, gedestilleerd water met wat keukenzout en Torontos kraantjeswater. Op de pegels van zuiver water groeiden geen ribbels. Op de zoutere pegels wel, al vanaf ongeveer 20 milligram zout per liter. Een stof die alleen de oppervlaktespanning verlaagt, gaf geen ribbels: het moet om opgeloste ionen gaan. De golflengte van de ribbels bleef ongeveer een centimeter, ook als de groeiomstandigheden veranderden.\n\n## Nuance of misverstand\n\nHet zout verklaart wanneer ribbels ontstaan, nog niet waarom. Oudere theorieën voorspelden ribbels ongeacht de zuiverheid van het water; de proeven spraken dat tegen. Morris en John Ladan toonden in 2022 dat water zich bovenop de ribbels ophoopt voor het bevriest, maar het onderliggende mechanisme blijft volgens Morris onbekend. Het is dus een open vraag in de fysica, over iets wat elke winter aan je huis hangt.\n\n## Wat je ermee doet\n\nGebruik ijspegels als gratis natuurkundeles met kinderen: vries water uit de kraan en gedestilleerd water (strijkwater) langzaam druppelend en vergelijk. En vooral: blijf uit de buurt van grote pegels boven een stoep of deur. Ze vallen vaak bij dooi en zijn zwaar en scherp.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"20\" y1=\"30\" x2=\"340\" y2=\"30\" stroke=\"#fff\" stroke-width=\"4\"/><text x=\"60\" y=\"20\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">dakgoot</text><path d=\"M90 30 L110 30 L104 120 L100 170 L96 120 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M100 34 L100 168\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"4 6\" fill=\"none\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></path><circle cx=\"100\" cy=\"174\" r=\"4\" fill=\"#06d6a0\"><animate attributeName=\"cy\" values=\"174;174;195\" keyTimes=\"0;0.7;1\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;1;0\" keyTimes=\"0;0.7;1\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"118\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">waterfilm</text><text x=\"110\" y=\"180\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">druppel aan de punt</text><path d=\"M250 30 L270 30 L266 50 Q276 58 264 66 Q276 74 263 82 Q275 90 262 98 Q273 106 261 114 L260 170 L256 114 Q246 106 257 98 Q245 90 257 82 Q244 74 256 66 Q244 58 254 50 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.5;1;0.5\" dur=\"4s\" repeatCount=\"indefinite\"/></path><text x=\"100\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zuiver water: glad</text><text x=\"262\" y=\"195\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">met wat zout:</text><text x=\"262\" y=\"210\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ribbels van ~1 cm</text></svg>",
+   "quiz": {
+    "q": "Wat hadden ijspegels nodig om ribbels te krijgen in het lab in Toronto?",
+    "o": [
+     "Een kleine hoeveelheid opgelost zout",
+     "Extra sterke wind",
+     "Heel zuiver gedestilleerd water"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "University of Toronto (2013)",
+     "u": "https://www.utoronto.ca/news/researchers-discover-what-causes-some-icicles-form-ripples"
+    },
+    {
+     "t": "Chen & Morris, icicle ripples",
+     "u": "https://www.physics.utoronto.ca/nonlinear/abstracts/CM13abstract.html"
+    },
+    {
+     "t": "APS Physics (2022)",
+     "u": "https://physics.aps.org/articles/pdf/10.1103/Physics.15.s153"
+    }
+   ],
+   "date": "2026-12-20T05:48:04Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Begin januari staan we het dichtst bij de zon",
+   "body": "De baan van de aarde is licht ovaal. Op 3 januari 2027 bereikt ze het perihelium: zo'n 147,1 miljoen kilometer van de zon. Begin juli, bij het aphelium, is dat ongeveer 152,1 miljoen. Toch is het hier dan winter. Niet de afstand maakt de seizoenen, maar de schuine aardas van ongeveer 23,4 graden.",
+   "take": "Krijg je de vraag 'waarom is het koud als we dichter bij de zon staan?': wijs op de lage middagzon en korte dagen.",
+   "deep": "## Hoe het werkt\n\nDe aarde draait rond de zon in een ellips die bijna een cirkel is. Het dichtste punt heet perihelium, het verste aphelium. Het verschil is ongeveer 5 miljoen kilometer, zo'n 3 procent van de afstand. Omdat de lichtsterkte afneemt met het kwadraat van de afstand, krijgt de aarde in januari ongeveer 7 procent meer zonlicht dan in juli. Maar de aardas staat ongeveer 23,4 graden scheef en wijst altijd dezelfde kant op. In december en januari helt het noordelijk halfrond van de zon weg. De zon staat dan laag, haar licht valt schuin en verspreid over een groter oppervlak, en de dagen zijn kort. Op het zuidelijk halfrond is het net omgekeerd: daar is januari zomer.\n\n## Een voorbeeld\n\nIn Brussel staat de middagzon rond 21 december maar zo'n 16 graden boven de horizon, tegen ruim 60 graden eind juni. Je schaduw is in de winter dus vele keren langer, en je krijgt nog geen acht uur daglicht. Die twee effecten, schuin licht en korte dagen, wegen veel zwaarder dan de paar procent extra zonlicht door de kleinere afstand. In Melbourne of Kaapstad is het dan volop zomer.\n\n## Wat onderzoek zegt\n\nVolgens de berekeningen die EarthSky publiceert valt het perihelium in 2027 op 3 januari rond 2.33 uur UTC, op ongeveer 147,1 miljoen kilometer. Het aphelium volgt op 5 juli op ongeveer 152,1 miljoen kilometer. NASA's educatieve site Space Place vat het samen: de seizoenen draaien om de kanteling van de aarde. NASA wijst er ook op dat veel mensen denken dat het in de zomer warmer is omdat we dan dichter bij de zon staan.\n\n## Nuance of misverstand\n\nHet hardnekkigste misverstand is dus dat afstand de seizoenen maakt. Was dat zo, dan zouden beide halfronden tegelijk zomer hebben. Een tweede misverstand: dat het perihelium vlak na de kortste dag geen toeval kan zijn. Het is wél toeval: de twee data hangen niet aan elkaar en schuiven over vele duizenden jaren langzaam uit elkaar.\n\n## Wat je ermee doet\n\nZet op 3 januari een herinnering: 'vandaag het dichtst bij de zon'. Het is een mooi gespreksonderwerp aan de nieuwjaarstafel. En wil je het kinderen tonen, schijn dan met een zaklamp recht en schuin op een blad papier: de schuine lichtvlek is groter en zwakker, net als de winterzon.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><ellipse cx=\"180\" cy=\"110\" rx=\"140\" ry=\"80\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"3 5\"/><circle cx=\"165\" cy=\"110\" r=\"16\" fill=\"#ffd166\"/><text x=\"165\" y=\"140\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zon</text><g><circle cx=\"0\" cy=\"0\" r=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"-4\" y1=\"-12\" x2=\"4\" y2=\"12\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><animateMotion dur=\"8s\" repeatCount=\"indefinite\" path=\"M40 110 A140 80 0 1 1 320 110 A140 80 0 1 1 40 110\"/></g><text x=\"40\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">begin januari:</text><text x=\"40\" y=\"197\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">147,1 mln km</text><text x=\"320\" y=\"197\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">152,1 mln km</text><text x=\"320\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">begin juli</text><text x=\"180\" y=\"18\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">schuine as (roze) maakt de seizoenen</text></svg>",
+   "quiz": {
+    "q": "Waarom is het in januari winter in België, al staat de aarde dan het dichtst bij de zon?",
+    "o": [
+     "Omdat de zon in januari minder licht uitstraalt",
+     "Omdat het noordelijk halfrond dan van de zon wegkantelt",
+     "Omdat de aarde in januari trager draait"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "NASA Space Place: seizoenen",
+     "u": "https://spaceplace.nasa.gov/seasons/en/"
+    },
+    {
+     "t": "EarthSky: perihelium",
+     "u": "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/"
+    }
+   ],
+   "date": "2026-12-20T05:48:04Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Na uren Tetris vallen er blokjes in je slaap",
+   "body": "Robert Stickgold (Harvard) liet in 2000 27 mensen drie dagen Tetris spelen. 17 van hen zagen bij het inslapen vallende blokjes. Opvallend: drie van de vijf deelnemers met zware geheugenschade zagen ze ook, terwijl ze zich niet herinnerden dat ze het spel hadden gespeeld. Je brein speelt dus nieuwe ervaringen opnieuw af, ook buiten je bewuste geheugen om.",
+   "take": "Zie je na een dag schaatsen of puzzelen de beweging nog bij het inslapen? Normaal: je brein verwerkt wat je oefende.",
+   "deep": "## Hoe het werkt\n\nIn de overgang van waken naar slapen, de hypnagoge fase, zien veel mensen korte beelden. Na een intensieve nieuwe ervaring kleurt die ervaring die beelden. Wie urenlang Tetris speelt, ziet bij het wegdommelen vaak de typische blokjes vallen en draaien. Onderzoekers zien dat als een teken dat het brein de dag herhaalt en verwerkt. Het gaat niet om een herinnering die je bewust ophaalt, zoals 'ik heb vandaag Tetris gespeeld', maar om losse beelden van de taak zelf.\n\n## Een voorbeeld\n\nNa een dag skiën voel je soms nog de bochten als je in bed ligt. Na een avond bordspellen zie je kaarten of fiches. Wie in de kerstvakantie een nieuwe puzzel-app ontdekt, merkt misschien hetzelfde: je sluit je ogen en de stukjes schuiven nog door. Dat heet in de volksmond het Tetris-effect.\n\n## Wat onderzoek zegt\n\nRobert Stickgold en collega's publiceerden in 2000 in Science een studie met 27 deelnemers: 12 beginners, 10 ervaren spelers en 5 mensen met geheugenverlies door schade aan beide kanten van de mediale slaapkwab. Ze speelden drie dagen Tetris. 17 van de 27 meldden bij het inslapen beelden van vallende blokjes, vooral na de tweede nacht. Drie van de vijf patiënten met geheugenverlies zagen ze ook, al wisten ze niet meer dat ze het spel hadden gespeeld. Sommige ervaren spelers zagen blokjes uit een oudere versie die ze vroeger hadden gespeeld. Later testte Emily Holmes (Oxford) in 2009 iets anders: wie na een schokkende film Tetris speelde, kreeg de week erna minder ongewilde flashbacks van die film, terwijl het bewuste herinneren intact bleef.\n\n## Nuance of misverstand\n\nHet Tetris-effect is geen verslaving en geen teken dat er iets mis is. Het is ook geen bewijs dat gamen je slimmer maakt. De studie was klein, en de beelden zeggen iets over verwerking, niet over hoe goed je de taak leert. De flashbackstudies van Holmes gebeurden met gezonde vrijwilligers en een film, niet met echte traumapatiënten. Behandel het dus niet als therapie.\n\n## Wat je ermee doet\n\nLeer je iets nieuws met beweging of beeld, zoals een dansje of een nieuwe sport, oefen dan op de dag zelf en slaap er goed op. Hindert het je om in te slapen, las dan het laatste uur iets rustigs in zonder scherm.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"30\" width=\"110\" height=\"160\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><g><rect x=\"70\" y=\"0\" width=\"15\" height=\"15\" fill=\"#ffd166\"/><rect x=\"85\" y=\"0\" width=\"15\" height=\"15\" fill=\"#ffd166\"/><rect x=\"85\" y=\"15\" width=\"15\" height=\"15\" fill=\"#ffd166\"/><rect x=\"100\" y=\"15\" width=\"15\" height=\"15\" fill=\"#ffd166\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 30;0 145\" dur=\"4s\" repeatCount=\"indefinite\"/></g><text x=\"85\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">overdag spelen</text><line x1=\"150\" y1=\"110\" x2=\"200\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M200 104 L210 110 L200 116 Z\" fill=\"#fff\"/><path d=\"M220 150 Q240 120 280 125 Q320 128 335 150 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><g opacity=\"0\"><rect x=\"262\" y=\"60\" width=\"12\" height=\"12\" fill=\"#06d6a0\"/><rect x=\"274\" y=\"60\" width=\"12\" height=\"12\" fill=\"#06d6a0\"/><rect x=\"286\" y=\"60\" width=\"12\" height=\"12\" fill=\"#06d6a0\"/><rect x=\"274\" y=\"48\" width=\"12\" height=\"12\" fill=\"#06d6a0\"/><animate attributeName=\"opacity\" values=\"0;0;1;0\" keyTimes=\"0;0.4;0.7;1\" dur=\"4s\" repeatCount=\"indefinite\"/></g><text x=\"278\" y=\"175\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">bij het inslapen:</text><text x=\"278\" y=\"191\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">vallende blokjes</text><text x=\"278\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">17 van 27 zagen ze</text></svg>",
+   "quiz": {
+    "q": "Wat was het opvallendste resultaat bij de patiënten met geheugenverlies?",
+    "o": [
+     "Ze speelden beter dan de beginners",
+     "Ze zagen geen enkel beeld",
+     "Ze zagen blokjes zonder zich het spel te herinneren"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Science (2000), abstract",
+     "u": "https://ui.adsabs.harvard.edu/abs/2000Sci...290..350S/abstract"
+    },
+    {
+     "t": "Scientific American: Tetris Dreams",
+     "u": "https://www.scientificamerican.com/article/tetris-dreams/"
+    },
+    {
+     "t": "Holmes e.a., PLoS ONE 2009",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2607539"
+    }
+   ],
+   "date": "2026-12-20T05:48:04Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Bijna menselijk vinden we griezeliger dan duidelijk robot",
+   "body": "In 1970 beschreef de Japanse robotbouwer Masahiro Mori de 'griezelvallei': hoe menselijker een robot, hoe sympathieker, tot hij bijna echt lijkt. Dan slaat het om in onbehagen. Maya Mathur en David Reichling lieten mensen 80 echte robotgezichten beoordelen en vonden die dip terug: vlak voor 'niet van echt te onderscheiden' daalde de sympathie.",
+   "take": "Ontwerp je een avatar of mascotte? Kies bewust voor duidelijk gestileerd in plaats van bijna echt.",
+   "deep": "## Hoe het werkt\n\nMori tekende een grafiek. Horizontaal: hoe mensachtig iets eruitziet. Verticaal: hoe vertrouwd en aangenaam we het vinden. Een industriële robotarm laat ons koud, een speelgoedrobot met ogen vinden we schattig. Naarmate het ontwerp menselijker wordt, stijgt de sympathie. Maar vlak voor de top, bij iets wat bijna maar net niet menselijk is, zakt de curve diep weg. Kleine afwijkingen, zoals een starre blik of een huid die net niet klopt, vallen dan extra op. Volgens Mori maakt beweging de vallei nog dieper: een bijna-menselijke figuur die vreemd beweegt, is griezeliger dan een stilstaande.\n\n## Een voorbeeld\n\nMori gebruikte zelf het voorbeeld van een levensechte handprothese: wie ze schudt en merkt dat ze koud en hard is, schrikt. Vandaag herken je het gevoel bij digitale avatars en AI-gezichten die net iets te glad zijn, of bij heel levensechte poppen. Een cartoonfiguur met grote ogen vinden we sneller sympathiek dan een bijna perfecte digitale mens.\n\n## Wat onderzoek zegt\n\nMori publiceerde zijn essay in 1970 in Energy, een Japans tijdschrift van Esso. De Engelse term 'uncanny valley' raakte bekend via een boek van Jasia Reichardt uit 1978, en Mori keurde pas in 2012 een officiële Engelse vertaling goed, gepubliceerd door IEEE. Lang bleef het idee vooral een hypothese. Maya Mathur en David Reichling publiceerden in het vakblad Cognition een studie met 80 echte robotgezichten en een reeks bewerkte gezichten. De sympathie steeg eerst met de menselijkheid, dook vlak voor de meest mensachtige gezichten, en steeg dan weer. In een spel waarin deelnemers geld toevertrouwden aan robots was het effect op vertrouwen zwakker.\n\n## Nuance of misverstand\n\nDe vallei is geen natuurwet met een vaste diepte. Waarom ze bestaat, is nog niet duidelijk. Verwarring over de vraag 'mens of robot?' bleek in de studie van Mathur en Reichling het effect niet te verklaren. Ook de vertaling misleidt: Mori's Japanse term betekent eerder 'vallei van de griezeligheid'. Cultuur, context en gewenning spelen waarschijnlijk mee.\n\n## Wat je ermee doet\n\nMori raadde ontwerpers aan om op de eerste top te mikken: duidelijk niet-menselijk, maar wel vriendelijk. Dat werkt ook voor jou. Kies voor een profielfoto, chatbot-avatar of schoolproject liever een herkenbare stijl dan een bijna-echte gelijkenis die net niet klopt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"40\" y1=\"180\" x2=\"340\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M340 174 L350 180 L340 186 Z\" fill=\"#fff\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"30\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M34 30 L40 20 L46 30 Z\" fill=\"#fff\"/><text x=\"345\" y=\"172\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">menselijker</text><text x=\"48\" y=\"22\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">sympathie</text><path d=\"M40 160 Q150 100 230 80 Q255 75 268 150 Q280 190 295 100 Q305 50 330 40\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"420\" stroke-dashoffset=\"420\"><animate attributeName=\"stroke-dashoffset\" values=\"420;0;0\" keyTimes=\"0;0.6;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><text x=\"275\" y=\"205\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">griezelvallei</text><line x1=\"273\" y1=\"192\" x2=\"273\" y2=\"175\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M268 177 L273 168 L278 177 Z\" fill=\"#ff6b9d\"/><text x=\"120\" y=\"95\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">robotje</text><text x=\"340\" y=\"28\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">mens</text></svg>",
+   "quiz": {
+    "q": "Wanneer daalt volgens Mori de sympathie voor een robot plots?",
+    "o": [
+     "Als hij bijna, maar net niet, menselijk lijkt",
+     "Als hij duidelijk een machine is",
+     "Als hij heel klein is"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "IEEE Spectrum: The Uncanny Valley",
+     "u": "https://spectrum.ieee.org/the-uncanny-valley"
+    },
+    {
+     "t": "Mathur & Reichling, Cognition",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/26402646"
+    },
+    {
+     "t": "Discover Magazine",
+     "u": "https://www.discovermagazine.com/when-does-an-android-become-a-creepazoid-32134"
+    }
+   ],
+   "date": "2026-12-20T05:48:04Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Geld uitgeven aan tijd maakt gelukkiger dan spullen",
+   "body": "Ashley Whillans, Elizabeth Dunn en collega's bevroegen meer dan 6.000 volwassenen in de VS, Canada, Denemarken en Nederland. Wie geld uitgaf om vervelende klusjes uit te besteden, was meer tevreden met zijn leven, ongeacht het inkomen. In een proef met 60 werkenden in Vancouver gaf 40 dollar aan tijdwinst een betere stemming dan 40 dollar aan spullen.",
+   "take": "Twijfel je tussen een gadget en een klus uitbesteden? Kies eens voor het uur dat je terugwint.",
+   "deep": "## Hoe het werkt\n\nVeel mensen ervaren tijdsdruk: het gevoel dat er te weinig uren in een dag zitten. Die stress vreet aan je welzijn. Wie geld uitgeeft om een vervelende taak te laten doen, koopt eigenlijk vrije tijd en minder gejaagdheid. Dat effect is anders dan bij een nieuw ding kopen, waar het plezier vaak snel went. De onderzoekers noemen het 'tijd kopen': betalen om iets niet zelf te moeten doen.\n\n## Een voorbeeld\n\nIn Vlaanderen denk je aan een uur poetshulp met dienstencheques, je strijk naar een strijkatelier brengen, of je boodschappen laten leveren in plaats van op zaterdag in de file te staan. Wie zo twee uur per week wint om te wandelen of met vrienden af te spreken, haalt volgens dit onderzoek meer welzijn uit dat geld dan uit een nieuwe trui of gadget.\n\n## Wat onderzoek zegt\n\nDe studie verscheen in 2017 in PNAS, door Ashley Whillans (toen University of British Columbia), Elizabeth Dunn, Paul Smeets, René Bekkers en Michael Norton. In grote bevragingen in vier landen hing geld uitgeven aan tijdsbesparende diensten samen met meer levenstevredenheid, ook na correctie voor inkomen. In de geanalyseerde steekproeven gaf maar zo'n 28 procent aan maandelijks geld uit te geven om tijd te kopen. Om oorzaak en gevolg te testen, kregen 60 werkende volwassenen in Vancouver op twee opeenvolgende weekends telkens 40 dollar: één keer voor iets dat tijd bespaart, één keer voor een materiële aankoop. Na de tijdsaankoop meldden ze meer positieve gevoelens en minder tijdsdruk.\n\n## Nuance of misverstand\n\nDe grote bevragingen tonen een verband, geen bewijs van oorzaak. Het experiment was klein en kort. 'Tijd kopen' helpt ook alleen als je de vrijgekomen tijd aan iets aangenaams besteedt, en wie elke maand hetzelfde uitbesteedt, went er waarschijnlijk aan. Het is geen pleidooi om meer uit te geven dan je kunt: wie krap zit, wint meer met een buffer dan met een poetshulp.\n\n## Wat je ermee doet\n\nMaak een lijstje van de klussen die je het meest tegenstaan en schat wat het kost om er één uit te besteden. Vergelijk dat bedrag met je volgende impulsaankoop. En gebruik het gewonnen uur bewust: plan iets leuks in de tijd die je terugkocht.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"90\" cy=\"105\" r=\"50\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"90\" y1=\"105\" x2=\"90\" y2=\"68\" stroke=\"#ffd166\" stroke-width=\"3\"><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 90 105;360 90 105\" dur=\"6s\" repeatCount=\"indefinite\"/></line><text x=\"90\" y=\"180\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">€ voor tijd</text><rect x=\"230\" y=\"70\" width=\"70\" height=\"70\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"265\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">spullen</text><text x=\"265\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">€ voor iets</text><rect x=\"60\" y=\"195\" width=\"60\" height=\"10\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"20;60;20\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"235\" y=\"195\" width=\"30\" height=\"10\" fill=\"#ff6b9d\"/><text x=\"180\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">60 Vancouverse werkenden, 2 weekends</text><text x=\"180\" y=\"45\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">tijdsaankoop: betere stemming</text></svg>",
+   "quiz": {
+    "q": "Wat ontdekten Whillans en collega's over geld uitgeven aan tijdsbesparing?",
+    "o": [
+     "Het helpt alleen rijke mensen",
+     "Het ging samen met meer levenstevredenheid, ongeacht inkomen",
+     "Het maakte mensen gestrester"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Whillans e.a., PNAS 2017",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559044"
+    },
+    {
+     "t": "UBC News (2017)",
+     "u": "https://news.ubc.ca/2017/07/25/money-can-buy-happiness-if-you-spend-it-on-time-saving-luxuries/"
+    },
+    {
+     "t": "Harvard Magazine",
+     "u": "https://www.harvardmagazine.com/node/57622"
+    }
+   ],
+   "date": "2026-12-20T05:48:04Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Gewonnen geld zet je makkelijker op het spel",
+   "body": "Richard Thaler en Eric Johnson beschreven in 1990 het 'house money'-effect: wie net iets gewonnen heeft, neemt daarna meer risico. Het gewonnen geld voelt als geld van het casino, niet als het jouwe. Wie verloren heeft, kiest net vaker een gok die hem in één klap weer quitte kan zetten: het break-even-effect.",
+   "take": "Behandel een meevaller, beurswinst of eindejaarspremie als gewoon geld: zet hem eerst een week op je spaarrekening voor je beslist.",
+   "deep": "## Hoe het werkt\n\nVolgens de klassieke economie is een euro een euro, waar hij ook vandaan komt. Maar we houden in ons hoofd aparte potjes bij. Na een winst boeken we een later verlies mentaal af van die winst: 'ik verlies alleen wat ik toch gewonnen had'. Daardoor voelt een nieuwe gok minder pijnlijk en durven we meer. Thaler en Johnson noemden dat quasi-hedonisch boekhouden: we groeperen winsten en verliezen zo dat het voor ons gevoel het minst pijn doet. Na een verlies werkt het omgekeerd: kleine risico's laten ons koud, maar een gok die alles kan terugwinnen, trekt sterk aan.\n\n## Een voorbeeld\n\nJe wint 100 euro met een kraslot of een weddenschap op een voetbalmatch. In plaats van het geld weg te zetten, koop je meteen tien nieuwe krasloten: 'het is toch gewonnen geld'. Of een belegger ziet een aandeel stevig stijgen en zet de winst in op een nog riskanter aandeel. Andersom: wie op de beurs verlies maakt, houdt soms een slecht aandeel vast tot het 'weer op nul staat'.\n\n## Wat onderzoek zegt\n\nRichard Thaler (later Nobelprijswinnaar economie) en Eric Johnson publiceerden hun studie in 1990 in Management Science, onder de titel 'Gambling with the House Money and Trying to Break Even'. Met hypothetische keuzes en proeven met echt geld vonden ze dat een eerdere winst mensen risicozoekender maakt. Na een verlies trokken gokken die de kans gaven om quitte te spelen sterk aan. Ze stelden ook vast dat noch de standaard nutstheorie noch de prospecttheorie dit gedrag zomaar verklaarde.\n\n## Nuance of misverstand\n\nDe oorspronkelijke studies waren klein en deels hypothetisch. Later onderzoek vond het effect niet overal even sterk, en een deel ervan komt misschien doordat winnaars zich gewoon 'in vorm' voelen. Het is geen ijzeren wet, wel een terugkerende neiging die je bij jezelf kunt herkennen.\n\n## Wat je ermee doet\n\nGeef een meevaller een wachttijd en een bestemming. Zet een eindejaarspremie, cadeaugeld of beurswinst eerst op een aparte rekening en beslis na een week wat je ermee doet. Vraag jezelf telkens: zou ik deze gok ook nemen met geld van mijn loon? Is het antwoord nee, laat het dan.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"60\" width=\"90\" height=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"75\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">eigen geld</text><rect x=\"240\" y=\"60\" width=\"90\" height=\"60\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"285\" y=\"95\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">gewonnen geld</text><text x=\"75\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">voorzichtig</text><text x=\"285\" y=\"145\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">meer risico</text><circle cx=\"285\" cy=\"185\" r=\"14\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"285\" y=\"190\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">€</text><circle cx=\"285\" cy=\"185\" r=\"14\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"14;26;14\" dur=\"3s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0;1\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><circle cx=\"75\" cy=\"185\" r=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"75\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">€</text><text x=\"180\" y=\"35\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zelfde euro, ander gedrag</text><line x1=\"130\" y1=\"90\" x2=\"225\" y2=\"90\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" repeatCount=\"indefinite\"/></line><path d=\"M225 84 L235 90 L225 96 Z\" fill=\"#06d6a0\"/></svg>",
+   "quiz": {
+    "q": "Wat beschrijft het 'house money'-effect?",
+    "o": [
+     "Mensen sparen meer na een verlies",
+     "Huiseigenaars nemen minder risico",
+     "Na een winst nemen mensen meer risico"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Thaler & Johnson, Management Science 1990",
+     "u": "https://ideas.repec.org/a/inm/ormnsc/v36y1990i6p643-660.html"
+    },
+    {
+     "t": "Judgment and Decision Making",
+     "u": "https://dlab.sauder.ubc.ca/sjdm/journal/12/12502/jdm12502.html"
+    }
+   ],
+   "date": "2026-12-20T05:48:04Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Een vijftienjarige maakte het schrift voor vingertoppen",
+   "body": "Louis Braille (1809-1852) verwondde zich op zijn derde met een priem in de werkplaats van zijn vader, een zadelmaker, en werd volledig blind. Het legerschrift van Charles Barbier gebruikte tot 12 punten per teken, te groot voor één vingertop. In 1824, op zijn vijftiende, bracht Braille het terug tot 6 punten. In 1829 publiceerde hij zijn systeem.",
+   "take": "Voel eens aan een doosje medicijnen uit de apotheek: de naam staat er in braille op, verplicht in de hele EU.",
+   "deep": "## Hoe het werkt\n\nEen braillecel heeft zes plaatsen: twee kolommen van drie. Op elke plaats staat een puntje in reliëf of niet. Dat geeft 2 tot de zesde min 1, dus 63 mogelijke combinaties met minstens één punt. Elke letter, elk leesteken en ook cijfers krijgen een eigen patroon. De 'a' is één punt linksboven, de 'b' twee punten in de linkerkolom, de 'c' twee punten naast elkaar bovenaan. De hele cel past onder één vingertop, zodat je ze in één aanraking voelt en vlot kunt doorschuiven.\n\n## Een voorbeeld\n\nIn de EU moet de naam van een geneesmiddel sinds een richtlijn uit 2004 in braille op de buitenverpakking staan. In België, met verpakkingen in meerdere talen, vraagt de richtlijn van de Europese Commissie dat de braillenaam in elke betrokken taal staat. Je vindt braille ook vaak op liftknoppen.\n\n## Wat onderzoek zegt\n\nLouis Braille werd geboren op 4 januari 1809 in Coupvray, ten oosten van Parijs. In de werkplaats van zijn vader verwondde hij op zijn derde een oog met een priem. Door infectie werd hij volledig blind. Aan het Koninklijk Instituut voor Blinde Jongeren in Parijs leerde hij het 'nachtschrift' van legerkapitein Charles Barbier kennen: cellen van twee punten breed en zes hoog, te groot om met één vinger te lezen. In 1824 stelde de vijftienjarige Braille zijn eigen systeem met zes punten voor. In 1829 verscheen zijn boekje over het schrijven van woorden, muziek en kerkgezang met punten, waarin hij Barbier uitdrukkelijk bedankt. Pas in 1854, twee jaar na zijn dood, nam het instituut braille officieel aan.\n\n## Nuance of misverstand\n\nBraille is geen taal, maar een schrift: Nederlandstaligen lezen Nederlands in braille, Franstaligen Frans. Er bestaan ook afkortingssystemen en aparte notaties voor wiskunde en muziek. Braille was ook geen volledig eigen uitvinding: het bouwde voort op Barbier, wat Braille zelf eerlijk vermeldde.\n\n## Wat je ermee doet\n\nLet de komende week op waar je braille tegenkomt: medicijndozen, liften, openbare gebouwen. Probeer met gesloten ogen het verschil te voelen tussen 'a' en 'b'. En ontwerp je zelf iets, zoals een verpakking of bewegwijzering, denk dan van bij het begin aan wie niet kan kijken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">6 punten: 2 kolommen × 3 rijen</text><g><circle cx=\"70\" cy=\"70\" r=\"5\" fill=\"#ffd166\"/><circle cx=\"70\" cy=\"86\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"70\" cy=\"102\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"86\" cy=\"70\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"86\" cy=\"86\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"86\" cy=\"102\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"78\" y=\"135\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">a</text><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.15;0.33;0.5\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><circle cx=\"160\" cy=\"70\" r=\"5\" fill=\"#06d6a0\"/><circle cx=\"160\" cy=\"86\" r=\"5\" fill=\"#06d6a0\"/><circle cx=\"160\" cy=\"102\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"176\" cy=\"70\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"176\" cy=\"86\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"176\" cy=\"102\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"168\" y=\"135\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">b</text><animate attributeName=\"opacity\" values=\"0.3;0.3;1;1;0.3\" keyTimes=\"0;0.33;0.45;0.66;0.8\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><circle cx=\"250\" cy=\"70\" r=\"5\" fill=\"#ff6b9d\"/><circle cx=\"250\" cy=\"86\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"250\" cy=\"102\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"266\" cy=\"70\" r=\"5\" fill=\"#ff6b9d\"/><circle cx=\"266\" cy=\"86\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"266\" cy=\"102\" r=\"5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"258\" y=\"135\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">c</text><animate attributeName=\"opacity\" values=\"0.3;0.3;1;1\" keyTimes=\"0;0.66;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">past onder één vingertop</text><text x=\"180\" y=\"195\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2⁶ − 1 = 63 combinaties</text></svg>",
+   "quiz": {
+    "q": "Hoeveel punten telt een standaard braillecel?",
+    "o": [
+     "Vier",
+     "Zes",
+     "Twaalf"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "National Geographic: Louis Braille",
+     "u": "https://www.nationalgeographic.com/history/article/louis-braille-writing-system-creator"
+    },
+    {
+     "t": "NFB: eerste publicatie (1829)",
+     "u": "https://nfb.org/Images/nfb/Publications/braille/TheFirstPublicationoftheBrailleCodeEnglishTranslation.html"
+    },
+    {
+     "t": "EU-richtlijn 2001/83, art. 56a",
+     "u": "https://www.legislation.gov.uk/eudr/2001/83/article/56a/data.html"
+    }
+   ],
+   "date": "2026-12-20T05:48:04Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je smartwatch telt je hartslag met groen licht",
+   "body": "Onder je smartwatch flitsen groene leds, volgens Apple honderden keren per seconde. Bloed slorpt groen licht op. Bij elke hartslag zit er even meer bloed in de vaatjes onder je huid, dus komt er minder licht terug naar een lichtgevoelige sensor. Uit dat ritmisch schommelende signaal, fotoplethysmografie of PPG, berekent het horloge je hartslag.",
+   "take": "Draag je horloge bij het sporten iets strakker: hoe minder het schuift, hoe betrouwbaarder de hartslag.",
+   "deep": "## Hoe het werkt\n\nAan de onderkant van een smartwatch of sporthorloge zitten een of meer leds en fotodiodes. De led schijnt licht in je huid. Een deel wordt opgeslorpt door weefsel en bloed, een deel kaatst terug naar de fotodiode. Het weefsel blijft min of meer gelijk, maar het bloedvolume in je slagaders schommelt mee met elke hartslag. Meer bloed betekent meer opgeslorpt groen licht, dus minder licht terug. De chip ziet zo een golvend signaal en telt de pieken: dat is je hartslag. Groen licht wordt gebruikt omdat hemoglobine het volgens Texas Instruments tot twintig keer sterker opslorpt dan infrarood licht.\n\n## Een voorbeeld\n\nGa je joggen in het Zoniënwoud of fiets je naar het werk, dan kijkt je horloge voortdurend naar dat lichtsignaal. Rustig wandelen geeft meestal een mooie, stabiele meting. Bij sprintjes of als het bandje losjes zit, schuift het horloge over je pols en raakt het lichtsignaal verstoord. Daarom zie je soms een vreemde piek die nergens op slaat.\n\n## Wat onderzoek zegt\n\nApple schrijft dat zijn horloge de hartslag berekent door de leds honderden keren per seconde te laten flitsen en de verandering in groen licht te meten. Tijdens het slapen kan de sensor ook infrarood licht gebruiken. Een technische studie van de Finse Aalto-universiteit wijst op de moeilijkheid: het nuttige hartslagsignaal is maar 0,1 tot 1 procent van het totale lichtsignaal. Beweging en omgevingslicht storen het meest. Fabrikanten combineren daarom meerdere leds en fotodiodes, en schakelen de led maar kort aan om stroom te sparen.\n\n## Nuance of misverstand\n\nHet horloge meet geen elektrische hartactiviteit zoals een ECG bij de dokter. Het meet een lichtsignaal van je bloedvolume en rekent daar een hartslag uit. Dat werkt in rust vaak goed, maar is minder nauwkeurig bij veel beweging. Een vreemde waarde is dus meestal een meetfout, geen hartprobleem. Heb je klachten, laat het dan medisch nakijken in plaats van op je pols te vertrouwen.\n\n## Wat je ermee doet\n\nDraag het horloge bij sport iets strakker, zodat het niet schuift. Maak de sensor af en toe schoon. Wil je heel precieze hartslagzones, gebruik dan een borstband, die de elektrische signalen van je hart meet.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"20\" y=\"40\" width=\"320\" height=\"30\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">horloge</text><rect x=\"150\" y=\"62\" width=\"16\" height=\"8\" fill=\"#06d6a0\"/><rect x=\"200\" y=\"62\" width=\"16\" height=\"8\" fill=\"#fff\"/><text x=\"158\" y=\"90\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">led</text><text x=\"208\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sensor</text><path d=\"M158 72 Q183 140 208 72\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"5 5\"><animate attributeName=\"stroke-dashoffset\" values=\"20;0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><ellipse cx=\"183\" cy=\"128\" rx=\"40\" ry=\"8\" fill=\"#ff6b9d\"><animate attributeName=\"ry\" values=\"6;11;6\" dur=\"1s\" repeatCount=\"indefinite\"/></ellipse><text x=\"240\" y=\"132\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">bloedvat</text><path d=\"M20 190 L80 190 L90 170 L100 200 L110 190 L180 190 L190 170 L200 200 L210 190 L280 190 L290 170 L300 200 L310 190 L340 190\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"400\" stroke-dashoffset=\"400\"><animate attributeName=\"stroke-dashoffset\" values=\"400;0\" dur=\"3s\" repeatCount=\"indefinite\"/></path><text x=\"20\" y=\"165\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">elke slag: meer bloed, minder licht terug</text><text x=\"180\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">huid</text></svg>",
+   "quiz": {
+    "q": "Waarom komt er bij elke hartslag minder groen licht terug naar de sensor?",
+    "o": [
+     "Omdat er dan meer bloed in de vaatjes zit dat groen licht opslorpt",
+     "Omdat je huid dan even donkerder kleurt",
+     "Omdat de led dan zwakker brandt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Apple Support: hartslag",
+     "u": "https://support.apple.com/en-ie/HT204666"
+    },
+    {
+     "t": "Texas Instruments: PPG",
+     "u": "https://www.ti.com/document-viewer/lit/html/SBAA564"
+    },
+    {
+     "t": "Aalto University",
+     "u": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/c1c0e41b-f9ce-44da-ad50-6767b296734e/content"
+    }
+   ],
+   "date": "2026-12-20T05:48:04Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Europa beboet TikTok met 1,91 miljard om eindeloos scrollen",
+   "body": "Op 17 december 2026 legde de Europese Commissie TikTok een boete van 1,91 miljard euro op onder de Digital Services Act. Het platform pakte de risico's van zijn verslavende ontwerp niet genoeg aan, vooral voor kinderen. TikTok moet onder meer het eindeloos scrollen uitschakelen, echte schermpauzes invoeren en minderjarigen 's nachts weren. TikTok gaat in beroep.",
+   "take": "Zet zelf een tijdslimiet in je apps en leg je gsm 's nachts buiten de slaapkamer: dan beslist niet de app wanneer je stopt.",
+   "deep": "## Hoe het werkt\n\nApps als TikTok zijn gebouwd om je zo lang mogelijk te laten kijken. Het eindeloos scrollen (infinite scroll) betekent dat er nooit een einde van de pagina komt: er is geen natuurlijk stopmoment. Autoplay start meteen de volgende video. Pushmeldingen lokken je terug. En een sterk gepersonaliseerd aanbevelingssysteem leert razendsnel welke filmpjes jou vasthouden. Samen maken die functies dat 'nog eentje' gemakkelijk een uur wordt. De Digital Services Act verplicht heel grote platformen om zulke risico's voor gebruikers, en zeker voor minderjarigen, zelf in te schatten en te beperken.\n\n## Een voorbeeld\n\nEen tiener in Gent opent om half elf 's avonds TikTok om 'even' te kijken. Er komt geen einde aan de feed, elke video start vanzelf, en het algoritme weet precies wat ze graag ziet. Om half één ligt ze nog wakker. Precies dat soort gebruik, tijdens schooltijd en slaapuren, noemt de Commissie als aandachtspunt.\n\n## Wat onderzoek zegt\n\nDe Commissie opende het onderzoek in februari 2024 en stelde in februari 2026 voorlopig vast dat TikToks ontwerp de regels schond. Op donderdag 17 december 2026 volgde de boete van 1,91 miljard euro, de grootste onder de DSA tot nu toe. Volgens de Commissie overtrad TikTok de artikels 34 en 35 over risicobeoordeling en risicobeperking. De bestaande schermtijd- en ouderlijk-toezichtfuncties verminderden de risico's volgens de Commissie niet genoeg. Echte oplossingen vragen aanpassingen aan de architectuur van de dienst zelf.\n\n## Nuance of misverstand\n\nDe boete is nog niet definitief: TikTok zegt het 'sterk oneens' te zijn en gaat in beroep bij de Europese rechtbanken. De Commissie publiceert haar volledige beslissing en bewijsmateriaal pas later. En een boete verbiedt sociale media niet: het gaat om specifieke ontwerpkeuzes, niet om de app als geheel. Andere platformen gebruiken dezelfde technieken, dus de uitspraak wordt wellicht een richtpunt.\n\n## Wat je ermee doet\n\nWacht niet op Brussel. Zet een dagelijkse limiet in je telefooninstellingen, schakel autoplay en overbodige meldingen uit, en spreek als gezin een vaste schermvrije tijd af voor het slapengaan.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"25\" width=\"80\" height=\"170\" rx=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><g><rect x=\"50\" y=\"40\" width=\"60\" height=\"40\" fill=\"#ff6b9d\" opacity=\"0.7\"/><rect x=\"50\" y=\"90\" width=\"60\" height=\"40\" fill=\"#06d6a0\" opacity=\"0.7\"/><rect x=\"50\" y=\"140\" width=\"60\" height=\"40\" fill=\"#ffd166\" opacity=\"0.7\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 10;0 -10\" dur=\"2s\" repeatCount=\"indefinite\"/></g><text x=\"80\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eindeloos scrollen</text><line x1=\"135\" y1=\"110\" x2=\"185\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M185 104 L195 110 L185 116 Z\" fill=\"#fff\"/><text x=\"275\" y=\"50\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">EU-boete</text><text x=\"275\" y=\"75\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">€ 1,91 miljard</text><text x=\"275\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">moet o.a.:</text><g opacity=\"0.3\"><text x=\"275\" y=\"132\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">scroll stoppen</text><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><text x=\"275\" y=\"154\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">schermpauzes</text><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><text x=\"275\" y=\"176\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nachtslot minderjarigen</text><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></g></svg>",
+   "quiz": {
+    "q": "Welke maatregel eist de Europese Commissie onder meer van TikTok?",
+    "o": [
+     "Een abonnementsprijs voor alle gebruikers",
+     "Het eindeloos scrollen uitschakelen",
+     "Alleen nog video's van maximaal tien seconden"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Europese Commissie (17 dec 2026)",
+     "u": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+    },
+    {
+     "t": "Euronews",
+     "u": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+    },
+    {
+     "t": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
+    }
+   ],
+   "date": "2026-12-20T05:48:04Z"
   }
  ],
  "dives": [
