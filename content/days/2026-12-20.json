@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:51:13Z",
+ "updated": "2026-12-20T05:52:05Z",
  "cards": [
   {
    "cat": "tech",
@@ -1492,6 +1492,38 @@
     }
    ],
    "date": "2026-12-20T05:51:13Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "ChatGPT adverteert met filmtrailers over gewone dagen",
+   "body": "Op 15 december 2026 bracht OpenAI 'Closing Day' uit, de tweede film in zijn ChatGPT-campagne 'Make a Day Do Anything'. Na 'School Day' uit november volgt een groep vrienden die de winkel willen kopen waar ze werken. De spots, gemaakt met bureau Isle of Any, imiteren filmtrailers. Kortere clips van 30 seconden tonen concrete functies.",
+   "take": "Maak je reclame, scheid dan twee taken: een verhaal dat je merk laat onthouden en korte boodschappen die tonen wat het product doet.",
+   "deep": "## Hoe het werkt\n\nDe campagne heeft twee lagen. De lange 'trailers' vertellen een verhaal over een hele dag waarin ChatGPT op de achtergrond meehelpt. Ze moeten vooral een gevoel en een plaats in het hoofd van kijkers opbouwen: dit is een hulp voor gewone mensen. Daarnaast zijn er clips van 30 seconden die telkens één cruciaal moment uitlichten en een concrete functie tonen. Die moeten mensen aanzetten om het nu te proberen. De campagne loopt via bioscoop, gewone en verbonden tv, online video, sociale media en samenwerkingen met makers. Volgens Marketing Dive wordt ze later uitgebreid om Dots te promoten, de assistent die deze maand uitkwam voor betalende ChatGPT Plus-gebruikers.\n\n## Een voorbeeld\n\nIn 'School Day' staat een werkende moeder aan de schoolpoort plots voor een gesloten school en gebruikt ze ChatGPT om haar dag te redden. In 'Closing Day' bereiden vrienden hun bod voor op de zaak waar ze werken en zetten ze met de chatbot hun pitch op poten. Het product staat nooit centraal: het verhaal gaat over mensen, en de chatbot is een helper in de marge.\n\n## Wat onderzoek zegt\n\nDe opsplitsing past bij een bekend inzicht uit marketingonderzoek. Les Binet en Peter Field analyseerden voor het Britse IPA honderden campagnes in de databank van het instituut en publiceerden in 2013 'The Long and the Short of It'. Gemiddeld werkten campagnes het best wanneer ongeveer 60 procent van het mediabudget naar merkopbouw op lange termijn ging en 40 procent naar activatie op korte termijn. Field benadrukt dat dit een gemiddelde over categorieën en merken is, geen vaste wet. ChatGPT's eerste grote merkcampagne liep in september 2025 en toonde alledaags gebruik, zoals recepten en roadtrips.\n\n## Nuance of misverstand\n\nWe weten niet hoe OpenAI zijn budget verdeelt, en of deze spots werken, is nog niet gemeten. Ook de 60/40-regel verschilt per sector en levensfase van een merk. En een reclame die een product als behulpzame vriend toont, zegt niets over hoe betrouwbaar de antwoorden van dat product zijn.\n\n## Wat je ermee doet\n\nKijk bij de volgende reclame die je ziet: wil ze dat je het merk onthoudt, of dat je nu iets doet? Werk je zelf aan communicatie voor een zaak of vereniging, plan dan beide sporen apart: een herkenbaar verhaal dat lang meegaat, en korte, concrete oproepen die je kunt meten.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Make a Day Do Anything</text><rect x=\"30\" y=\"50\" width=\"130\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"95\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">School Day</text><text x=\"95\" y=\"90\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">november</text><rect x=\"200\" y=\"50\" width=\"130\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.3;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"265\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Closing Day</text><text x=\"265\" y=\"90\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">15 december</text><line x1=\"162\" y1=\"75\" x2=\"192\" y2=\"75\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M192 70 L200 75 L192 80 Z\" fill=\"#fff\"/><text x=\"30\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">trailer: merk bouwen</text><text x=\"30\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">30 s: functies tonen</text><rect x=\"160\" y=\"124\" width=\"0\" height=\"16\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;150;150\" keyTimes=\"0;0.5;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><rect x=\"160\" y=\"164\" width=\"0\" height=\"16\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"0;100;100\" keyTimes=\"0;0.5;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"208\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gemiddeld optimum: ca. 60/40</text></svg>",
+   "quiz": {
+    "q": "Welke vorm imiteren de nieuwe ChatGPT-spots?",
+    "o": [
+     "Filmtrailers",
+     "Nieuwsuitzendingen",
+     "Tekenfilms"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Adweek (15 dec 2026)",
+     "u": "https://www.adweek.com/creativity/openais-new-ads-turn-a-single-day-into-a-movie-trailer-to-humanize-chatgpt/"
+    },
+    {
+     "t": "Marketing Dive (dec 2026)",
+     "u": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/"
+    },
+    {
+     "t": "IPA: Binet & Field",
+     "u": "https://ipa.co.uk/knowledge/ipa-blog/the-next-chapter-for-the-long-and-the-short-of-it/"
+    }
+   ],
+   "date": "2026-12-20T05:52:05Z"
   }
  ],
  "dives": [
