@@ -1,6 +1,275 @@
 {
- "updated": "2026-12-20T05:40:50Z",
- "cards": [],
+ "updated": "2026-12-20T05:46:35Z",
+ "cards": [
+  {
+   "cat": "tech",
+   "title": "Je printer mengt geen kleuren, hij haalt licht weg",
+   "body": "Een scherm maakt kleur door licht uit te zenden (RGB). Een printer doet het omgekeerde: cyaan, magenta en gele inkt slorpen elk een deel van het witte licht op dat het papier terugkaatst. Tussentinten maakt hij met piepkleine puntjes in wisselende grootte en afstand. Omdat drie inkten samen geen diep zwart geven, is er een vierde: K.",
+   "take": "Print je een tekst, zet dan 'alleen zwart' of 'grijswaarden' aan: zo verbruik je geen kleureninkt aan letters.",
+   "deep": "## Hoe het werkt\n\nWit papier kaatst bijna al het licht terug dat erop valt. Inkt werkt als een filter erbovenop. Cyaan slorpt vooral rood licht op, magenta vooral groen en geel vooral blauw. Wat overblijft, kaatst terug naar je oog. Daarom heet dit subtractieve kleurmenging: elke inktlaag haalt iets weg. Een scherm werkt additief: rode, groene en blauwe lichtjes tellen samen op tot wit.\n\nEen printer heeft maar een paar inkten en kan geen 'halve' druppel cyaan leggen. Hij werkt met halftonen of rastering: hij strooit kleine puntjes en varieert hun grootte en tussenafstand. Van op leesafstand ziet je oog de puntjes niet meer apart en mengt het ze tot één tint. Groen ontstaat zo uit een patroon van gele en cyane puntjes.\n\n## Een voorbeeld\n\nPrint thuis een kleurenfoto van een weide en bekijk die met een vergrootglas. Het egale groen valt uiteen in een zee van gele en blauwgroene stipjes, met hier en daar magenta of zwart voor de schaduwen. Dezelfde truc zie je in de kleurenpagina's van een krant of een folder van de supermarkt.\n\n## Wat onderzoek zegt\n\nHet Rochester Institute of Technology (RIT) legt uit dat CMY-inkten samen in theorie zwart zouden moeten geven, maar dat 'procesmatig' zwart in de praktijk zelden donker genoeg is en vaak een rode of groene zweem heeft. Daarom voegen fabrikanten een vierde inkt toe: zwart, de K in CMYK. Die geeft scherpere letters en lijnen en is goedkoper dan drie kleurinkten over elkaar. Voor extra diepe zwarte vlakken combineren drukkers soms kleurinkt met zwart, 'rich black'.\n\n## Nuance of misverstand\n\nDe K wordt meestal verklaard als 'key', de sleutelplaat in de drukkerij die de contouren en details droeg. Die verklaring is gangbaar, maar bronnen verschillen er licht over. En een printer kan nooit alle kleuren tonen die je scherm laat zien: sommige felle RGB-kleuren vallen buiten wat inkt op papier kan halen. Daarom ziet een print er vaak doffer uit dan het beeld op je laptop.\n\n## Wat je ermee doet\n\nPrint teksten in 'alleen zwart' en spaar zo je kleurpatronen. Wil je een foto mooi afdrukken, verwacht dan geen schermkleuren en kies glanzend fotopapier. Maak je een affiche voor een drukkerij, vraag dan of ze een CMYK-bestand willen: dan zie je zelf al vooraf welke kleuren minder fel uitvallen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"110\" cy=\"95\" r=\"42\" fill=\"rgba(6,214,160,0.35)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"cx\" values=\"80;110;110;80\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"160\" cy=\"95\" r=\"42\" fill=\"rgba(255,107,157,0.35)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"cx\" values=\"190;160;160;190\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"135\" cy=\"135\" r=\"42\" fill=\"rgba(255,209,102,0.35)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"cy\" values=\"165;135;135;165\" keyTimes=\"0;0.4;0.8;1\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><text x=\"20\" y=\"25\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">cyaan</text><text x=\"205\" y=\"25\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">magenta</text><text x=\"110\" y=\"212\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">geel</text><text x=\"245\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">elke inkt slorpt</text><text x=\"245\" y=\"86\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">een deel van</text><text x=\"245\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">het licht op</text><text x=\"245\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">samen: donker,</text><text x=\"245\" y=\"156\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">maar geen echt</text><text x=\"245\" y=\"172\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">zwart → K-inkt</text></svg>",
+   "quiz": {
+    "q": "Waarom hebben de meeste kleurenprinters een aparte zwarte inkt?",
+    "o": [
+     "Omdat cyaan, magenta en geel samen geen echt diep zwart geven",
+     "Omdat zwarte inkt licht uitzendt zoals een scherm",
+     "Omdat de printer anders geen wit kan maken"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "RIT – Illustrated Glossary: Printing Colors",
+     "u": "https://www.rit.edu/ipi/dp3/illustrated-glossary-printing-colors"
+    },
+    {
+     "t": "RIT – Digital Printer Colors",
+     "u": "https://www.rit.edu/ipi/dp3/newsletter-archive/v27/digital-printer-colors"
+    }
+   ],
+   "date": "2026-12-20T05:46:35Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een tl-lamp maakt eerst onzichtbaar licht",
+   "body": "In een tl-buis zit kwikdamp onder lage druk. Elektronen botsen op kwikatomen, die vooral ultraviolet licht van 254 nanometer uitstralen: onzichtbaar. Een poederlaag aan de binnenkant, de fosfor, zet dat UV om in zichtbaar licht. Een ballast houdt de stroom in toom. Wegens het kwik mogen T5- en T8-buizen sinds eind augustus 2023 niet meer in de EU gemaakt worden.",
+   "take": "Gaat een oude tl-buis stuk, breng hem naar het containerpark: er zit kwik in. Vervang hem door een led-buis.",
+   "deep": "## Hoe het werkt\n\nEen tl-lamp is een glazen buis met aan elk uiteinde een elektrode. Binnenin zit een beetje kwikdamp onder lage druk, ver onder de luchtdruk buiten. Zet je de lamp aan, dan loopt er een elektrische ontlading door het gas: elektronen schieten door de buis en botsen op kwikatomen. Die raken daardoor 'aangeslagen' en geven hun extra energie af als ultraviolet licht, vooral op 254 nanometer en een beetje op 185 nanometer. Dat zie je niet. De binnenkant van het glas is bedekt met een fosforpoeder. Raakt UV dat poeder, dan zendt het zichtbaar licht uit: fluorescentie, vandaar de naam fluorescentielamp.\n\nEr is nog een probleem. Zodra het gas geleidt, daalt de weerstand terwijl de stroom stijgt. Zonder rem zou de stroom blijven oplopen tot de lamp stukgaat. Daarom zit er een ballast voor de buis: een onderdeel dat de lamp eerst helpt ontsteken en daarna de stroom begrenst.\n\n## Een voorbeeld\n\nDenk aan de lange buizen boven in een klaslokaal, een garage of een parkeergarage. Het lichte flikkeren en zoemen bij het aanslaan kwam van die opstart met ballast en starter. Of het licht 'koud' of 'warm' oogde, hing af van het mengsel fosforpoeders dat de fabrikant koos.\n\n## Wat onderzoek zegt\n\nHet fysica-naslagwerk HyperPhysics (Georgia State University) en een cursus van Penn State beschrijven het mechanisme: kwikdamp onder lage druk, UV dat vooral op 254 nanometer uitkomt, en een fosforlaag die dat UV omzet. Ook staat er dat de ballast nodig is omdat de ontlading anders steeds meer stroom zou trekken. Door verschillende fosformengsels te combineren, kunnen fabrikanten de kleur van het licht sturen. In de EU geldt via de RoHS-richtlijn een verbod op het maken en invoeren van lineaire T5- en T8-buizen sinds eind augustus 2023, vanwege het kwik. Bestaande voorraad mocht nog verkocht worden.\n\n## Nuance of misverstand\n\nEen tl-lamp is geen 'neonlamp'. Dat er kwik in zit, maakt een heel gebleven buis niet gevaarlijk in gebruik. Het risico zit bij breuk en bij afval dat niet apart wordt ingezameld.\n\n## Wat je ermee doet\n\nHeb je nog tl-buizen, vervang ze bij een defect door led-buizen. Let op: bij sommige armaturen moet de ballast eruit of overbrugd worden, lees dus de handleiding van de led-buis. Breek een tl-buis, verlucht dan de kamer en veeg de scherven voorzichtig op in plaats van te stofzuigen. Lege buizen horen in het containerpark.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"40\" y=\"85\" width=\"290\" height=\"50\" rx=\"25\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"44\" y=\"89\" width=\"282\" height=\"42\" rx=\"21\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M60 110 L310 110\" dur=\"2.5s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#06d6a0\"><animateMotion path=\"M60 110 L310 110\" dur=\"2.5s\" begin=\"1.25s\" repeatCount=\"indefinite\"/></circle><g opacity=\"0\"><line x1=\"185\" y1=\"85\" x2=\"185\" y2=\"55\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M180 58 L185 48 L190 58 Z\" fill=\"#ffd166\"/><line x1=\"135\" y1=\"85\" x2=\"135\" y2=\"55\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M130 58 L135 48 L140 58 Z\" fill=\"#ffd166\"/><line x1=\"235\" y1=\"85\" x2=\"235\" y2=\"55\" stroke=\"#ffd166\" stroke-width=\"2\"/><path d=\"M230 58 L235 48 L240 58 Z\" fill=\"#ffd166\"/><animate attributeName=\"opacity\" values=\"0;1;1;0\" keyTimes=\"0;0.3;0.8;1\" dur=\"4s\" repeatCount=\"indefinite\"/></g><text x=\"20\" y=\"30\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">2. fosforlaag maakt van UV zichtbaar licht</text><text x=\"40\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">1. elektronen botsen op kwikatomen → UV</text><rect x=\"20\" y=\"180\" width=\"70\" height=\"26\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"55\" y=\"198\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ballast</text><text x=\"100\" y=\"198\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">3. houdt de stroom in toom</text></svg>",
+   "quiz": {
+    "q": "Wat doet het witte poeder aan de binnenkant van een tl-buis?",
+    "o": [
+     "Het geleidt de stroom tussen de twee uiteinden",
+     "Het houdt het kwik vloeibaar",
+     "Het zet onzichtbaar UV-licht om in zichtbaar licht"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "HyperPhysics – Fluorescent Lighting",
+     "u": "https://hyperphysics.gsu.edu/hbase/electric/lighting.html"
+    },
+    {
+     "t": "Penn State – Fluorescent Bulbs",
+     "u": "https://courses.ems.psu.edu/egee102/node/2365"
+    },
+    {
+     "t": "ERCO – T5/T8 fluorescent lamp ban",
+     "u": "https://www.erco.com/en/service/t5-t8-fluorescent-lamp-ban-7867/"
+    }
+   ],
+   "date": "2026-12-20T05:46:35Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Wat al lang meegaat, gaat vaak nog lang mee",
+   "body": "Het Lindy-effect zegt: voor dingen die niet verouderen zoals een lichaam, zoals boeken, ideeën en technieken, voorspelt een lange levensduur tot nu toe een lange toekomst. Nassim Taleb maakte het in 2012 populair in Antifragile: een boek dat al honderd jaar gedrukt wordt, blijft dat vermoedelijk nog zowat honderd jaar. Het is een vuistregel, geen wet.",
+   "take": "Twijfel je tussen een hippe nieuwe methode en een beproefde, geef de oude het voordeel van de twijfel tot de nieuwe zich bewijst.",
+   "deep": "## Hoe het werkt\n\nBij mensen werkt leeftijd omgekeerd: hoe ouder je bent, hoe korter je verwachte resterende leven. Bij dingen zonder ingebouwde vervaldatum kan het andersom liggen. Een boek, een recept of een gewoonte die al lang overleeft, heeft al veel 'tests' doorstaan: smaakwisselingen, nieuwe technologie, concurrentie. Elke dag dat het blijft bestaan, is een beetje bewijs dat het iets goeds heeft. Dus schuift de verwachte toekomst mee op met de leeftijd.\n\n## Een voorbeeld\n\nJe kunt kiezen tussen een productiviteitsapp die vorig jaar gelanceerd werd en een papieren agenda. De papieren agenda bestaat al generaties en heeft al talloze 'revoluties' overleefd. Volgens Lindy is de kans groter dat die over tien jaar nog bestaat dan dat de app er dan nog is. Hetzelfde geldt voor klassiekers in de bib versus de bestseller van deze maand.\n\n## Wat onderzoek zegt\n\nDe naam komt van Lindy's, een deli in New York. Albert Goldman schreef op 13 juni 1964 in The New Republic een column 'Lindy's Law' over hoe lang komieken het volhouden, als half spottend verhaal van de vaste klanten daar. Wiskundige Benoît Mandelbrot gaf de term later een wiskundige vorm, en Nassim Taleb breidde het idee in Antifragile (2012) uit tot alles wat niet natuurlijk veroudert. Astrofysicus J. Richard Gott stond in 1969 aan de Berlijnse Muur, toen acht jaar oud. Hij redeneerde dat zijn bezoek geen bijzonder moment was en schatte met 50 procent zekerheid dat de muur nog 2,67 tot 24 jaar zou staan. In november 1989 viel hij. Gott publiceerde die methode in 1993 in Nature. Filosoof Toby Ord (Oxford) liet in 2023 zien dat het Lindy-effect wiskundig kan ontstaan zelfs als het risico op 'sterven' constant is, zolang je niet weet hoe groot dat risico is.\n\n## Nuance of misverstand\n\nLindy is een ruwe schatter die gemiddeld werkt, geen ijzeren wet. Natuurkundige Carlton Caves en anderen bekritiseerden de regel van Gott: er zit een kern van waarheid in, maar hij voorspelt niet alles. Bovendien geldt het niet voor dingen met een natuurlijke levensduur, zoals mensen, auto's of je smartphonebatterij. En opgelet: Goldmans oorspronkelijke column ging eerder over komieken die zichzelf opgebruiken door te veel op tv te komen. De positieve versie die we nu kennen, kwam later.\n\n## Wat je ermee doet\n\nGebruik Lindy als tiebreaker, niet als dogma. Lees naast nieuwe titels af en toe een boek dat al decennia herdrukt wordt. Bouw je werk op tools en formaten die al lang bestaan, zoals platte tekst, pdf of e-mail, en test nieuwe tools eerst klein.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"25\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">verleden</text><text x=\"200\" y=\"25\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">verwachte toekomst</text><text x=\"20\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">boek, 2 jaar</text><rect x=\"110\" y=\"58\" width=\"10\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"58\" width=\"10\" height=\"16\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;10;10\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"20\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">boek, 50 jaar</text><rect x=\"110\" y=\"108\" width=\"40\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"108\" width=\"40\" height=\"16\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;40;40\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"20\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">boek, 150 jaar</text><rect x=\"110\" y=\"158\" width=\"80\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"158\" width=\"140\" height=\"16\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"0;140;140\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"20\" y=\"208\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">vuistregel: hoe ouder, hoe langer nog te gaan</text></svg>",
+   "quiz": {
+    "q": "Voor welk van deze dingen geldt het Lindy-effect NIET?",
+    "o": [
+     "Een mens van 90 jaar",
+     "Een boek dat al 100 jaar herdrukt wordt",
+     "Een spreekwoord dat al eeuwen bestaat"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "John D. Cook – The Lindy effect",
+     "u": "https://www.johndcook.com/blog/2012/12/17/the-lindy-effect/"
+    },
+    {
+     "t": "Ohio State – Gott: How to predict everything",
+     "u": "https://www.asc.ohio-state.edu/kagan.1/AS1138/Lectures/GottIII.html"
+    },
+    {
+     "t": "Wikipedia – Lindy effect",
+     "u": "https://en.wikipedia.org/wiki/Lindy_effect"
+    }
+   ],
+   "date": "2026-12-20T05:46:35Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Chauvinisme draagt de naam van een wellicht verzonnen soldaat",
+   "body": "'Chauvinisme' verwijst naar Nicolas Chauvin, een Franse soldaat die Napoleon blind bleef vereren. Alleen: historici vonden geen enkel spoor dat hij echt bestond. Hij werd vooral bekend als figuur in het toneelstuk La Cocarde tricolore van de gebroeders Cogniard. Het woord ontstond in de jaren 1830 en schoof later op naar 'overdreven vaderlandsliefde' en daarna 'mannelijk chauvinisme'.",
+   "take": "Hoor je 'chauvinistisch', vraag je dan af welke betekenis bedoeld wordt: blinde trots op je land of club, of neerkijken op vrouwen?",
+   "deep": "## Hoe het werkt\n\nWoorden die van een persoonsnaam komen, heten eponiemen. Bij 'chauvinisme' gebeurde dat in stappen. Eerst was Chauvin een type: de oud-soldaat die na de val van Napoleon met overdreven ijver de keizer bleef verheerlijken. Toneelschrijvers en liedjesmakers voerden zo'n figuur graag op als grappige opschepper. Toen het publiek het type herkende, werd de naam een woord voor de houding. Daarna verbreedde de betekenis naar elke vorm van blinde, overdreven trots op de eigen groep.\n\n## Een voorbeeld\n\nWie zegt dat een supporter 'chauvinistisch' reageert omdat elke scheidsrechtersbeslissing tegen de Rode Duivels per definitie fout is, gebruikt de oudste betekenislijn: overdreven trots op het eigen kamp. Wie spreekt over een 'chauvinistische' collega die vrouwen geen leidinggevende functie gunt, gebruikt de jongere betekenis, een verkorting van 'mannelijk chauvinisme'.\n\n## Wat onderzoek zegt\n\nHistorisch onderzoek heeft geen biografische gegevens van een echte Nicolas Chauvin opgeleverd. De historicus Gérard Puymège concludeerde in zijn studie 'Chauvin, le soldat-laboureur' dat Chauvin een legende was, gevormd onder de Restauratie en de Julimonarchie door zangers, vaudevilleschrijvers en historici. Hij vergeleek de figuur met de 'alazon', de opschepper uit de oude Griekse komedie. Het toneelstuk La Cocarde tricolore van de broers Cogniard maakte Chauvin populair als ultrapatriottische jonge soldaat die Napoleon lang na diens nederlaag bleef aanbidden. Etymologische bronnen dateren het woord in de jaren 1830, eerst over veteranen van Napoleon, later breder.\n\n## Nuance of misverstand\n\nOp veel websites lees je een precieze levensloop: geboren in Rochefort, zeventien keer gewond, een eresabel van Napoleon zelf. Daar is geen bewijs voor. Het zijn details die bij de legende horen. Het is dus juist om te zeggen dat het woord naar Chauvin verwijst, maar niet dat hij aantoonbaar heeft geleefd. Ook is 'mannelijk chauvinisme' geen oorspronkelijke betekenis: die kwam pas veel later.\n\n## Wat je ermee doet\n\nKijk bij een woord dat op een naam teruggaat even na of die persoon echt bestond: het is een leuke check op 'te mooi om waar te zijn'-verhalen. En gebruik 'chauvinistisch' met de juiste context, zodat je lezer weet of je het over vaderlandsliefde of over seksisme hebt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">hoe 'chauvinisme' van betekenis wisselde</text><g opacity=\"0.25\"><rect x=\"15\" y=\"70\" width=\"100\" height=\"54\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"65\" y=\"93\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">jaren 1830</text><text x=\"65\" y=\"111\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">toneelfiguur</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.85;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><line x1=\"117\" y1=\"97\" x2=\"128\" y2=\"97\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M127 92 L135 97 L127 102 Z\" fill=\"#fff\"/><g opacity=\"0.25\"><rect x=\"137\" y=\"70\" width=\"95\" height=\"54\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"184\" y=\"93\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">daarna</text><text x=\"184\" y=\"111\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">blinde trots</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.85;1\" dur=\"6s\" begin=\"2s\" repeatCount=\"indefinite\"/></g><line x1=\"234\" y1=\"97\" x2=\"244\" y2=\"97\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M243 92 L251 97 L243 102 Z\" fill=\"#fff\"/><g opacity=\"0.25\"><rect x=\"253\" y=\"70\" width=\"95\" height=\"54\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"300\" y=\"93\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">20e eeuw</text><text x=\"300\" y=\"111\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">seksisme</text><animate attributeName=\"opacity\" values=\"0.25;1;1;0.25\" keyTimes=\"0;0.15;0.85;1\" dur=\"6s\" begin=\"4s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">de soldaat zelf bestond wellicht nooit</text></svg>",
+   "quiz": {
+    "q": "Wat weten historici met zekerheid over de soldaat Nicolas Chauvin?",
+    "o": [
+     "Hij werd zeventien keer gewond onder Napoleon",
+     "Er is geen bewijs dat hij echt bestond",
+     "Hij schreef zelf het toneelstuk over zichzelf"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wordorigins.org – Chauvinism",
+     "u": "https://www.wordorigins.org/big-list-entries/chauvinism"
+    },
+    {
+     "t": "Wikipedia – Nicolas Chauvin",
+     "u": "https://en.wikipedia.org/wiki/Nicolas_Chauvin"
+    }
+   ],
+   "date": "2026-12-20T05:46:35Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Dit vaste materiaal bestaat voor 99,8 procent uit niets",
+   "body": "Aerogel is een gel waarvan de vloeistof vervangen is door gas, zonder dat het skelet inzakt. Samuel Kistler beschreef het in 1931 in Nature. NASA's sonde Stardust ving er in 2004 kometenstof mee: korrels van zo'n 6 kilometer per seconde remden af in silica-aerogel die voor 99,8 procent uit lege ruimte bestaat. Op 15 januari 2006 landde de capsule.",
+   "take": "Zie je 'aerogel' in een winterjas of isolatieplaat staan: het luchtige skelet remt warmteverlies, net zoals het kometenstof afremde.",
+   "deep": "## Hoe het werkt\n\nEen gel, zoals pudding of gelatine, is een los netwerk van vaste deeltjes met vloeistof ertussen. Laat je die vloeistof gewoon verdampen, dan trekt het netwerk samen en zakt het in. De truc van aerogel is de vloeistof eruit halen zonder dat dat gebeurt, bijvoorbeeld door ze eerst onder hoge druk en temperatuur in een toestand te brengen waarin vloeistof en gas niet meer verschillen. Wat overblijft, is een fijn, sponsachtig skelet van bijvoorbeeld silica, vol minuscule holtes. Het ziet eruit als bevroren rook.\n\nOmdat het skelet zo dun en vertakt is, kan warmte er nauwelijks door, en een snel deeltje dat erin vliegt, botst tegen steeds meer draadjes en remt geleidelijk af in plaats van te verpulveren.\n\n## Een voorbeeld\n\nStel je een stofkorrel voor die met zes kilometer per seconde, sneller dan een kogel, op een plaat staal slaat: die verdampt. Schiet dezelfde korrel in aerogel, dan boort hij een wortelvormig tunneltje en blijft achteraan steken, nog grotendeels intact. Zo konden onderzoekers echte kometenkorrels onder de microscoop leggen.\n\n## Wat onderzoek zegt\n\nVolgens de American Physical Society publiceerde Samuel Kistler zijn aerogelexperimenten op 16 mei 1931 in Nature. Tot 2012 hield silica-aerogel het Guinness-record van vaste stof met de laagste dichtheid. NASA's Jet Propulsion Laboratory maakte de aerogel voor de Stardust-missie; NASA beschrijft het als een silicastof waarvan 99,8 procent van het volume lege ruimte is. Stardust vloog op 2 januari 2004 langs komeet Wild 2 met ongeveer 6,1 kilometer per seconde. NASA-onderzoekers schrijven dat duizenden deeltjes werden gevangen, meestal kleiner dan 10 micrometer, met typische wortelvormige sporen. De capsule landde op 15 januari 2006 in Utah.\n\n## Nuance of misverstand\n\n'Het lichtste vaste materiaal ter wereld' klopt niet meer: sinds 2012 zijn er nog lichtere materialen gemaakt. Ook is aerogel geen gas: het is een vaste stof met heel veel lucht in de holtes.\n\n## Wat je ermee doet\n\nKom je aerogel tegen in isolatie of kledij, weet dan dat het werkt door stilstaande lucht in piepkleine poriën vast te zetten. Hetzelfde principe zit, veel grover, in dubbel glas, wol en donsjassen: stilstaande lucht is een goede isolator.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"150\" y=\"50\" width=\"190\" height=\"120\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"245\" y=\"40\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">aerogel: 99,8% leegte</text><path d=\"M150 110 L270 104 L270 116 Z\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M20 110 L150 110 L270 110\" keyPoints=\"0;0.52;1;1\" keyTimes=\"0;0.25;0.75;1\" calcMode=\"linear\" dur=\"5s\" repeatCount=\"indefinite\"/></circle><text x=\"20\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">stofkorrel</text><text x=\"20\" y=\"135\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">± 6 km/s</text><text x=\"160\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">remt af: wortelvormig spoor</text></svg>",
+   "quiz": {
+    "q": "Waarom bleven de kometenkorrels van Stardust grotendeels heel?",
+    "o": [
+     "Omdat ze bevroren waren in ijs",
+     "Omdat de sonde bijna stilstond bij de komeet",
+     "Omdat ze geleidelijk afremden in het luchtige aerogel"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "APS News – First aerogel (1931)",
+     "u": "https://www.aps.org/apsnews/2021/05/publication-creation-first-aerogel"
+    },
+    {
+     "t": "NASA – Stardust aerogel",
+     "u": "https://solarsystem.nasa.gov/stardust/tech/aerogel"
+    },
+    {
+     "t": "NASA NTRS – The Stardust Sample Return Mission",
+     "u": "https://ntrs.nasa.gov/citations/20070011617"
+    }
+   ],
+   "date": "2026-12-20T05:46:35Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "De Post-it begon als lijm die niet goed plakte",
+   "body": "In 1968 zocht 3M-chemicus Spencer Silver een sterke lijm, maar hij vond een zwakke die je kon losmaken en opnieuw kleven. Pas in 1974 dacht collega Art Fry eraan om er bladwijzers voor zijn liedboek in het kerkkoor mee te maken. Een test in 1977 floptte; na gratis stalen in Boise volgde in 1980 verkoop in heel de VS.",
+   "take": "Leg een 'mislukt' resultaat niet weg: noteer wat het wél doet. Iemand anders heeft er misschien net een probleem voor.",
+   "deep": "## Hoe het werkt\n\nEen gewone lijm hecht stevig en blijvend. Silvers lijm hechtte maar licht. Een blaadje kleefde wel, maar liet zich zonder scheuren lostrekken en opnieuw plakken. Als lijm voor de luchtvaart, waarvoor Silver eigenlijk werkte, was dat waardeloos. Voor een herbruikbaar briefje was het ideaal. Het probleem was alleen dat niemand dat briefje nog had bedacht.\n\n## Een voorbeeld\n\nSilver deelde jarenlang zijn 'oplossing zonder probleem' binnen 3M. Art Fry zong in een kerkkoor en ergerde zich aan papiertjes die uit zijn liedboek vielen. Met Silvers lijm bleven zijn bladwijzers zitten zonder de bladzijden te beschadigen. Vandaag hangen dezelfde gele blaadjes op elk bureau, scherm en koelkastdeur, van Kortrijk tot Hasselt.\n\n## Wat onderzoek zegt\n\nVolgens het Lemelson Center van MIT en de encyclopedie MNopedia van de Minnesota Historical Society ontwikkelde Silver de lijm in 1968 bij 3M's Central Research Labs. 3M zelf dateert Fry's bladwijzeridee in 1974. In 1977 testte 3M het product als 'Press 'n Peel' in vier steden, met tegenvallende resultaten. In 1978 volgde de 'Boise Blitz': in de Amerikaanse stad Boise deelde 3M massaal stalen uit, met demonstraties en reclame. Zowat 90 procent van wie het product uitprobeerde, zei het te willen kopen. In 1980 gingen de briefjes, intussen Post-it Notes genoemd, nationaal in de verkoop. Fry en Silver werden in 2010 opgenomen in de Amerikaanse National Inventors Hall of Fame.\n\n## Nuance of misverstand\n\nHet verhaal wordt vaak verteld als 'een toevallige uitvinding'. Toeval speelde mee, maar het duurde twaalf jaar en vroeg veel koppig werk: Silver bleef de lijm promoten, Fry ontwikkelde het product en 3M moest na een flop nog een tweede marktpoging wagen. Bronnen verschillen ook lichtjes over de jaartallen: sommige noemen 1969 voor de lijm of 1973 voor Fry's idee.\n\n## Wat je ermee doet\n\nBewaar mislukte ideeën in een lijstje 'werkt niet voor X, maar wel voor...'. Vertel collega's over wat je vond, ook als je het nut nog niet ziet. En als een eerste test van je project floppt, kijk dan of mensen het product echt hebben kunnen proberen: in Boise maakte net dat het verschil.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"20\" y1=\"110\" x2=\"340\" y2=\"110\" stroke=\"#fff\" stroke-width=\"2\"/><g opacity=\"0.3\"><circle cx=\"40\" cy=\"110\" r=\"8\" fill=\"#ffd166\"/><text x=\"40\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1968</text><text x=\"40\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zwakke lijm</text><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.9;1\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><circle cx=\"110\" cy=\"110\" r=\"8\" fill=\"#ffd166\"/><text x=\"110\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1974</text><text x=\"110\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bladwijzer</text><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.9;1\" dur=\"8s\" begin=\"1s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><circle cx=\"180\" cy=\"110\" r=\"8\" fill=\"#ffd166\"/><text x=\"180\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1977</text><text x=\"180\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">flop-test</text><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.9;1\" dur=\"8s\" begin=\"2s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><circle cx=\"250\" cy=\"110\" r=\"8\" fill=\"#ffd166\"/><text x=\"250\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1978</text><text x=\"250\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Boise</text><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.9;1\" dur=\"8s\" begin=\"3s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.3\"><circle cx=\"320\" cy=\"110\" r=\"8\" fill=\"#ffd166\"/><text x=\"320\" y=\"90\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1980</text><text x=\"320\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">overal</text><animate attributeName=\"opacity\" values=\"0.3;1;1;0.3\" keyTimes=\"0;0.1;0.9;1\" dur=\"8s\" begin=\"4s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">12 jaar van labo-'mislukking' tot winkelrek</text></svg>",
+   "quiz": {
+    "q": "Waarom floptte de eerste markttest in 1977 vermoedelijk, terwijl Boise in 1978 lukte?",
+    "o": [
+     "De lijm was in 1977 nog te sterk",
+     "In 1977 heette het product al Post-it",
+     "In Boise konden mensen het eerst gratis uitproberen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Lemelson Center MIT – Art Fry & Spencer Silver",
+     "u": "https://lemelson.mit.edu/resources/art-fry-spencer-silver"
+    },
+    {
+     "t": "MNopedia – Post-it Notes",
+     "u": "https://www.mnopedia.org/thing/post-it-notes"
+    },
+    {
+     "t": "Post-it – History Timeline",
+     "u": "https://post-it.com/3M/en_US/post-it/contact-us/about-us/"
+    }
+   ],
+   "date": "2026-12-20T05:46:35Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Vitamine C voorkomt geen verkoudheid, op één groep na",
+   "body": "Een Cochrane-overzicht van Harri Hemilä en Elizabeth Chalker (2013) bundelde 29 vergelijkingen met 11.306 deelnemers. Wie dagelijks vitamine C nam, werd niet minder vaak verkouden. Wel duurde een verkoudheid bij volwassenen 8 procent korter en bij kinderen 14 procent. Bij marathonlopers, skiërs en soldaten in extreme kou halveerde het risico. Pas starten bij de eerste klachten hielp niet duidelijk.",
+   "take": "Slik geen extra vitamine C zodra je neus begint te lopen: dat effect is niet aangetoond. Eet gewoon dagelijks fruit en groenten.",
+   "deep": "## Hoe het werkt\n\nVitamine C is een antioxidant en speelt een rol in het afweersysteem. Je lichaam kan het niet zelf maken, dus je haalt het uit voeding zoals paprika, kiwi, sinaasappels en kolen. De vraag is dus niet of je vitamine C nodig hebt, maar of supplementen bovenop een gewone voeding iets toevoegen tegen een verkoudheid.\n\n## Een voorbeeld\n\nEen collega neemt de hele winter elke ochtend een bruistablet vitamine C 'tegen de griep en verkoudheid'. Volgens het onderzoek wordt hij daardoor niet minder vaak ziek dan jij. Als hij wel verkouden wordt, duurt het gemiddeld een klein beetje korter: bij een verkoudheid van een week gaat het om ruwweg een halve dag.\n\n## Wat onderzoek zegt\n\nDe Cochrane-review van Hemilä en Chalker (2013) is een samenvatting van gecontroleerde studies. Voor de kans om verkouden te worden, waren er 29 vergelijkingen met samen 11.306 deelnemers. In de algemene bevolking was het verschil verwaarloosbaar: een relatief risico van 0,97. In vijf studies met 598 marathonlopers, skiërs en soldaten op oefening in subarctische omstandigheden was dat 0,48: het risico werd ongeveer gehalveerd. Voor de duur keken de auteurs naar 31 vergelijkingen met 9.745 verkoudheden: bij regelmatig gebruik daalde de duur met 8 procent bij volwassenen en 14 procent bij kinderen. Studies waarin mensen pas na de eerste symptomen vitamine C begonnen te nemen, toonden geen consequent effect op duur of ernst.\n\n## Nuance of misverstand\n\n'Vitamine C werkt niet' is te kort door de bocht, maar 'vitamine C beschermt je tegen verkoudheid' is een mythe voor de meeste mensen. Het kleine effect op de duur geldt bij regelmatig gebruik, niet bij een snelle kuur achteraf. Het effect bij zware fysieke belasting gaat over een specifieke groep en zegt weinig over iemand met een kantoorjob.\n\n## Wat je ermee doet\n\nHaal je vitamine C uit voeding: een paprika of twee kiwi's leveren al veel. Train je voor een marathon of ga je op winterexpeditie, dan kan het zinvol zijn om met je arts over een supplement te praten. Voor de rest: was je handen, slaap genoeg en verwacht van bruistabletten geen wonderen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"28\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">elke dag vitamine C, vooraf genomen:</text><text x=\"20\" y=\"63\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">duur, volwassene</text><rect x=\"150\" y=\"50\" width=\"180\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"150\" y=\"50\" width=\"180\" height=\"16\" fill=\"#06d6a0\"><animate attributeName=\"width\" values=\"180;166;166;180\" keyTimes=\"0;0.4;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"150\" y=\"85\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">8% korter</text><text x=\"20\" y=\"113\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">duur, kind</text><rect x=\"150\" y=\"100\" width=\"180\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"150\" y=\"100\" width=\"180\" height=\"16\" fill=\"#ffd166\"><animate attributeName=\"width\" values=\"180;155;155;180\" keyTimes=\"0;0.4;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"150\" y=\"135\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">14% korter</text><text x=\"20\" y=\"163\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">kans, gewone mens</text><rect x=\"150\" y=\"150\" width=\"180\" height=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"150\" y=\"150\" width=\"180\" height=\"16\" fill=\"#ff6b9d\"><animate attributeName=\"width\" values=\"180;175;175;180\" keyTimes=\"0;0.4;0.85;1\" dur=\"6s\" repeatCount=\"indefinite\"/></rect><text x=\"150\" y=\"185\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">amper verschil</text><text x=\"20\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">pas bij klachten starten: geen duidelijk effect</text></svg>",
+   "quiz": {
+    "q": "Wat vond de Cochrane-review bij mensen die pas bij de eerste klachten vitamine C begonnen te nemen?",
+    "o": [
+     "De verkoudheid was half zo lang",
+     "Geen consequent effect op duur of ernst",
+     "Ze werden sneller opnieuw ziek"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Cochrane – Vitamin C for preventing and treating the common cold",
+     "u": "https://www.cochrane.org/CD000980/ARI_vitamin-c-for-preventing-and-treating-the-common-cold"
+    },
+    {
+     "t": "Cochrane Library – CD000980.pub4",
+     "u": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD000980.pub4/information"
+    }
+   ],
+   "date": "2026-12-20T05:46:35Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Britse rente blijft 4%, met één stem verschil",
+   "body": "Op 17 december 2026 hield de Bank of England haar beleidsrente op 4 procent. Het rentecomité stemde 5 tegen 4: vier leden wilden naar 4,25 procent. Markten hadden net een verhoging verwacht, na de stap van 3,75 naar 4 procent op 5 november, de eerste verhoging in ruim drie jaar. De volgende beslissing volgt op 4 februari 2027.",
+   "take": "Kijk bij een rentebeslissing niet alleen naar het cijfer, maar ook naar de stemverhouding: die verraadt vaak de volgende stap.",
+   "deep": "## Hoe het werkt\n\nEen centrale bank stuurt de inflatie met haar beleidsrente: de rente waartegen banken geld bij haar parkeren of lenen. Stijgt die, dan worden leningen en hypotheken duurder, gaan mensen en bedrijven minder uitgeven en remt de prijsstijging af. Bij de Bank of England beslist een Monetary Policy Committee van negen leden. Elk lid stemt apart, en de minderheid wordt in de notulen vermeld. Het doel is een inflatie van 2 procent op middellange termijn.\n\n## Een voorbeeld\n\nStel dat je in het Verenigd Koninkrijk een hypotheek met variabele rente hebt. Had het comité verhoogd, dan was je maandlast licht gestegen. Nu blijft ze gelijk, maar omdat het zo nipt was, rekenen beleggers op een mogelijke verhoging in februari. Voor wie in België spaart of leent, beslist de Europese Centrale Bank, maar de redenering is dezelfde: een gespleten stemming is een signaal.\n\n## Wat onderzoek zegt\n\nVolgens de notulen stemde het comité in de vergadering die eindigde op 16 december 2026 met 5 tegen 4 om de rente op 4 procent te houden. Megan Greene, Clare Lombardelli, Catherine Mann en Huw Pill wilden een verhoging van 0,25 procentpunt naar 4,25 procent. In de enquête onder marktpartijen die op 4 december sloot, verwachtte de mediaan nog een verhoging. Gouverneur Andrew Bailey zei: 'Vandaag hebben we gestemd om de rente op 4 procent te houden in plaats van ze opnieuw te verhogen. Maar het was een nipte beslissing.' De volgende beslissing volgt op 4 februari 2027, samen met een nieuw monetair rapport.\n\n## Nuance of misverstand\n\n'Rente blijft gelijk' klinkt als 'niets aan de hand', maar een 5-4-stemming betekent dat bijna de helft van het comité vond dat er meer nodig was. Omgekeerd is een verhoging in februari niet zeker: het comité beslist per vergadering op basis van nieuwe cijfers over prijzen, lonen en energie.\n\n## Wat je ermee doet\n\nLees bij rentenieuws drie dingen: het niveau, de stemverhouding en de toon over de volgende vergadering. Leen je met een variabele rente, reken dan na wat een stijging van een kwart procentpunt per maand voor jou betekent, zodat een volgende stap je niet verrast.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"35\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">9 stemmen in het rentecomité</text><circle cx=\"40\" cy=\"100\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#06d6a0;#06d6a0;rgba(255,255,255,0.14)\" keyTimes=\"0;0.15;0.85;1\" dur=\"7s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"75\" cy=\"100\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#06d6a0;#06d6a0;rgba(255,255,255,0.14)\" keyTimes=\"0;0.15;0.85;1\" dur=\"7s\" begin=\"0.4s\" repeatCount=\"indefinite\"/></circle><circle cx=\"110\" cy=\"100\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#06d6a0;#06d6a0;rgba(255,255,255,0.14)\" keyTimes=\"0;0.15;0.85;1\" dur=\"7s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></circle><circle cx=\"145\" cy=\"100\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#06d6a0;#06d6a0;rgba(255,255,255,0.14)\" keyTimes=\"0;0.15;0.85;1\" dur=\"7s\" begin=\"1.2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"180\" cy=\"100\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#06d6a0;#06d6a0;rgba(255,255,255,0.14)\" keyTimes=\"0;0.15;0.85;1\" dur=\"7s\" begin=\"1.6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"215\" cy=\"100\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ff6b9d;#ff6b9d;rgba(255,255,255,0.14)\" keyTimes=\"0;0.15;0.85;1\" dur=\"7s\" begin=\"2.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"250\" cy=\"100\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ff6b9d;#ff6b9d;rgba(255,255,255,0.14)\" keyTimes=\"0;0.15;0.85;1\" dur=\"7s\" begin=\"2.4s\" repeatCount=\"indefinite\"/></circle><circle cx=\"285\" cy=\"100\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ff6b9d;#ff6b9d;rgba(255,255,255,0.14)\" keyTimes=\"0;0.15;0.85;1\" dur=\"7s\" begin=\"2.8s\" repeatCount=\"indefinite\"/></circle><circle cx=\"320\" cy=\"100\" r=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,255,255,0.14);#ff6b9d;#ff6b9d;rgba(255,255,255,0.14)\" keyTimes=\"0;0.15;0.85;1\" dur=\"7s\" begin=\"3.2s\" repeatCount=\"indefinite\"/></circle><text x=\"110\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">5 × behouden: 4%</text><text x=\"270\" y=\"150\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">4 × verhogen: 4,25%</text><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">17 december 2026: rente blijft 4%</text></svg>",
+   "quiz": {
+    "q": "Hoe stemde het rentecomité van de Bank of England op 17 december 2026?",
+    "o": [
+     "5 tegen 4 om de rente op 4% te houden",
+     "9 tegen 0 voor een verhoging",
+     "5 tegen 4 voor een verlaging naar 3,75%"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Bank of England – December 2026 Monetary Policy Summary",
+     "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "t": "ITV News – BoE holds rates at 4%",
+     "u": "https://www.itv.com/news/2026-12-17/bank-of-england-holds-interest-rates-at-4-but-warns-of-possible-rises-ahead"
+    }
+   ],
+   "date": "2026-12-20T05:46:35Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een sterrenstelsel bijna zo puur als na de oerknal",
+   "body": "Op 17 december 2026 meldden astronomen in Nature de ontdekking van UMP-DLA-1: het chemisch zuiverste sterrenstelsel ooit gemeten. Het bestaat bijna volledig uit waterstof en helium uit de oerknal, met nauwelijks zwaardere elementen. We zien het zoals het was 1,1 miljard jaar na de oerknal. De Gemini South-telescoop vond het toevallig, doordat het licht van een quasar erachter afzwakte.",
+   "take": "Lees je 'metalen' in een sterrenkundig artikel, onthoud dan: dat is alles zwaarder dan helium, ook koolstof en zuurstof.",
+   "deep": "## Hoe het werkt\n\nNa de oerknal bestond het heelal bijna alleen uit waterstof en helium. Zwaardere elementen, zoals koolstof, zuurstof en ijzer, werden pas later in sterren gemaakt en bij hun dood weggeblazen. Hoe meer generaties sterren, hoe 'vuiler' het gas. Een stelsel met bijna geen zware elementen is dus een soort fossiel van de beginsituatie.\n\nZo'n klein, lichtzwak stelsel zie je meestal niet rechtstreeks. Maar als het toevallig voor een heel heldere achtergrondbron ligt, zoals een quasar, slorpt het gas specifieke kleurtjes uit dat licht op. Elk element laat zijn eigen 'streepjescode' van donkere lijnen na in het spectrum. Uit hoe zwak die lijnen zijn, berekenen astronomen hoeveel van elk element er is.\n\n## Een voorbeeld\n\nVergelijk het met iemand die met een zaklamp door het raam schijnt: aan de kleur van het licht aan de andere kant zie je welk gekleurd glas ertussen zat, ook al zie je het glas zelf niet. Hier is de zaklamp de quasar J1941-4500 en het glas het gas van UMP-DLA-1.\n\n## Wat onderzoek zegt\n\nVolgens NOIRLab, het Amerikaanse onderzoekscentrum dat Gemini beheert, werd UMP-DLA-1 bij toeval ontdekt tijdens het waarnemingsprogramma GHOSTLy, met de spectrograaf GHOST op de Gemini South-telescoop in Chili. Het stelsel heeft de laagste concentratie zware elementen die ooit in een sterrenstelsel gemeten is. De hoeveelheden koolstof en zuurstof zijn zo laag dat ze de vorming van lichte sterren niet efficiënt kunnen helpen. Het stelsel is erg klein en telt wellicht minder dan 10.000 sterren. Het resultaat verscheen in Nature en ScienceDaily bracht het nieuws op 17 december 2026. Het team heeft waarneemtijd aangevraagd bij de James Webb-ruimtetelescoop voor vervolgonderzoek.\n\n## Nuance of misverstand\n\n'Puur' betekent niet volledig vrij van zware elementen: er zitten nog sporen in, alleen minder dan ooit gemeten. Het gaat ook niet om de allereerste sterren zelf. Wel suggereren de onderzoekers dat zulke primitieve stelsels nog lang na de eerste sterren konden ontstaan. Eén stelsel is bovendien nog geen trend: vervolgwaarnemingen moeten tonen hoe uitzonderlijk het is.\n\n## Wat je ermee doet\n\nBekijk de zuurstof in je adem en het koolstof in je lichaam eens als sterrenafval: die atomen bestonden niet direct na de oerknal. En lees nieuws over 'het eerste' of 'het zuiverste' iets in de ruimte altijd met de vraag: zuiverder dan wat, en hoe gemeten?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"35\" cy=\"100\" r=\"12\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"10;14;10\" dur=\"3s\" repeatCount=\"indefinite\"/></circle><text x=\"35\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">quasar</text><line x1=\"50\" y1=\"100\" x2=\"300\" y2=\"100\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1s\" repeatCount=\"indefinite\"/></line><ellipse cx=\"160\" cy=\"100\" rx=\"28\" ry=\"40\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"160\" y=\"40\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">UMP-DLA-1</text><text x=\"160\" y=\"162\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">bijna puur H + He</text><path d=\"M300 85 L330 100 L300 115 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"318\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Gemini</text><text x=\"180\" y=\"205\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">gas slorpt kleurtjes op uit het quasarlicht</text></svg>",
+   "quiz": {
+    "q": "Hoe konden astronomen het lichtzwakke stelsel UMP-DLA-1 bestuderen?",
+    "o": [
+     "Ze haalden er een stofstaal van op",
+     "Ze zagen het als heldere vlek met het blote oog",
+     "Het gas slorpte kleuren op uit het licht van een quasar erachter"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "EurekAlert/NOIRLab – Most chemically pristine galaxy",
+     "u": "https://www.eurekalert.org/news-releases/1156074"
+    },
+    {
+     "t": "ScienceDaily – 17 december 2026",
+     "u": "https://sciencedaily.com/releases/2026/12/261217005624.htm"
+    }
+   ],
+   "date": "2026-12-20T05:46:35Z"
+  }
+ ],
  "dives": [
   {
    "id": "2026-12-20",
