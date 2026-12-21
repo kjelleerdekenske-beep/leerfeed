@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:02:23Z",
+ "updated": "2026-12-21T06:03:56Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -1558,5 +1558,91 @@
    "date": "2026-12-21T06:02:23Z"
   }
  ],
- "dives": []
+ "dives": [
+  {
+   "id": "2026-12-21",
+   "title": "Hoe werkt je gehoor? Van trillende lucht tot herkende stem",
+   "emoji": "👂",
+   "cat": "gezondheid",
+   "date": "2026-12-21T06:03:56Z",
+   "chapters": [
+    {
+     "h": "Geluid: drukgolfjes die je oor binnenvangt",
+     "text": "Alles wat je hoort, begint met iets dat trilt: een snaar, je stembanden, een luidspreker. Die trilling duwt luchtdeeltjes beurtelings samen en uit elkaar. Zo ontstaat een drukgolf die zich door de lucht voortplant, ongeveer 340 meter per seconde. Hoe vaker de lucht per seconde trilt, hoe hoger de toon. Jonge mensen horen ruwweg van 20 tot 20.000 trillingen per seconde, of hertz.\n\n## De oorschelp als trechter\n\nJe oorschelp vangt die drukgolfjes op en leidt ze de gehoorgang in, een buisje van een paar centimeter. De plooien van je oorschelp veranderen de klank een beetje afhankelijk van waar het geluid vandaan komt. Dat helpt je hersenen later om te bepalen of iets van voor, achter, boven of onder komt.\n\nAan het einde van de gehoorgang zit het trommelvlies, een dun vliesje dat meetrilt met de drukgolven. Tot daar spreken we van het buitenoor. Vanaf het trommelvlies verandert de trilling van lucht naar beweging van piepkleine botjes, en daarna naar golven in vloeistof.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Geluid is trillende lucht</text><circle cx=\"60\" cy=\"115\" r=\"10\" fill=\"#ffd166\"/><text x=\"60\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bron</text><circle cx=\"60\" cy=\"115\" r=\"20\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"15;150\" dur=\"3s\" begin=\"-0s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"3s\" begin=\"-0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"60\" cy=\"115\" r=\"20\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"15;150\" dur=\"3s\" begin=\"-1s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"3s\" begin=\"-1s\" repeatCount=\"indefinite\"/></circle><circle cx=\"60\" cy=\"115\" r=\"20\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"15;150\" dur=\"3s\" begin=\"-2s\" repeatCount=\"indefinite\"/><animate attributeName=\"opacity\" values=\"1;0\" dur=\"3s\" begin=\"-2s\" repeatCount=\"indefinite\"/></circle><path d=\"M290 70 C250 70 245 110 265 120 C245 135 255 165 290 160\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"275\" y1=\"115\" x2=\"335\" y2=\"115\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"335\" y1=\"100\" x2=\"335\" y2=\"130\" stroke=\"#ff6b9d\" stroke-width=\"3\"/><text x=\"300\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oorschelp</text><text x=\"305\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gehoorgang</text><text x=\"345\" y=\"150\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"10\" text-anchor=\"end\">trommelvlies</text></svg>"
+    },
+    {
+     "h": "Het middenoor: hamer, aambeeld en stijgbeugel",
+     "text": "Achter het trommelvlies ligt het middenoor, een kleine luchtgevulde ruimte. Daarin zitten de drie kleinste botjes van je lichaam: de hamer, het aambeeld en de stijgbeugel. Ze vormen een ketting. De hamer zit vast aan het trommelvlies, de stijgbeugel duwt tegen het ovale venster, de ingang van het binnenoor.\n\n## Waarom niet rechtstreeks?\n\nHet binnenoor is gevuld met vloeistof. Geluid dat van lucht naar vloeistof gaat, kaatst grotendeels terug, zoals je onder water nauwelijks hoort wat iemand boven water roept. De gehoorbeentjes lossen dat op. Het trommelvlies is veel groter dan het ovale venster, en de botjes werken als een hefboom. Zo wordt de trilling geconcentreerd op een klein oppervlak en versterkt. Volgens het Amerikaanse gehoorinstituut NIDCD 'versterken' de beentjes de trillingen op hun weg naar het slakkenhuis.\n\n## Drukvereffening\n\nHet middenoor staat via de buis van Eustachius in verbinding met je keel. Die buis zorgt dat de luchtdruk aan beide kanten van het trommelvlies gelijk blijft. Gaat dat niet goed, bijvoorbeeld bij een verkoudheid of in een dalend vliegtuig, dan voelt je oor dicht en hoor je gedempt.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Drie botjes geven de trilling door</text><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"170\" stroke=\"#ff6b9d\" stroke-width=\"4\"><animate attributeName=\"x1\" values=\"58;64;58\" dur=\"0.6s\" repeatCount=\"indefinite\"/><animate attributeName=\"x2\" values=\"58;64;58\" dur=\"0.6s\" repeatCount=\"indefinite\"/></line><text x=\"60\" y=\"190\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">trommelvlies</text><g><rect x=\"80\" y=\"100\" width=\"60\" height=\"18\" rx=\"8\" fill=\"rgba(255,209,102,0.4)\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"150\" y=\"100\" width=\"55\" height=\"18\" rx=\"8\" fill=\"rgba(255,209,102,0.4)\" stroke=\"#ffd166\" stroke-width=\"2\"/><rect x=\"215\" y=\"100\" width=\"45\" height=\"18\" rx=\"8\" fill=\"rgba(255,209,102,0.4)\" stroke=\"#ffd166\" stroke-width=\"2\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;4 0;0 0\" dur=\"0.6s\" repeatCount=\"indefinite\"/></g><text x=\"110\" y=\"92\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hamer</text><text x=\"178\" y=\"92\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aambeeld</text><text x=\"238\" y=\"92\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stijgbeugel</text><line x1=\"275\" y1=\"70\" x2=\"275\" y2=\"150\" stroke=\"#06d6a0\" stroke-width=\"4\"/><text x=\"300\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ovaal venster</text><text x=\"300\" y=\"60\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">slakkenhuis →</text><text x=\"180\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">versterken de trilling</text></svg>"
+    },
+    {
+     "h": "Het slakkenhuis: een piano in spiraalvorm",
+     "text": "Het binnenoor bevat het slakkenhuis of de cochlea: een met vloeistof gevuld buisje, opgerold als een slakkenhuis. Als de stijgbeugel tegen het ovale venster duwt, gaat de vloeistof golven. Over de hele lengte van het slakkenhuis loopt een elastisch tussenschot, het basilair membraan, dat het buisje in een bovenste en onderste deel verdeelt.\n\n## Een lopende golf\n\nDe golf in de vloeistof doet het basilair membraan rimpelen, zoals een touw dat je aan één kant op en neer schudt. Het membraan is niet overal gelijk: het ene uiteinde reageert het sterkst op hoge tonen, het andere op lage. Volgens het NIDCD detecteren de haarcellen bij het brede uiteinde van het slakkenhuis, de basis, hogere tonen, en die richting het midden van de spiraal lagere tonen.\n\n## Waarom dat slim is\n\nZo ontleedt je oor een geluid in zijn toonhoogtes, een beetje zoals de toetsen van een piano een akkoord uit elkaar halen. Een stem, een vogel en een vrachtwagen tegelijk zetten elk een eigen stukje van het membraan in beweging. Je hersenen krijgen dus geen ruwe golf binnen, maar een soort kaart van welke tonen hoe luid klinken. Bij ouderdomsslechthorendheid sneuvelen meestal eerst de cellen voor hoge tonen, aan de basis.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Elke toon heeft zijn plek</text><path d=\"M30 120 L330 120\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M30 120 Q45 100 60 120 T90 120 T120 120 T150 120 T180 120 T210 120 T240 120 T270 120 T300 120 T330 120\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" from=\"28\" to=\"0\" dur=\"1.2s\" repeatCount=\"indefinite\"/></path><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M30 110 L330 110\" dur=\"4s\" repeatCount=\"indefinite\"/></circle><text x=\"40\" y=\"150\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">basis (breed)</text><text x=\"40\" y=\"166\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">hoge tonen</text><text x=\"320\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">top (smal)</text><text x=\"320\" y=\"166\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">lage tonen</text><text x=\"180\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">basilair membraan, uitgerold</text><text x=\"180\" y=\"200\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">een lopende golf piekt op één plaats</text></svg>"
+    },
+    {
+     "h": "Haarcellen: duizenden sensoren die niet teruggroeien",
+     "text": "Op het basilair membraan staan de eigenlijke sensoren: haarcellen. Op hun top staan bundeltjes stijve haartjes, stereocilia. Als het membraan beweegt, buigen die haartjes tegen een bovenliggend vlies. Volgens het NIDCD gaan daardoor poriegrote kanaaltjes aan de toppen open. Geladen deeltjes stromen naar binnen, en zo ontstaat een elektrisch signaal. De gehoorzenuw stuurt dat door naar de hersenen.\n\n## Hoeveel zijn er?\n\nEen mensenoor telt bij de geboorte ongeveer 3.500 binnenste haarcellen en zo'n 12.000 buitenste haarcellen. De binnenste zijn de echte 'microfoons' die informatie naar de hersenen sturen. De buitenste werken als versterkers: ze bewegen zelf mee en maken zachte geluiden beter hoorbaar.\n\n## Kapot is kapot\n\nHier zit het grote probleem. Bij mensen en andere zoogdieren groeien beschadigde haarcellen niet terug. Vogels en vissen kunnen dat wel, en onderzoekers bestuderen hoe, in de hoop het ooit bij mensen te kunnen opwekken. Tot dan is gehoorverlies door beschadigde haarcellen blijvend. Te veel lawaai, bepaalde geneesmiddelen en ouderdom zijn de belangrijkste oorzaken. Een hoortoestel versterkt geluid voor de cellen die overblijven; een cochleair implantaat slaat ze over en prikkelt de gehoorzenuw rechtstreeks.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Haarcellen zetten beweging om in stroom</text><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><g><rect x=\"66\" y=\"120\" width=\"28\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"74\" y1=\"120\" x2=\"74\" y2=\"98\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"80\" y1=\"120\" x2=\"80\" y2=\"92\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"86\" y1=\"120\" x2=\"86\" y2=\"86\" stroke=\"#06d6a0\" stroke-width=\"2\"/><animateTransform attributeName=\"transform\" type=\"skewX\" values=\"0;-12;0;12;0\" dur=\"2s\" begin=\"-0.0s\" repeatCount=\"indefinite\"/></g><circle cx=\"80\" cy=\"185\" r=\"4\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2s\" begin=\"-0.0s\" repeatCount=\"indefinite\"/></circle><g><rect x=\"136\" y=\"120\" width=\"28\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"144\" y1=\"120\" x2=\"144\" y2=\"98\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"150\" y1=\"120\" x2=\"150\" y2=\"92\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"156\" y1=\"120\" x2=\"156\" y2=\"86\" stroke=\"#06d6a0\" stroke-width=\"2\"/><animateTransform attributeName=\"transform\" type=\"skewX\" values=\"0;-12;0;12;0\" dur=\"2s\" begin=\"-0.3s\" repeatCount=\"indefinite\"/></g><circle cx=\"150\" cy=\"185\" r=\"4\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2s\" begin=\"-0.3s\" repeatCount=\"indefinite\"/></circle><g><rect x=\"206\" y=\"120\" width=\"28\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"214\" y1=\"120\" x2=\"214\" y2=\"98\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"220\" y1=\"120\" x2=\"220\" y2=\"92\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"226\" y1=\"120\" x2=\"226\" y2=\"86\" stroke=\"#06d6a0\" stroke-width=\"2\"/><animateTransform attributeName=\"transform\" type=\"skewX\" values=\"0;-12;0;12;0\" dur=\"2s\" begin=\"-0.6s\" repeatCount=\"indefinite\"/></g><circle cx=\"220\" cy=\"185\" r=\"4\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2s\" begin=\"-0.6s\" repeatCount=\"indefinite\"/></circle><g><rect x=\"276\" y=\"120\" width=\"28\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"284\" y1=\"120\" x2=\"284\" y2=\"98\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"290\" y1=\"120\" x2=\"290\" y2=\"92\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"296\" y1=\"120\" x2=\"296\" y2=\"86\" stroke=\"#06d6a0\" stroke-width=\"2\"/><animateTransform attributeName=\"transform\" type=\"skewX\" values=\"0;-12;0;12;0\" dur=\"2s\" begin=\"-0.8999999999999999s\" repeatCount=\"indefinite\"/></g><circle cx=\"290\" cy=\"185\" r=\"4\" fill=\"#ffd166\"><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"2s\" begin=\"-0.8999999999999999s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"60\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">haartjes buigen, kanaaltjes gaan open</text><text x=\"180\" y=\"210\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">elektrisch signaal naar de gehoorzenuw</text></svg>"
+    },
+    {
+     "h": "De hersenen: richting bepalen en je gehoor beschermen",
+     "text": "Via de gehoorzenuw komen de signalen eerst in de hersenstam, en daarna in de auditieve schors, waar je geluid herkent als een stem, muziek of een alarm. Al in de hersenstam gebeurt iets verbluffends: je hersenen vergelijken wanneer een geluid in je linker- en rechteroor aankomt. Komt een geluid van rechts, dan bereikt het je rechteroor net iets eerder. Het grootste verschil, bij een geluid recht opzij, is ongeveer 660 microseconden. Toch merken mensen tijdsverschillen van enkele tientallen microseconden op. Samen met het verschil in luidheid tussen beide oren weet je zo waar iets vandaan komt.\n\n## Bescherm wat je niet kunt vervangen\n\nVolgens de Wereldgezondheidsorganisatie lopen wereldwijd meer dan een miljard jongeren tussen 12 en 35 jaar risico op gehoorverlies door luide muziek en uitgaan. De WHO geeft als voorbeeld: 85 decibel gedurende acht uur is te veel, en 100 decibel, gewoon in clubs of op concerten, is al na een kwartier onveilig. Elke 3 decibel extra betekent ongeveer een verdubbeling van de geluidsenergie.\n\n## Wat je ermee doet\n\nDraag oordopjes op concerten en festivals, zet je koptelefoon niet luider dan nodig en gebruik de volumebegrenzing of geluidsmeting van je gsm, en gun je oren na een luide avond rust. Hoor je na een fuif een pieptoon of klinkt alles gedempt, dan was het te luid geweest.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"22\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wanneer wordt geluid te veel?</text><line x1=\"25\" y1=\"170\" x2=\"340\" y2=\"170\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"75\" y=\"50\" width=\"60\" height=\"120\" fill=\"#06d6a0\" fill-opacity=\"0.75\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;120;120\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"170;50;50\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"105.0\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">85 dB</text><text x=\"105.0\" y=\"45.0\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">8 uur</text><rect x=\"225\" y=\"166\" width=\"60\" height=\"4\" fill=\"#ff6b9d\" fill-opacity=\"0.75\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;4;4\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"170;166;166\" keyTimes=\"0;0.4;1\" dur=\"5s\" repeatCount=\"indefinite\"/></rect><text x=\"255.0\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">100 dB</text><text x=\"255.0\" y=\"161\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">15 min</text><text x=\"180\" y=\"208\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">WHO: hoe luider, hoe korter veilig</text></svg>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wat doen de drie gehoorbeentjes in het middenoor?",
+     "o": [
+      "Ze maken geluid zachter om je te beschermen",
+      "Ze versterken de trilling van het trommelvlies naar het slakkenhuis",
+      "Ze zetten geluid om in elektriciteit"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Waar in het slakkenhuis worden hoge tonen opgevangen?",
+     "o": [
+      "Bij de brede basis",
+      "In de top van de spiraal",
+      "In de gehoorzenuw"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Waarom is gehoorschade door lawaai blijvend?",
+     "o": [
+      "Omdat het trommelvlies niet herstelt",
+      "Omdat de gehoorbeentjes breken",
+      "Omdat haarcellen bij mensen niet teruggroeien"
+     ],
+     "a": 2
+    }
+   ],
+   "src": [
+    {
+     "t": "NIDCD: How do we hear?",
+     "u": "https://www.nidcd.nih.gov/health/how-do-we-hear"
+    },
+    {
+     "t": "WHO: Making listening safe",
+     "u": "https://www.who.int/activities/making-listening-safe"
+    },
+    {
+     "t": "WHO: 1,1 miljard mensen lopen risico (2015)",
+     "u": "https://www.who.int/vietnam/news/detail/10-03-2015-1.1-billion-people-at-risk-of-hearing-loss"
+    },
+    {
+     "t": "Wikipedia: Hair cell",
+     "u": "https://en.wikipedia.org/wiki/Hair_cell"
+    },
+    {
+     "t": "Wikipedia: Interaural time difference",
+     "u": "https://en.wikipedia.org/wiki/Interaural_time_difference"
+    }
+   ]
+  }
+ ]
 }
