@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:45:12Z",
+ "updated": "2026-12-21T05:49:13Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -304,6 +304,314 @@
     }
    ],
    "date": "2026-12-21T05:45:12Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "In de Dode Zee kun je bijna niet zinken",
+   "body": "Het water van de Dode Zee bevat rond een derde zout, bijna tien keer zoveel als gewoon zeewater. Daardoor is het veel zwaarder dan je lichaam per liter. Je hoeft maar een klein stukje onder te gaan om genoeg water te verplaatsen: je drijft als een kurk. Zwemmen op je buik is er net lastig en riskant.",
+   "take": "Ga je ooit drijven in de Dode Zee? Lig op je rug, houd je hoofd boven en slik geen water in.",
+   "deep": "## Hoe het werkt\n\nOf iets drijft, hangt af van de wet van Archimedes. Een voorwerp in water krijgt een opwaartse kracht die even groot is als het gewicht van het water dat het opzij duwt. Is je lichaam per liter lichter dan het water, dan drijf je. In zoet water scheelt dat weinig: met ingeademde lucht drijf je net, met je hoofd half onder water. Zout maakt water zwaarder. Hoe meer zout, hoe minder diep je hoeft weg te zakken om evenveel gewicht te verplaatsen als je zelf weegt.\n\n## Een voorbeeld\n\nIn het zwembad of in de Noordzee zakt je lichaam bijna helemaal onder als je op je rug ligt: alleen je gezicht en buik steken uit. In de Dode Zee lig je er bijna bovenop, alsof je op een luchtmatras rust. Je kunt er zelfs rechtop zitten en een krant lezen, zoals op bekende vakantiefoto's.\n\n## Wat onderzoek zegt\n\nVolgens bronnen zoals de Amerikaanse weerdienst NOAA en de Universiteit van Hawaï ligt het zoutgehalte van de Dode Zee rond 280 tot 340 gram per liter, afhankelijk van diepte en tijdstip. Op zo'n 40 meter diepte nadert het 300 promille. Gewoon zeewater bevat ongeveer 35 gram per liter. De meer dan tienvoudige hoeveelheid zout maakt het water veel dichter, en dus krijg je veel meer opwaartse kracht.\n\n## Nuance of misverstand\n\n'Je kunt niet verdrinken' is een gevaarlijke mythe. Juist omdat je zo hoog drijft, is het moeilijk om je om te draaien als je op je buik ligt, en je benen schieten omhoog. Wie water inslikt of in de longen krijgt, loopt groot gevaar: het extreem zoute water verstoort het zoutevenwicht van je lichaam en irriteert de longen sterk. In de ogen brandt het hevig. De naam 'Dode Zee' komt trouwens doordat er geen vissen of planten in leven, niet van verdrinkingen.\n\n## Wat je ermee doet\n\nGa je erheen, loop dan langzaam het water in, ga achterover zitten en laat je op je rug drijven. Draai je niet op je buik, spat niet en wrijf niet in je ogen. Spoel je nadien af met zoet water. En thuis kun je het principe testen: leg een ei in een glas kraantjeswater (het zinkt) en roer er flink wat zout door tot het gaat drijven.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zoet water versus Dode Zee</text><rect x=\"30\" y=\"60\" width=\"130\" height=\"130\" rx=\"8\" fill=\"rgba(255,255,255,0.06)\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"200\" y=\"60\" width=\"130\" height=\"130\" rx=\"8\" fill=\"rgba(6,214,160,0.18)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><line x1=\"30\" y1=\"90\" x2=\"160\" y2=\"90\" stroke=\"#4ea8ff\" stroke-width=\"2\"/><line x1=\"200\" y1=\"90\" x2=\"330\" y2=\"90\" stroke=\"#06d6a0\" stroke-width=\"2\"/><rect x=\"75\" y=\"86\" width=\"40\" height=\"40\" rx=\"10\" fill=\"#ff6b9d\" fill-opacity=\"0.7\"><animate attributeName=\"y\" values=\"86;92;86\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><rect x=\"245\" y=\"62\" width=\"40\" height=\"40\" rx=\"10\" fill=\"#ff6b9d\" fill-opacity=\"0.7\"><animate attributeName=\"y\" values=\"62;66;62\" dur=\"3s\" repeatCount=\"indefinite\"/></rect><text x=\"95\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zakt diep weg</text><text x=\"265\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">drijft hoog</text><text x=\"95\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">± 0% zout</text><text x=\"265\" y=\"210\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">± 34% zout</text></svg>",
+   "quiz": {
+    "q": "Waarom drijf je zo makkelijk in de Dode Zee?",
+    "o": [
+     "Door het vele zout is het water veel zwaarder dan je lichaam",
+     "Omdat het water er warmer is",
+     "Omdat er minder zwaartekracht is op die plek"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "NOAA JetStream",
+     "u": "https://www.noaa.gov/jetstream/dead-max"
+    },
+    {
+     "t": "University of Hawaii",
+     "u": "https://manoa.hawaii.edu/exploringourfluidearth/physical/density-effects/measuring-salinity/weird-science-salty-lakes"
+    },
+    {
+     "t": "University of Illinois (Ask the Van)",
+     "u": "https://van.physics.illinois.edu/ask/listing/2159"
+    }
+   ],
+   "date": "2026-12-21T05:49:13Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Pinguïns houden hun voeten bewust bijna ijskoud",
+   "body": "In de poten van een pinguïn lopen slagaders met warm bloed vlak naast aders met koud bloed. Onderweg geeft het warme bloed zijn warmte door aan het koude bloed dat terugkeert. Zo bereikt weinig warmte de voet en verliest het dier amper energie op het ijs. Daalt het onder nul, dan stuurt hij net genoeg bloed om bevriezen te voorkomen.",
+   "take": "Zie je een warmtewisselaar in een ventilatiesysteem (balansventilatie), dan zie je hetzelfde principe als in een pinguïnpoot.",
+   "deep": "## Hoe het werkt\n\nEen pinguïn op het ijs heeft een probleem: warm bloed naar koude voeten sturen kost veel energie, want die warmte lekt weg in het ijs. De oplossing heet tegenstroom-warmtewisseling. In de poot ligt een netwerk van bloedvaten waarin slagaders, die warm bloed naar beneden brengen, en aders, die koud bloed terugvoeren, dicht tegen elkaar aan liggen. Omdat ze in tegengestelde richting stromen, geeft het warme bloed onderweg zijn warmte af aan het koude bloed.\n\nResultaat: bloed dat de voet bereikt, is al flink afgekoeld, en bloed dat terug naar de romp gaat, is weer opgewarmd. De warmte blijft in het lichaam en de voet draait op een laag pitje.\n\n## Een voorbeeld\n\nJe kent het principe van een warmtewisselaar in een huis met balansventilatie. Warme, vuile binnenlucht gaat naar buiten en geeft onderweg zijn warmte af aan de koude verse lucht die binnenkomt, zonder dat beide luchtstromen mengen. Zo verlies je minder warmte bij het verluchten. Een pinguïnpoot doet hetzelfde met bloed.\n\n## Wat onderzoek zegt\n\nBiologen noemen het vatennetwerk in de poot een rete, bij vogels het rete tibiotarsale. Vogels laten hun voeten tot vlak boven het vriespunt afkoelen. Vogelvoeten bestaan grotendeels uit pezen en bot, met weinig spieren en zenuwen, waardoor ze kou beter verdragen dan menselijke voeten. Als de omgevingstemperatuur onder nul zakt, sturen pinguïns tijdelijk wat meer warm bloed naar hun voeten om bevriezing te voorkomen. Ook meeuwen en eenden op een bevroren vijver gebruiken dit systeem.\n\n## Nuance of misverstand\n\nMensen hebben ook een vorm van tegenstroom in armen en benen, maar die is veel minder efficiënt en beschermt ons niet tegen bevriezing. Pinguïns rekenen trouwens niet alleen op hun poten: een dikke vetlaag en dicht opeengepakte, waterdichte veren doen het grootste deel van het isolatiewerk.\n\n## Wat je ermee doet\n\nZie je in de winter eenden rustig op het ijs van een vijver staan, dan hoef je je geen zorgen te maken over hun voeten. Gooi ze geen brood toe 'om warm te blijven': brood is slecht voor watervogels. En onthoud het principe: als twee stromen in tegengestelde richting langs elkaar lopen, kunnen ze heel efficiënt warmte uitwisselen. Ingenieurs gebruiken dat in verwarming, koeling en industrie.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Warmte keert om in de poot</text><line x1=\"140\" y1=\"40\" x2=\"140\" y2=\"180\" stroke=\"#ff6b9d\" stroke-width=\"4\" stroke-dasharray=\"10 8\"><animate attributeName=\"stroke-dashoffset\" from=\"36\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></line><line x1=\"220\" y1=\"180\" x2=\"220\" y2=\"40\" stroke=\"#06d6a0\" stroke-width=\"4\" stroke-dasharray=\"10 8\"><animate attributeName=\"stroke-dashoffset\" from=\"36\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></line><text x=\"110\" y=\"50\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">warm bloed</text><text x=\"110\" y=\"64\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">naar voet</text><text x=\"250\" y=\"50\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">koud bloed</text><text x=\"250\" y=\"64\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">terug naar lijf</text><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M145 80 L215 80\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M145 120 L215 120\" dur=\"2s\" begin=\"0.7s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M145 160 L215 160\" dur=\"2s\" begin=\"1.4s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"198\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">warmte springt over</text><text x=\"180\" y=\"214\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voet blijft koud, lijf warm</text></svg>",
+   "quiz": {
+    "q": "Hoe voorkomt een pinguïn veel warmteverlies via zijn voeten?",
+    "o": [
+     "Hij heeft een extra vetlaag onder zijn voetzolen",
+     "Warm en koud bloed wisselen warmte uit in de poot",
+     "Hij houdt zijn voeten warmer dan zijn lichaam"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Discover Wildlife (BBC)",
+     "u": "https://www.discoverwildlife.com/animal-facts/birds/penguins-feet-freeze"
+    },
+    {
+     "t": "Beyond Penguins (Ohio State University)",
+     "u": "https://beyondpenguins.ehe.osu.edu/?p=2093"
+    },
+    {
+     "t": "All About Birds (Cornell Lab)",
+     "u": "https://allaboutbirds.org/news/how-do-gulls-deal-with-cold-feet"
+    }
+   ],
+   "date": "2026-12-21T05:49:13Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Je voet slaapt door een platgedrukte zenuw",
+   "body": "Zit je lang op je been, dan druk je de zenuwen in je onderbeen samen. Die geven dan minder signalen door aan je hersenen, en je voet voelt doof aan. Haal je de druk weg, dan komen de zenuwen weer op gang en voel je die bekende speldenprikken. Meestal is dat na enkele seconden tot minuten voorbij.",
+   "take": "Tintelende voet? Sta niet meteen op om te stappen: beweeg eerst je enkel en tenen, zo vermijd je verzwikken.",
+   "deep": "## Hoe het werkt\n\nZenuwen zijn bundels van draadjes die berichten tussen je lichaam en hersenen doorgeven: wat je voelt, en welke spieren moeten bewegen. Als je in kleermakerszit of met je benen over elkaar zit, druk je een zenuw samen tegen bot of tegen je andere been. De zenuw kan dan tijdelijk minder goed signalen doorgeven. Je hersenen krijgen minder informatie uit je voet, en die voelt verdoofd en zwaar.\n\nZodra je van houding verandert, verdwijnt de druk. De zenuwvezels beginnen weer te vuren, maar nog niet netjes in het gewone patroon. Dat ongeordende signaal ervaar je als tintelen, prikken of 'mieren in je voet'. Artsen noemen dat paresthesie.\n\n## Een voorbeeld\n\nNa een lange film in de zetel met je benen onder je, wil je opstaan. Je voet voelt als een blok hout, en bij de eerste stap knik je bijna om. Even later beginnen de speldenprikken, die na een minuutje wegebben. Hetzelfde kan 's nachts met je arm als je erop ligt.\n\n## Wat onderzoek zegt\n\nVolgens KidsHealth, de gezondheidssite van het Amerikaanse kinderziekenhuisnetwerk Nemours, zijn vooral de zenuwen verantwoordelijk, en niet zozeer een afgesloten bloedtoevoer, zoals vaak gedacht. De Cleveland Clinic legt uit dat zo'n kortstondig gevoel onschuldig is. Een aanhoudend of steeds terugkerend tintelend gevoel in één hand of voet kan wel wijzen op een beknelde zenuw of op perifere neuropathie, een zenuwaandoening die bijvoorbeeld bij diabetes voorkomt.\n\n## Nuance of misverstand\n\nBloedvaten worden bij langdurig zitten ook wat samengedrukt, en zenuwen hebben bloed nodig om goed te werken. Beide spelen dus een rol, maar de directe oorzaak van het dove en tintelende gevoel zit in de zenuw. Gevaarlijk is het niet: als de druk verdwijnt, herstelt alles vanzelf. Het echte risico is vallen of je enkel verzwikken omdat je je voet niet goed voelt.\n\n## Wat je ermee doet\n\nWissel geregeld van houding als je lang zit, zeker met gekruiste benen. Slaapt je voet toch, beweeg dan eerst rustig je tenen en enkel voor je opstaat. Krijg je vaak tintelingen zonder duidelijke reden, ze blijven langer duren, of je hebt ook krachtverlies, ga dan naar je huisarts. Dat kan een teken zijn van een beknelde zenuw of een ander probleem dat onderzoek verdient.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Waarom je voet slaapt en tintelt</text><g opacity=\"0.35\"><rect x=\"10.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"45.0\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">druk op</text><text x=\"45.0\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zenuw</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"0.00s\" repeatCount=\"indefinite\"/></g><line x1=\"82.0\" y1=\"105\" x2=\"97\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M97 105 L90.7 108.0 L90.7 102.0 Z\" fill=\"#fff\"/><g opacity=\"0.35\"><rect x=\"100.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"135.0\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">minder</text><text x=\"135.0\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">signaal</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"1.60s\" repeatCount=\"indefinite\"/></g><line x1=\"172.0\" y1=\"105\" x2=\"187\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M187 105 L180.7 108.0 L180.7 102.0 Z\" fill=\"#fff\"/><g opacity=\"0.35\"><rect x=\"190.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"225.0\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">druk</text><text x=\"225.0\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">weg</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"3.20s\" repeatCount=\"indefinite\"/></g><line x1=\"262.0\" y1=\"105\" x2=\"277\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M277 105 L270.7 108.0 L270.7 102.0 Z\" fill=\"#fff\"/><g opacity=\"0.35\"><rect x=\"280.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"315.0\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tintelen</text><text x=\"315.0\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">herstel</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"4.80s\" repeatCount=\"indefinite\"/></g><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M45.0 160 L315.0 160\" dur=\"6.4s\" repeatCount=\"indefinite\"/></circle><line x1=\"45.0\" y1=\"160\" x2=\"315.0\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\" opacity=\"0.5\"/><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">paresthesie: zenuwen komen weer op gang</text></svg>",
+   "quiz": {
+    "q": "Wat is de belangrijkste oorzaak van een slapende voet?",
+    "o": [
+     "Een tijdelijk samengedrukte zenuw",
+     "Een bloedklonter in je been",
+     "Een tekort aan zuurstof in je longen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "KidsHealth (Nemours)",
+     "u": "https://kidshealth.org/en/kids/foot-asleep.html"
+    },
+    {
+     "t": "Cleveland Clinic",
+     "u": "https://health.clevelandclinic.org/worry-pins-needles"
+    }
+   ],
+   "date": "2026-12-21T05:49:13Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Een lege maag knort omdat ze poetst",
+   "body": "Ook tussen maaltijden door trekken je maag en dunne darm samen. Ongeveer om de anderhalf à twee uur loopt een krachtige golf van samentrekkingen door je lege maag en darmen, die resten opveegt. Lucht en vocht worden daarbij rondgeduwd. In een lege buik dempt niets dat geluid, dus hoor je het knorren duidelijk.",
+   "take": "Knort je buik in een stille vergadering? Een glas water of een kleine hap dempt het geluid vaak al.",
+   "deep": "## Hoe het werkt\n\nJe darmen zijn een gespierde buis die voedsel voortduwt met golven van samentrekkingen, peristaltiek. Na een maaltijd zijn die golven druk bezig met verteren. Maar ook als je maag leeg is, staat het systeem niet stil. Er loopt een vast patroon, het migrerend motorisch complex. Het bestaat uit fasen: eerst rust, dan onregelmatige samentrekkingen, en dan een korte periode met krachtige, regelmatige golven die van de maag door de dunne darm trekken.\n\nDie krachtige golf werkt als een poetsbeurt: ze veegt voedselresten, slijm en bacteriën richting dikke darm. Onderweg worden lucht en vocht door nauwe stukken geperst. Dat geeft het gerommel en geknor, in vaktaal borborygmi.\n\n## Een voorbeeld\n\nJe slaat je ontbijt over en zit om tien uur in een stille les of vergadering. Plots laat je buik een lang gerommel horen. Dat is vaak die poetsgolf. Wat later komt er misschien nog een, ongeveer anderhalf à twee uur na de vorige, tot je weer eet.\n\n## Wat onderzoek zegt\n\nVolgens een overzichtsartikel in de databank van de Amerikaanse National Institutes of Health herhaalt die cyclus zich bij mensen ongeveer om de 90 tot 100 minuten tijdens het vasten. Scientific American spreekt van een of twee uur. De krachtige fase wordt aangestuurd door het hormoon motiline. Onderzoek suggereert dat die samentrekkingen bij gezonde mensen ook mee het hongergevoel geven. Zodra je eet, stopt het patroon en neemt het verteringsritme het over.\n\n## Nuance of misverstand\n\nKnorren betekent niet altijd honger. Je darmen maken altijd geluid, ook met een volle maag. Het valt alleen meer op als je maag leeg is, omdat er geen voedsel is dat het geluid dempt. Omgekeerd kun je honger hebben zonder te knorren. Veel gerommel samen met pijn, diarree of opgeblazen gevoel kan wel wijzen op een darmprobleem: dan is het iets voor de huisarts.\n\n## Wat je ermee doet\n\nWil je stil zitten tijdens een examen of vergadering, eet dan vooraf een kleine snack met wat vezels of eiwit, of drink een glas water. Wie probeert te vasten of af te vallen, kan het knorren zien als een normaal ritme en niet als een noodsignaal: het gaat vaak vanzelf weer liggen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Poetsgolf in een lege buik</text><circle cx=\"180\" cy=\"106\" r=\"50\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"6 6\" opacity=\"0.6\"/><g><circle cx=\"180\" cy=\"56\" r=\"6\" fill=\"#ffd166\"/><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 180 106\" to=\"360 180 106\" dur=\"7.2s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.4\"><text x=\"180\" y=\"40\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rust</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"7.2s\" begin=\"0.00s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.4\"><text x=\"250\" y=\"110\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">onregel-</text><text x=\"250\" y=\"124\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">matig</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"7.2s\" begin=\"1.80s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.4\"><text x=\"180\" y=\"180\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">krachtige</text><text x=\"180\" y=\"194\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">golf</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"7.2s\" begin=\"3.60s\" repeatCount=\"indefinite\"/></g><g opacity=\"0.4\"><text x=\"110\" y=\"110\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">gerommel</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"7.2s\" begin=\"5.40s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"103\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">± 90-100</text><text x=\"180\" y=\"118\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">minuten</text><text x=\"180\" y=\"214\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stopt zodra je eet</text></svg>",
+   "quiz": {
+    "q": "Waarom hoor je je maag vooral knorren als ze leeg is?",
+    "o": [
+     "Omdat een lege maag zuur maakt dat bubbelt",
+     "Omdat de darmen dan helemaal stilliggen",
+     "Omdat er geen voedsel is dat het geluid van de poetsgolf dempt"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Scientific American",
+     "u": "https://www.scientificamerican.com/article/why-does-your-stomach-gro/"
+    },
+    {
+     "t": "NIH PubMed Central",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3174087/"
+    }
+   ],
+   "date": "2026-12-21T05:49:13Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een cd is een spiraal van kilometers met putjes",
+   "body": "Op een cd staat één spiraalvormig spoor van microscopisch kleine putjes en vlakke stukken, uitgerold zo'n 5 à 6 kilometer lang. Een infrarode laser van 780 nanometer schijnt erop. Een putje kaatst minder licht terug dan een vlak stuk. De overgang tussen beide betekent een 1, geen overgang een 0.",
+   "take": "Een cd met krassen? Wrijf hem schoon van het midden naar de rand, nooit in cirkels: zo beschadig je het spoor minder.",
+   "deep": "## Hoe het werkt\n\nEen cd is een schijf van polycarbonaat, een doorzichtig plastic, met een dun reflecterend laagje aluminium en een beschermlaag. In het plastic is een spiraalvormig spoor geperst dat van binnen naar buiten loopt. Langs dat spoor liggen putjes ('pits') en vlakke stukken ('lands'). Een putje is maar zo'n 100 tot 125 nanometer diep en tussen 0,85 en 3,5 micrometer lang. De sporen liggen 1,6 micrometer uit elkaar.\n\nDe speler schijnt van onderen een infrarode laser van 780 nanometer door het plastic. Waar een putje is, kaatst het licht anders terug en komt er minder licht bij de lichtsensor. De sensor ziet dus een reeks van fel en minder fel. De slimme truc: een overgang tussen putje en vlak stuk wordt als een 1 gelezen, geen overgang als een 0.\n\n## Een voorbeeld\n\nHoud een cd schuin onder een lamp en je ziet regenboogkleuren. Dat komt doordat de sporen zo dicht naast elkaar liggen dat ze licht verstrooien, zoals een prisma. Het is een zichtbaar bewijs van die miljoenen piepkleine putjes.\n\n## Wat onderzoek zegt\n\nVolgens lesmateriaal van onder meer Yale University en de Florida State University is het spoor van een cd, als je het uitrolt, ongeveer 5 tot 6 kilometer lang. De laser van 780 nanometer valt net buiten wat ons oog ziet, in het nabij-infrarood. Later gebruikten dvd's een rode laser met kortere golflengte en blu-rays een blauwviolette, waardoor de putjes kleiner konden en er meer data op een schijf paste.\n\n## Nuance of misverstand\n\nJe hoort vaak dat een putje een 0 is en een vlak stuk een 1. Dat klopt niet: het gaat om de overgangen. Ook staan bits niet rechtstreeks op de schijf; er zit een codering en foutcorrectie tussen. Daardoor speelt een cd met een kleine kras vaak gewoon verder: de speler kan ontbrekende stukjes reconstrueren.\n\n## Wat je ermee doet\n\nBewaar cd's in hun doosje, uit de zon, en pak ze vast aan de rand. Wrijf een vuile cd met een zachte doek recht van het midden naar buiten. Een kras dwars op het spoor is minder erg dan een kras die het spoor volgt, want foutcorrectie kan korte onderbrekingen herstellen. Wil je oude muziek of foto's op cd bewaren, maak dan op tijd een digitale kopie: ook cd's verouderen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een laser leest putjes in een spiraal</text><g><circle cx=\"130\" cy=\"120\" r=\"80\" fill=\"rgba(255,255,255,0.08)\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"120\" r=\"62\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"4\" stroke-dasharray=\"10 6 4 6 16 6\"/><circle cx=\"130\" cy=\"120\" r=\"46\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"4\" stroke-dasharray=\"6 6 14 6\"/><circle cx=\"130\" cy=\"120\" r=\"12\" fill=\"#1b1f3a\" stroke=\"#fff\" stroke-width=\"2\"/><animateTransform attributeName=\"transform\" type=\"rotate\" from=\"0 130 120\" to=\"360 130 120\" dur=\"6s\" repeatCount=\"indefinite\"/></g><line x1=\"300\" y1=\"120\" x2=\"194\" y2=\"120\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.4;1\" dur=\"1s\" repeatCount=\"indefinite\"/></line><path d=\"M192 120 L200 116 L200 124 Z\" fill=\"#ff6b9d\"/><text x=\"290\" y=\"100\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"end\">laser 780 nm</text><text x=\"290\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">putje = minder</text><text x=\"290\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">licht terug</text><text x=\"130\" y=\"214\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">spoor ± 5 à 6 km lang</text></svg>",
+   "quiz": {
+    "q": "Hoe leest een cd-speler een 1?",
+    "o": [
+     "Elk putje is een 1",
+     "Een overgang tussen putje en vlak stuk is een 1",
+     "Een vlak stuk is altijd een 1"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Yale University (Volga)",
+     "u": "https://volga.eng.yale.edu/node/91"
+    },
+    {
+     "t": "Florida State University (Molecular Expressions)",
+     "u": "https://micro.magnet.fsu.edu/primer/java/lasers/compactdisk/index.html"
+    },
+    {
+     "t": "Explain that Stuff",
+     "u": "https://www.explainthatstuff.com/cdplayers.html"
+    }
+   ],
+   "date": "2026-12-21T05:49:13Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je gsm laadt de laatste 20 procent bewust traag",
+   "body": "Een lithiumbatterij laadt in twee fasen. Eerst duwt de lader een constante, hoge stroom erin, tot ongeveer 70 à 80 procent. Dan bereikt de batterij haar maximale spanning en zakt de stroom geleidelijk. Doorduwen zou lithium op de elektrode laten neerslaan en de batterij sneller laten verouderen. Traag is hier dus bescherming.",
+   "take": "Heb je weinig tijd? Laad snel tot 80 procent en ga: die laatste 20 procent kost relatief veel minuten.",
+   "deep": "## Hoe het werkt\n\nIn een lithium-ionbatterij schuiven lithiumionen bij het laden van de ene elektrode naar de andere, waar ze zich tussen lagen grafiet nestelen. Zolang er veel plaats is, gaat dat vlot en kan de lader een hoge, constante stroom geven. Dat heet de constante-stroomfase.\n\nNaarmate de batterij voller raakt, stijgt haar spanning. Op een bepaald punt bereikt ze de maximale spanning die veilig is. Vanaf dan houdt de lader de spanning constant en laat hij de stroom geleidelijk dalen: de constante-spanningsfase. De laatste ionen moeten een plekje vinden in een al drukke elektrode, en dat gaat trager.\n\n## Een voorbeeld\n\nVergelijk het met een parkeergarage. Als ze leeg is, rijden auto's vlot binnen en vinden ze meteen een plaats. Als ze bijna vol is, moeten de laatste auto's rondjes rijden om een vrije plek te zoeken. Wie dan toch auto's blijft binnenduwen, krijgt opstoppingen. In een batterij is zo'n opstopping schadelijk.\n\n## Wat onderzoek zegt\n\nTechnologiemedia zoals Engadget en SlashGear leggen uit dat ionen die te snel in een volle elektrode worden geduwd, zich aan het oppervlak kunnen ophopen. Dat heet lithium plating: er slaat metallisch lithium neer. Dat is deels onomkeerbaar, verlaagt de capaciteit en kan in het ergste geval tot kortsluiting leiden. Daarom vertragen fabrikanten bewust de laatste fase. Hetzelfde zie je bij elektrische auto's, waar snelladers boven ongeveer 80 procent flink trager gaan.\n\n## Nuance of misverstand\n\nDe grens ligt niet bij iedereen precies op 80 procent: ze hangt af van de batterij, de temperatuur en de software. Software zoals 'geoptimaliseerd opladen' bij Apple of een laadlimiet bij Android vertraagt soms ook bewust 's nachts, zodat de batterij niet urenlang op 100 procent staat. Dat is geen defect van je lader.\n\n## Wat je ermee doet\n\nMoet je snel weg, laad dan tot een procent of 80 in plaats van te wachten op 100: die laatste stukken kosten relatief veel tijd. Laat je toestel niet in de volle zon of op een warm kussen laden, want warmte versnelt veroudering. En zet een laadlimiet aan als je gsm die heeft, zeker als je hem vaak 's nachts aan de lader laat liggen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Snel tot ± 80%, dan rustig</text><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"40\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"326\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">tijd</text><text x=\"36\" y=\"45\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"end\">100%</text><path d=\"M40 180 L170 68 C210 50 260 44 330 42\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"400\" stroke-dashoffset=\"400\"><animate attributeName=\"stroke-dashoffset\" values=\"400;0;0\" keyTimes=\"0;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><path d=\"M40 70 L170 70 C210 110 260 150 330 165\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" stroke-dasharray=\"400\" stroke-dashoffset=\"400\"><animate attributeName=\"stroke-dashoffset\" values=\"400;0;0\" keyTimes=\"0;0.7;1\" dur=\"6s\" repeatCount=\"indefinite\"/></path><line x1=\"170\" y1=\"40\" x2=\"170\" y2=\"180\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"/><text x=\"100\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">lading</text><text x=\"95\" y=\"62\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">stroom</text><text x=\"185\" y=\"214\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vaste stroom | vaste spanning</text></svg>",
+   "quiz": {
+    "q": "Waarom laadt je gsm trager na ongeveer 80 procent?",
+    "o": [
+     "Omdat de lader dan oververhit raakt",
+     "Omdat de batterij haar maximale spanning bereikt en de stroom moet zakken",
+     "Omdat de gsm dan meer stroom verbruikt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Engadget",
+     "u": "https://engadget.com/2307731/why-ev-fast-charging-slows-after-80-percent"
+    },
+    {
+     "t": "SlashGear",
+     "u": "https://www.slashgear.com/2125532/why-battery-charge-slower-last-20-percent"
+    }
+   ],
+   "date": "2026-12-21T05:49:13Z"
+  },
+  {
+   "cat": "tech",
+   "title": "itsme werkt pas met drie dingen tegelijk",
+   "body": "De Belgische app itsme werd in 2017 gelanceerd door een consortium van Belfius, BNP Paribas Fortis, KBC/CBC, ING en de operatoren Orange, Proximus en Telenet. Inloggen of ondertekenen lukt alleen als drie dingen samenkomen: jouw gsm, jouw simkaart en jouw persoonlijke itsme-code. Volgens itsme gebruiken meer dan 6,5 miljoen mensen de app.",
+   "take": "Krijg je een itsme-verzoek dat je zelf niet startte? Nooit bevestigen: zo proberen oplichters in te loggen.",
+   "deep": "## Hoe het werkt\n\nOm itsme te gebruiken, registreer je één keer. Je identiteit wordt gekoppeld via je bankrekening bij een van de deelnemende banken of via je elektronische identiteitskaart. Daarna is je account vast verbonden aan je toestel en je simkaart. Wil je inloggen bij een overheidsdienst of je bank, dan stuurt die website een verzoek naar je app. Je ziet wie het vraagt en welke gegevens worden gedeeld, en je bevestigt met je persoonlijke code of je vingerafdruk.\n\nHet systeem steunt op meerdere factoren tegelijk: iets wat je hebt (je gsm en simkaart) en iets wat je weet of bent (je code of vingerafdruk). Een wachtwoord alleen stelen volstaat dus niet.\n\n## Een voorbeeld\n\nJe wilt je belastingaangifte invullen op MyMinfin. Je kiest itsme, typt je gsm-nummer in, en op je gsm verschijnt een verzoek van de FOD Financiën. Je controleert dat jij het verzoek net gestart hebt, bevestigt met je code, en je bent binnen. Zonder je gsm in handen kan niemand anders dat doen.\n\n## Wat onderzoek zegt\n\nitsme werd in 2017 gelanceerd door Belgian Mobile ID, een samenwerking van de banken Belfius, BNP Paribas Fortis, KBC/CBC en ING en de mobiele operatoren Orange, Proximus en Telenet. Beveiligingsbedrijf Gemalto, nu deel van Thales, leverde technologie. Binnen het eerste jaar waren er volgens Gemalto 350.000 gebruikers. Volgens de eigen supportpagina van itsme zijn er nu meer dan 6,5 miljoen actieve gebruikers. De app werkt ook in Nederland en Luxemburg.\n\n## Nuance of misverstand\n\nitsme is sterk beveiligd, maar jij blijft de zwakke schakel. Oplichters bellen of sturen berichten en vragen je 'even te bevestigen' in itsme, bijvoorbeeld zogenaamd voor een terugbetaling of om je account te 'beveiligen'. Wie dan bevestigt, geeft zelf toegang. Gebruikersaantallen komen bovendien van het bedrijf zelf, niet van een onafhankelijke telling.\n\n## Wat je ermee doet\n\nBevestig alleen verzoeken die jij net zelf gestart hebt, en lees altijd welke organisatie iets vraagt. Twijfel je, weiger dan. Krijg je een nieuwe gsm, volg dan de officiële stappen om itsme over te zetten. En verlies je je gsm, blokkeer dan je simkaart bij je operator en je itsme-account via de website van itsme.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Drie sleutels, één bevestiging</text><g opacity=\"0.35\"><rect x=\"10.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"45.0\" y=\"109\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gsm</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"0.00s\" repeatCount=\"indefinite\"/></g><line x1=\"82.0\" y1=\"105\" x2=\"97\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M97 105 L90.7 108.0 L90.7 102.0 Z\" fill=\"#fff\"/><g opacity=\"0.35\"><rect x=\"100.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"135.0\" y=\"109\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">simkaart</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"1.60s\" repeatCount=\"indefinite\"/></g><line x1=\"172.0\" y1=\"105\" x2=\"187\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M187 105 L180.7 108.0 L180.7 102.0 Z\" fill=\"#fff\"/><g opacity=\"0.35\"><rect x=\"190.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"225.0\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">code of</text><text x=\"225.0\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vinger</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"3.20s\" repeatCount=\"indefinite\"/></g><line x1=\"262.0\" y1=\"105\" x2=\"277\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M277 105 L270.7 108.0 L270.7 102.0 Z\" fill=\"#fff\"/><g opacity=\"0.35\"><rect x=\"280.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"315.0\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ingelogd</text><text x=\"315.0\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">of getekend</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"4.80s\" repeatCount=\"indefinite\"/></g><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M45.0 160 L315.0 160\" dur=\"6.4s\" repeatCount=\"indefinite\"/></circle><line x1=\"45.0\" y1=\"160\" x2=\"315.0\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\" opacity=\"0.5\"/><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">mis er één, en het lukt niet</text></svg>",
+   "quiz": {
+    "q": "Wat is nodig om met itsme te bevestigen?",
+    "o": [
+     "Alleen je e-mailadres en wachtwoord",
+     "Je identiteitskaart in een kaartlezer",
+     "Je gsm, je simkaart en je itsme-code samen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Telenet persbericht",
+     "u": "https://press.telenet.be/belgian-banks-and-mobile-network-operators-launch-itsmer.json"
+    },
+    {
+     "t": "itsme support",
+     "u": "https://support.itsme-id.com/hc/en-us/articles/1500009828101-For-what-can-I-use-itsme"
+    },
+    {
+     "t": "The Paypers (Gemalto)",
+     "u": "https://thepaypers.com/payments/news/gemalto-technology-enables-belgian-itsme-app-to-enroll-350000-users"
+    }
+   ],
+   "date": "2026-12-21T05:49:13Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Een 120Hz-scherm is niet sneller, wel vloeiender",
+   "body": "De verversingsfrequentie zegt hoe vaak je scherm per seconde een nieuw beeld tekent: 60 of 120 keer. Bij 120 Hz zet tekst die je scrolt dus kleinere stapjes, waardoor beweging vloeiender en minder wazig oogt. Dat kost meer stroom. Nieuwere LTPO-schermen zakken daarom bij stilstaand beeld zelf terug, tot zelfs 1 Hz.",
+   "take": "Is je batterij altijd te snel leeg? Zet de verversingsfrequentie op 60 Hz of adaptief en vergelijk een week lang.",
+   "deep": "## Hoe het werkt\n\nEen scherm toont geen echte beweging, maar een snelle reeks stilstaande beelden, zoals een flipboekje. De verversingsfrequentie, in hertz, zegt hoeveel beelden per seconde dat zijn. Klassieke schermen doen 60 Hz: elke 16,7 milliseconden een nieuw beeld. Een 120Hz-scherm ververst elke 8,3 milliseconden.\n\nAls je met je duim door een webpagina scrolt, schuift de tekst bij 60 Hz in grotere sprongen op, bij 120 Hz in twee keer zoveel kleinere stapjes. Je ogen ervaren dat als vloeiender en scherper. De inhoud gaat niet sneller, de overgang is alleen fijner.\n\nMeer beelden tekenen kost energie. Daarom gebruiken nieuwere toestellen LTPO-schermen, die hun frequentie traploos kunnen aanpassen. Lees je een stilstaande tekst, dan zakt het scherm terug tot 10 of zelfs 1 Hz. Begin je te scrollen of te gamen, dan schiet het weer naar 120.\n\n## Een voorbeeld\n\nLeg een oude en een nieuwe gsm naast elkaar en scrol in dezelfde lange chat. Op het 60Hz-toestel lijken de letters licht te 'haperen' en wazig te worden tijdens het scrollen. Op het 120Hz-toestel blijven ze beter leesbaar. Wie eenmaal aan 120 Hz gewend is, vindt 60 Hz vaak schokkerig.\n\n## Wat onderzoek zegt\n\nAndroid Authority mat bij de Samsung Galaxy S20 Ultra ongeveer 9 procent kortere batterijduur op 120 Hz in vergelijking met 60 Hz. Bij latere toestellen met een adaptieve frequentie vond Tom's Guide in een test geen meetbare impact meer. LTPO-schermen, zoals Apples ProMotion, kunnen volgens Android Authority variëren tussen 1 Hz en 120 Hz.\n\n## Nuance of misverstand\n\n120 Hz maakt je gsm niet sneller: apps laden niet vlotter en je internet gaat niet harder. Het effect zie je alleen bij beweging. En een hogere frequentie helpt alleen als de inhoud het ook levert: een film van 24 beelden per seconde wordt er niet vloeiender van.\n\n## Wat je ermee doet\n\nKijk in de scherminstellingen van je gsm of je kunt kiezen tussen standaard (60 Hz) en vloeiend of adaptief. Valt je batterij tegen, test dan een week op 60 Hz. Koop je een nieuwe gsm of laptop, en scrol of game je veel, dan is 90 of 120 Hz een merkbare verbetering. Vooral bij goedkopere toestellen zonder LTPO loont het om de impact op je batterij even te checken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zelfde beweging, kleinere stapjes</text><text x=\"20\" y=\"75\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">60 Hz</text><line x1=\"40\" y1=\"90\" x2=\"320\" y2=\"90\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"2 6\"/><circle cx=\"40\" cy=\"90\" r=\"10\" fill=\"#ff6b9d\"><animate attributeName=\"cx\" values=\"40;96;152;208;264;320\" calcMode=\"discrete\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"20\" y=\"135\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">120 Hz</text><line x1=\"40\" y1=\"150\" x2=\"320\" y2=\"150\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"2 6\"/><circle cx=\"40\" cy=\"150\" r=\"10\" fill=\"#06d6a0\"><animate attributeName=\"cx\" values=\"40;68;96;124;152;180;208;236;264;292;320\" calcMode=\"discrete\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"195\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">meer beelden per seconde = vloeiender</text><text x=\"180\" y=\"212\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stilstaand beeld: LTPO zakt tot 1 Hz</text></svg>",
+   "quiz": {
+    "q": "Wat doet een 120Hz-scherm beter dan een 60Hz-scherm?",
+    "o": [
+     "Apps sneller openen",
+     "Beweging in kleinere stapjes tonen, dus vloeiender",
+     "Minder stroom verbruiken bij elk gebruik"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Android Authority",
+     "u": "https://www.androidauthority.com/phone-refresh-rate-120hz-1086643/"
+    },
+    {
+     "t": "Android Authority (LTPO)",
+     "u": "https://www.androidauthority.com/what-is-ltpo-display-3055301/"
+    },
+    {
+     "t": "Tom's Guide",
+     "u": "https://www.tomsguide.com/news/smartphone-display-refresh-rates-explained"
+    }
+   ],
+   "date": "2026-12-21T05:49:13Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Stroom weg bij de Super Bowl, Oreo tweette meteen",
+   "body": "Tijdens de Super Bowl van februari 2013 viel in het stadion de stroom uit. Om 20.48 uur, zo'n tien minuten later, tweette Oreo een foto van een koekje in het halfduister: \"You can still dunk in the dark.\" Een dag later was dat bericht al meer dan 15.000 keer geretweet. Het won later een prijs in Cannes.",
+   "take": "Wil je snel kunnen reageren op actualiteit? Spreek vooraf af wie mag beslissen, zodat goedkeuring geen uren duurt.",
+   "deep": "## Hoe het werkt\n\nReal-time marketing is reageren op iets wat op dat moment iedereen bezighoudt. Het werkt omdat de aandacht er al is: je hoeft geen publiek te kopen, je haakt in op een gesprek dat al loopt. Het risico is dat een merk geforceerd of ongepast overkomt, of te traag reageert. Een grap die een uur te laat komt, is al oud.\n\nBij Oreo zat het geheim in de organisatie. Het merk had tijdens de wedstrijd een team klaarzitten van zijn digitale bureau 360i, met ontwerpers en copywriters, én mensen van het merk die meteen konden goedkeuren. Zo kon een idee binnen minuten van schets tot gepost bericht gaan.\n\n## Een voorbeeld\n\nStel: een grote storing legt een Belgisch treinnet of streamingdienst plat en heel Vlaanderen klaagt op sociale media. Een bakkerijketen post snel 'Geen trein? Onze croissants rijden wel.' Als dat binnen het kwartier gebeurt, met een mooi beeld en zonder de getroffen mensen te kwetsen, kan het massaal gedeeld worden. Na twee uur lijkt het een flauwe kopie.\n\n## Wat onderzoek zegt\n\nDe Super Bowl werd op 3 februari 2013 in New Orleans gespeeld. Tijdens de stroomuitval postte Oreo om 20.48 uur zijn tweet, volgens Digiday en NPR zo'n tien minuten na het uitvallen van de stroom. Persbureau AP meldde de volgende dag meer dan 15.000 retweets. Het werk van 360i voor Mondelez, het bedrijf achter Oreo, werd bekroond op het reclamefestival Cannes Lions. Volgens de Cannes-inzending werd het bericht meer dan 20.000 keer gedeeld via Twitter en Facebook.\n\n## Nuance of misverstand\n\nWat gebeurde is niet zomaar een spontane ingeving, maar het resultaat van voorbereiding. Ook is de impact op verkoop nooit aangetoond: het succes zit vooral in aandacht en imago. Veel merken probeerden het daarna te kopiëren, vaak met geforceerde berichten bij rampen of gevoelige nieuwsfeiten, wat hen eerder kwaad deed. Snel reageren werkt alleen als het luchtig, relevant en respectvol blijft.\n\n## Wat je ermee doet\n\nPlan je communicatie rond grote evenementen, zoals een voetbalmatch of de Ronde van Vlaanderen, dan kun je vooraf enkele scenario's bedenken en afspreken wie mag beslissen. Houd een paar beelden klaar in je huisstijl. En stel bij elke snelle post één vraag: zou iemand die getroffen is door dit nieuws zich hieraan ergeren? Zo ja, niet posten.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"24\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Tien minuten van idee tot tweet</text><g opacity=\"0.35\"><rect x=\"10.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"45.0\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stroom</text><text x=\"45.0\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">valt uit</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"0.00s\" repeatCount=\"indefinite\"/></g><line x1=\"82.0\" y1=\"105\" x2=\"97\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M97 105 L90.7 108.0 L90.7 102.0 Z\" fill=\"#fff\"/><g opacity=\"0.35\"><rect x=\"100.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"135.0\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">team</text><text x=\"135.0\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bedenkt</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"1.60s\" repeatCount=\"indefinite\"/></g><line x1=\"172.0\" y1=\"105\" x2=\"187\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M187 105 L180.7 108.0 L180.7 102.0 Z\" fill=\"#fff\"/><g opacity=\"0.35\"><rect x=\"190.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"225.0\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">merk keurt</text><text x=\"225.0\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">meteen goed</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"3.20s\" repeatCount=\"indefinite\"/></g><line x1=\"262.0\" y1=\"105\" x2=\"277\" y2=\"105\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M277 105 L270.7 108.0 L270.7 102.0 Z\" fill=\"#fff\"/><g opacity=\"0.35\"><rect x=\"280.0\" y=\"70\" width=\"70\" height=\"70\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"315.0\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">20.48 u</text><text x=\"315.0\" y=\"117\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gepost</text><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6.4s\" begin=\"4.80s\" repeatCount=\"indefinite\"/></g><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M45.0 160 L315.0 160\" dur=\"6.4s\" repeatCount=\"indefinite\"/></circle><line x1=\"45.0\" y1=\"160\" x2=\"315.0\" y2=\"160\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 6\" opacity=\"0.5\"/><text x=\"180\" y=\"200\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">± 15.000 retweets na één dag</text></svg>",
+   "quiz": {
+    "q": "Wat maakte de snelle Oreo-tweet mogelijk?",
+    "o": [
+     "Een team met makers en beslissers dat klaarzat tijdens de wedstrijd",
+     "Een computer die automatisch tweets schreef",
+     "Een betaalde reclamespot tijdens de stroomuitval"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Digiday",
+     "u": "https://digiday.com/marketing/oral-history-oreo-tweet/"
+    },
+    {
+     "t": "NPR",
+     "u": "https://www.npr.org/2013/02/04/171039680/the-last-word-in-business"
+    },
+    {
+     "t": "Cannes Lions",
+     "u": "https://lovethework.com/work-awards/campaigns/the-oreo-blackout-tweet-237514"
+    }
+   ],
+   "date": "2026-12-21T05:49:13Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Burger King lokte klanten eerst naar McDonald's",
+   "body": "In december 2018 bood Burger King een Whopper aan voor één cent, maar alleen in zijn app en alleen als je binnen zo'n 180 meter van een McDonald's stond. Daarna stuurde de app je naar de dichtstbijzijnde Burger King om hem op te halen. De actie leverde 1,5 miljoen app-downloads op en won twee Grand Prix in Cannes.",
+   "take": "Wil je een app laten downloaden? Geef een reden die alleen in de app werkt, en maak er een spel of verhaal van.",
+   "deep": "## Hoe het werkt\n\nBurger King wilde dat meer mensen zijn bestelapp installeerden. Kortingsbonnen zijn er overal, dus het bedrijf zocht een actie die mensen zouden navertellen. Het idee: gebruik de locatie van de gsm, maar draai het om. In plaats van mensen bij je eigen restaurant te belonen, beloon je ze als ze bij de concurrent staan. Wie in de buurt van een McDonald's de app opende, kon een Whopper bestellen voor één cent. De app stuurde de klant daarna via een route naar de dichtstbijzijnde Burger King.\n\nHet slimme zit in de combinatie: een absurd lage prijs, een knipoog naar de grootste rivaal, en een mechanisme dat alleen in de app kon werken. De pers deed de rest.\n\n## Een voorbeeld\n\nEen vergelijkbaar idee in Vlaanderen: een frituur die een gratis portie friet geeft aan wie de app opent op de parking van een grote fastfoodketen. Iedereen praat erover, mensen gaan er speciaal voor rijden, en de frituur heeft daarna duizenden mensen met haar app op hun gsm, die ze later meldingen kan sturen.\n\n## Wat onderzoek zegt\n\nDe actie 'Whopper Detour' liep van 4 tot 12 december 2018 in de Verenigde Staten. Ze werd bedacht door het bureau FCB New York. Volgens Marketing Dive leverde ze 1,5 miljoen downloads van de app op. Burger King meldde dat de app in 48 uur steeg van plaats 686 naar de eerste plaats in de appwinkel. In 2019 won de campagne de Grand Prix in de categorieën Direct en Mobile op het festival Cannes Lions.\n\n## Nuance of misverstand\n\nSpectaculaire cijfers zoals 'drie keer meer verkoop via mobiel' of een opbrengst van 37 keer de investering komen uit samenvattingen van softwareleveranciers, niet uit onafhankelijke metingen. En niet elk merk kan zo'n grap maken: het werkt omdat Burger King al jaren de uitdager is die McDonald's plaagt. Een marktleider die dit doet, komt eerder arrogant over.\n\n## Wat je ermee doet\n\nWil je klanten iets laten doen, zoals een app installeren of een account maken, bied dan een voordeel dat precies daar gekoppeld is. Maak het eenvoudig, opvallend en het liefst met een verhaal dat mensen willen doorvertellen. En denk na wat er na de actie gebeurt: downloads zijn pas waardevol als mensen de app daarna blijven gebruiken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De omweg naar een Whopper van 1 cent</text><circle cx=\"110\" cy=\"115\" r=\"60\" fill=\"rgba(255,209,102,0.12)\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><rect x=\"92\" y=\"100\" width=\"36\" height=\"30\" rx=\"4\" fill=\"rgba(255,107,157,0.3)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"110\" y=\"148\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">concurrent</text><text x=\"110\" y=\"195\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zone van ± 180 m</text><rect x=\"282\" y=\"100\" width=\"40\" height=\"30\" rx=\"4\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"302\" y=\"148\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Burger King</text><path d=\"M20 60 L80 90 L150 110 L280 115\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 5\" opacity=\"0.6\"/><circle r=\"6\" fill=\"#fff\"><animateMotion path=\"M20 60 L80 90 L150 110 L280 115\" dur=\"6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"80\" cy=\"90\" r=\"5\" fill=\"#ffd166\"><animate attributeName=\"r\" values=\"3;9;3\" dur=\"2s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"76\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">app: deal!</text></svg>",
+   "quiz": {
+    "q": "Waar moest je zijn om de Whopper van één cent te krijgen?",
+    "o": [
+     "In een Burger King-restaurant",
+     "Bij een tankstation",
+     "In de buurt van een McDonald's"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Marketing Dive",
+     "u": "https://www.marketingdive.com/news/burger-kings-whopper-detour-generated-15m-app-downloads/548203/"
+    },
+    {
+     "t": "Adweek",
+     "u": "https://www.adweek.com/creativity/whopper-detour-burger-kings-masterpiece-of-trolling-wins-direct-grand-prix-at-cannes/"
+    },
+    {
+     "t": "Shoot Online",
+     "u": "https://www.shootonline.com/article/detour-leads-fcb-ny-another-cannes-lions-grand-prix/"
+    }
+   ],
+   "date": "2026-12-21T05:49:13Z"
   }
  ],
  "dives": []
