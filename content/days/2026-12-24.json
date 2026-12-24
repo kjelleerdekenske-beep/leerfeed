@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:40:11Z",
+ "updated": "2026-12-24T05:45:05Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -280,6 +280,286 @@
     }
    ],
    "date": "2026-12-24T05:40:11Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een gel tekent zelf zijn tijgerstrepen",
+   "body": "Chemici van het Weizmann-instituut maakten een zachte gel waarin vanzelf stippen, strepen of netten verschijnen. Eén stof versterkt zichzelf en kruipt traag vooruit, een tweede remt haar af en verspreidt zich snel. Meer remstof verschoof het patroon van lijnen naar stippen. Alan Turing voorspelde dat principe al in 1952.",
+   "take": "Zie je ergens een regelmatig patroon, zoek dan niet meteen een ontwerper. Vraag welke twee krachten elkaar versterken en afremmen.",
+   "deep": "## Hoe het werkt\n\nTuring bedacht dat je voor een patroon geen tekening nodig hebt, enkel twee stoffen met een verschillend tempo. De eerste, de activator, maakt meer van zichzelf. De tweede, de remmer, ontstaat waar veel activator zit en legt die stil.\n\nHet geheim zit in de snelheid. De activator blijft plakken waar hij ontstaat, de remmer loopt snel weg naar de omgeving. Rond elke actieve vlek ontstaat zo een zone waar niets kan groeien. Wat verder is de remmer uitgedund, en daar kan een nieuwe vlek beginnen. Het resultaat: stippen of strepen op een vaste afstand.\n\n## Een voorbeeld\n\nDenk aan de frituren in een stad als Hasselt. Een goede frituur trekt volk en groeit. Vlak ernaast begint niemand een nieuwe, want die klanten zijn al ingepalmd. Een paar straten verder kan het wel. Zonder dat iemand een plan tekent, krijg je een patroon van frituren op een zekere afstand. Zo ongeveer verdelen stippen zich over een vacht.\n\n## Wat onderzoek zegt\n\nHet team van Sergey Semenov beschreef de gel in Nature Communications, in 2026; het persbericht over de 'zebrastreep' volgde in december. De activator is een zwavelhoudende stof, een thiol.\n\nDe onderzoekers konden de patronen ook vastleggen. Ze lieten kleurstof hechten waar veel activator zat, en zelfs enzymen, zodat de gel enkel op die plekken een reactie uitvoert. Ze denken aan toepassingen in weefselkweek, sensoren en medicijnen die geleidelijk vrijkomen.\n\n## Nuance of misverstand\n\nDe auteurs zijn zelf voorzichtig: ze kunnen niet met zekerheid zeggen dat alles wat ze zagen echte Turing-patronen zijn. Sommige kunnen verwante doolhofpatronen zijn die net anders ontstaan. En de proef bewijst niet dat een tijger precies zo aan zijn strepen komt. Ze toont wel dat het idee werkt met gewone chemie, buiten een levend wezen.\n\n## Wat je ermee doet\n\nNeem het denkschema mee: snelle rem, trage groei. Je herkent het in winkels die zich over een stad verdelen, in onderwerpen op sociale media en in planten in droge gebieden. Wil je een patroon veranderen, dan hoef je niet elke stip te verplaatsen. Verander de snelheid van de groei of van de rem, en het geheel ordent zichzelf opnieuw.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Trage groei, snelle rem</text><circle cx=\"65\" cy=\"110\" r=\"12\" fill=\"rgba(255,209,102,0.6)\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"65\" cy=\"110\" r=\"20\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"14;46;14\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /><animate attributeName=\"opacity\" values=\"0.9;0.15;0.9\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><circle cx=\"180\" cy=\"110\" r=\"12\" fill=\"rgba(255,209,102,0.6)\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"180\" cy=\"110\" r=\"20\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"14;46;14\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /><animate attributeName=\"opacity\" values=\"0.9;0.15;0.9\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><circle cx=\"295\" cy=\"110\" r=\"12\" fill=\"rgba(255,209,102,0.6)\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"295\" cy=\"110\" r=\"20\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"14;46;14\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /><animate attributeName=\"opacity\" values=\"0.9;0.15;0.9\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"65\" y=\"180\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">groeit traag</text><text x=\"180\" y=\"180\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">remt ver rondom</text><text x=\"295\" y=\"180\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nieuwe vlek</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tussen de vlekken wint de remmer</text></svg>",
+   "quiz": {
+    "q": "Wat is nodig voor een Turing-patroon?",
+    "o": [
+     "Een sjabloon met strepen",
+     "Een sterk magnetisch veld",
+     "Een trage aanjager en een snelle remmer"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "EurekAlert (via zoekuittreksel)",
+     "u": "https://www.eurekalert.org/news-releases/1157168"
+    },
+    {
+     "t": "Nature Communications (via zoekuittreksel)",
+     "u": "https://www.nature.com/articles/s41467-026-71999-4"
+    }
+   ],
+   "date": "2026-12-24T05:45:05Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Een Peruaanse muur tegen het noodweer",
+   "body": "Aan de noordkust van Peru staat een duizenden jaren oude stenen muur bij het heiligdom Las Salinas de Chao. Volgens een nieuwe studie in PLOS One kon die modder en puin van zware El Niño-regens tegenhouden. Een computermodel kwam uit op zo'n 20,5 kubieke meter opgevangen puin.",
+   "take": "Kijk bij een oud bouwwerk ook naar de helling en het water erboven. Dat verklaart soms meer dan de versiering.",
+   "deep": "## Hoe het werkt\n\nDe Peruaanse kust is een woestijn. Er valt bijna nooit regen. Maar om de paar jaar warmt het zeewater voor de kust op: El Niño. Dan kunnen er in korte tijd hevige buien vallen. Op kale hellingen is er geen begroeiing die het water afremt. Het neemt zand en stenen mee en raast als een modderstroom naar beneden.\n\nEen muur dwars op die helling remt de stroom. Het water vertraagt en laat de zwaarste stenen vallen. Achter de muur stapelt het puin zich op, en wat eronder ligt, blijft gespaard.\n\n## Een voorbeeld\n\nIn de Vlaamse Ardennen kennen ze dat in het klein. Na een zomers onweer spoelt modder van de akkers de straat in. Gemeenten leggen er dammetjes van houthakselsels of strobalen aan, en grasstroken onderaan het veld. Die houden het water niet volledig tegen, maar ze vangen de grond op voor hij in iemands kelder belandt.\n\n## Wat onderzoek zegt\n\nLas Salinas de Chao was bewoond van ruwweg 4.200 tot 3.500 jaar geleden. De onderzoekers maakten een model van het terrein en lieten daar de regen van de El Niño van 2017 op los, een jaar met zware overstromingen in Peru. In die simulatie ving de muur ongeveer 20,5 kubieke meter puin op, zowat twee volle vrachtwagens.\n\nOok de afzettingen aan de muur zelf bekeken ze.\n\n## Nuance of misverstand\n\nEen simulatie bewijst niet wat de bouwers in hun hoofd hadden. Misschien diende de muur ook als grens of had hij een rituele rol; het was tenslotte een ceremoniële plek. De studie zegt dat hij het puin kón tegenhouden, niet dat hij daar zeker voor gebouwd is. Het is ook niet dezelfde muur als die van de Chimú bij Trujillo, die pas rond het jaar 1100 begonnen werd.\n\n## Wat je ermee doet\n\nBezoek je een abdij, kasteel of oude hoeve, let dan op de kleine, saaie dingen: grachten, taluds, een muurtje op een rare plek. Vaak zit daar kennis in over water en wind die ouder is dan elke kaart. Verbouw je zelf? Vraag de buren waar het water vroeger stond. Zulke lokale herinneringen zijn goedkoper dan een pomp in je kelder.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De muur vangt het puin</text><path d=\"M20 60 L340 180\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" ></path><rect x=\"205\" y=\"92\" width=\"14\" height=\"42\" rx=\"2\" fill=\"rgba(255,209,102,0.5)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M30 55 L198 118\" dur=\"3s\" begin=\"-0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M30 55 L198 118\" dur=\"3s\" begin=\"-1s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M30 55 L198 118\" dur=\"3s\" begin=\"-2s\" repeatCount=\"indefinite\"/></circle><text x=\"240\" y=\"88\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"start\">muur</text><text x=\"285\" y=\"140\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">heiligdom</text><text x=\"70\" y=\"120\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">modder en stenen</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">simulatie: zo'n 20,5 m³ opgevangen</text></svg>",
+   "quiz": {
+    "q": "Wat weten de onderzoekers níét zeker?",
+    "o": [
+     "Of de muur met die bedoeling gebouwd werd",
+     "Of er ooit zware regen valt in Peru",
+     "Of de site aan de kust ligt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Archaeology Magazine (via zoekuittreksel)",
+     "u": "https://archaeology.org/news/2026/12/21/ancient-ceremonial-center-in-peru-may-have-had-el-nino-protections/"
+    },
+    {
+     "t": "Phys.org (via zoekuittreksel)",
+     "u": "https://phys.org/news/2026-12-ancient-peruvians-built-stone-wall.html"
+    }
+   ],
+   "date": "2026-12-24T05:45:05Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Je brein zet woorden klaar vóór je spreekt",
+   "body": "Het hersengebied van Wernicke stond 150 jaar bekend als de plek waar je taal begrijpt. Nieuw onderzoek in Science toont dat een deel ervan ook woorden voorbereidt. Zenuwcellen daar werden zo'n 250 milliseconden vóór het spreken actief. De Amerikaanse gezondheidsdienst NIH zette het resultaat deze week in de kijker.",
+   "take": "Loop je vast op een woord? Neem rustig een seconde. Je brein heeft echt tijd nodig om het klaar te zetten.",
+   "deep": "## Hoe het werkt\n\nEen woord uitspreken vraagt een reeks stappen. Je kiest wat je wilt zeggen, zoekt het woord, zet de klanken op een rij en stuurt dan tientallen spieren in mond, keel en borst aan.\n\nIn schoolboeken stond een nette taakverdeling: het gebied van Wernicke, achteraan links in je brein, begrijpt taal; het gebied van Broca, vooraan, maakt spraak. De nieuwe metingen vonden in het gebied van Wernicke twee soorten cellen. De ene groep vuurde net voor iemand sprak. De andere net erna, wellicht om de eigen stem te beluisteren.\n\n## Een voorbeeld\n\nJe staat bij de bakker in Lokeren en wilt 'een groot grof gesneden' zeggen. Nog voor je mond opengaat, liggen de klanken al klaar. Terwijl je praat, luistert je brein mee of het klopt. Hoor je jezelf 'een groot groot' zeggen, dan verbeter je meteen. Voorbereiden en controleren zitten dus vlak naast elkaar.\n\n## Wat onderzoek zegt\n\nDe studie stond op 19 november 2026 in Science, onder leiding van neurochirurg Edward Chang van de universiteit van Californië in San Francisco. De metingen gebeurden rechtstreeks in de hersenen van patiënten.\n\nWanneer de onderzoekers het gebied elektrisch prikkelden, raakten bij ongeveer de helft van de deelnemers zowel het begrijpen als het spreken verstoord. Een computerprogramma kon uit de activiteit ook afleiden welke woorden iemand met een spraakverlamming hoorde of wilde zeggen.\n\n## Nuance of misverstand\n\nDat betekent niet dat het oude beeld helemaal fout was. Begrijpen blijft een taak van dit gebied. Maar taal zit in een netwerk en niet in twee vakjes. Zulke metingen kunnen enkel bij mensen die om medische redenen al elektroden krijgen, dus de groepen zijn klein. En 'gedachten lezen' is het niet: het programma werkt voor woorden die iemand echt probeert te zeggen.\n\n## Wat je ermee doet\n\nVoor wie spreekt voor publiek is dit een geruststelling: een korte stilte is geen teken van zwakte, maar rekentijd. Voor mensen die niet meer kunnen spreken na een beroerte of ziekte opent het een extra plek waar een hersenimplantaat kan meeluisteren. Praat je met iemand die moeilijk op woorden komt, wacht dan even langer dan je gewend bent, en vul niet meteen zelf aan.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eerst klaarzetten, dan spreken</text><line x1=\"30\" y1=\"120\" x2=\"335\" y2=\"120\" stroke=\"#fff\" stroke-width=\"2\" ></line><line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"150\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"></line><text x=\"200\" y=\"52\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">je spreekt</text><circle cx=\"100\" cy=\"120\" r=\"14\" fill=\"rgba(6,214,160,0.5)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"8;20;8;8;8\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"100\" y=\"165\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">voorbereiden</text><text x=\"100\" y=\"181\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">± 250 ms ervoor</text><circle cx=\"270\" cy=\"120\" r=\"14\" fill=\"rgba(255,107,157,0.5)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"8;8;8;20;8\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"270\" y=\"165\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">jezelf horen</text><text x=\"270\" y=\"181\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">net erna</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">twee soorten cellen, vlak bij elkaar</text></svg>",
+   "quiz": {
+    "q": "Wat is nieuw aan deze ontdekking?",
+    "o": [
+     "Dat spreken zonder hersenen kan",
+     "Dat een 'begrijpgebied' ook spraak voorbereidt",
+     "Dat Broca niet bestaat"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "NIH Research Matters (via zoekuittreksel)",
+     "u": "https://www.nih.gov/our-science/nih-research-matters/key-brain-cells-speech-identified"
+    },
+    {
+     "t": "Science (via zoekuittreksel)",
+     "u": "https://www.science.org/doi/10.1126/science.aef8963"
+    }
+   ],
+   "date": "2026-12-24T05:45:05Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Negen druppels in 87 jaar",
+   "body": "In 1927 goot natuurkundige Thomas Parnell in Brisbane teerachtig pek in een trechter. Het lijkt keihard, je kunt het met een hamer breken, maar het stroomt. Heel traag: pas in april 2014 raakte de negende druppel de beker, ruim dertien jaar na de achtste. Het experiment loopt nog altijd.",
+   "take": "Noem iets niet te snel 'onveranderlijk'. Vraag eerst over welke tijdspanne je kijkt: een dag, een jaar of een eeuw.",
+   "deep": "## Hoe het werkt\n\nVast en vloeibaar lijken twee aparte hokjes, maar het verschil hangt ook af van hoelang je kijkt. In een vloeistof kunnen de moleculen langs elkaar glijden. Hoe moeilijker dat gaat, hoe hoger de stroperigheid, de viscositeit. Water heeft er weinig, honing meer, pek onvoorstelbaar veel.\n\nGeef je pek een snelle klap, dan krijgen de moleculen geen tijd om te schuiven en breekt het als glas. Laat je het jaren hangen, dan trekt de zwaartekracht het langzaam door de trechter. Er groeit een druppel, die een steeds dunner draadje vormt tot het breekt.\n\n## Een voorbeeld\n\nJe kunt het nabootsen met kinderklei die 'stuitert', de zogenaamde bouncing putty. Rol er een balletje van en het stuitert op tafel. Trek er hard aan en het knapt. Leg het 's avonds op de keukentafel en 's morgens is het een plasje. Dezelfde stof, drie gedragingen, en het enige verschil is tempo.\n\n## Wat onderzoek zegt\n\nParnell was de eerste professor natuurkunde aan de universiteit van Queensland en wilde studenten tonen dat schijn bedriegt. De negende druppel raakte volgens latere analyse op 12 april 2014 de achtste, onderaan in de beker. Twaalf dagen later brak hij af toen men de beker verving.\n\nEerder had nooit iemand een druppel zien vallen, telkens door pech. Voor de negende stonden daarom drie webcams klaar.\n\n## Nuance of misverstand\n\nMet zo weinig druppels is dit vooral een prachtige demonstratie, geen precieze meting. De temperatuur in het gebouw veranderde door de jaren, en dat beïnvloedt het tempo. Verwar het ook niet met het verhaal dat oud kerkglas onderaan dikker is omdat het zou uitzakken. Dat klopt niet: glas op kamertemperatuur stroomt niet merkbaar, zelfs niet in eeuwen.\n\n## Wat je ermee doet\n\nGebruik het pek als denkbeeld. Relaties, spaargeld, je conditie, een helling achter het huis: veel lijkt stil te staan omdat je te kort kijkt. Noteer één ding dat je belangrijk vindt en meet het één keer per jaar op dezelfde dag. Na vijf jaar zie je een lijn waar je nu alleen een punt ziet. Traag is niet hetzelfde als niets.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Pek stroomt, maar o zo traag</text><path d=\"M130 45 L230 45 L190 95 L190 112 L170 112 L170 95 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" ></path><ellipse cx=\"180\" cy=\"118\" rx=\"9\" ry=\"10\" fill=\"#ffd166\"><animate attributeName=\"ry\" values=\"6;24;30;6\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\" /><animate attributeName=\"cy\" values=\"116;134;140;116\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\" /></ellipse><path d=\"M145 150 L150 192 L210 192 L215 150\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" ></path><path d=\"M152 185 L208 185\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\" ></path><text x=\"75\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">trechter</text><text x=\"285\" y=\"130\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">± 8 à 13 jaar</text><text x=\"285\" y=\"146\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">per druppel</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gestart in 1927, druppel 9 in 2014</text></svg>",
+   "quiz": {
+    "q": "Waarom breekt pek onder een hamer maar stroomt het in een trechter?",
+    "o": [
+     "Omdat de trechter het opwarmt",
+     "Omdat het twee verschillende stoffen zijn",
+     "Omdat de moleculen bij een klap geen tijd hebben om te schuiven"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "University of Queensland (via zoekuittreksel)",
+     "u": "https://news.uq.edu.au/2014-04-17-pitch-drop-touches-down-oh-so-gently"
+    },
+    {
+     "t": "UQ: uitleg experiment (via zoekuittreksel)",
+     "u": "https://news.uq.edu.au/2014-11-10-explainer-pitch-drop-experiment"
+    }
+   ],
+   "date": "2026-12-24T05:45:05Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Helium werd eerst op de zon gevonden",
+   "body": "In 1868 zagen Pierre Janssen en Norman Lockyer in zonlicht een gele lijn die bij geen enkele bekende stof paste. Lockyer en chemicus Edward Frankland dachten aan een nieuw element en noemden het helium, naar het Griekse woord voor zon. Pas in 1895 vond William Ramsay het op aarde, in een uraniummineraal.",
+   "take": "Je hoeft iets niet aan te raken om te weten wat het is. Zoek naar het spoor dat het achterlaat.",
+   "deep": "## Hoe het werkt\n\nVerhit een gas en het straalt licht uit in heel precieze kleuren. Elk element heeft zijn eigen reeks lijnen, zoals een streepjescode. Die ontstaan doordat elektronen in het atoom van een hoger naar een lager niveau springen. De grootte van die sprong bepaalt de kleur, en die is voor elk element anders.\n\nEen spectroscoop splitst licht in al zijn kleuren, zoals een prisma. Zo kun je aflezen welke stoffen er in een vlam, een lamp of een ster zitten, zonder er ooit te komen.\n\n## Een voorbeeld\n\nStrooi een beetje keukenzout in de blauwe vlam van een gasvuur en ze wordt fel geel. Dat is natrium. Dezelfde kleur zie je in oude oranje straatlampen langs Vlaamse wegen. De lijn van helium ligt daar vlakbij, en daarom dachten sommigen eerst dat het gewoon natrium was. Alleen: ze lag net niet op dezelfde plaats.\n\n## Wat onderzoek zegt\n\nJanssen deed zijn waarneming tijdens de zonsverduistering van 18 augustus 1868 in India. Lockyer zag de lijn twee maanden later, zonder verduistering. Volgens de overlevering kwamen hun berichten op dezelfde dag aan bij de Franse academie.\n\nRamsay verhitte in 1895 het mineraal cleveiet en ving een gas op met precies dezelfde lijn. Meer dan een kwarteeuw na de zon was helium eindelijk ook aards.\n\n## Nuance of misverstand\n\nWie krijgt de eer? Daar bestaat discussie over. Smithsonian Magazine zette zelfs een rechtzetting bij zijn artikel: Janssen en Lockyer deelden toen de eer voor een nieuwe manier om de zon te bekijken, niet voor een nieuw element. Dat inzicht kwam later. Helium is trouwens niet zeldzaam in het heelal: het is het op één na meest voorkomende element. Op aarde is het schaars omdat het licht genoeg is om te ontsnappen.\n\n## Wat je ermee doet\n\nDe methode is belangrijker dan het weetje. Astronomen gebruiken ze nog elke dag om te zien waaruit sterren en verre planeten bestaan. In het klein kun jij hetzelfde doen: zoek bij een raadsel naar iets wat er niet bij past. Eén lijn op de verkeerde plek was hier genoeg voor een nieuw element. Schrijf zulke afwijkingen op in plaats van ze weg te redeneren.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De zon verklapt een element</text><circle cx=\"50\" cy=\"100\" r=\"26\" fill=\"rgba(255,209,102,0.7)\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><path d=\"M80 100 L150 100\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\" /></path><path d=\"M150 130 L175 70 L200 130 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\" ></path><rect x=\"225\" y=\"60\" width=\"120\" height=\"80\" rx=\"2\" fill=\"rgba(0,0,0,0.3)\" stroke=\"#fff\" stroke-width=\"2\"></rect><line x1=\"245\" y1=\"62\" x2=\"245\" y2=\"138\" stroke=\"#ff6b9d\" stroke-width=\"3\" ></line><line x1=\"328\" y1=\"62\" x2=\"328\" y2=\"138\" stroke=\"#06d6a0\" stroke-width=\"3\" ></line><line x1=\"290\" y1=\"62\" x2=\"290\" y2=\"138\" stroke=\"#ffd166\" stroke-width=\"5\" ><animate attributeName=\"opacity\" values=\"0.2;1;1;0.2\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\" /></line><text x=\"175\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">prisma</text><text x=\"285\" y=\"160\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">onbekende gele lijn</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1868: gezien in zonlicht, 1895: gevonden op aarde</text></svg>",
+   "quiz": {
+    "q": "Hoe verraadde helium zich in 1868?",
+    "o": [
+     "Door een gele lijn in het zonlicht",
+     "Door een ballon die opsteeg",
+     "Door zijn geur"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "American Physical Society (via zoekuittreksel)",
+     "u": "https://www.aps.org/apsnews/2014/08/discovery-of-helium-1868"
+    },
+    {
+     "t": "Smithsonian Magazine (via zoekuittreksel)",
+     "u": "https://www.smithsonianmag.com/history/how-scientists-discovered-helium-first-alien-element-1868-180970057/"
+    }
+   ],
+   "date": "2026-12-24T05:45:05Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "De Sahara bemest het Amazonewoud",
+   "body": "Elk jaar waait gemiddeld 182 miljoen ton stof uit de Sahara de oceaan op. Zo'n 27,7 miljoen ton valt neer op het Amazonebekken. Daarin zit naar schatting 22.000 ton fosfor, ongeveer evenveel als het woud jaarlijks verliest door regen en overstromingen. Dat mat NASA met een satelliet.",
+   "take": "Potgrond uitgeput? Regen spoelt voeding weg, ook uit bloempotten. Geef potplanten in het groeiseizoen dus geregeld bij.",
+   "deep": "## Hoe het werkt\n\nPlanten hebben fosfor nodig om te groeien. In het Amazonewoud zit het meeste niet in de bodem, maar in de planten zelf en in afgevallen bladeren. Die worden snel hergebruikt. Toch spoelt er bij elke zware bui een beetje weg naar de rivieren.\n\nAan de andere kant van de oceaan ligt de Bodélé-laagte in Tsjaad, een opgedroogde meerbodem. Die zit vol resten van dode micro-organismen, rijk aan fosfor. De wind blaast het fijne stof hoog de lucht in, en passaatwinden dragen het duizenden kilometers ver.\n\n## Een voorbeeld\n\nOok bij ons valt soms Saharastof. Je merkt het aan een oranje lucht en een roestbruin laagje op de auto na een bui. Dat is hetzelfde soort stof, alleen waait het dan met een zuidenwind naar Europa. Een paar korrels op je voorruit in Kortrijk lijken niets. Boven een heel oerwoud, elk jaar opnieuw, wordt het een mestgift.\n\n## Wat onderzoek zegt\n\nEen team rond Hongbin Yu gebruikte metingen van de satelliet CALIPSO tussen 2007 en 2013. Die stuurt laserpulsen naar beneden en meet wat er terugkaatst, zodat je stofwolken in drie dimensies ziet.\n\nVan de 182 miljoen ton die de Afrikaanse kust verlaat, hangt er bij Zuid-Amerika nog 132 miljoen ton in de lucht. Het verschil tussen het stoffigste en het minst stoffige jaar was 86 procent.\n\n## Nuance of misverstand\n\nDe balans tussen aanvoer en verlies is een schatting over zeven jaar, geen vaste wet. In sommige jaren waait er veel minder over. Niemand weet precies hoe klimaatverandering dat zal beïnvloeden. En het stof is niet de reden dat het woud bestaat: het vult vooral aan wat verdwijnt. Voor wie stof inademt is het bovendien geen meststof, maar gewoon fijn stof.\n\n## Wat je ermee doet\n\nKijk anders naar 'lokale' natuur. Een woud in Brazilië hangt mee af van een droge meerbodem in Tsjaad. In je eigen tuin geldt hetzelfde in het klein: wat je afvoert, moet ooit terug. Laat bladeren onder de struiken liggen, composteer keukenresten en gooi snoeiafval niet allemaal weg. Zo hou je de voeding in de kringloop en heb je minder mest uit een zak nodig.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Mest per luchtpost</text><path d=\"M10 190 L10 120 Q50 100 95 130 L95 190 Z\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\" ></path><path d=\"M265 190 L265 125 Q310 100 350 120 L350 190 Z\" fill=\"rgba(255,209,102,0.3)\" stroke=\"#ffd166\" stroke-width=\"2\" ></path><text x=\"52\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Amazone</text><text x=\"308\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Sahara</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M300 110 Q180 30 55 115\" dur=\"5s\" begin=\"-0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M300 110 Q180 30 55 115\" dur=\"5s\" begin=\"-1.2s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M300 110 Q180 30 55 115\" dur=\"5s\" begin=\"-2.4s\" repeatCount=\"indefinite\"/></circle><circle r=\"3\" fill=\"#ffd166\"><animateMotion path=\"M300 110 Q180 30 55 115\" dur=\"5s\" begin=\"-3.6s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"105\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">27,7 mln ton stof</text><text x=\"180\" y=\"125\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">22.000 ton fosfor</text><text x=\"180\" y=\"180\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oceaan</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gemiddelden per jaar, metingen 2007-2013</text></svg>",
+   "quiz": {
+    "q": "Welke voedingsstof levert het Saharastof aan het Amazonewoud?",
+    "o": [
+     "Vitamine D",
+     "Fosfor",
+     "Helium"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "NASA (via zoekuittreksel)",
+     "u": "https://www.nasa.gov/missions/calipso/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants"
+    },
+    {
+     "t": "NASA SVS (via zoekuittreksel)",
+     "u": "https://svs.gsfc.nasa.gov/11775"
+    }
+   ],
+   "date": "2026-12-24T05:45:05Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Zeven bruggen, en geen enkele juiste wandeling",
+   "body": "In Königsberg lagen zeven bruggen. Kon je een wandeling maken die elke brug precies één keer overstak? Leonhard Euler bewees in 1736 dat het onmogelijk was. Hij schrapte alles behalve stukken land en bruggen. Dat werd het begin van de grafentheorie, de wiskunde achter netwerken.",
+   "take": "Teken je probleem als bolletjes en lijnen. Vaak zie je dan binnen een minuut waarom iets niet kan.",
+   "deep": "## Hoe het werkt\n\nEuler merkte op dat het niet uitmaakt hoe lang of mooi de wandeling is. Enkel de verbindingen tellen. Elk stuk land wordt een punt, elke brug een lijn.\n\nToen redeneerde hij zo: kom je ergens aan over een brug, dan moet je ook weer weg over een andere. Bij elk tussenpunt heb je dus bruggen in paren nodig, een even aantal. Alleen het begin en het einde mogen een oneven aantal hebben. In Königsberg hadden alle vier de stukken land een oneven aantal bruggen. Dus kan het niet, hoe je ook zoekt.\n\n## Een voorbeeld\n\nJe kent het van het kinderspelletje: teken een huisje met een kruis erin zonder je pen op te heffen. Dat lukt, maar alleen als je onderaan begint. Daar komen drie lijnen samen, een oneven aantal. Begin je bovenaan bij het dak, dan loop je altijd vast. Een postbode in Oudenaarde die elke straat maar één keer wil doen, heeft precies hetzelfde probleem.\n\n## Wat onderzoek zegt\n\nEuler stelde zijn oplossing voor in 1735; 1736 is het jaar dat gewoonlijk bij zijn artikel hoort, al verscheen het pas later in druk. Historici noemen het vaak de eerste stelling van de grafentheorie.\n\nHet algemene resultaat: een route langs alle verbindingen bestaat enkel als er precies nul of twee punten met een oneven aantal lijnen zijn, en als alles met elkaar verbonden is.\n\n## Nuance of misverstand\n\nKönigsberg heet nu Kaliningrad en ligt in Rusland. Na oorlogsschade en verbouwingen bleven er niet genoeg van de oude bruggen over om de puzzel intact te laten. Vandaag kan de wandeling volgens de huidige toestand wél, maar je moet dan op het ene eiland starten en op het andere eindigen.\n\nVerwar dit ook niet met het probleem van de handelsreiziger: die wil elk punt één keer bezoeken, niet elke lijn. Dat is veel moeilijker.\n\n## Wat je ermee doet\n\nJe gps, sociale netwerken en het internet worden allemaal als punten en lijnen beschreven. Je kunt het zelf gebruiken voor een strooironde, een ronde met folders of het opruimen van een magazijn. Tel per kruispunt de straten. Heb je meer dan twee oneven punten, dan moet je sommige stukken dubbel doen. Je weet dan meteen dat verder puzzelen zinloos is, en dat is ook winst.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Vier punten, zeven lijnen</text><path d=\"M90 60 Q50 85 90 115 M90 60 Q130 85 90 115 M90 115 Q50 145 90 170 M90 115 Q130 145 90 170 M90 60 L250 115 M90 115 L250 115 M90 170 L250 115\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" ></path><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M90 60 Q50 85 90 115 Q50 145 90 170 Q130 145 90 115 Q130 85 90 60 L250 115 L90 115\" dur=\"8s\" begin=\"-0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"90\" cy=\"60\" r=\"13\" fill=\"#334\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"90\" y=\"64\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3</text><circle cx=\"90\" cy=\"115\" r=\"13\" fill=\"#334\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"90\" y=\"119\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">5</text><circle cx=\"90\" cy=\"170\" r=\"13\" fill=\"#334\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"90\" y=\"174\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3</text><circle cx=\"250\" cy=\"115\" r=\"13\" fill=\"#334\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"250\" y=\"119\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">3</text><text x=\"285\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">overal oneven</text><text x=\"285\" y=\"166\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">= onmogelijk</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">getal = aantal bruggen per stuk land</text></svg>",
+   "quiz": {
+    "q": "Wanneer kun je elke brug precies één keer oversteken?",
+    "o": [
+     "Altijd, als je lang genoeg zoekt",
+     "Alleen bij een even aantal bruggen in totaal",
+     "Bij nul of twee punten met een oneven aantal bruggen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Scientific American (via zoekuittreksel)",
+     "u": "https://www.scientificamerican.com/article/how-the-seven-bridges-of-koenigsberg-spawned-new-math"
+    },
+    {
+     "t": "Wikipedia (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg"
+    }
+   ],
+   "date": "2026-12-24T05:45:05Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Sommige mensen zien geen beelden in hun hoofd",
+   "body": "Denk aan een appel. Zie je er een? Een klein deel van de mensen ziet helemaal niets: ze hebben afantasie. Ze weten wel perfect hoe een appel eruitziet. In een studie met 3.049 deelnemers had 1,2 procent geen beelden, en 5,9 procent net uitzonderlijk levendige.",
+   "take": "Zeg bij uitleg niet alleen 'stel je voor'. Geef ook een schets, een foto of een voorwerp om vast te houden.",
+   "deep": "## Hoe het werkt\n\nAls je iets inbeeldt, werkt je brein een beetje in omgekeerde richting. Bij kijken gaat informatie van je ogen naar de gebieden die betekenis geven. Bij inbeelden vertrekt het signaal van je kennis en geheugen, en wekt het een zwakke versie van zien op.\n\nBij mensen met afantasie lijkt die terugweg geen bewust beeld op te leveren. Hun ogen en hun kennis werken prima. Ze kunnen een appel beschrijven, tekenen of herkennen. Alleen is er geen plaatje.\n\n## Een voorbeeld\n\nEen leerkracht in Geel vraagt de klas om de ogen te sluiten en het strand te 'zien'. Lore denkt dat het een manier van spreken is. Pas jaren later hoort ze van vrienden dat zij écht een beeld zien. Zo gaat het vaak: wie het altijd zo gehad heeft, merkt het niet, omdat niemand er ooit naar vraagt.\n\n## Wat onderzoek zegt\n\nNeuroloog Adam Zeman gaf het verschijnsel in 2015 de naam afantasie, in een korte beschrijving van 21 mensen. Een oudere rondvraag uit 2009 kwam uit op ongeveer 2 procent. Een studie uit 2022 vond 3,9 procent. Het grote internationale onderzoek uit 2024 kwam op 1,2 procent, en een heranalyse van ruim 9.000 mensen op 0,9 procent.\n\nDe verschillen komen vooral door waar je de grens trekt op de vragenlijst.\n\n## Nuance of misverstand\n\nAfantasie is geen ziekte en geen gebrek aan fantasie. Er zijn kunstenaars en schrijvers met afantasie. Het is ook geen aan-uitknop: er is een heel spectrum, van niets over vaag tot bijna echt. Wel steunt bijna al het onderzoek op zelfbeschrijving, en het is lastig om jouw 'vaag' met het mijne te vergelijken. Verlies je plots je innerlijke beelden na een ongeval of beroerte, dan is dat iets anders, en een reden om een arts te raadplegen.\n\n## Wat je ermee doet\n\nDoe de test met je gezin aan tafel: sluit je ogen, denk aan de voordeur van je vroegere school en geef de helderheid een cijfer van 0 tot 5. Je zult verrast zijn hoe ver de antwoorden uit elkaar liggen. Studeer je en zie je geen beelden, sla geheugentrucs met een denkbeeldige wandeling dan gerust over. Werk met schema's op papier, verhalen en overhoren. Die werken zonder innerlijke bioscoop.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Denk aan een appel</text><rect x=\"12\" y=\"60\" width=\"72\" height=\"72\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><circle cx=\"48\" cy=\"98\" r=\"20\" fill=\"#ff6b9d\" opacity=\"0\"></circle><text x=\"48\" y=\"155\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen</text><text x=\"48\" y=\"169\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">beeld</text><rect x=\"100\" y=\"60\" width=\"72\" height=\"72\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><circle cx=\"136\" cy=\"98\" r=\"20\" fill=\"#ff6b9d\" opacity=\"0.25\"><animate attributeName=\"opacity\" values=\"0;0.25;0.25;0\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"136\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vaag</text><rect x=\"188\" y=\"60\" width=\"72\" height=\"72\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><circle cx=\"224\" cy=\"98\" r=\"20\" fill=\"#ff6b9d\" opacity=\"0.6\"><animate attributeName=\"opacity\" values=\"0;0.6;0.6;0\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"224\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gewoon</text><rect x=\"276\" y=\"60\" width=\"72\" height=\"72\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><circle cx=\"312\" cy=\"98\" r=\"20\" fill=\"#ff6b9d\" opacity=\"1\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"312\" y=\"155\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bijna</text><text x=\"312\" y=\"169\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">echt</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1,2% ziet niets, 5,9% ziet het zeer levendig</text></svg>",
+   "quiz": {
+    "q": "Wat klopt over mensen met afantasie?",
+    "o": [
+     "Ze weten hoe iets eruitziet, maar zien geen beeld",
+     "Ze kunnen geen gezichten zien",
+     "Ze dromen altijd in zwart-wit"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Frontiers in Psychology (via zoekuittreksel)",
+     "u": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1454107/full"
+    },
+    {
+     "t": "Scientific American (via zoekuittreksel)",
+     "u": "https://www.scientificamerican.com/article/when-the-minds-eye-is-blind1/"
+    }
+   ],
+   "date": "2026-12-24T05:45:05Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Een rubberen hand voelt soms als de jouwe",
+   "body": "Leg je hand achter een schermpje en een rubberen hand ervoor. Iemand streelt beide tegelijk met een penseel. Na een tijdje voelen veel mensen de aanraking in de néphand. Botvinick en Cohen beschreven dat in 1998 in Nature. Streel je niet gelijktijdig, dan werkt de illusie veel minder.",
+   "take": "Nieuw gereedschap onder de knie krijgen? Oefen met directe feedback: hoe strakker zien en voelen samenvallen, hoe sneller het 'eigen' wordt.",
+   "deep": "## Hoe het werkt\n\nJe brein heeft geen lijstje met 'dit is mijn lichaam'. Het leidt dat voortdurend af uit drie bronnen: wat je ziet, wat je huid voelt en wat je spieren en gewrichten melden over je houding.\n\nMeestal kloppen die met elkaar. In de proef zie je een penseel op een hand en voel je op hetzelfde moment een penseel. De eenvoudigste verklaring is: dat is mijn hand. Je ogen winnen van het vage gevoel in je gewrichten, en je brein schuift de grens van je lichaam een stukje op.\n\n## Een voorbeeld\n\nJe kunt het thuis proberen met een opgevulde afwashandschoen. Leg je echte hand achter een rechtopstaande doos, de handschoen ervoor in een natuurlijke houding, met een doek over de opening. Een huisgenoot streelt met twee penselen exact gelijk over dezelfde vingers. Lukt het, dan trek je je hand terug wanneer iemand op de handschoen wil tikken. Hilariteit verzekerd.\n\n## Wat onderzoek zegt\n\nBotvinick en Cohen lieten proefpersonen daarna met gesloten ogen hun hand aanwijzen. Ze wezen te ver in de richting van de rubberen hand. Hoe langer de illusie geduurd had, hoe groter de fout.\n\nLater onderzoek van Henrik Ehrsson en collega's vond bij gelijktijdig strelen meer activiteit in de premotorische schors, een gebied dat beweging en zintuigen samenbrengt.\n\n## Nuance of misverstand\n\nNiet iedereen voelt het, en de sterkte verschilt. Psychologen discussiëren ook over hoeveel verwachting meespeelt: wie snapt wat de bedoeling is, rapporteert misschien sneller het 'juiste' gevoel. En niemand gelooft echt dat rubber leeft. Je weet dat het nep is én je voelt het toch. Net dat maakt het zo interessant: kennis zet een zintuiglijke conclusie niet zomaar uit.\n\n## Wat je ermee doet\n\nHet principe is nuttig buiten de feestzaal. Makers van protheses proberen aanraking en beeld te laten samenvallen, zodat een kunsthand minder als een voorwerp voelt. In virtual reality is een vertraging van een fractie van een seconde al genoeg om het gevoel te breken. En in het dagelijks leven verklaart het waarom een vertrouwde fiets of tennisracket bijna een deel van je lijkt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zien plus voelen = van mij</text><path d=\"M40 80 L130 80 M130 80 h30 M130 90 h34 M130 100 h30 M40 105 L130 105\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" ></path><text x=\"85\" y=\"70\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">echte hand (verstopt)</text><line x1=\"20\" y1=\"125\" x2=\"220\" y2=\"125\" stroke=\"#fff\" stroke-width=\"3\" ></line><path d=\"M40 150 L130 150 M130 150 h30 M130 160 h34 M130 170 h30 M40 175 L130 175\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"4\" ></path><text x=\"85\" y=\"193\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rubberen hand</text><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"78\" stroke=\"#ffd166\" stroke-width=\"5\" ><animateTransform attributeName=\"transform\" type=\"translate\" values=\"-20 0;20 0;-20 0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></line><line x1=\"150\" y1=\"132\" x2=\"150\" y2=\"148\" stroke=\"#ffd166\" stroke-width=\"5\" ><animateTransform attributeName=\"transform\" type=\"translate\" values=\"-20 0;20 0;-20 0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></line><text x=\"290\" y=\"105\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">gelijktijdig</text><text x=\"290\" y=\"121\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">strelen</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">niet gelijktijdig? dan verdwijnt het effect grotendeels</text></svg>",
+   "quiz": {
+    "q": "Wat is cruciaal voor de illusie?",
+    "o": [
+     "Dat het rubber warm is",
+     "Dat beide handen tegelijk gestreeld worden",
+     "Dat je linkshandig bent"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nature (Botvinick & Cohen) (via zoekuittreksel)",
+     "u": "https://www.doi.org/10.1038/35784"
+    },
+    {
+     "t": "Scientific American (via zoekuittreksel)",
+     "u": "https://www.scientificamerican.com/article/the-phantom-hand-2008-05/"
+    }
+   ],
+   "date": "2026-12-24T05:45:05Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Gezond in het gesticht: beroemd, maar wankel",
+   "body": "In 1973 beschreef psycholoog David Rosenhan hoe gezonde mensen zich lieten opnemen door te zeggen dat ze stemmen hoorden. Niemand van het personeel zou hen doorzien hebben. Journaliste Susannah Cahalan zocht de deelnemers decennia later op en vond er van de meesten geen spoor. Ze vermoedt dat er verzonnen zijn.",
+   "take": "Kom je een beroemd experiment tegen? Zoek op of het herhaald is en of iemand de ruwe gegevens ooit gezien heeft.",
+   "deep": "## Hoe het werkt\n\nRosenhan beschreef acht schijnpatiënten, hijzelf erbij; een negende liet hij buiten de cijfers. Ze meldden zich aan en zeiden dat ze een stem hoorden. Eens binnen gedroegen ze zich normaal. Volgens het artikel kregen ze toch een zware diagnose, en werd gewoon gedrag als ziek gelezen.\n\nHet onderliggende idee is het etiketeffect: wie eenmaal een label heeft, wordt door die bril bekeken. Schrijft iemand notities, dan heet dat plots 'schrijfgedrag'. Dat mechanisme bestaat, maar de vraag is of dít experiment het eerlijk aantoonde.\n\n## Een voorbeeld\n\nDenk aan een nieuwe collega in Vilvoorde van wie je hoorde dat hij 'moeilijk' is. Stelt hij een kritische vraag, dan denk je: zie je wel. Had je gehoord dat hij 'scherp' is, dan had je dezelfde vraag slim gevonden. Je hebt geen gesticht nodig om te merken hoe een etiket je blik kleurt.\n\n## Wat onderzoek zegt\n\nHet artikel verscheen in Science en had grote invloed op het debat over psychiatrische diagnoses. Cahalan publiceerde in 2019 The Great Pretender. Zij vond Rosenhans persoonlijke notities en zijn eigen ziekenhuisdossier.\n\nTwee andere deelnemers kon ze opsporen; van zes anderen vond ze geen bewijs dat ze bestonden. Historicus Andrew Scull noemde de studie in 2023 een van de geslaagdste academische fraudegevallen van de twintigste eeuw.\n\n## Nuance of misverstand\n\nBewezen is de fraude niet helemaal: Rosenhan stierf in 2012 en kan niet meer antwoorden. Cahalan zegt zelf dat ze van sommige conclusies niet volledig zeker is. Omgekeerd betekent een slechte studie niet dat psychiatrische diagnoses altijd juist zijn. De kritiek op hoe men toen diagnoses stelde, bestond al langer en leidde mee tot strengere criteria. Een zwak bewijs maakt een vraag niet dom.\n\n## Wat je ermee doet\n\nGebruik dit verhaal als oefening in kritisch lezen. Een verhaal dat perfect past bij wat we al vermoedden, controleren we het minst. Vraag dus: hoeveel deelnemers waren er, wie heeft de data, en is het ooit herhaald? En pas de les over etiketten gerust op jezelf toe. Leer je iemand kennen over wie je al iets hoorde, zoek dan bewust één ding dat niet bij dat label past.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wie waren de schijnpatiënten?</text><circle cx=\"40\" cy=\"80\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"40\" y=\"85\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">✓</text><circle cx=\"110\" cy=\"80\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"110\" y=\"85\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">✓</text><circle cx=\"180\" cy=\"80\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"180\" y=\"85\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">✓</text><circle cx=\"250\" cy=\"80\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.15;1\" dur=\"4s\" begin=\"0.8999999999999999s\" repeatCount=\"indefinite\" /></circle><text x=\"250\" y=\"85\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">?</text><circle cx=\"320\" cy=\"80\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.15;1\" dur=\"4s\" begin=\"1.2s\" repeatCount=\"indefinite\" /></circle><text x=\"320\" y=\"85\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">?</text><circle cx=\"75\" cy=\"140\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.15;1\" dur=\"4s\" begin=\"1.5s\" repeatCount=\"indefinite\" /></circle><text x=\"75\" y=\"145\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">?</text><circle cx=\"145\" cy=\"140\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.15;1\" dur=\"4s\" begin=\"1.7999999999999998s\" repeatCount=\"indefinite\" /></circle><text x=\"145\" y=\"145\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">?</text><circle cx=\"215\" cy=\"140\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.15;1\" dur=\"4s\" begin=\"2.1s\" repeatCount=\"indefinite\" /></circle><text x=\"215\" y=\"145\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">?</text><circle cx=\"285\" cy=\"140\" r=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.15;1\" dur=\"4s\" begin=\"2.4s\" repeatCount=\"indefinite\" /></circle><text x=\"285\" y=\"145\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">?</text><text x=\"180\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3 bekend (met Rosenhan zelf), rest nooit gevonden</text><text x=\"180\" y=\"210\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">naar het onderzoek van Susannah Cahalan, 2019</text></svg>",
+   "quiz": {
+    "q": "Wat ontdekte Cahalan over de studie?",
+    "o": [
+     "Dat alle deelnemers psychiaters waren",
+     "Dat ze nooit gepubliceerd werd",
+     "Dat de meeste deelnemers niet terug te vinden zijn"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "NPR (via zoekuittreksel)",
+     "u": "https://www.npr.org/2019/11/04/776036170/the-great-pretender-seeks-the-truth-about-on-being-sane-in-insane-places"
+    },
+    {
+     "t": "Science History Institute (via zoekuittreksel)",
+     "u": "https://www.sciencehistory.org/stories/distillations-pod/the-fraud-that-transformed-psychiatry/"
+    }
+   ],
+   "date": "2026-12-24T05:45:05Z"
   }
  ],
  "dives": []
