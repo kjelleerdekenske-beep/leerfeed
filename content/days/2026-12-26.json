@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:41:10Z",
+ "updated": "2026-12-26T05:46:22Z",
  "cards": [
   {
    "cat": "geschiedenis",
@@ -292,6 +292,318 @@
     }
    ],
    "date": "2026-12-26T05:41:10Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Deze vis schiet insecten uit de lucht",
+   "body": "De schuttersvis spuwt een straal water naar een insect op een blad boven het water. Hij moet daarbij rekenen met lichtbreking: zijn ogen zitten onder water, dus de prooi staat niet waar hij ze ziet. En hij spuwt slim: het water achteraan gaat sneller en haalt de voorkant in.",
+   "take": "Mik je op iets onder water, met een schepnetje of je hand? Richt dieper dan je denkt: ook jij kijkt door gebroken licht.",
+   "deep": "## Hoe het werkt\n\nDe vis drukt zijn tong tegen een gleufje in zijn gehemelte. Zo ontstaat een soort loopje. Dan knijpt hij zijn kieuwdeksels dicht en perst het water eruit.\n\nHet knappe zit in de timing. Het eerste water vertrekt met ongeveer twee meter per seconde. Terwijl hij verder spuwt, duwt hij steeds harder. Het laatste water is dus sneller dan het eerste en haalt het onderweg in. Vlak bij het insect zit bijna alles samen in één dikke druppel. Die geeft een klap in plaats van een sproeitje.\n\n## Een voorbeeld\n\nDenk aan een file op de E40. De eerste auto rijdt 70, de volgende 80, de laatste 120. Ze vertrokken met tussenafstand, maar een paar kilometer verder zitten ze bumper aan bumper. De schuttersvis maakt expres zo'n file, en zorgt dat ze precies bij het insect ontstaat.\n\n## Wat onderzoek zegt\n\nAlberto Vailati en collega's van de universiteit van Milaan beschreven dit in 2012 in PLOS ONE. De straal raakt de prooi met meer vermogen dan de spieren van de vis rechtstreeks kunnen leveren. De versterking gebeurt dus buiten het lichaam, in het water zelf.\n\nOver het mikken bestaat al langer onderzoek. Lawrence Dill filmde voor zijn studie uit 1977 zo'n 480 spuwbeurten. De vis corrigeert voor de breking van het licht én voor de boog die de druppels maken. Recent werk in eLife blies wind over de bak. De vissen schoten eerst mis en pasten hun richting daarna aan.\n\n## Nuance of misverstand\n\nDe vis krijgt dus geen gratis energie. Het totaal blijft gelijk, het komt alleen in een kortere tijd aan. Zo werkt ook een hamer: je zwaait traag en slaat snel.\n\nDe windproef bewijst volgens een beoordelaar niet rechtstreeks dat de vis de lichtbreking heeft geleerd. Ze toont wel dat het mikken geen vast programma is. De vis stelt bij op basis van zijn missers.\n\n## Wat je ermee doet\n\nJe kunt de lichtbreking zelf zien. Leg een muntje in een kom water en probeer het van opzij met een stokje aan te tikken, zonder te aarzelen. De meeste mensen mikken te hoog, want het muntje lijkt ondieper dan het ligt.\n\nDe bredere les is er één over trainen: schiet, kijk waar het landt, stel bij. Dat geldt voor penalty's, voor een nieuw recept en voor een offerte die telkens net te laag uitvalt.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De achterkant haalt de voorkant in</text><rect x=\"0\" y=\"140\" width=\"360\" height=\"56\" rx=\"0\" fill=\"rgba(142,203,255,0.18)\" stroke=\"#8ecbff\" stroke-width=\"2\"></rect><ellipse cx=\"60\" cy=\"165\" rx=\"26\" ry=\"12\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"></ellipse><circle cx=\"74\" cy=\"161\" r=\"2\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"2\"></circle><path d=\"M290 60 Q320 52 345 58\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" ></path><circle cx=\"300\" cy=\"72\" r=\"7\" fill=\"rgba(255,107,157,0.5)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle><text x=\"300\" y=\"45\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">insect</text><circle r=\"5\" fill=\"#8ecbff\"><animateMotion path=\"M84 150 Q190 60 292 74\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M84 150 Q190 60 292 74\" dur=\"3s\" keyPoints=\"0;0;1\" keyTimes=\"0;0.35;1\" calcMode=\"linear\" repeatCount=\"indefinite\"/></circle><text x=\"110\" y=\"60\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">● eerste water: traag</text><text x=\"110\" y=\"78\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">● laatste water: snel</text><text x=\"230\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oog zit onder water,</text><text x=\"230\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dus het beeld is verschoven</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alles komt samen aan in één dikke druppel</text></svg>",
+   "quiz": {
+    "q": "Waarom raakt de straal zo hard?",
+    "o": [
+     "Het laatste water haalt het eerste in",
+     "De vis springt mee uit het water",
+     "Het water is gif"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "PLOS ONE via DOAJ (via zoekuittreksel)",
+     "u": "https://doaj.org/article/73868a2a10f345d487b20b50a2a812bc"
+    },
+    {
+     "t": "Dill 1977 (SFU) (via zoekuittreksel)",
+     "u": "https://www.sfu.ca/biology/faculty/dill/publications/art%253A10.1007%252FBF00361900.pdf"
+    },
+    {
+     "t": "eLife (via zoekuittreksel)",
+     "u": "https://elifesciences.org/reviewed-preprints/92909"
+    }
+   ],
+   "date": "2026-12-26T05:46:22Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een kever met een kokend machinegeweer",
+   "body": "De bombardeerkever verdedigt zich met een hete, prikkende straal uit zijn achterlijf. Twee stoffen die apart rustig blijven, reageren pas in een stevig kamertje. Het mengsel haalt zo'n 100 graden. Het is geen gewone straal, maar een reeks knalletjes: 368 tot 735 per seconde.",
+   "take": "Bewaar ontstopper, bleekwater en ontkalker altijd apart en meng ze nooit. Thuis heb je geen versterkt kamertje.",
+   "deep": "## Hoe het werkt\n\nIn het achterlijf zit een voorraadzakje met twee stoffen: hydrochinon en waterstofperoxide. Zonder aanmaker gebeurt er weinig. Bij gevaar knijpt de kever een beetje mengsel door een klepje naar een tweede kamertje met een taaie wand. Daar zitten enzymen.\n\nNu gaat het razendsnel. Er ontstaan irriterende chinonen, zuurstof en veel warmte. De druk schiet omhoog en duwt het klepje dicht. De lading spuit naar buiten, de druk zakt, het klepje gaat weer open en het volgende beetje komt binnen. Zo herhaalt het zich vanzelf.\n\n## Een voorbeeld\n\nDenk aan een pannetje melk met een los deksel. De stoom tilt het deksel op, ontsnapt, het deksel valt terug en alles begint opnieuw: tik, tik, tik. Niemand bedient dat deksel. Bij de kever tikt het alleen honderden keren per seconde, en je hoort het als één krakend geluid.\n\n## Wat onderzoek zegt\n\nEen team met onder meer Eric Arndt en Christine Ortiz van het MIT keek in 2015 met snelle röntgenbeelden in levende kevers. Hun studie stond in Science. De spieren bleven gelijkmatig knijpen en de uitgang bleef open. De pulsen moesten dus van de ontploffingen zelf komen.\n\nUit geluidsopnames van de soort Stenaptinus insignis kwamen 368 tot 735 pulsen per seconde. De straal haalt ongeveer 35 kilometer per uur.\n\n## Nuance of misverstand\n\nJe leest soms dat zo'n kever 'niet geleidelijk kan ontstaan zijn, want bij één fout ontploft hij'. Dat klopt niet. De twee stoffen ontploffen niet zomaar bij elkaar: ze zitten samen in hetzelfde zakje. Pas de enzymen starten de snelle reactie. Verwante kevers hebben minder heftige versies van hetzelfde systeem.\n\nDe pulsen hebben ook een nut. Tussen twee knallen krijgt het kamertje even tijd om af te koelen, zegt Ortiz.\n\n## Wat je ermee doet\n\nDe slimme gedachte is 'bewaar apart, meng op het laatste moment'. Zo werken ook tweecomponentenlijm en sommige medicijnen die de verpleegkundige pas vlak voor de prik oplost.\n\nIn huis is de les vooral: meng niets. Bleekwater met een zure ontkalker geeft giftig chloorgas. Kom je in de zomer een loopkever tegen die sist, laat hem dan gewoon doorlopen. Hij was er eerst, en hij heeft het warmer dan jij.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Druk sluit zelf het klepje</text><ellipse cx=\"80\" cy=\"105\" rx=\"58\" ry=\"40\" fill=\"rgba(142,203,255,0.2)\" stroke=\"#8ecbff\" stroke-width=\"2\"></ellipse><text x=\"80\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voorraad:</text><text x=\"80\" y=\"115\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">twee stoffen</text><rect x=\"170\" y=\"75\" width=\"80\" height=\"60\" rx=\"8\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"fill\" values=\"rgba(255,107,157,0.1);rgba(255,107,157,0.9);rgba(255,107,157,0.1)\" dur=\"1.6s\" begin=\"0s\" repeatCount=\"indefinite\" /></rect><text x=\"210\" y=\"109\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">100 °C</text><path d=\"M138 105 L166 105\" fill=\"none\" stroke=\"#8ecbff\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.2s\" begin=\"0s\" repeatCount=\"indefinite\" /></path><path d=\"M160 88 L160 122\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"4\" ><animate attributeName=\"opacity\" values=\"0;1;0\" dur=\"1.6s\" begin=\"0s\" repeatCount=\"indefinite\" /></path><text x=\"150\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">klepje</text><text x=\"212\" y=\"152\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">enzymen</text><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M250 105 L345 95\" dur=\"1.6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M250 105 L345 105\" dur=\"1.6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M250 105 L345 115\" dur=\"1.6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"305\" y=\"80\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pulsen</text><text x=\"180\" y=\"180\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">knal > klep dicht > druk weg > klep open > knal</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">368 tot 735 keer per seconde</text></svg>",
+   "quiz": {
+    "q": "Waar komen de pulsen vandaan?",
+    "o": [
+     "De kever knijpt honderden keren per seconde",
+     "Van de poten die trillen",
+     "De knallen openen en sluiten zelf de toevoer"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "National Geographic (via zoekuittreksel)",
+     "u": "https://www.nationalgeographic.com/science/article/how-this-beetle-creates-500-explosions-per-second-in-its-bum"
+    },
+    {
+     "t": "Smithsonian (via zoekuittreksel)",
+     "u": "https://www.smithsonianmag.com/smart-news/machine-gun-bug-180955150/"
+    },
+    {
+     "t": "PBS (via zoekuittreksel)",
+     "u": "https://www.pbs.org/newshour/science/noxious-butt-spray"
+    }
+   ],
+   "date": "2026-12-26T05:46:22Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Een slinger bewees dat de aarde draait",
+   "body": "In 1851 hing Léon Foucault een bol van 28 kilo aan een draad van 67 meter in het Parijse Panthéon. De bol zwaaide heen en weer, maar zijn richting verschoof elk uur zo'n 11 graden. De slinger bleef netjes zwaaien. Het was de vloer die onder hem wegdraaide.",
+   "take": "Zie je iets vreemds bewegen? Vraag eerst of niet jijzelf beweegt, zoals in een trein naast een vertrekkende trein.",
+   "deep": "## Hoe het werkt\n\nEen slinger die je loslaat, houdt zijn richting vast. Er is geen kracht die hem opzij duwt. Hang hem boven de noordpool en de aarde draait er in een dag gewoon onderdoor. Voor wie op het ijs staat, lijkt het dan alsof de slinger in 24 uur een volledige cirkel maakt.\n\nOp de evenaar gebeurt er niets: daar draait de vloer niet rond de slinger, maar kantelt hij mee. Daartussen krijg je een deel. De regel: 15 graden per uur, maal de sinus van je breedtegraad.\n\n## Een voorbeeld\n\nIn Brussel, op bijna 51 graden noorderbreedte, kom je uit op ruim 11,6 graden per uur. Een volledige ronde duurt dan ongeveer 31 uur. Zet je op een zondag om 10 uur een rij kegeltjes rond een lange slinger, dan zijn er tegen de middag al enkele omgetikt, zonder dat iemand iets aanraakte.\n\n## Wat onderzoek zegt\n\nFoucault begon in zijn kelder en trok daarna naar het Panthéon, waar de hoge koepel een lange draad toeliet. Lang is beter: de bol zwaait dan traag en breed, en verliest weinig vaart aan de lucht.\n\nVoor Parijs berekenen bronnen ongeveer 11,3 graden per uur, of een ronde in 31,8 uur. Sinds 1995 hangt er in het Panthéon opnieuw een exacte kopie.\n\n## Nuance of misverstand\n\nNiemand moest in 1851 nog overtuigd worden: geleerden wisten allang dat de aarde draait. Het bijzondere was dat je het kon zien, in een gebouw, zonder naar de sterren te kijken.\n\nVerwar dit niet met je lavabo. Dat water draait door de vorm van de bak en hoe je de stop uittrekt, niet door de aarde. De draaiing van de aarde is heel zwak. Je merkt ze pas als iets lang en ongestoord kan bewegen, zoals een slinger of een storm.\n\n## Wat je ermee doet\n\nZie je ergens zo'n slinger in een museum of universiteit, noteer dan waar hij zwaait en kom na een koffie terug. Een uur is genoeg om het verschil met het blote oog te zien.\n\nDe denkoefening is nog nuttiger. Foucault vroeg niet 'wat duwt de slinger?', maar 'wat als de slinger gelijk heeft en de rest beweegt?' Probeer dat eens bij een meningsverschil: misschien staat de ander stil en ben jij opgeschoven.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De slinger blijft, de vloer draait</text><g><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"360 115 115;0 115 115\" dur=\"8s\" repeatCount=\"indefinite\" /><circle cx=\"115\" cy=\"115\" r=\"72\" fill=\"rgba(6,214,160,0.1)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><path d=\"M115 43 L115 55\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" ></path><path d=\"M187 115 L175 115\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" ></path><path d=\"M115 187 L115 175\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" ></path><path d=\"M43 115 L55 115\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" ></path><circle cx=\"166\" cy=\"64\" r=\"5\" fill=\"#ff6b9d\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle></g><path d=\"M55 115 L175 115\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"4 5\"></path><circle cx=\"115\" cy=\"115\" r=\"9\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"cx\" values=\"58;172;58\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"275\" y=\"62\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bol: zelfde richting</text><text x=\"275\" y=\"84\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vloer: draait mee</text><text x=\"275\" y=\"99\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met de aarde</text><text x=\"275\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">noordpool: 15° per uur</text><text x=\"275\" y=\"146\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Brussel: ± 11,6° per uur</text><text x=\"275\" y=\"164\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">evenaar: 0°</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gezien van bovenaf, sterk versneld</text></svg>",
+   "quiz": {
+    "q": "Waar draait een slinger van Foucault niet?",
+    "o": [
+     "In Parijs",
+     "Op de evenaar",
+     "Op de noordpool"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "APS News (via zoekuittreksel)",
+     "u": "https://aps.org/apsnews/2007/02/foucault-earth-rotates"
+    },
+    {
+     "t": "Wikipedia (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+    },
+    {
+     "t": "LMU München (via zoekuittreksel)",
+     "u": "https://www.geophysik.lmu.de/en/outreach/foucault-pendulum"
+    }
+   ],
+   "date": "2026-12-26T05:46:22Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Zij vond het meetlint van het heelal",
+   "body": "Hoe ver staat een ster? Henrietta Leavitt van de sterrenwacht van Harvard zag in 1912 een patroon bij 25 knipperende sterren: hoe trager het ritme, hoe meer licht de ster werkelijk geeft. Dat ritme verraadt dus de echte helderheid, en daarmee de afstand.",
+   "take": "Kun je iets niet rechtstreeks meten, zoek dan iets meetbaars dat er vast mee samenhangt.",
+   "deep": "## Hoe het werkt\n\nEen zwak lichtje aan de hemel kan twee dingen zijn: een kleine lamp dichtbij of een grote lamp ver weg. Dat raadsel blokkeerde de sterrenkunde lang.\n\nSommige sterren, de cepheïden, zwellen op en krimpen weer in een vast ritme. Daarbij worden ze helderder en zwakker. Leavitt ontdekte dat het tempo aan de echte lichtkracht vasthangt. Meet je het ritme, dan ken je de sterkte van de lamp. Vergelijk die met hoe zwak je haar ziet, en je kunt de afstand uitrekenen.\n\n## Een voorbeeld\n\nStel dat alle vuurtorens met een trage flits ook een sterke lamp hebben, en alle snelle een zwakke. Je staat 's nachts op de dijk in Oostende en ziet heel flauw een trage flits. Dan weet je meteen: dat is een krachtige lamp, dus ze staat ver weg. Een kaart heb je niet nodig, enkel een horloge.\n\n## Wat onderzoek zegt\n\nLeavitt bestudeerde sterren in de Kleine Magelhaense Wolk. Dat was een gouden keuze: al die sterren staan ongeveer even ver van ons. Verschillen in helderheid zijn daar dus echte verschillen. Haar artikel over 25 cepheïden verscheen in 1912.\n\nIn 1923 vond Edwin Hubble zo'n ster in de Andromedanevel. Op zijn fotoplaat schrapte hij de N van 'nova' en schreef 'VAR!'. Het ritme van 31,4 dagen leverde een afstand van ongeveer 900.000 lichtjaar op. Andromeda lag dus ver buiten ons eigen sterrenstelsel.\n\n## Nuance of misverstand\n\nHubbles getal was te klein. Vandaag schat men de afstand op ongeveer 2,5 miljoen lichtjaar. Het idee klopte, maar het meetlint moest nog geijkt worden. Later bleek dat er verschillende soorten cepheïden bestaan.\n\nHubble kreeg de roem, Leavitt bleef lang in de schaduw. Ze stierf in 1921, voor de vondst in Andromeda. Haar verband heet nu gelukkig de wet van Leavitt.\n\n## Wat je ermee doet\n\nJe gebruikt dezelfde truc vaker dan je denkt. Tel de seconden tussen bliksem en donder, deel door drie, en je weet ongeveer hoeveel kilometer het onweer weg is.\n\nZoek in je werk naar zulke vaste verbanden. Hoeveel offertes leveren gemiddeld één klant op? Dan vertelt het aantal offertes van vandaag iets over de omzet van volgende maand. Maar ijk je meetlint af en toe opnieuw. Ook een goed verband kan verschuiven.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Ritme verraadt de echte lichtkracht</text><circle cx=\"70\" cy=\"75\" r=\"12\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"6;12;6\" dur=\"1.2s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"180\" y=\"72\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">snel ritme</text><text x=\"180\" y=\"87\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">= zwakke lamp</text><circle cx=\"70\" cy=\"140\" r=\"24\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"12;26;12\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"180\" y=\"137\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">traag ritme</text><text x=\"180\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">= sterke lamp</text><path d=\"M240 50 L240 175\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\" ></path><circle cx=\"300\" cy=\"80\" r=\"5\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"3;6;3\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><text x=\"300\" y=\"110\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">traag én flauw?</text><text x=\"300\" y=\"126\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sterke lamp,</text><text x=\"300\" y=\"142\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dus heel ver weg</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ritme meten > lichtkracht kennen > afstand berekenen</text></svg>",
+   "quiz": {
+    "q": "Waarom waren sterren in de Kleine Magelhaense Wolk handig?",
+    "o": [
+     "Ze staan ongeveer allemaal even ver",
+     "Ze knipperen allemaal even snel",
+     "Ze staan vlak bij de zon"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "arXiv: The Legacy of Henrietta Leavitt (via zoekuittreksel)",
+     "u": "https://arxiv.org/html/2502.17438v2"
+    },
+    {
+     "t": "NASA (via zoekuittreksel)",
+     "u": "https://science.nasa.gov/missions/hubble/hubble-views-the-star-that-changed-the-universe/"
+    },
+    {
+     "t": "Wikipedia (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt"
+    }
+   ],
+   "date": "2026-12-26T05:46:22Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "De zombieschimmel laat het brein van de mier heel",
+   "body": "Een tropische schimmel dwingt mieren om in een blad te bijten en zo te sterven. Daarna groeit er een steeltje uit de kop dat sporen laat vallen. Je zou denken dat hij het brein overneemt. Maar in 2017 vonden onderzoekers van Penn State daar geen enkele schimmelcel. Wel overal in de spieren.",
+   "take": "Zoek bij vreemd gedrag niet alleen 'in het hoofd'. Slaap, pijn of een ziek lichaam stuurt vaak mee.",
+   "deep": "## Hoe het werkt\n\nDe schimmel heet Ophiocordyceps. Een spore landt op een mier en boort zich door het pantser. Binnenin vermenigvuldigen de cellen zich, zonder dat de mier meteen iets toont.\n\nNa een tijd verlaat ze haar normale route, klimt op een plantje en klemt haar kaken vast in een bladnerf. Dan sterft ze. De plek is geen toeval: warm en vochtig genoeg voor de schimmel. Uit de kop groeit een steeltje en de sporen vallen op de grond, waar nieuwe mieren lopen.\n\n## Een voorbeeld\n\nBeeld je een bestelwagen in waarvan niet de chauffeur gegijzeld is, maar het gaspedaal en het stuur. De chauffeur zit er nog, kijkt misschien verbaasd toe en kan niets doen. Zo zien de onderzoekers het ongeveer: de schimmel zit aan de kabels, niet in de cabine.\n\n## Wat onderzoek zegt\n\nMaridel Fredericksen en David Hughes maakten met hun team 3D-beelden van besmette mieren. Een zelflerend computerprogramma hielp om schimmelcellen van miercellen te onderscheiden. Schimmelcellen zaten rond de spiervezels in het hele lichaam, en ook vlak bij het brein. Maar niet erín.\n\nEerder werk toonde aan dat besmette mieren van de soort Camponotus leonardi vooral rond het middaguur toebijten, in de hoofdnerf aan de onderkant van een blad.\n\n## Nuance of misverstand\n\n'Het brein blijft heel' wil niet zeggen dat het brein niets merkt. Hughes wijst erop dat de schimmel het wellicht chemisch beïnvloedt. Hoe spieren en stoffen precies samenwerken, is nog niet opgehelderd.\n\nEn nee, jij loopt geen gevaar. Deze schimmels zijn sterk aangepast aan één of enkele soorten mieren. De serie en game The Last of Us bedacht de sprong naar de mens. Je lichaamstemperatuur alleen al is voor de meeste schimmels een hoge drempel.\n\n## Wat je ermee doet\n\nVoor wie graag een les meeneemt: stel de vraag waar de knop zit. Loopt een team stroef, dan zoeken we snel een verkeerde mentaliteit. Vaak zit het probleem in de 'spieren': een traag programma, een onmogelijke planning, te weinig slaap.\n\nEn ga je ooit wandelen in een tropisch bos, kijk dan aan de onderkant van bladeren op kniehoogte. Daar hangen ze, de kleine geklemde mieren, soms met een sprietje op hun kop.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Niet in het brein, wel in de spieren</text><circle cx=\"70\" cy=\"95\" r=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"70\" cy=\"92\" r=\"9\" fill=\"rgba(6,214,160,0.5)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><ellipse cx=\"128\" cy=\"98\" rx=\"30\" ry=\"18\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></ellipse><ellipse cx=\"205\" cy=\"98\" rx=\"42\" ry=\"26\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></ellipse><path d=\"M58 112 L48 122 M80 113 L88 124\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" ></path><path d=\"M115 115 L100 145 M130 116 L130 148 M145 114 L160 145\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" ></path><circle cx=\"112\" cy=\"95\" r=\"4\" fill=\"#ff6b9d\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.1;1;1;0.1\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\" /></circle><circle cx=\"128\" cy=\"104\" r=\"4\" fill=\"#ff6b9d\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.1;1;1;0.1\" dur=\"5s\" begin=\"0.4s\" repeatCount=\"indefinite\" /></circle><circle cx=\"142\" cy=\"94\" r=\"4\" fill=\"#ff6b9d\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.1;1;1;0.1\" dur=\"5s\" begin=\"0.8s\" repeatCount=\"indefinite\" /></circle><circle cx=\"180\" cy=\"95\" r=\"4\" fill=\"#ff6b9d\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.1;1;1;0.1\" dur=\"5s\" begin=\"1.2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"200\" cy=\"108\" r=\"4\" fill=\"#ff6b9d\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.1;1;1;0.1\" dur=\"5s\" begin=\"1.6s\" repeatCount=\"indefinite\" /></circle><circle cx=\"222\" cy=\"92\" r=\"4\" fill=\"#ff6b9d\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.1;1;1;0.1\" dur=\"5s\" begin=\"2s\" repeatCount=\"indefinite\" /></circle><circle cx=\"212\" cy=\"82\" r=\"4\" fill=\"#ff6b9d\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.1;1;1;0.1\" dur=\"5s\" begin=\"2.4s\" repeatCount=\"indefinite\" /></circle><text x=\"82\" y=\"60\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">brein: vrij</text><path d=\"M70 62 L70 80\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"1\" ></path><text x=\"180\" y=\"56\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">spieren: vol schimmel</text><path d=\"M30 160 L290 160\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" ></path><text x=\"300\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bladnerf</text><path d=\"M52 76 L36 50\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" ><animate attributeName=\"opacity\" values=\"0;0;1;1\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\" /></path><text x=\"34\" y=\"42\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">steeltje</text><text x=\"180\" y=\"185\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eerst klimmen, dan bijten, dan sterven</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Ophiocordyceps, Penn State 2017</text></svg>",
+   "quiz": {
+    "q": "Waar zat de schimmel volgens de studie van 2017 niet?",
+    "o": [
+     "In de spieren",
+     "In het achterlijf",
+     "In het brein zelf"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Penn State (via zoekuittreksel)",
+     "u": "https://www.psu.edu/news/research/story/zombie-ant-brains-left-intact-fungal-parasite"
+    },
+    {
+     "t": "National Geographic (via zoekuittreksel)",
+     "u": "https://www.nationalgeographic.com/animals/2019/04/cordyceps-zombie-fungus-takes-over-ants"
+    }
+   ],
+   "date": "2026-12-26T05:46:22Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Slechte ogen kunnen poppetjes doen verschijnen",
+   "body": "Charles Bonnet beschreef in 1760 hoe zijn bijna blinde grootvader mensen, vogels en gebouwen zag die er niet waren. De man was helder van geest. Het heet nu het syndroom van Charles Bonnet: het brein krijgt te weinig beelden binnen en begint zelf te tekenen.",
+   "take": "Ziet een oudere met slechte ogen dingen die er niet zijn? Schrik niet, bel de huisarts en leg uit dat dit bestaat.",
+   "deep": "## Hoe het werkt\n\nZien doe je met je brein. Je ogen leveren ruw materiaal, je visuele hersenschors maakt er gezichten, bomen en trappen van.\n\nValt een groot deel van dat materiaal weg, bijvoorbeeld door slijtage van het netvlies of staar, dan wordt die hersenschors niet stil. Ze blijft actief en wordt gevoeliger. Zonder remmende signalen uit de ogen vuurt ze soms spontaan. En omdat dat gebied gemaakt is om beelden te vormen, krijg je beelden: patronen, bloemen, kleine figuurtjes, soms hele stoeten.\n\n## Een voorbeeld\n\nEen vrouw van 84 in een serviceflat ziet elke avond een man met een hoed in haar zetel zitten. Hij zegt niets. Ze weet dat hij niet echt is, maar vertelt het niemand, want ze is bang dat men denkt dat ze dement wordt. Pas als haar kleindochter er toevallig over leest, durft ze erover te praten. De opluchting is vaak groter dan de last zelf.\n\n## Wat onderzoek zegt\n\nHoe vaak het voorkomt, hangt sterk af van wie je onderzoekt. Schattingen gaan van minder dan 1 tot 30 procent. Een meta-analyse bij mensen met oogproblemen kwam op ongeveer 10 procent. Een studie uit 2024 in een kliniek voor slechtzienden vond 26 procent.\n\nHoe slechter het zicht, hoe groter de kans. Bonnet zelf, een Zwitserse geleerde, kreeg later ook oogproblemen.\n\n## Nuance of misverstand\n\nHet typische kenmerk: de persoon weet dat het beeld niet echt is, of beseft dat na uitleg snel. En het blijft bij beelden. Hoort iemand ook stemmen, is die verward of raakt die overtuigd van vreemde dingen, dan is er iets anders aan de hand.\n\nDaarom moet een arts er altijd naar kijken. Ook medicijnen, een infectie of dementie kunnen hallucinaties geven. 'Het zal Bonnet wel zijn' is geen diagnose voor thuis.\n\n## Wat je ermee doet\n\nVraag er gerust zelf naar bij familie met slechte ogen: 'Zie je soms dingen die er niet zijn? Dat komt vaker voor.' Die ene zin haalt veel angst weg.\n\nSommige mensen helpt het om meer licht aan te steken, enkele keren met de ogen te knipperen of even weg te kijken. Een aparte pil bestaat er niet, en voor velen is uitleg genoeg. Laat ook het zicht nakijken: een staaroperatie of een betere bril geeft het brein weer echte beelden om mee te werken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Minder beeld binnen, meer beeld uit jezelf</text><ellipse cx=\"60\" cy=\"100\" rx=\"36\" ry=\"22\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></ellipse><circle cx=\"60\" cy=\"100\" r=\"10\" fill=\"rgba(142,203,255,0.5)\" stroke=\"#8ecbff\" stroke-width=\"2\"></circle><text x=\"60\" y=\"142\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oog</text><path d=\"M100 100 L170 100\" fill=\"none\" stroke=\"#8ecbff\" stroke-width=\"4\" stroke-dasharray=\"8 6\"><animate attributeName=\"opacity\" values=\"1;0.1;0.1;1\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\" /><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\" /></path><text x=\"135\" y=\"88\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">signaal</text><rect x=\"178\" y=\"62\" width=\"70\" height=\"76\" rx=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"213\" y=\"97\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">visueel</text><text x=\"213\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">brein</text><g><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\" /><circle cx=\"300\" cy=\"75\" r=\"10\" fill=\"rgba(255,107,157,0.4)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle><path d=\"M300 85 L300 115 M286 98 L314 98 M300 115 L290 133 M300 115 L310 133\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" ></path><path d=\"M284 67 L316 67\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" ></path></g><text x=\"302\" y=\"155\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zelfgemaakt beeld</text><text x=\"180\" y=\"182\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zakt het signaal, dan vult het brein aan</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de persoon weet meestal dat het niet echt is</text></svg>",
+   "quiz": {
+    "q": "Wat is typisch voor dit syndroom?",
+    "o": [
+     "Je hoort stemmen",
+     "Je weet meestal dat de beelden niet echt zijn",
+     "Je hebt perfect zicht"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "PMC: overzicht (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5131689"
+    },
+    {
+     "t": "LITFL (via zoekuittreksel)",
+     "u": "https://litfl.com/charles-bonnet-syndrome/"
+    },
+    {
+     "t": "International Ophthalmology 2024 (via zoekuittreksel)",
+     "u": "https://link.springer.com/article/10.1007/s10792-024-03298-0"
+    }
+   ],
+   "date": "2026-12-26T05:46:22Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Baby Albert leerde bang zijn, maar wie was hij?",
+   "body": "In 1920 lieten John Watson en Rosalie Rayner een baby schrikken van een harde klap, telkens als hij een witte rat zag. Daarna werd hij al bang van de rat alleen. De proef staat in elk handboek. Over wie 'Little Albert' was, ruziën onderzoekers nog altijd.",
+   "take": "Maakt een plek of geluid je bang na één nare ervaring? Ga er in kleine, veilige stapjes opnieuw naartoe.",
+   "deep": "## Hoe het werkt\n\nEen harde klap maakt elke baby bang. Dat hoeft niemand te leren. Een witte rat doet dat meestal niet. Laat je de twee enkele keren samen komen, dan leert het brein: rat betekent klap. Daarna volstaat de rat.\n\nDat heet klassieke conditionering. Pavlov had het al getoond bij kwijlende honden. Watson wilde bewijzen dat ook menselijke gevoelens zo ontstaan. Het brein maakt de koppeling breed, voor de zekerheid. Wat op het gevaar lijkt, krijgt ook een deel van de angst.\n\n## Een voorbeeld\n\nJe kent het van de tandarts. Als kind had je er één keer flink pijn. Jaren later ruik je in een wachtzaal in Mechelen dezelfde ontsmettingsgeur en je handen worden klam, nog voor iemand een boor heeft vastgepakt. De geur deed niets fout. Hij was er alleen bij.\n\n## Wat onderzoek zegt\n\nWatson en Rayner werkten aan de Johns Hopkins-universiteit. In 2009 stelde Hall Beck dat de baby Douglas Merritte was, een ziek kind dat op zijn zesde stierf. In 2012 volgde de beschuldiging dat Watson van die ziekte wist en ze verzweeg.\n\nEen ander team wees naar Albert Barger, een gezonde baby. Zijn moeder werkte ook als voedster in het ziekenhuis, en zijn voornaam klopt. Hij leefde van 1919 tot 2007. Veel historici vinden hem waarschijnlijker, maar volledige zekerheid is er niet.\n\n## Nuance of misverstand\n\nWetenschappelijk was de proef zwak: één kind, geen vergelijking en oordelen op het oog. Handboeken maakten het verhaal bovendien netter dan het was. Dat Albert zijn leven lang bang bleef voor alles wat wit en harig is, is nooit aangetoond.\n\nEthisch zou dit vandaag niet meer mogen. Een kind opzettelijk bang maken, zonder het nadien te helpen, haalt geen enkele ethische commissie.\n\n## Wat je ermee doet\n\nHet nuttige deel is dat het ook omgekeerd werkt. Ontmoet je de 'rat' telkens zonder klap, dan zakt de angst. Therapeuten noemen dat exposure: stap voor stap, veilig en herhaald.\n\nBegin klein. Bang om na een ongeval te rijden? Zit eerst eens in een stilstaande auto, rijd daarna een blokje rond. Vermijden voelt vandaag beter, maar houdt de koppeling in leven. Beheerst de angst je dagen, zoek dan hulp van een psycholoog. Je hoeft geen proefkonijn te zijn van jezelf.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Hoe een rat gevaarlijk werd</text><g><animate attributeName=\"opacity\" values=\"1;0.3;0.3;1\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\" /><text x=\"60\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1. eerst</text><ellipse cx=\"60\" cy=\"85\" rx=\"24\" ry=\"13\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></ellipse><circle cx=\"38\" cy=\"80\" r=\"7\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><text x=\"60\" y=\"125\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rat: geen angst</text></g><g><animate attributeName=\"opacity\" values=\"0.3;1;0.3;0.3\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\" /><text x=\"180\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2. samen</text><ellipse cx=\"165\" cy=\"85\" rx=\"22\" ry=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></ellipse><circle cx=\"146\" cy=\"80\" r=\"7\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><path d=\"M205 65 L195 85 L207 85 L197 107\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" ></path><text x=\"180\" y=\"125\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rat + harde klap</text></g><g><animate attributeName=\"opacity\" values=\"0.3;0.3;1;0.3\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\" /><text x=\"300\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3. daarna</text><ellipse cx=\"300\" cy=\"85\" rx=\"24\" ry=\"13\" fill=\"rgba(255,107,157,0.4)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></ellipse><circle cx=\"278\" cy=\"80\" r=\"7\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle><text x=\"300\" y=\"125\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rat: angst</text></g><path d=\"M30 150 L330 150\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\" ></path><text x=\"180\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">omgekeerd: vaak een rat zonder klap,</text><text x=\"180\" y=\"185\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dan zakt de angst weer</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">klassieke conditionering, Watson en Rayner, 1920</text></svg>",
+   "quiz": {
+    "q": "Wat is er nog altijd niet zeker?",
+    "o": [
+     "Wie baby Albert werkelijk was",
+     "Of baby’s schrikken van harde klappen",
+     "Of Watson heeft bestaan"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "APA Monitor 2012 (via zoekuittreksel)",
+     "u": "https://www.apa.org/monitor/2012/03/little-albert"
+    },
+    {
+     "t": "BPS The Psychologist (via zoekuittreksel)",
+     "u": "https://bps.org.uk/psychologist/looking-back-finding-little-albert"
+    },
+    {
+     "t": "Simply Psychology (via zoekuittreksel)",
+     "u": "https://www.simplypsychology.org/littlealbert.html"
+    }
+   ],
+   "date": "2026-12-26T05:46:22Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Je overgrootouders zouden slecht scoren op jouw IQ-test",
+   "body": "In de twintigste eeuw stegen de scores op IQ-tests met bijna drie punten per tien jaar. Dat is het Flynn-effect. Mensen kregen geen betere genen, maar meer school en meer oefening in abstract denken. In Noorwegen keerde de trend bij wie na het midden van de jaren zeventig geboren is.",
+   "take": "Lees je een IQ-cijfer? Vraag met welke groep en welk jaar het vergeleken is. Los zegt het niets.",
+   "deep": "## Hoe het werkt\n\nEen IQ-test meet niet hoeveel verstand je hebt in liters of kilo's. Hij vergelijkt jou met leeftijdsgenoten. Het gemiddelde wordt op 100 gezet. Om de zoveel jaar wordt de test opnieuw geijkt.\n\nDaarbij viel iets op. Liet je mensen een oude test maken, dan scoorden ze gemiddeld boven de 100. Elke generatie deed het beter dan de vorige. De winst zat vooral in redeneren met figuren en patronen, minder in kennis.\n\n## Een voorbeeld\n\nVraag aan een boer uit 1920 wat een hond en een konijn gemeen hebben, en hij zegt misschien: 'Met een hond jaag je op konijnen.' Praktisch juist, maar op de test wil men horen: 'Het zijn zoogdieren.' School leert ons in zulke categorieën te denken. Wij zijn daar kampioen in, en zouden op zijn veld wellicht na een week honger lijden.\n\n## Wat onderzoek zegt\n\nEen meta-analyse uit 2014 van Trahan en collega's vond gemiddeld 2,93 punten winst per tien jaar. Pietschnig en Voracek bekeken in 2015 bijna 4 miljoen mensen uit 31 landen, van 1909 tot 2013. Zij kwamen ook uit op ongeveer drie punten, met een tragere stijging in recente decennia.\n\nIn Noorwegen onderzochten Bratsberg en Rogeberg mannen die tussen 1962 en 1991 geboren zijn, via legertests. Daar steeg de score eerst en daalde ze nadien. Dat patroon zag je ook tussen broers uit hetzelfde gezin.\n\n## Nuance of misverstand\n\nDat laatste is belangrijk. Als broers onderling verschillen volgens geboortejaar, dan ligt het niet aan 'domme families die meer kinderen krijgen'. De oorzaak zit in de omgeving: onderwijs, vrije tijd, media, voeding, gezondheid. Welke factor het zwaarst weegt, weten we niet.\n\nEn nee, we worden niet per se wijzer of dommer. We worden beter of slechter in wat zo'n test vraagt.\n\n## Wat je ermee doet\n\nWees voorzichtig met koppen als 'de jeugd wordt dommer'. Vraag welke test, welk land en welke jaren.\n\nVoor jezelf is het een hoopvol verhaal. Als scores in enkele tientallen jaren zo sterk kunnen schuiven, dan is denken voor een deel training. Lees iets moeilijks, leer patronen herkennen, leg dingen in je eigen woorden uit. En toon wat geduld met wie een andere training kreeg.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Scores op dezelfde test, per generatie</text><path d=\"M40 170 L330 170 M40 170 L40 45\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" ></path><rect x=\"60\" y=\"125\" width=\"32\" height=\"45\" rx=\"2\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.45;0.45;0.45;0.45;1\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\" /></rect><rect x=\"110\" y=\"105\" width=\"32\" height=\"65\" rx=\"2\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.45;1;0.45;0.45;0.45;0.45\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\" /></rect><rect x=\"160\" y=\"85\" width=\"32\" height=\"85\" rx=\"2\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.45;0.45;1;0.45;0.45;0.45\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\" /></rect><rect x=\"210\" y=\"67\" width=\"32\" height=\"103\" rx=\"2\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.45;0.45;0.45;1;0.45;0.45\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\" /></rect><rect x=\"260\" y=\"76\" width=\"32\" height=\"94\" rx=\"2\" fill=\"rgba(255,107,157,0.3)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.45;0.45;0.45;0.45;1;0.45\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\" /></rect><path d=\"M76 118 L126 98 L176 78 L226 60 L276 69\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"4 4\"></path><text x=\"120\" y=\"60\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">+3 punten per 10 jaar</text><text x=\"300\" y=\"60\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">daling</text><text x=\"76\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vroeger</text><text x=\"276\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">recent</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">schematisch, patroon zoals bij Noorse dienstplichtigen</text></svg>",
+   "quiz": {
+    "q": "Waarom ligt de Noorse daling niet aan genen?",
+    "o": [
+     "Noren kregen een makkelijkere test",
+     "De proef duurde te kort",
+     "Ook broers uit hetzelfde gezin tonen het patroon"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Trahan e.a. 2014 (PMC) (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4152423"
+    },
+    {
+     "t": "Bratsberg en Rogeberg 2018 (PMC) (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6042097/"
+    },
+    {
+     "t": "Universiteit Wenen (via zoekuittreksel)",
+     "u": "https://medienportal.univie.ac.at/media/aktuelle-pressemeldungen/detailansicht/artikel/changing-intelligence-test-performance"
+    }
+   ],
+   "date": "2026-12-26T05:46:22Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Verdwaald in het winkelcentrum, maar het gebeurde nooit",
+   "body": "Elizabeth Loftus en Jacqueline Pickrell gaven 24 mensen vier jeugdverhalen. Eén was verzonnen: je raakte als kind kwijt in een winkelcentrum. Een kwart 'herinnerde' het zich geheel of deels. In 2023 deden Ierse onderzoekers het over met vijf keer meer mensen. Nu was het 35 procent.",
+   "take": "Vraag je iemand wat er gebeurde? Stel open vragen en geef zelf geen details weg. Jouw detail wordt zijn herinnering.",
+   "deep": "## Hoe het werkt\n\nEen herinnering is geen filmpje op een harde schijf. Telkens als je eraan denkt, bouwt je brein ze opnieuw op uit losse stukken: een plek, een gevoel, een geluid, iets wat je moeder ooit vertelde.\n\nKrijg je een geloofwaardig verhaal, dan gaat je brein vullen. Je kent winkelcentra, je weet hoe het voelt om je ouders kwijt te zijn, je broer zegt dat het zo ging. Na een paar keer denken voelen die geleende stukken als eigen materiaal. De bron ben je kwijt, het beeld blijft.\n\n## Een voorbeeld\n\nOp een familiefeest in Aalst vertelt je tante voor de tiende keer hoe jij als peuter in de vijver viel. Je ziet het water, je voelt de kou. Dan zegt je broer: 'Dat was ik.' Je was er misschien niet eens bij. Bijna elke familie heeft zo'n verhaal dat van eigenaar wisselde.\n\n## Wat onderzoek zegt\n\nDe eerste studie dateert van 1995 en was klein: 24 deelnemers, zes van hen gingen mee in het verzonnen verhaal. Gillian Murphy en collega's van University College Cork herhaalden de proef met een vooraf vastgelegd plan. Zij telden 35 procent valse herinneringen.\n\nZe lieten de verslagen ook lezen door mensen in de rol van jurylid. Die geloofden vaak dat het verdwalen echt gebeurd was.\n\n## Nuance of misverstand\n\nWat telt als 'valse herinnering'? Daarover is discussie. Volgens een analyse waarover Scientific American schreef, was de helft van die mensen ooit echt verdwaald of had iets gelijkaardigs meegemaakt. Dan is het deels een verwarring, geen verzinsel uit het niets.\n\nTrek er ook geen verkeerd besluit uit over slachtoffers. Dat je een detail kunt aanpraten, bewijst niet dat iemand die over misbruik vertelt, zich vergist. Zulke ervaringen verschillen sterk van één keer verdwalen.\n\n## Wat je ermee doet\n\nSchrijf na een ongeval of ruzie meteen op wat je zag, nog voor je met anderen praat. Zet de datum erbij. Dat briefje is over een maand meer waard dan je overtuiging.\n\nVraag kinderen 'Wat gebeurde er toen?' en niet 'Heeft hij je geduwd?' En wees mild als iemand een gedeeld moment anders onthoudt. Misschien liegt er niemand. Misschien heeft één van jullie gewoon het geheugen van de ander geleend.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een geleend verhaal wordt eigen</text><rect x=\"20\" y=\"45\" width=\"95\" height=\"28\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"67\" y=\"63\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">echt: fietsval</text><rect x=\"20\" y=\"81\" width=\"95\" height=\"28\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"67\" y=\"99\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">echt: ziekenhuis</text><rect x=\"20\" y=\"117\" width=\"95\" height=\"28\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"67\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">echt: huisdier</text><rect x=\"20\" y=\"153\" width=\"95\" height=\"28\" rx=\"4\" fill=\"rgba(255,107,157,0.3)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"67\" y=\"171\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vals: verdwaald</text><circle cx=\"210\" cy=\"112\" r=\"48\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><text x=\"210\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jouw</text><text x=\"210\" y=\"123\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geheugen</text><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M115 59 Q160 60 210 90\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M115 131 Q150 130 180 120\" dur=\"4s\" begin=\"-1s\" repeatCount=\"indefinite\"/></circle><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M115 167 Q170 175 205 145\" dur=\"4s\" begin=\"-2s\" repeatCount=\"indefinite\"/></circle><text x=\"310\" y=\"85\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1995: 25%</text><text x=\"310\" y=\"110\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2023: 35%</text><text x=\"310\" y=\"135\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nam het over</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">na een tijdje weet je niet meer waar het stuk vandaan kwam</text></svg>",
+   "quiz": {
+    "q": "Wat vond de herhaling uit 2023?",
+    "o": [
+     "Niemand geloofde het verhaal nog",
+     "Ongeveer een derde nam de valse herinnering over",
+     "Iedereen was ooit verdwaald"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "University College Cork (via zoekuittreksel)",
+     "u": "https://cora.ucc.ie/items/ea64497b-c210-4ad6-9bf0-497939ea752d"
+    },
+    {
+     "t": "Scientific American (via zoekuittreksel)",
+     "u": "https://scientificamerican.com/article/people-likely-arent-as-susceptible-to-false-memories-as-researchers-thought"
+    }
+   ],
+   "date": "2026-12-26T05:46:22Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Een kippenruzie belastte vrachtwagens bijna zestig jaar lang",
+   "body": "In de jaren zestig belastte Europa goedkope Amerikaanse kip. Amerika sloeg terug met 25 procent invoertaks op brandy, dextrine, aardappelzetmeel én lichte vrachtwagens. De andere drie verdwenen later. De taks op vrachtwagens, sinds januari 1964 van kracht, bleef tientallen jaren staan.",
+   "take": "Kijk bij elke 'tijdelijke' kost in je budget naar de einddatum. Staat er geen, zet er dan zelf een in je agenda.",
+   "deep": "## Hoe het werkt\n\nEen invoertaks maakt buitenlandse producten duurder. Dat beschermt binnenlandse makers: zij kunnen meer vragen zonder klanten te verliezen. De koper betaalt een deel van het verschil.\n\nZo'n taks heeft een plakkerig kantje. De winst zit bij een kleine groep die ze goed voelt en ervoor lobbyt. De kost wordt verdeeld over miljoenen kopers die er amper iets van merken. Daarom overleeft een maatregel vaak de ruzie waarvoor hij bedoeld was.\n\n## Een voorbeeld\n\nStel dat jouw gemeente tijdens werken een toeslag van 2 euro op parkeren invoert. De werken zijn na een jaar klaar. Niemand komt op straat voor 2 euro, maar de gemeentekas rekent er intussen op. Tien jaar later weet niemand nog waarom het 4 euro kost in plaats van 2.\n\n## Wat onderzoek zegt\n\nDe verordening van president Johnson dateert van december 1963, met start op 7 januari 1964. Volgens later opgedoken geluidsopnames speelde ook de autovakbond mee, die iets wilde doen aan de invoer van Volkswagenbusjes uit West-Duitsland.\n\nBedrijven zochten achterpoortjes. Sommige verscheepten vrachtwagens zonder laadbak, als onafgewerkt product. Ford liet zijn Transit Connect in Turkije bouwen en voerde hem in als personenwagen, met zitplaatsen, omdat daar een lager tarief op stond. Elke truc kostte geld dat niemand een betere wagen opleverde.\n\n## Nuance of misverstand\n\nHet zou te simpel zijn om te zeggen dat kip de reden is dat Amerikanen in grote pick-ups rijden. Benzineprijzen, regels over verbruik en smaak tellen ook mee. De taks nam wel concurrentie weg.\n\nLet ook op de datum bij wat je leest. Handelstarieven zijn de voorbije jaren vaak veranderd. De bronnen bij dit kaartje bevestigen dat de 25 procent zeker tot in 2023 gold. Controleer de huidige stand als je er iets mee wilt doen.\n\n## Wat je ermee doet\n\nKijk met deze bril naar je eigen uitgaven. Welk abonnement nam je 'even' tijdens een verbouwing of ziekte? Welke korting voor een klant was eenmalig en loopt nog altijd?\n\nGeef elke uitzondering een einddatum op de dag dat je ze toestaat. Schrijf erbij waarom ze bestaat. Is de reden weg, dan hoort de maatregel mee weg te gaan. Zo voorkom je dat een vergeten kippenruzie zestig jaar later nog op je factuur staat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Vier taksen, één bleef plakken</text><rect x=\"14\" y=\"60\" width=\"74\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;0.15;0.15;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\" /></rect><text x=\"51\" y=\"89\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zetmeel</text><rect x=\"100\" y=\"60\" width=\"74\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;0.15;0.15;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\" /></rect><text x=\"137\" y=\"89\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dextrine</text><rect x=\"186\" y=\"60\" width=\"74\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;0.15;0.15;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\" /></rect><text x=\"223\" y=\"89\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">brandy</text><rect x=\"272\" y=\"60\" width=\"74\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;1;1;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\" /></rect><text x=\"309\" y=\"89\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vrachtwagen</text><text x=\"180\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">25% invoertaks, januari 1964</text><path d=\"M40 140 L320 140\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" ></path><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M40 140 L320 140\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"40\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1964</text><text x=\"320\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2023</text><text x=\"180\" y=\"160\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ruzie over kip vergeten</text><text x=\"180\" y=\"184\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">taks op lichte vrachtwagens in 2023: nog altijd 25%</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wie voordeel heeft, lobbyt; wie betaalt, merkt het amper</text></svg>",
+   "quiz": {
+    "q": "Waarom bleef de taks op vrachtwagens zo lang bestaan?",
+    "o": [
+     "Een kleine groep had er veel voordeel bij",
+     "Kip bleef te goedkoop",
+     "Amerika maakt geen vrachtwagens"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Chicken tax (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Chicken_tax"
+    },
+    {
+     "t": "NPR (via zoekuittreksel)",
+     "u": "https://www.npr.org/2018/04/12/601881403/german-chickens-pickup-trucks-and-de-escalating-the-u-s-china-trade-war"
+    },
+    {
+     "t": "Econlib (via zoekuittreksel)",
+     "u": "https://www.econlib.org/archives/2018/03/why_the_chicken.html"
+    }
+   ],
+   "date": "2026-12-26T05:46:22Z"
   }
  ],
  "dives": []
