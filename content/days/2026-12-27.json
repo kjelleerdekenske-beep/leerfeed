@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:51:08Z",
+ "updated": "2026-12-27T05:52:13Z",
  "cards": [
   {
    "cat": "tech",
@@ -1244,6 +1244,326 @@
     }
    ],
    "date": "2026-12-27T05:51:08Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Boze ingenieur leerde computers hun eigen fouten herstellen",
+   "body": "Richard Hamming mocht rond 1947 alleen in het weekend rekenen op een machine van Bell Labs. Twee weekends na elkaar stopte ze bij een fout en was zijn werk weg. Hij bedacht een code met drie extra bits op vier, waarmee de machine zelf vindt welke bit fout is.",
+   "take": "Geef kritieke gegevens altijd een controlegetal mee. Je rekeningnummer doet het ook: een tikfout valt meteen op.",
+   "deep": "## Hoe het werkt\n\nComputers bewaren alles als nullen en enen. Klapt er één om, dan is je getal fout. Je kunt één extra bit toevoegen die zegt of het aantal enen even of oneven is. Dan weet je dát er iets fout zit, maar niet waar.\n\nHamming voegde drie controlebits toe bij vier gewone bits. Elke controlebit bewaakt een ander groepje van drie, en die groepjes overlappen. Klopt groepje 1 niet en groepje 2 ook niet, maar 3 wel, dan is er maar één bit die in 1 én 2 zit en niet in 3. Die draai je om. Klaar, zonder iets opnieuw te sturen.\n\n## Een voorbeeld\n\nDrie vriendinnen in Oudenaarde tellen de kassa van de eetkraam na. Ann telt de briefjes en de grote munten, Britt de grote en de kleine munten, Cara de briefjes en de kleine munten. Bij Ann en Britt klopt het niet, bij Cara wel.\n\nDan zit de fout bij de grote munten, want dat is het enige wat Ann en Britt allebei telden en Cara niet. Niemand moet alles opnieuw doen.\n\n## Wat onderzoek zegt\n\nHamming vertelde later dat hij dacht: als de machine een fout kan ontdekken, waarom kan ze dan niet zoeken waar die zit en ze verbeteren? Zijn artikel 'Error Detecting and Error Correcting Codes' verscheen in 1950.\n\nDe uitgebreide versie herstelt één foute bit en merkt er twee op. Bell Labs gebruikte het idee al snel in zijn telefoonnetwerk, en varianten beschermen nu nog opslag en geheugen.\n\n## Nuance of misverstand\n\nDe code maakt niets onfeilbaar. Klappen er in hetzelfde blokje drie bits om, dan 'herstelt' ze mogelijk de verkeerde. Daarom gebruikt men voor cd's, qr-codes en ruimtesondes zwaardere codes, die ook een hele reeks fouten na elkaar aankunnen.\n\nEn je betaalt altijd een prijs. Hier zijn er zeven bits nodig om er vier te bewaren. Veiligheid is nooit gratis, je kiest alleen hoeveel je ervan koopt.\n\n## Wat je ermee doet\n\nKijk eens naar je IBAN. De twee cijfers na 'BE' zijn een controlegetal. Tik je één cijfer verkeerd, dan weigert je bank het nummer meteen. Dat is ontdekken, nog niet herstellen.\n\nGebruik het principe van overlappende controles in je werk. Laat twee mensen elk een ander deel nakijken dat voor een stukje samenvalt. Verschillen ze van mening over dat stukje, dan weet je meteen waar je moet zoeken. En word je boos omdat een systeem steeds vastloopt, zie het dan als een ontwerpopdracht.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Drie overlappende groepjes wijzen de fout aan</text><circle cx=\"105\" cy=\"92\" r=\"42\" fill=\"rgba(255,107,157,0.18)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle><circle cx=\"150\" cy=\"92\" r=\"42\" fill=\"rgba(255,107,157,0.18)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle><circle cx=\"127\" cy=\"132\" r=\"42\" fill=\"rgba(6,214,160,0.18)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><text x=\"82\" y=\"86\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">0</text><text x=\"172\" y=\"86\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"127\" y=\"158\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">0</text><circle cx=\"127\" cy=\"74\" r=\"11\" fill=\"rgba(255,209,102,0.4)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"9;13;9\" dur=\"1.6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"127\" y=\"78\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">0</text><text x=\"127\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"97\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">0</text><text x=\"158\" y=\"122\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"52\" y=\"60\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">A</text><text x=\"203\" y=\"60\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">B</text><text x=\"127\" y=\"190\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">C</text><text x=\"280\" y=\"72\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">A: klopt niet<animate attributeName=\"opacity\" values=\"1;0.35;0.35;0.35\" dur=\"5.6s\" begin=\"0s\" repeatCount=\"indefinite\" calcMode=\"discrete\"/></text><text x=\"280\" y=\"96\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">B: klopt niet<animate attributeName=\"opacity\" values=\"0.35;1;0.35;0.35\" dur=\"5.6s\" begin=\"0s\" repeatCount=\"indefinite\" calcMode=\"discrete\"/></text><text x=\"280\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">C: klopt<animate attributeName=\"opacity\" values=\"0.35;0.35;1;0.35\" dur=\"5.6s\" begin=\"0s\" repeatCount=\"indefinite\" calcMode=\"discrete\"/></text><text x=\"280\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">draai 0 om naar 1<animate attributeName=\"opacity\" values=\"0.35;0.35;0.35;1\" dur=\"5.6s\" begin=\"0s\" repeatCount=\"indefinite\" calcMode=\"discrete\"/></text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">A en B fout, C juist: dan is het deze bit</text></svg>",
+   "quiz": {
+    "q": "Wat kan Hammings code dat één controlebit niet kan?",
+    "o": [
+     "Zien welke bit fout is",
+     "Bestanden kleiner maken",
+     "Sneller rekenen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "IEEE Computer Society (via zoekuittreksel)",
+     "u": "https://history.computer.org/pioneers/hamming.html"
+    },
+    {
+     "t": "Universiteit van St Andrews (via zoekuittreksel)",
+     "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Hamming.html"
+    },
+    {
+     "t": "CIO (via zoekuittreksel)",
+     "u": "https://www.cio.com/article/205691/cio-blast-from-the-past-60-years-of-hamming-codes.html"
+    }
+   ],
+   "date": "2026-12-27T05:52:13Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Je auto is veiliger omdat hij kapotgaat",
+   "body": "Ingenieur Béla Barényi zag het als eerste: een auto die bij een botsing heel blijft, geeft de klap door aan de mensen. Hij tekende een stijve kooi met een zachte neus en staart. Mercedes diende het patent in 1951 in. In 1959 reed de eerste wagen die ervoor gebouwd was.",
+   "take": "Laat na een stevige aanrijding altijd de kreukelzone nakijken, ook als de bumper er nog netjes uitziet.",
+   "deep": "## Hoe het werkt\n\nBij een botsing moet je lichaam van bijvoorbeeld 50 kilometer per uur naar nul. Dat staat vast. Wat je wel kunt kiezen, is hoe lang dat duurt.\n\nIs de neus keihard, dan sta je stil in een paar honderdsten van een seconde. Vouwt de neus samen over een halve meter, dan duurt het stoppen langer. Verdubbel je de remtijd, dan halveer je de kracht op je lichaam. Het geplooide metaal slorpt de energie op. Intussen moet de kooi rond jou net wél stijf blijven, anders komt de motor bij je op schoot.\n\n## Een voorbeeld\n\nLaat een ei vallen op een tegel en het is kapot. Laat het vallen op een opgevouwen dekbed en het blijft heel. Het ei valt even ver en even snel. Alleen het stoppen duurt langer.\n\nEen judoka op de mat in Herstal doet hetzelfde als hij afrolt, en jij ook als je je knieën plooit bij een sprong van een muurtje.\n\n## Wat onderzoek zegt\n\nBarényi speelde al in 1937 met het idee van drie cellen: zacht, hard, zacht. Het patent van Daimler-Benz draagt nummer 854 157. Het Duitse octrooibureau zet het in zijn galerij van mijlpalen.\n\nDe Mercedes W111 uit 1959, met zijn staartvinnen, was de eerste personenwagen die volgens het principe gebouwd was. Barényi verzamelde in zijn leven meer dan tweeduizend patenten.\n\n## Nuance of misverstand\n\n'Vroeger maakten ze nog degelijke auto's' hoor je vaak. Een oldtimer ziet er na een botsing inderdaad soms beter uit. Zijn bestuurder niet.\n\nDe kreukelzone werkt niet alleen. Ze heeft de gordel nodig, die jou aan de kooi vastmaakt, en de airbag voor je hoofd. Zonder gordel vlieg je gewoon aan 50 per uur door in een auto die al stilstaat. Bij een botsing opzij is er ook bijna geen kreukelruimte. Daarom zitten daar extra balken en airbags.\n\n## Wat je ermee doet\n\nKoop je een tweedehandswagen, vraag dan of hij ooit een zwaar ongeval had. Een kreukelzone werkt één keer. Slecht hersteld metaal plooit anders dan bedoeld. Een keuring of carrosseriebedrijf kan dat nakijken.\n\nHet idee werkt ook buiten de auto. Bouw in je planning iets in dat mag kreuken: een vrije middag voor een deadline, een kleine reserve op je rekening. Dan vangt dat stuk de klap op, en blijft de kooi met wat echt telt overeind.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De neus plooit, de kooi blijft heel</text><rect x=\"318\" y=\"60\" width=\"14\" height=\"110\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><path d=\"M10 170 L340 170\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><g><rect x=\"95\" y=\"95\" width=\"80\" height=\"60\" rx=\"5\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><circle cx=\"135\" cy=\"115\" r=\"9\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"135\" y=\"146\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stijve kooi</text><rect x=\"50\" y=\"115\" width=\"42\" height=\"40\" rx=\"5\" fill=\"rgba(255,107,157,0.3)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><circle cx=\"80\" cy=\"160\" r=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"192\" cy=\"160\" r=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><rect x=\"178\" y=\"115\" width=\"60\" height=\"40\" rx=\"5\" fill=\"rgba(255,107,157,0.3)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"width\" values=\"60;60;25;25;60\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><animateTransform attributeName=\"transform\" type=\"translate\" values=\"-20 0;78 0;113 0;113 0;-20 0\" dur=\"5s\" repeatCount=\"indefinite\"/></g><text x=\"90\" y=\"66\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zacht, hard, zacht</text><text x=\"90\" y=\"84\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">patent uit 1951</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">langer stoppen = minder kracht op je lichaam</text></svg>",
+   "quiz": {
+    "q": "Waarom helpt een neus die plooit?",
+    "o": [
+     "De auto weegt dan minder",
+     "De motor stopt sneller",
+     "Je lichaam krijgt meer tijd om te stoppen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Deutsches Patent- und Markenamt (via zoekuittreksel)",
+     "u": "https://www.dpma.de/docs/postergalerie/postergalerie2017_39_knautschzone.pdf"
+    },
+    {
+     "t": "Physics Today (via zoekuittreksel)",
+     "u": "https://physicstoday.aip.org/opinion/crumple-zones"
+    },
+    {
+     "t": "TÜV Nord (via zoekuittreksel)",
+     "u": "https://www.tuev-nord.de/en/knowledge/explore/a-brief-history-of-vehicle-safety/"
+    }
+   ],
+   "date": "2026-12-27T05:52:13Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Rotondes zijn veiliger, maar niet voor iedereen",
+   "body": "Na de aanleg van een rotonde daalde het aantal letselongevallen in Vlaanderen gemiddeld met 34 procent. Maar onderzoek van de UHasselt vond bij fietsers net een stijging van 27 procent. Vooral het type fietspad maakt het verschil: ernaast geplakt is het gevaarlijkst.",
+   "take": "Fiets je op een rotonde zonder apart fietspad? Zoek oogcontact met wie de rotonde wil verlaten: daar gaat het mis.",
+   "deep": "## Hoe het werkt\n\nOp een gewoon kruispunt met vier takken kruisen auto's elkaar op 32 punten. Op een rotonde met één rijstrook blijven er 8 over. Een frontale botsing kan bijna niet meer.\n\nBelangrijker nog is de snelheid. Door de bocht moet iedereen vertragen, en bij 30 per uur overleef je veel meer dan bij 70. Je kijkt ook maar één kant op.\n\nVoor een fietser ligt het anders. Die rijdt langs de buitenkant rond. Een auto die de rotonde verlaat, snijdt dan precies zijn pad, terwijl de bestuurder al naar de uitrit kijkt.\n\n## Een voorbeeld\n\nElke fietst naar school in Kortenberg. Ze rijdt op een rood strookje dat aan de rotonde vastplakt. Links naast haar rijdt een bestelwagen die eraf wil. Hij haalt haar net niet in en draait af.\n\nLigt het fietspad enkele meters verder naar buiten, dan staat die bestelwagen al bijna recht als hij het pad kruist. De bestuurder ziet Elke dan door zijn voorruit in plaats van in een dode hoek.\n\n## Wat onderzoek zegt\n\nStijn Daniels en collega's van de UHasselt vergeleken ongevallen voor en na de aanleg van rotondes. Bij fietsers steeg het aantal letselongevallen met 27 procent. Voor ongevallen met doden of zwaargewonden was dat zelfs ruim 40 procent.\n\nBij fietspaden die aan de rijbaan vastzaten, lag de stijging rond 93 procent, met een grote foutmarge. Vrijliggende fietspaden waar fietsers voorrang geven, scoorden het best.\n\n## Nuance of misverstand\n\nDe cijfers komen uit de jaren 2000 en zijn dus niet kersvers. Veel rotondes zijn intussen aangepast. De Nederlandse instelling SWOV vindt rotondes ook voor fietsers veiliger dan gewone kruispunten, maar daar worden ze anders aangelegd.\n\n'Rotondes zijn veilig' en 'rotondes zijn gevaarlijk' zijn dus allebei te kort door de bocht. Het hangt af van het ontwerp en van wie je bent.\n\n## Wat je ermee doet\n\nRijd je met de auto, kijk dan bij het verlaten over je rechterschouder en geef richting aan. Doe het ook als je haast hebt.\n\nFiets je, ga er dan van uit dat je niet gezien bent tot de auto vertraagt. En onthoud de les over gemiddelden: 34 procent beter voor iedereen samen kan slechter zijn voor één groep. Vraag bij elk mooi cijfer: voor wie geldt dit, en voor wie niet?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Goed voor auto&#x27;s, lastig voor fietsers</text><circle cx=\"115\" cy=\"115\" r=\"68\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"115\" cy=\"115\" r=\"26\" fill=\"rgba(6,214,160,0.3)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><path d=\"M100 183 L100 200 M130 183 L130 200 M100 47 L100 36 M130 47 L130 36 M183 100 L205 100 M183 130 L205 130 M47 100 L25 100 M47 130 L25 130\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><circle r=\"7\" fill=\"#ff6b9d\"><animateMotion path=\"M122 200 L125 170 Q170 160 163 112 L205 108\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M115 178 A63 63 0 0 0 178 115 A63 63 0 0 0 115 52 A63 63 0 0 0 52 115 A63 63 0 0 0 115 178\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><path d=\"M172 96 l14 14 M186 96 l-14 14\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\"><animate attributeName=\"opacity\" values=\"1;0.2;1\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"285\" y=\"66\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">auto</text><text x=\"285\" y=\"82\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">fietser</text><text x=\"285\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alle letselongevallen</text><text x=\"285\" y=\"128\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">34% minder</text><text x=\"285\" y=\"154\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met fietsers</text><text x=\"285\" y=\"170\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">27% meer</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">het gevaar zit bij de uitrit</text></svg>",
+   "quiz": {
+    "q": "Welk fietspad bleek op rotondes het gevaarlijkst?",
+    "o": [
+     "Een vrijliggend fietspad waar fietsers voorrang geven",
+     "Een fietspad dat aan de rijbaan vastzit",
+     "Een fietstunnel"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "UHasselt, rapport fietsers en rotondes (via zoekuittreksel)",
+     "u": "https://documentserver.uhasselt.be/bitstream/1942/9520/1/fietsers.pdf"
+    },
+    {
+     "t": "UHasselt, RA-MOW-2008-001 (via zoekuittreksel)",
+     "u": "https://documentserver.uhasselt.be/bitstream/1942/16581/1/RA-MOW-2008-001.pdf"
+    },
+    {
+     "t": "SWOV (via zoekuittreksel)",
+     "u": "https://swov.nl/sites/default/files/bestanden/downloads/FS%20Rotondes%20en%20andere%20kruispunten_1.pdf"
+    }
+   ],
+   "date": "2026-12-27T05:52:13Z"
+  },
+  {
+   "cat": "tech",
+   "title": "Niets kleeft aan teflon, dus hoe kleeft het zelf?",
+   "body": "Op 6 april 1938 zocht Roy Plunkett een koelgas en vond hij een wit, glad poeder in een gasfles die leeg leek. Dat werd teflon. Aan een pan blijft het hangen met een truc: men maakt het metaal ruw, zodat de coating zich in piepkleine putjes vasthaakt.",
+   "take": "Gebruik hout of silicone in je antiaanbakpan en zet ze niet leeg op hoog vuur.",
+   "deep": "## Hoe het werkt\n\nTeflon is een lange keten van koolstof met rondom fluor. Dat fluor zit zo stevig vast dat het met niets anders iets wil beginnen. Water, vet en ei vinden er dus geen houvast.\n\nHoe krijg je het dan op een pan? Niet met lijm, maar met vorm. Eerst schuurt of zandstraalt men het metaal, zodat er duizenden putjes ontstaan. Daar gaat een dunne grondlaag in, die in de oven hard wordt. Ze zit dan mechanisch vast, als een klimmer met zijn vingers in een spleet. De bovenste lagen smelten vast aan die grondlaag, want teflon kleeft wel aan teflon.\n\n## Een voorbeeld\n\nDenk aan een mat op een gladde tegelvloer in je badkamer: ze schuift. Leg ze op ruw beton en ze blijft liggen. Er is geen lijm bijgekomen, alleen textuur.\n\nOok een kleuter die klei in een sleutelgat duwt, begrijpt het principe na één keer peuteren.\n\n## Wat onderzoek zegt\n\nPlunkett en zijn assistent Jack Rebok openden een fles die volgens de weegschaal nog gevuld was, maar waar geen gas uitkwam. Ze zaagden ze door. Het gas had zich aaneengeregen tot een vaste stof.\n\nTeflon werd eerst vooral in de industrie gebruikt, want het was duur. In de jaren vijftig gebruikte de Fransman Marc Grégoire het voor zijn vistuig. Zijn vrouw Colette vroeg waarom hij dat niet in haar pannen deed. Zo ontstond Tefal, van teflon en aluminium.\n\n## Nuance of misverstand\n\nTeflon komt niet uit de ruimtevaart. Dat verhaal hoor je vaak, maar de stof is twintig jaar ouder dan NASA.\n\nEn over gezondheid: het gaafste laagje reageert niet met je eten. Slik je per ongeluk een schilfer in, dan komt die er langs de andere kant weer uit. Wel gevaarlijk is een lege pan op vol vuur. Boven ruwweg 260 graden begint de laag af te breken en komen er schadelijke dampen vrij. Hulpstoffen die vroeger bij de productie gebruikt werden, zoals PFOA, zijn wél een milieuprobleem.\n\n## Wat je ermee doet\n\nBak op een matig vuur en doe er een beetje vet bij, ook al 'hoeft' het niet. Laat de pan afkoelen voor je ze afwast. Stapel je pannen, leg er dan een doekje tussen.\n\nBladdert de laag af, dan is het tijd voor een nieuwe. En zoek je een pan voor het leven, kies dan staal of gietijzer. Daar moet je het bakken wel even voor leren.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Vastgehaakt, niet gelijmd</text><path d=\"M20 180 L20 140 L40 140 L48 158 L58 140 L85 140 L92 160 L104 140 L130 140 L138 156 L150 140 L178 140 L186 160 L198 140 L220 140 L220 180 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></path><path d=\"M20 140 L40 140 L48 158 L58 140 L85 140 L92 160 L104 140 L130 140 L138 156 L150 140 L178 140 L186 160 L198 140 L220 140 L220 124 L20 124 Z\" fill=\"rgba(255,209,102,0.5)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.2;1;1;1;0.2\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><rect x=\"20\" y=\"106\" width=\"200\" height=\"18\" rx=\"2\" fill=\"rgba(6,214,160,0.45)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;0;1;1;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><g><ellipse cx=\"70\" cy=\"94\" rx=\"30\" ry=\"9\" fill=\"#fff\"/><circle cx=\"70\" cy=\"90\" r=\"9\" fill=\"#ffd166\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;90 0;0 0\" dur=\"4s\" repeatCount=\"indefinite\"/></g><text x=\"290\" y=\"98\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ei: geen houvast</text><text x=\"290\" y=\"119\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gladde toplaag</text><text x=\"290\" y=\"137\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">grondlaag</text><text x=\"290\" y=\"166\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ruw metaal</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ruw metaal geeft de grondlaag houvast</text></svg>",
+   "quiz": {
+    "q": "Hoe blijft teflon aan een pan vastzitten?",
+    "o": [
+     "De grondlaag haakt in kleine putjes",
+     "Met gewone superlijm",
+     "Door magnetisme"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "APS News (via zoekuittreksel)",
+     "u": "https://www.aps.org/apsnews/2021/04/physics-history-teflon"
+    },
+    {
+     "t": "Science History Institute (via zoekuittreksel)",
+     "u": "https://sciencehistory.org/education/scientific-biographies/roy-j-plunkett/"
+    },
+    {
+     "t": "Science Notes (via zoekuittreksel)",
+     "u": "https://sciencenotes.org/how-teflon-works-and-how-it-sticks-to-pans/"
+    }
+   ],
+   "date": "2026-12-27T05:52:13Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Een ramp heeft bijna nooit maar één oorzaak",
+   "body": "Psycholoog James Reason vergeleek veiligheid met plakjes gatenkaas. Elke controle is een plak, en elke plak heeft gaten. Meestal houdt de volgende plak een fout tegen. Pas als alle gaten toevallig op één lijn liggen, loopt het mis.",
+   "take": "Gaat er iets fout? Zoek niet de schuldige, maar noem de drie controles die het hadden kunnen tegenhouden.",
+   "deep": "## Hoe het werkt\n\nReason onderscheidt twee soorten fouten. De actieve fout is wat iemand op het moment zelf doet: verkeerde knop, verkeerd vakje, vergeten te bellen. De andere soort zit er al veel langer in. Een te krap rooster, een onduidelijk formulier, twee flesjes die op elkaar lijken. Die gaten kunnen er jaren zitten zonder dat er iets gebeurt.\n\nDe gaten staan niet stil. Ze gaan open en dicht, verschuiven, worden groter bij drukte. Een ongeval is het zeldzame moment waarop er een rechte lijn door alles loopt.\n\n## Een voorbeeld\n\nIn een bakkerij in Diksmuide krijgt een klant met een notenallergie toch noten. De verkoopster vergiste zich, denk je. Maar het etiket lag om, de vaste kracht was ziek, de nieuwe had geen uitleg gekregen en niemand vroeg naar allergieën.\n\nOntsla je de verkoopster, dan verandert er niets aan de andere vier gaten. De volgende loopt er even hard in.\n\n## Wat onderzoek zegt\n\nReason werkte het idee uit vanaf 1990 en beschreef het in 2000 in een kort, beroemd artikel in het medische vakblad BMJ. Hij stelt daar twee manieren van kijken tegenover elkaar: de persoon of het systeem.\n\nHij schrijft dat we de mens niet kunnen veranderen, maar wel de omstandigheden waarin mensen werken. Ziekenhuizen, luchtvaart en kerncentrales namen het beeld over.\n\n## Nuance of misverstand\n\nHet model heeft ook gaten. Een onderzoek uit 2005 bij kwaliteitsexperts toonde dat ze de tekening erg verschillend uitlegden. Wat is een plak precies? En een gat?\n\nHet mag geen excuus worden waarbij niemand nog verantwoordelijk is. Bewust regels negeren blijft iets anders dan je vergissen. En altijd meer plakken toevoegen helpt niet: vijf mensen die 'nog eens nakijken' vertrouwen soms allemaal op elkaar.\n\n## Wat je ermee doet\n\nNeem na je volgende blunder een blad en teken drie of vier plakken. Schrijf op elke plak een controle die er was, of had kunnen zijn. Duid de gaten aan. Kies er één die je deze week kunt dichten, liefst een die vanzelf werkt en geen extra aandacht vraagt.\n\nThuis werkt het ook. De sleutels vergeten? Een haakje bij de deur is één plak. Een reservesleutel bij de buren is een tweede, met een gat op een andere plaats.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Pas als alle gaten op één lijn liggen</text><rect x=\"70\" y=\"50\" width=\"26\" height=\"120\" rx=\"4\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><rect x=\"132\" y=\"50\" width=\"26\" height=\"120\" rx=\"4\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><rect x=\"194\" y=\"50\" width=\"26\" height=\"120\" rx=\"4\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><rect x=\"256\" y=\"50\" width=\"26\" height=\"120\" rx=\"4\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><circle cx=\"83\" cy=\"110\" r=\"9\" fill=\"#1b1f3b\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"cy\" values=\"70;108;108;140;70\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"145\" cy=\"110\" r=\"9\" fill=\"#1b1f3b\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"cy\" values=\"108;108;108;80;108\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"207\" cy=\"110\" r=\"9\" fill=\"#1b1f3b\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"cy\" values=\"150;108;108;70;150\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"269\" cy=\"110\" r=\"9\" fill=\"#1b1f3b\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"cy\" values=\"85;108;108;150;85\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><path d=\"M15 108 L58 108\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M58 103 L66 108 L58 113 Z\" fill=\"#ff6b9d\"/><circle r=\"5\" fill=\"#ff6b9d\"><animateMotion path=\"M15 108 L66 108 L66 108 L345 108 L345 108\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"35\" y=\"94\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">fout</text><text x=\"83\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">uitleg</text><text x=\"145\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">etiket</text><text x=\"207\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vraag</text><text x=\"269\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">collega</text><text x=\"325\" y=\"94\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ongeval</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de gaten schuiven: bijna altijd stopt één plak de fout</text></svg>",
+   "quiz": {
+    "q": "Wat zijn de 'verborgen' gaten in het model?",
+    "o": [
+     "Fouten die iemand met opzet maakt",
+     "Rampen die nooit ontdekt worden",
+     "Zwakke plekken die al lang in het systeem zitten"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Reason 2000, BMJ (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770"
+    },
+    {
+     "t": "Perneger 2005, BMC Health Services Research (via zoekuittreksel)",
+     "u": "https://link.springer.com/article/10.1186/1472-6963-5-71"
+    },
+    {
+     "t": "Wikipedia (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Swiss_cheese_model"
+    }
+   ],
+   "date": "2026-12-27T05:52:13Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Een gespeelde tegenstem werkt minder dan echte twijfel",
+   "body": "Eeuwenlang benoemde het Vaticaan iemand om tegen een heiligverklaring te pleiten. Bedrijven kopiëren dat graag. Maar in een proef uit 2001 leverde een gespeelde tegenstem minder goede oplossingen op dan iemand die het écht oneens was. Een groep voelt het verschil.",
+   "take": "Vraag in je volgende vergadering niet 'wie speelt advocaat van de duivel?', maar 'wie twijfelt hier echt aan?'",
+   "deep": "## Hoe het werkt\n\nEen tegenstem heeft als doel dat de groep opnieuw nadenkt. Komt de twijfel van iemand die er iets bij te verliezen heeft, dan word je onzeker: misschien ziet zij iets dat ik mis. Je zoekt breder en vindt nieuwe opties.\n\nIs het een rolletje, dan weet iedereen dat hij het niet meent. Je luistert beleefd, weerlegt zijn punten en voelt je nadien nog zekerder. Je hebt immers 'alle bezwaren bekeken'. Zo kan het toneelstukje zelfs het omgekeerde doen van wat je wou.\n\n## Een voorbeeld\n\nEen sportclub in Maaseik wil een nieuwe kantine van 200.000 euro. De voorzitter zegt: 'Koen, speel jij even de moeilijke.' Koen noemt drie risico's, iedereen lacht, het plan gaat door.\n\nMaar penningmeester Sofie ligt er wakker van. Zij zegt niets, want de rol was al vergeven. Haar ene zin, 'ik denk dat we de lening niet kunnen betalen als er tien leden minder zijn', was meer waard dan Koens hele lijst.\n\n## Wat onderzoek zegt\n\nCharlan Nemeth van Berkeley en haar collega's vergeleken in 2001 groepjes met een echte minderheid en groepjes met een aangestelde advocaat van de duivel. Ze probeerden drie varianten van die rol. De echte minderheid deed het telkens beter, in aantal én kwaliteit van de oplossingen.\n\nDe kerkelijke functie dateert van 1587. In 1983 hervormde paus Johannes Paulus II de procedure, waardoor de 'aanklager' geen echte tegenstander meer is.\n\n## Nuance of misverstand\n\nHet was een laboproef, geen echt directiecomité. Een gespeelde tegenstem is ook niet waardeloos: als er echt niemand twijfelt, is het beter dan niets.\n\nEcht oneens zijn is evenmin een vrijbrief om vervelend te doen. Het werkt door de oprechtheid, niet door het volume. Iemand die uit gewoonte tegen alles is, wordt even snel genegeerd als een acteur.\n\n## Wat je ermee doet\n\nZorg dat echte twijfel boven kan komen. Laat iedereen vóór het gesprek zijn grootste bezorgdheid opschrijven. Laat de baas als laatste praten. Vraag: 'Wat zou je tegenhouden als het jouw eigen geld was?'\n\nBedank wie iets lastigs zegt, zichtbaar en meteen. En ben je zelf de twijfelaar, zeg dan ook wat je wél goed vindt. Dan hoort de groep dat je mee aan de oplossing werkt, en niet alleen op de rem staat.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Gespeelde of echte twijfel?</text><text x=\"95\" y=\"46\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">gespeelde rol</text><circle cx=\"95\" cy=\"76\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle><path d=\"M88 74 L92 74 M98 74 L102 74 M89 82 Q95 86 101 82\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><path d=\"M95 94 L95 110\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M90 110 L95 118 L100 110 Z\" fill=\"#ff6b9d\"/><rect x=\"30\" y=\"122\" width=\"130\" height=\"34\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"95.0\" y=\"143.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">plan A</text><text x=\"95\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">&quot;zie je wel, plan A&quot;</text><text x=\"265\" y=\"46\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">echte twijfel</text><circle cx=\"265\" cy=\"76\" r=\"14\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><path d=\"M258 74 L262 74 M268 74 L272 74 M259 84 Q265 79 271 84\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"></path><path d=\"M265 94 L265 110\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M260 110 L265 118 L270 110 Z\" fill=\"#06d6a0\"/><rect x=\"196\" y=\"122\" width=\"42\" height=\"34\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;1;1;1\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"217.0\" y=\"143.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">plan A</text><rect x=\"244\" y=\"122\" width=\"42\" height=\"34\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.1;1;1;0.1\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"265.0\" y=\"143.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">plan B</text><rect x=\"292\" y=\"122\" width=\"42\" height=\"34\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.1;0.1;1;0.1\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"313.0\" y=\"143.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">plan C</text><text x=\"265\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">&quot;misschien kan het anders&quot;</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">een rol laat de groep vooral haar gelijk herhalen</text></svg>",
+   "quiz": {
+    "q": "Wat deed het in de proef het best?",
+    "o": [
+     "Iemand die een tegenstander speelde",
+     "Iemand die het oprecht oneens was",
+     "Een groep zonder tegenstem"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Nemeth e.a. 2001 (via zoekuittreksel)",
+     "u": "https://zendy.io/title/10.1002/ejsp.58"
+    },
+    {
+     "t": "Behavioral Scientist (via zoekuittreksel)",
+     "u": "https://behavioralscientist.org/stop-playing-devils-advocate-and-other-advice-for-better-decision-making/"
+    },
+    {
+     "t": "Encyclopedia.com (via zoekuittreksel)",
+     "u": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/devils-advocate"
+    }
+   ],
+   "date": "2026-12-27T05:52:13Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Zeg \"ik doe dat niet\", niet \"ik mag niet\"",
+   "body": "Wie een verleiding weigert met 'ik doe dat niet', houdt beter vol dan wie zegt 'ik mag dat niet'. Dat vonden twee onderzoekers in 2012 bij mensen met een gezond doel. 'Ik mag niet' klinkt als een verbod van buitenaf, 'ik doe niet' als een keuze.",
+   "take": "Kies één zin voor deze week: 'Ik lees geen mails na acht uur.' Zeg hem hardop als iemand het vraagt.",
+   "deep": "## Hoe het werkt\n\nWoorden die je tegen jezelf zegt, sturen hoe je de situatie ziet. 'Ik mag niet' roept een baas op die over je schouder kijkt. Je voelt een gemis, en je begint te onderhandelen: één keertje kan toch geen kwaad?\n\n'Ik doe dat niet' beschrijft wie je bent. Er valt niets te onderhandelen, want er is geen verbod om te omzeilen. Vegetariërs doen dat vanzelf. Ze zeggen niet dat ze geen vlees mógen. Ze eten het gewoon niet, en daarmee is het gesprek klaar.\n\n## Een voorbeeld\n\nJe collega in Geel vraagt om op je vrije dag snel iets na te kijken. 'Sorry, ik mag van thuis niet werken op woensdag' lokt een vraag uit: ook niet een kwartiertje?\n\n'Ik werk niet op woensdag. Donderdag om negen uur bekijk ik het als eerste.' Dat is even vriendelijk. Maar er staat een muur, en er zit een deur in met een uur erop.\n\n## Wat onderzoek zegt\n\nVanessa Patrick en Henrik Hagtvedt publiceerden hierover een reeks studies in het Journal of Consumer Research. In één ervan oefenden mensen met een gezond eetdoel op een van beide zinnen. Bij het buitengaan mochten ze een tussendoortje kiezen. Wie 'ik doe niet' had geoefend, nam vaker de granenreep dan de chocolade.\n\nIn een andere studie gebruikten dertig vrouwen tien dagen lang een strategie bij hun eigen doel. Ook daar hield de groep met 'ik doe niet' het best stand.\n\n## Nuance of misverstand\n\nDertig deelnemers is weinig, en de proeven zijn nog niet vaak herhaald. Zie het als een nuttig trucje en niet als een wet.\n\nHet onderzoek ging bovendien over doelen die mensen zelf belangrijk vonden. Is er echt een reden van buitenaf, dan past de zin minder. Moet je glutenvrij eten van de dokter, dan is 'ik mag dat niet' gewoon de waarheid. En wie worstelt met een verslaving, heeft meer nodig dan een goede zin.\n\n## Wat je ermee doet\n\nSchrijf drie dingen op waar je telkens weer ja op zegt. Maak er een zin van met 'ik ... niet' of 'ik ... altijd'. Hou hem kort en zonder excuus erbij. 'Ik neem geen telefoon op aan tafel.'\n\nOefen eerst op iets kleins, zoals de klantenkaart aan de kassa. En let op je toon: vriendelijk en rustig. Een nee zonder uitleg voelt onbeleefd, maar de meeste mensen zijn vooral blij met een duidelijk antwoord.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Verbod of keuze?</text><rect x=\"20\" y=\"48\" width=\"140\" height=\"34\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"90.0\" y=\"69.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">&quot;ik mag dat niet&quot;</text><path d=\"M90 86 L90 100\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M85 100 L90 108 L95 100 Z\" fill=\"#ff6b9d\"/><rect x=\"20\" y=\"112\" width=\"140\" height=\"30\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"90.0\" y=\"131.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verbod van buiten</text><path d=\"M90 146 L90 156\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M85 156 L90 164 L95 156 Z\" fill=\"#ff6b9d\"/><text x=\"90\" y=\"180\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">&quot;één keertje dan?&quot;<animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></text><rect x=\"200\" y=\"48\" width=\"140\" height=\"34\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"270.0\" y=\"69.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">&quot;ik doe dat niet&quot;</text><path d=\"M270 86 L270 100\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M265 100 L270 108 L275 100 Z\" fill=\"#06d6a0\"/><rect x=\"200\" y=\"112\" width=\"140\" height=\"30\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"270.0\" y=\"131.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eigen keuze</text><path d=\"M270 146 L270 156\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M265 156 L270 164 L275 156 Z\" fill=\"#06d6a0\"/><text x=\"270\" y=\"180\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">klaar, gesprek voorbij</text><path d=\"M180 46 L180 190\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"4 5\"></path><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bij een doel dat echt van jou is</text></svg>",
+   "quiz": {
+    "q": "Waarom werkt 'ik doe dat niet' beter?",
+    "o": [
+     "Het klinkt als je eigen keuze",
+     "Het is korter om te zeggen",
+     "Het maakt anderen bang"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Patrick & Hagtvedt 2012 (via zoekuittreksel)",
+     "u": "https://www.bauer.uh.edu/vpatrick/docs/dontversuscant.pdf"
+    },
+    {
+     "t": "EurekAlert (via zoekuittreksel)",
+     "u": "https://www.eurekalert.org/news-releases/572718"
+    },
+    {
+     "t": "RePEc (via zoekuittreksel)",
+     "u": "https://econpapers.repec.org/RePEc:oup:jconrs:doi:10.1086/663212"
+    }
+   ],
+   "date": "2026-12-27T05:52:13Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Vijf dagen zonder e-mail gaven een rustiger hart",
+   "body": "Onderzoekers haalden bij dertien kantoormensen vijf werkdagen lang de mail weg. Met mail wisselden ze gemiddeld 37 keer per uur van venster, zonder mail 18 keer. Ook hun hartslag wees op minder stress. Wie hen nodig had, kwam gewoon langs of belde.",
+   "take": "Zet je mail morgen twee keer negentig minuten dicht. Zeg vooraf aan je team hoe ze je bij spoed bereiken.",
+   "deep": "## Hoe het werkt\n\nElke mail is een klein opdrachtje van iemand anders. Je weet nooit wanneer de volgende komt, dus je kijkt steeds. Je springt van je verslag naar je postvak, dan naar een bijlage en dan weer terug. Bij elke sprong moet je hoofd de draad weer oppikken.\n\nNeem je dat weg, dan werk je langer aan één ding. Je lichaam merkt dat. Een ontspannen hart klopt niet als een metronoom: de tijd tussen twee slagen varieert licht. Bij stress wordt het ritme strakker. Zonder mail kwam die gezonde variatie terug.\n\n## Een voorbeeld\n\nIn de boekhouding van een bedrijf in Tienen krijgt Nadia 80 mails per dag. Ze antwoordt snel en is om vijf uur doodmoe, terwijl de maandafsluiting nog openligt.\n\nOp een dag valt de mailserver uit. Twee collega's komen even langs, één belt. Om drie uur is de afsluiting klaar. Van de 80 mails bleken er 60 zonder haar opgelost.\n\n## Wat onderzoek zegt\n\nGloria Mark en Stephen Voida van de universiteit van Californië en Armand Cardello van het Amerikaanse leger stelden het voor op de conferentie CHI 2012. De titel: 'A Pace Not Dictated by Electrons'.\n\nDe deelnemers droegen een hartslagmeter en software telde hun vensters. Ze voelden zich beter in staat om hun werk te doen, met minder storende onderbrekingen. Het artikel kreeg een eervolle vermelding.\n\n## Nuance of misverstand\n\nDertien mensen in één organisatie, dat is een kleine studie. En hun collega's mailden wél verder. Het hele bedrijf zonder mail zou misschien anders uitdraaien.\n\nSommige deelnemers voelden zich ook wat buitengesloten. Mail is geen vijand. Het probleem is dat hij de hele dag openstaat. In 2012 waren er ook nog geen Teams- of Slackberichten zoals nu, en die piepen nog vaker.\n\n## Wat je ermee doet\n\nJe hoeft geen vijf dagen offline. Kies vaste momenten, bijvoorbeeld om tien, één en vier uur. Sluit het programma daartussen echt af, want een stil venster lokt nog altijd.\n\nSpreek een spoedweg af: bellen of langskomen. Meestal gebeurt dat verrassend weinig. En stuur zelf minder: schrijf de vraag in de onderwerpregel, zet alleen wie iets moet doen bij 'aan', en spaar je drie vragen op tot één bericht. Elke mail die jij niet stuurt, bespaart ook een ander een sprong.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Hoe vaak spring je per uur?</text><text x=\"95\" y=\"46\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">met mail</text><rect x=\"40\" y=\"60\" width=\"34\" height=\"70\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"115\" y=\"60\" width=\"34\" height=\"70\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><circle r=\"7\" fill=\"#ff6b9d\"><animateMotion path=\"M57 95 Q95 60 132 95 Q95 130 57 95\" dur=\"1.2s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"95\" y=\"150\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">37 sprongen per uur</text><text x=\"265\" y=\"46\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">zonder mail</text><rect x=\"210\" y=\"60\" width=\"34\" height=\"70\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"285\" y=\"60\" width=\"34\" height=\"70\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><circle r=\"7\" fill=\"#06d6a0\"><animateMotion path=\"M227 95 Q265 60 302 95 Q265 130 227 95\" dur=\"2.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"265\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">18 sprongen per uur</text><path d=\"M30 175 L55 175 L60 165 L66 185 L72 175 L95 175 L100 165 L106 185 L112 175 L160 175\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M200 175 L222 175 L228 165 L234 185 L240 175 L282 175 L288 165 L294 185 L300 175 L330 175\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">13 deelnemers, vijf werkdagen, CHI 2012</text></svg>",
+   "quiz": {
+    "q": "Wat zagen de onderzoekers aan het hart zonder mail?",
+    "o": [
+     "Het stopte af en toe",
+     "Het klopte altijd even snel",
+     "Het ritme varieerde natuurlijker, een teken van minder stress"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "UC Irvine News (via zoekuittreksel)",
+     "u": "https://news.uci.edu/2012/05/03/jettisoning-work-email-reduces-stress"
+    },
+    {
+     "t": "Mark, Voida & Cardello 2012 (via zoekuittreksel)",
+     "u": "https://ics.uci.edu/~gmark/Home_page/Publications_files/CHI%202012.pdf"
+    },
+    {
+     "t": "EurekAlert (via zoekuittreksel)",
+     "u": "https://www.eurekalert.org/news-releases/855856"
+    }
+   ],
+   "date": "2026-12-27T05:52:13Z"
+  },
+  {
+   "cat": "productiviteit",
+   "title": "Een ongehoorzame werknemer bezorgde 3M zijn beroemdste regel",
+   "body": "Dick Drew testte bij 3M tape, terwijl een baas hem had gezegd ermee te stoppen. Het werd afplaktape, en later kwam plakband. Topman William McKnight trok er een les uit: medewerkers mogen tot 15 procent van hun tijd aan eigen ideeën werken.",
+   "take": "Blok één halve dag per maand voor een eigen idee, met één afspraak: op het einde toon je iets.",
+   "deep": "## Hoe het werkt\n\nDe meeste bedrijven plannen elk uur. Dan is er geen plaats voor een idee dat nog niemand kan verantwoorden. En nieuwe ideeën kunnen zich in het begin nooit verantwoorden, want er zijn nog geen cijfers.\n\nDe 15-procentregel koopt die ruimte vooraf. Je hoeft geen toestemming te vragen per project. Zo kan iemand een halfslachtig plan ver genoeg brengen om te tonen dat er iets in zit. Pas dan begint het gewone spel van budgetten en planning. McKnight vond dat een vergissing van een medewerker minder schade doet dan een baas die alles dicteert.\n\n## Een voorbeeld\n\nLisa werkt in een drukkerij in Izegem. Ze ergert zich aan de resten karton. Op vrijdagnamiddag, als de machines schoongemaakt worden, knutselt ze er doosjes van.\n\nVraagt ze om een project, dan krijgt ze een formulier. Krijgt ze gewoon die twee uur, dan staat er na een maand een stapel doosjes op tafel, en vraagt een klant wat die kosten.\n\n## Wat onderzoek zegt\n\nVolgens Smithsonian Magazine zag Drew in een garage hoe autospuiters vloekten: hun plakpapier trok de verse lak mee. Hij ging proeven doen, eerst met en later zonder toestemming. Daarna volgde het doorzichtige plakband.\n\nMcKnight schreef zijn principes uit in 1948. Uit de 15-procentcultuur kwam later ook de Post-it. Veel later nam Google een gelijkaardig idee over, met 20 procent.\n\n## Nuance of misverstand\n\nDe regel is geen recht dat iedereen elke vrijdag opneemt. In de praktijk doen veel mensen het bovenop hun gewone werk, of helemaal niet. 'Tot 15 procent' betekent voor sommigen nul.\n\nEn je hoort alleen over de successen. Hoeveel uren er in ideeën zaten die nergens toe leidden, vertelt niemand. Dat is geen argument tegen. Het hoort bij de prijs, maar je moet hem wel willen betalen.\n\n## Wat je ermee doet\n\nLeid je mensen, begin dan klein: twee uur om de twee weken, voor iedereen op hetzelfde moment. Eén regel: wat je maakt, toon je, ook als het mislukt. Dat houdt het eerlijk en gezellig.\n\nHeb je geen baas die het toestaat, zoek dan de randen van je week. Bewaar een lijst van ergernissen, want daar zitten de beste ideeën in. Drew loste geen eigen droom op, maar het gevloek van een autospuiter.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een stukje vrije tijd, vooraf gekocht</text><circle cx=\"100\" cy=\"112\" r=\"58\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><path d=\"M100 112 L100 54 A58 58 0 0 1 146.9 77.9 Z\" fill=\"rgba(255,209,102,0.6)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.5;1;0.5\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"92\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gewoon werk</text><text x=\"140\" y=\"52\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">15%</text><path d=\"M172 80 L196 80\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"8 6\"><animate attributeName=\"stroke-dashoffset\" values=\"28;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M196 75 L204 80 L196 85 Z\" fill=\"#ffd166\"/><rect x=\"208\" y=\"48\" width=\"132\" height=\"28\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.35;0.35;0.35\" dur=\"5.6s\" begin=\"0s\" repeatCount=\"indefinite\" calcMode=\"discrete\"/></rect><text x=\"274.0\" y=\"66.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ergernis</text><rect x=\"208\" y=\"82\" width=\"132\" height=\"28\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.35;1;0.35;0.35\" dur=\"5.6s\" begin=\"0s\" repeatCount=\"indefinite\" calcMode=\"discrete\"/></rect><text x=\"274.0\" y=\"100.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">proberen</text><rect x=\"208\" y=\"116\" width=\"132\" height=\"28\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#8ecbff\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.35;0.35;1;0.35\" dur=\"5.6s\" begin=\"0s\" repeatCount=\"indefinite\" calcMode=\"discrete\"/></rect><text x=\"274.0\" y=\"134.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tonen</text><rect x=\"208\" y=\"150\" width=\"132\" height=\"28\" rx=\"5\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.35;0.35;0.35;1\" dur=\"5.6s\" begin=\"0s\" repeatCount=\"indefinite\" calcMode=\"discrete\"/></rect><text x=\"274.0\" y=\"168.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">tape, Post-it, ...</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">15% van een werkweek is ongeveer zes uur</text></svg>",
+   "quiz": {
+    "q": "Waar kwam het idee voor afplaktape vandaan?",
+    "o": [
+     "Uit een marktonderzoek",
+     "Van vloekende autospuiters",
+     "Uit een ruimteproject"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Smithsonian Magazine (via zoekuittreksel)",
+     "u": "https://www.smithsonianmag.com/innovation/how-invention-scotch-tape-led-revolution-how-companies-managed-employees-180972437/"
+    },
+    {
+     "t": "3M (via zoekuittreksel)",
+     "u": "https://3m.co.uk/3M/en_GB/careers/culture/15-percent-culture"
+    },
+    {
+     "t": "Tuck School, Dartmouth (via zoekuittreksel)",
+     "u": "https://mba.tuck.dartmouth.edu/pages/faculty/chris.trimble/osi/downloads/20002_3M.pdf"
+    }
+   ],
+   "date": "2026-12-27T05:52:13Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Muizenbreinen ruimden zelf alzheimerplaques op, met wat hulp",
+   "body": "In een studie van december 2026 lieten onderzoekers muizen extra CXCL14 aanmaken, een signaalstof van sterrencellen in de hersenen. De opruimcellen kwamen daardoor sneller op eiwitplaques af, en er bleven er minder over. Bij mensen is dit nog niet getest.",
+   "take": "Staat er 'doorbraak' boven een gezondheidsbericht? Zoek eerst het woord 'muizen'.",
+   "deep": "## Hoe het werkt\n\nJe hersenen hebben een eigen schoonmaakploeg: de microglia. Zij eten afval op, zoals klonten van het eiwit amyloïde die bij alzheimer tussen de cellen liggen. Bij de ziekte komt die ploeg vaak te laat of werkt ze slordig.\n\nSterrencellen, of astrocyten, verzorgen de zenuwcellen en sturen berichten rond. Eén daarvan is CXCL14. Het werkt als een oproep: hier is werk. Maak je er meer van, dan trekken de microglia naar de plaque en pakken ze die beter in. De onderzoekers versterkten dus een systeem dat er al was, in plaats van zelf een medicijn op de plaque los te laten.\n\n## Een voorbeeld\n\nVergelijk het met zwerfvuil in een park in Vilvoorde. De stad heeft een ploeg, maar niemand belt waar het vuil ligt. Je kunt duurdere vuilniswagens kopen. Je kunt ook zorgen dat iemand belt.\n\nCXCL14 is dat telefoontje. Bij alzheimer wordt er in het algemeen minder gebeld, behalve vlak bij de grootste hopen.\n\n## Wat onderzoek zegt\n\nHet team van UConn Health publiceerde in Science Advances. Het kruiste muizen die extra CXCL14 maken met muizen die plaques ontwikkelen. De dieren hadden in een vroeg stadium minder plaque en minder beschadigde zenuwuitlopers.\n\nHet signaal liep via een ontvanger met de naam CXCR4. Tegelijk nam een schadelijke ontstekingsreactie af. Een ander team, van Baylor, vond iets gelijkaardigs met een ander eiwit, Sox9.\n\n## Nuance of misverstand\n\nMuizen krijgen van nature geen alzheimer. Deze dieren zijn genetisch zo gemaakt dat ze plaques vormen. Al vele behandelingen werkten bij zulke muizen en faalden daarna bij mensen.\n\nPlaques opruimen is ook niet hetzelfde als genezen. Bestaande middelen die amyloïde weghalen, vertragen de achteruitgang bij mensen maar beperkt. En de muizen maakten de stof al van in het begin extra aan, niet pas toen ze ziek waren.\n\n## Wat je ermee doet\n\nLees gezondheidsnieuws met drie vragen: bij wie is het getest, wat is er precies gemeten, en wat is de volgende stap? Hier zijn de antwoorden: muizen, plaques, en nog jaren onderzoek.\n\nWat je nu al kunt doen, is minder spectaculair, maar beter onderbouwd. Bewegen, je bloeddruk laten opvolgen, niet roken, je gehoor laten nakijken en onder de mensen komen. Maak je je zorgen over je geheugen of dat van een ouder, wacht dan niet op een doorbraak, maar praat met je huisarts.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een oproep voor de schoonmaakploeg</text><path d=\"M60 110 L40 80 M60 110 L85 78 M60 110 L30 118 M60 110 L48 145 M60 110 L88 138\" fill=\"none\" stroke=\"#8ecbff\" stroke-width=\"4\"></path><circle cx=\"60\" cy=\"110\" r=\"15\" fill=\"rgba(142,203,255,0.4)\" stroke=\"#8ecbff\" stroke-width=\"2\"></circle><text x=\"60\" y=\"172\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sterrencel</text><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M80 108 L170 90\" dur=\"2.4s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M80 108 L170 90\" dur=\"2.4s\" begin=\"-0.8s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M80 108 L170 90\" dur=\"2.4s\" begin=\"-1.6s\" repeatCount=\"indefinite\"/></circle><text x=\"128\" y=\"78\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">CXCL14</text><g><circle cx=\"180\" cy=\"95\" r=\"17\" fill=\"rgba(6,214,160,0.35)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><path d=\"M180 78 L180 68 M197 95 L208 95 M168 107 L160 116\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\"></path><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;72 18;72 18;0 0\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"190\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">opruimcel</text><circle cx=\"300\" cy=\"120\" r=\"22\" fill=\"rgba(255,107,157,0.5)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"24;24;9;24\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"300\" y=\"172\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">plaque</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">getest bij muizen, nog niet bij mensen</text></svg>",
+   "quiz": {
+    "q": "Wat deed de extra signaalstof?",
+    "o": [
+     "Ze riep de opruimcellen naar de plaques",
+     "Ze loste het hele geheugenprobleem bij mensen op",
+     "Ze maakte nieuwe muizen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Science Advances (via zoekuittreksel)",
+     "u": "https://www.science.org/doi/10.1126/sciadv.aeg6821"
+    },
+    {
+     "t": "PMC, volledige tekst (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826996"
+    },
+    {
+     "t": "ScienceDaily (via zoekuittreksel)",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm"
+    }
+   ],
+   "date": "2026-12-27T05:52:13Z"
   }
  ],
  "dives": []
