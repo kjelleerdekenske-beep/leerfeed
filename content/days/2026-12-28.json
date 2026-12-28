@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:47:01Z",
+ "updated": "2026-12-28T05:49:29Z",
  "cards": [
   {
    "cat": "geschiedenis",
@@ -592,6 +592,322 @@
     }
    ],
    "date": "2026-12-28T05:47:01Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Een oude energiefactuur vervalt na vijf jaar",
+   "body": "Een leverancier kan niet eeuwig met een vergeten rekening blijven afkomen. Voor periodieke afrekeningen van water, gas en elektriciteit geldt in België een verjaringstermijn van 5 jaar. De algemene termijn is 10 jaar en speelt vooral tussen bedrijven. Komt de factuur op tijd, hoe laat ook, dan moet je wel betalen.",
+   "take": "Bewaar energiefacturen en betaalbewijzen minstens vijf jaar, gewoon als pdf in één map.",
+   "deep": "## Hoe het werkt\n\nRecht heeft een houdbaarheidsdatum. Wie geld van je krijgt, moet dat binnen een bepaalde tijd opeisen. Doet hij dat niet, dan kan hij je via de rechtbank niet meer dwingen. Dat heet verjaring.\n\nDe reden is praktisch. Na jaren zijn papieren weg, medewerkers vertrokken en herinneringen vaag. Zonder grens zou je alles levenslang moeten bewaren. Voor kosten die steeds terugkomen, zoals energie, is de termijn korter. Anders kan een schuld stil opstapelen tot een bedrag dat niemand nog kan betalen.\n\n## Een voorbeeld\n\nEls uit Kortrijk krijgt in december 2026 een brief over water dat ze in 2019 verbruikte. Er kwam in al die jaren geen factuur en geen herinnering. Dan is het de moeite om naar verjaring te vragen.\n\nHaar broer krijgt een laattijdige factuur over 2024. Dat is slordig van de leverancier en het is vervelend, maar het is niet verjaard. Hij moet betalen. Hij kan wel om een afbetalingsplan vragen.\n\n## Wat onderzoek zegt\n\nVRT NWS legde dit in mei 2026 uit met een advocaat, onder de titel 'Wat als een factuur maar niet komt?'. De algemene regel is 10 jaar. Voor periodieke afrekeningen van energie en water is het 5 jaar.\n\nZolang de factuur binnen die periode verstuurd wordt, blijf je volgens de uitleg verplicht om te betalen.\n\n## Nuance of misverstand\n\nVerjaring werkt niet vanzelf. Betaal je een verjaarde rekening, dan krijg je je geld meestal niet terug. Je moet het dus zelf inroepen, het best schriftelijk.\n\nDe klok kan ook opnieuw beginnen lopen, bijvoorbeeld als je de schuld erkent of als er een dagvaarding komt. En voor andere soorten rekeningen gelden andere termijnen. Dit kaartje is uitleg, geen juridisch advies over jouw geval.\n\n## Wat je ermee doet\n\nMaak één digitale map 'facturen' met een submap per jaar. Zet er het betaalbewijs bij. Dat kost een minuut per maand en bespaart je later een hoop discussie.\n\nKrijg je toch een oude rekening, betaal dan niet in paniek. Kijk over welke periode ze gaat, vraag een kopie van de oorspronkelijke factuur en antwoord schriftelijk. Twijfel je, dan kunnen de juridische eerstelijnsbijstand, het OCMW of een consumentenorganisatie gratis of goedkoop meekijken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wanneer is het te laat?</text><path d=\"M20 110 L340 110\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><path d=\"M338 105 L345 110 L338 115 Z\" fill=\"#fff\"></path><rect x=\"30\" y=\"92\" width=\"150\" height=\"16\" rx=\"2\" fill=\"rgba(6,214,160,0.35)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"width\" values=\"0;150;150\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"105\" y=\"82\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">5 jaar: factuur telt</text><text x=\"262\" y=\"82\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">verjaard: roep het in</text><path d=\"M180 70 L180 130\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"></path><text x=\"30\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verbruik</text><text x=\"180\" y=\"146\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">grens</text><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M30 110 L335 110\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"175\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">water, gas en elektriciteit</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">algemene termijn: 10 jaar, vooral tussen bedrijven</text></svg>",
+   "quiz": {
+    "q": "Je krijgt een elektriciteitsfactuur over vorig jaar, maanden te laat. Wat nu?",
+    "o": [
+     "Je moet ze betalen",
+     "Ze is automatisch verjaard",
+     "Je betaalt de helft"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "VRT NWS (via zoekuittreksel)",
+     "u": "https://www.vrt.be/vrtnws/nl/2026/05/26/wat-als-een-factuur-maar-niet-komt/"
+    },
+    {
+     "t": "Testaankoop (via zoekuittreksel)",
+     "u": "https://www.test-aankoop.be/familie-prive/consumentenrechten/dossier/verjaring-van-schuld"
+    }
+   ],
+   "date": "2026-12-28T05:49:29Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Febreze flopte omdat stinkende mensen niets ruiken",
+   "body": "Eind jaren negentig bracht Procter & Gamble een spray uit die geurtjes echt weghaalde. Niemand kocht hem. Wie in een huis vol katten woont, ruikt dat zelf niet meer. Het merk voegde parfum toe en verkocht de spray als beloning na het poetsen. Toen begon het wel te lopen.",
+   "take": "Verkoop je iets? Vraag niet welk probleem je oplost, maar of je klant dat probleem zelf merkt.",
+   "deep": "## Hoe het werkt\n\nJe neus is gemaakt om verandering te merken. Een geur die altijd in huis hangt, filtert je brein na een tijdje weg. Reclame die zegt 'je huis stinkt', komt dan niet aan. Het gaat over iemand anders.\n\nEen gewoonte ontstaat uit een vast moment, een handeling en een prettig gevoel achteraf. De eerste Febreze had geen vast moment en geen beloning. Je spoot iets reukloos op een probleem dat je niet voelde. Waarom zou je dat morgen opnieuw doen?\n\n## Een voorbeeld\n\nJe kent het van op bezoek gaan. In de gang bij je schoonouders ruik je meteen de hond. Zij zeggen: welke geur? Jouw schoonouders merken bij jullie dan weer de friteuse.\n\nEen spray tegen hondengeur verkoop je dus moeilijk aan de eigenaar. Een lekkere geur als afsluiter van het opmaken van het bed wel. Dat merk je tenminste zelf.\n\n## Wat onderzoek zegt\n\nHet verhaal staat in 'The Power of Habit' van journalist Charles Duhigg. Marktonderzoekers van P&G keken bij mensen thuis mee. Een vrouw spoot na het stofzuigen en bedden opmaken nog wat Febreze, als een soort punt achter de klus.\n\nZo ontstond de nieuwe aanpak. Volgens verslagen verdubbelde de verkoop in ongeveer twee maanden. Een jaar later werd een omzet van zo'n 230 miljoen dollar genoemd.\n\n## Nuance of misverstand\n\nDie cijfers komen uit boeken en artikels over de zaak, niet uit een jaarverslag dat ik kon nakijken. Neem ze dus als grootteorde.\n\nHet is ook een verhaal dat achteraf mooi rond is gemaakt. Bij een lancering veranderen meestal vijf dingen tegelijk: geur, prijs, verpakking, reclame, plek in het rek. Wat precies de doorslag gaf, weet niemand zeker. Dat je went aan de geur van je eigen huis, klopt wel.\n\n## Wat je ermee doet\n\nHeb je een zaak, kijk dan eens bij een klant mee terwijl hij je product gebruikt. Niet vragen, alleen kijken. Op welk moment pakt hij het? Wat doet hij vlak daarna?\n\nWil je zelf een nieuwe gewoonte, plak er dan een klein, voelbaar einde aan. Een schoon aanrecht met een brandende kaars erop. Een vinkje op papier. Het brein onthoudt niet de moeite, wel dat het lekker eindigde.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van probleem naar beloning</text><rect x=\"10.0\" y=\"48\" width=\"102.7\" height=\"64\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.35;0.35\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"61.3\" y=\"76\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">moment</text><text x=\"61.3\" y=\"94\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bed is klaar</text><path d=\"M114.7 80 L121.7 80\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><path d=\"M119.7 75 L126.7 80 L119.7 85 Z\" fill=\"#fff\"></path><rect x=\"128.7\" y=\"48\" width=\"102.7\" height=\"64\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.35;1;0.35\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"180.0\" y=\"76\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">handeling</text><text x=\"180.0\" y=\"94\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">even spuiten</text><path d=\"M233.3 80 L240.3 80\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><path d=\"M238.3 75 L245.3 80 L238.3 85 Z\" fill=\"#fff\"></path><rect x=\"247.3\" y=\"48\" width=\"102.7\" height=\"64\" rx=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.35;0.35;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"298.7\" y=\"76\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">beloning</text><text x=\"298.7\" y=\"94\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">het ruikt fris</text><path d=\"M300 118 Q180 165 60 122\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M52 126 L57 119 L62 126 Z\" fill=\"#06d6a0\"></path><text x=\"180\" y=\"164\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">volgende keer opnieuw</text><text x=\"180\" y=\"188\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eerste versie: geen geur, dus geen beloning</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wie eraan gewend is, ruikt zijn eigen huis niet</text></svg>",
+   "quiz": {
+    "q": "Waarom werkte de eerste reclame niet?",
+    "o": [
+     "Het product hielp niet tegen geurtjes",
+     "De klant merkte zijn eigen geur niet",
+     "De spray was in te weinig winkels te koop"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Business Insider (via zoekuittreksel)",
+     "u": "https://www.businessinsider.in/How-the-worlds-best-marketer-got-it-wrong-but-eventually-got-it-right/articleshow/55725321.cms"
+    },
+    {
+     "t": "Drive Research (via zoekuittreksel)",
+     "u": "https://www.driveresearch.com/market-research-company-blog/how-market-research-saved-febreze-consumer-behavior-case-study/"
+    },
+    {
+     "t": "Procter & Gamble (via zoekuittreksel)",
+     "u": "https://us.pg.com/newsroom/news-releases/Febreze-Reveals-Vanilla-Suede-as-its-2025-Scent-of-the-Year"
+    }
+   ],
+   "date": "2026-12-28T05:49:29Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Nespresso mislukte eerst op kantoor",
+   "body": "Ingenieur Eric Favre zag in 1975 in Rome een rij voor één koffiebar en wilde die espresso thuis namaken. Nestlé startte Nespresso in 1986, maar mikte op kantoren. Dat liep slecht. Vanaf 1988 gooide Jean-Paul Gaillard het om: gewone mensen thuis, en een club in plaats van een winkel.",
+   "take": "Loopt je product niet? Verander eens de klant in plaats van het product.",
+   "deep": "## Hoe het werkt\n\nEen capsulesysteem draait om twee aankopen. De machine koop je één keer, de capsules elke maand. De maker verdient dus vooral aan wat er na de eerste aankoop komt.\n\nDaarvoor moet je de klant kennen. Verkoop je via een supermarkt, dan weet je niet wie er koopt. Verkoop je via een club, dan heb je een naam, een adres en een bestelhistoriek. Zo kun je iemand opbellen, iets nieuws laten proeven of een seintje geven als hij stopt met bestellen.\n\n## Een voorbeeld\n\nEen imker uit Lubbeek verkoopt honing op de markt. Goede dag, slechte dag, en hij kent alleen gezichten. Start hij een abonnement met vier potten per jaar, dan weet hij in januari al hoeveel hij in oktober verkoopt.\n\nDe honing is dezelfde. De relatie is veranderd. Dat is ongeveer wat Gaillard met koffie deed.\n\n## Wat onderzoek zegt\n\nDe geschiedenis is opgetekend door onder meer het Wereldbureau voor Intellectueel Eigendom (WIPO) en verschillende kranten. Favre bezocht volgens die verhalen de bar Sant'Eustachio, waar de barman water en lucht met korte stoten door de koffie duwde.\n\nGaillard kwam in 1988. Hij richtte zich op huishoudens en bouwde de club uit. In 1997 telde die ongeveer 200.000 leden. Favre vertrok al in 1990, na botsingen met de nieuwe koers.\n\n## Nuance of misverstand\n\nJe hoort vaak: 'één geniale uitvinder, één geniaal idee'. In werkelijkheid zat er meer dan tien jaar tussen de reis naar Rome en de start. En de man die het uitvond, was niet de man die het verkocht kreeg.\n\nHet verhaal heeft ook een andere kant. Al die losse capsules geven veel afval, en per kopje betaal je veel meer dan voor gemalen koffie. Dat het commercieel slim is, maakt het niet automatisch een goede keuze voor jou.\n\n## Wat je ermee doet\n\nSchrijf voor je product of dienst drie andere soorten klanten op: iemand thuis, een school, een vereniging. Bel van elke soort één persoon. Soms zit je beste klant één straat verder dan je dacht.\n\nEn als koper: reken bij toestellen met navulling altijd de prijs over drie jaar uit. Neem de machine en tel er alle capsules, inktpatronen of mesjes bij. Pas dan vergelijk je eerlijk.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zelfde koffie, andere klant</text><rect x=\"25\" y=\"50\" width=\"120\" height=\"50\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"85\" y=\"72\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1986: kantoren</text><text x=\"85\" y=\"89\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">loopt slecht</text><rect x=\"215\" y=\"50\" width=\"120\" height=\"50\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"275\" y=\"72\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1988: thuis</text><text x=\"275\" y=\"89\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met een club</text><path d=\"M148 75 L204 75\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M205 70 L212 75 L205 80 Z\" fill=\"#ffd166\"></path><circle cx=\"180\" cy=\"150\" r=\"24\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"180\" y=\"154\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">club</text><circle cx=\"125\" cy=\"138\" r=\"6\" fill=\"#06d6a0\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"120\" cy=\"160\" r=\"6\" fill=\"#06d6a0\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" begin=\"-0.6s\" repeatCount=\"indefinite\"/></circle><circle cx=\"95\" cy=\"153\" r=\"6\" fill=\"#06d6a0\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" begin=\"-1.2s\" repeatCount=\"indefinite\"/></circle><circle cx=\"235\" cy=\"138\" r=\"6\" fill=\"#06d6a0\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" begin=\"-1.7999999999999998s\" repeatCount=\"indefinite\"/></circle><circle cx=\"240\" cy=\"160\" r=\"6\" fill=\"#06d6a0\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" begin=\"-2.4s\" repeatCount=\"indefinite\"/></circle><circle cx=\"265\" cy=\"153\" r=\"6\" fill=\"#06d6a0\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0;1;1;0\" dur=\"4s\" begin=\"-3.0s\" repeatCount=\"indefinite\"/></circle><text x=\"50\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">naam en adres</text><text x=\"290\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">elke maand capsules</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">in 1997 telde de club zo'n 200.000 leden</text></svg>",
+   "quiz": {
+    "q": "Wat veranderde Gaillard vooral?",
+    "o": [
+     "De koffiebonen",
+     "De prijs van de machine",
+     "De doelgroep en de manier van verkopen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "WIPO Magazine (via zoekuittreksel)",
+     "u": "https://www.wipo.int/wipo_magazine/en/2010/05/article_0007.html"
+    },
+    {
+     "t": "Ara (via zoekuittreksel)",
+     "u": "https://en.ara.cat/misc/an-engineer-obsessed-with-espresso-the-story-behind-coffee-capsules_1_5312529.html"
+    },
+    {
+     "t": "The World of Fine Wine (via zoekuittreksel)",
+     "u": "https://worldoffinewine.com/news-features/nespresso-difference-coffee"
+    }
+   ],
+   "date": "2026-12-28T05:49:29Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Hello Kitty is volgens de maker geen kat",
+   "body": "In 2014 noemde antropologe Christine Yano Hello Kitty in een tentoonstellingstekst een kat. Het bedrijf Sanrio corrigeerde haar streng: het is een meisje, Kitty White, dat bij Londen woont met haar tweelingzus Mimmy. Na alle ophef nuanceerde Sanrio: noem haar een personificatie van een kat.",
+   "take": "Laat in een logo of figuur bewust iets open. Mensen vullen de rest zelf in.",
+   "deep": "## Hoe het werkt\n\nEen figuur op een pennenzak moet voor iedereen werken. Hoe meer je vastlegt, hoe minder mensen zich erin herkennen. Hello Kitty heeft daarom bijna geen gezichtsuitdrukking. Er staat zelfs meestal geen mond op.\n\nZo leest een blij kind er vrolijkheid in en een verdrietig kind troost. De maker geeft een paar ankers, zoals een naam en een zus. De rest doet de kijker. Dat maakt het makkelijk om dezelfde figuur op een lunchdoos, een vliegtuig of een pleister te zetten.\n\n## Een voorbeeld\n\nDenk aan een smiley die je stuurt zonder uitleg. Je zus ziet een grapje, je baas ziet sarcasme. De tekening is hetzelfde.\n\nVergelijk dat met Kabouter Plop. Die heeft een stem, een muts, een café en een karakter. Heerlijk op televisie, maar je zet hem minder snel op een sobere handtas voor een vrouw van veertig.\n\n## Wat onderzoek zegt\n\nYano, van de universiteit van Hawaï, werkte aan een grote tentoonstelling in Los Angeles. In de Los Angeles Times en bij NPR vertelde ze dat ze 'zeer beslist' verbeterd werd toen ze Kitty een kat noemde.\n\nDaarna ontplofte het internet. Sanrio liet weten dat 'geen kat' te ver ging. Kitty is getekend met een kat als motief. Over de mond zegt het bedrijf: ze spreekt vanuit het hart en zit niet vast aan één taal.\n\n## Nuance of misverstand\n\nDe kop 'Hello Kitty is geen kat' was dus half waar. Ze is geen huisdier, ze loopt op twee benen en heeft zelf een kat. Maar ze heeft oren en snorharen, en dat is geen toeval.\n\nBij Mickey Mouse vindt niemand dat vreemd. Hij is een muis en toch ook een mannetje met een hond. De ophef zegt vooral hoe hard mensen hechten aan iets waar ze zelf betekenis in legden.\n\n## Wat je ermee doet\n\nTeken je een mascotte voor je vereniging of zaak, begin dan met heel weinig. Eén herkenbare vorm, twee kleuren, één detail. Toon het aan vijf mensen zonder uitleg en vraag wat voor iemand het is. Krijg je vijf verschillende, maar vriendelijke antwoorden, dan zit je goed.\n\nEn heb je fans, spreek hun beeld dan niet te streng tegen. Het merk is op papier van jou. In hun hoofd is het van hen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wat je openlaat, vult de kijker in</text><ellipse cx=\"180\" cy=\"95\" rx=\"46\" ry=\"38\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></ellipse><ellipse cx=\"163\" cy=\"95\" rx=\"4\" ry=\"7\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"2\"></ellipse><ellipse cx=\"197\" cy=\"95\" rx=\"4\" ry=\"7\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"2\"></ellipse><ellipse cx=\"180\" cy=\"107\" rx=\"6\" ry=\"4\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"></ellipse><path d=\"M172 124 Q180 132 188 124\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\"><animate attributeName=\"opacity\" values=\"1;0;0;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M172 128 Q180 120 188 128\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\"><animate attributeName=\"opacity\" values=\"0;0;1;0\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"60\" y=\"80\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">blij kind</text><text x=\"60\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ziet een lach</text><text x=\"300\" y=\"80\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">droevig kind</text><text x=\"300\" y=\"96\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ziet medeleven</text><path d=\"M100 90 L126 92\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M258 90 L232 92\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"165\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">op het echte figuurtje staat geen mond</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">weinig details = past bij meer mensen</text></svg>",
+   "quiz": {
+    "q": "Hoe omschreef Sanrio haar uiteindelijk?",
+    "o": [
+     "Als een personificatie van een kat",
+     "Als een gewone Britse huiskat",
+     "Als een muis met een strik"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "NPR (via zoekuittreksel)",
+     "u": "https://www.npr.org/sections/theprotojournalist/2014/08/28/343962145/"
+    },
+    {
+     "t": "TIME (via zoekuittreksel)",
+     "u": "https://time.com/3197794/hello-kitty-not-a-cat/"
+    },
+    {
+     "t": "LAist (via zoekuittreksel)",
+     "u": "https://laist.com/news/entertainment/sanrios-shocking-reveal-hello-kitty"
+    }
+   ],
+   "date": "2026-12-28T05:49:29Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een laboratoriumnotitie werd een van de bekendste merknamen",
+   "body": "WD-40 staat voor 'Water Displacement, 40th formula': waterverdrijving, veertigste formule. De Rocket Chemical Company in San Diego ontwikkelde het in 1953 tegen roest, onder meer voor Atlas-raketten. Medewerkers namen het mee naar huis. De formule kreeg nooit een patent: ze is een bedrijfsgeheim.",
+   "take": "Hou bij wat je geprobeerd hebt. Een genummerd lijstje pogingen is meer waard dan je geheugen.",
+   "deep": "## Hoe het werkt\n\nRoest ontstaat als ijzer, water en zuurstof samenkomen. Haal je het water weg, dan stopt het. WD-40 kruipt in kieren, duwt het vocht opzij en laat een dun beschermend laagje achter. Het maakt ook vastgeroest vuil los.\n\nDe keuze om geen patent te nemen, was ook slim. Een patent beschermt je ongeveer twintig jaar, maar je moet je recept openbaar maken. Een geheim kan eeuwig duren, zolang niemand praat of het namaakt.\n\n## Een voorbeeld\n\nJe oma heeft een beroemde stoofvleessaus. Geeft ze het recept aan de krant, dan staat haar naam erbij, maar kan iedereen ze maken. Zegt ze niets, dan moet je op zondag bij haar gaan eten.\n\nWD-40 koos voor de tweede weg. Dat werkt alleen als het geheim moeilijk te raden is en weinig mensen het kennen.\n\n## Wat onderzoek zegt\n\nHet bedrijf vertelt op zijn eigen site dat het de veertigste poging was. Snopes ging na waar de letters voor staan en bevestigt 'water displacement'.\n\nHet product werd eerst gebruikt om de buitenkant van Atlas-raketten te beschermen. Omdat personeel spuitbussen mee naar huis nam, kwam er een versie voor de winkel. Later liet de firma zelfs haar naam vallen en noemde ze zich naar haar enige bekende product. Raketten maakte ze toch niet.\n\n## Nuance of misverstand\n\nOver de uitvinder bestaat discussie. Meestal wordt Norm Larsen genoemd, maar volgens een andere versie bedacht Iver Norman Lawson het mengsel. En dat er precies 39 mislukkingen waren, weten we alleen van het bedrijf zelf.\n\nNog een klassieker: WD-40 is niet bedoeld als blijvend smeermiddel. Het maakt los en verdrijft vocht, maar een fietsketting heeft daarna echte kettingolie nodig. Doe je dat niet, dan piept ze na enkele ritten opnieuw.\n\n## Wat je ermee doet\n\nNoem je versies zoals een laborant: voorstel-01, voorstel-02. Schrijf er in één zin bij wat je veranderde. Na een maand zie je een patroon dat je anders gemist had.\n\nEn zoek je een merknaam, kijk dan eens naar wat jullie intern al zeggen. De bijnaam van een project is vaak korter en echter dan wat er uit een vergadering komt. Laat hem wel eerst controleren: iemand anders kan hem al geregistreerd hebben.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Water weg, roest weg</text><rect x=\"40\" y=\"130\" width=\"280\" height=\"30\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"180\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">metaal</text><rect x=\"40\" y=\"114\" width=\"110\" height=\"14\" rx=\"3\" fill=\"rgba(142,203,255,0.5)\" stroke=\"#8ecbff\" stroke-width=\"2\"><animate attributeName=\"width\" values=\"110;10;10\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"75\" y=\"103\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">water</text><rect x=\"210\" y=\"114\" width=\"110\" height=\"14\" rx=\"3\" fill=\"rgba(255,209,102,0.5)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"x\" values=\"320;60;60\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"width\" values=\"0;260;260\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"285\" y=\"103\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">WD-40</text><rect x=\"262\" y=\"60\" width=\"34\" height=\"30\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><path d=\"M262 72 L246 72\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"></path><path d=\"M244 74 L215 108\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"50\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1</text><text x=\"92\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">2</text><text x=\"134\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">…</text><text x=\"176\" y=\"64\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">39</text><text x=\"218\" y=\"64\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">40!</text><text x=\"100\" y=\"46\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pogingen</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bedrijfsgeheim sinds 1953, nooit gepatenteerd</text></svg>",
+   "quiz": {
+    "q": "Waarom nam het bedrijf geen patent?",
+    "o": [
+     "Patenten bestonden nog niet",
+     "Dan had het de formule moeten tonen",
+     "De formule was niet van hen"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Snopes (via zoekuittreksel)",
+     "u": "https://www.snopes.com/fact-check/wd-40/"
+    },
+    {
+     "t": "WD-40 Company (via zoekuittreksel)",
+     "u": "https://www.wd40.com/article/the-journey-of-how-the-wd-40-brand-became-a-pop-culture-icon/"
+    },
+    {
+     "t": "Wikipedia (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/WD-40"
+    }
+   ],
+   "date": "2026-12-28T05:49:29Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Eén filmrol redde een zonnebril van de vergetelheid",
+   "body": "Begin jaren tachtig verkocht Ray-Ban nog amper Wayfarers. In 1982 betaalde het merk een bureau 50.000 dollar per jaar om zijn brillen in films te krijgen. Een jaar later droeg Tom Cruise er een in 'Risky Business'. Dat jaar gingen er zo'n 360.000 over de toonbank.",
+   "take": "Kijk vanavond eens bewust een film: welke merken komen in beeld, en wie draagt ze?",
+   "deep": "## Hoe het werkt\n\nBij gewone reclame staat je verdediging aan. Je weet dat iemand je iets wil verkopen. In een film staat ze uit. Je leeft mee met iemand die knap, grappig of dapper is. Wat hij draagt, krijgt iets van dat gevoel mee.\n\nDat heet productplaatsing. Een bureau leest filmscripts, zoekt scènes waarin het product past en levert het gratis aan. De filmmaker bespaart een kost. Het merk krijgt iets dat het met een advertentie nooit zou krijgen: een plaats in het verhaal.\n\n## Een voorbeeld\n\nKijk naar een Vlaamse politieserie. De inspecteur rijdt altijd met hetzelfde automerk en in de keuken staat een bepaald koffietoestel. Vaak staat er bij de aftiteling of met een symbool in beeld dat er productplaatsing is.\n\nJe denkt niet: ik moet die wagen kopen. Maar bij je volgende bezoek aan een garage lijkt hij vreemd vertrouwd.\n\n## Wat onderzoek zegt\n\nVerschillende bronnen noemen de overeenkomst van 50.000 dollar per jaar met het bureau Unique Product Placement, en ongeveer 360.000 verkochte paren in 1983. Tussen 1982 en 1987 doken de brillen op in meer dan 60 films en series per jaar.\n\nNa 'Top Gun' in 1986 zou ook het pilotenmodel sterk gestegen zijn. Daarvoor circuleert het cijfer 40 procent.\n\n## Nuance of misverstand\n\nOver hoeveel er vóór de film verkocht werden, spreken bronnen elkaar flink tegen: van 18.000 tot 200.000 paar. De stijging was dus groot, maar niemand weet precies hoe groot. Ook die 40 procent komt uit één bron en is niet hard bevestigd.\n\nHet merk zat bovendien niet in één film, maar in honderden. Van de andere merken die ook betaalden en nooit doorbraken, hoor je niets. Dat is het bekende probleem met succesverhalen.\n\n## Wat je ermee doet\n\nHeb je een kleine zaak, dan is Hollywood ver weg, maar het principe niet. Geef je product aan mensen die je klanten echt bekijken: de trainer van de voetbalclub, de juf, het lokale theatergezelschap. Vraag niets terug behalve dat ze het gebruiken als het bevalt.\n\nEn als kijker kun je er een spel van maken. Tel met je kinderen de merken in één aflevering. Ze worden er scherper van en jij ook. Vraag erbij: zou dat er per toeval liggen?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van filmdoek naar winkel</text><rect x=\"20\" y=\"45\" width=\"120\" height=\"80\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#8ecbff\" stroke-width=\"2\"></rect><path d=\"M40 80 Q60 72 78 80 Q76 98 58 96 Q42 96 40 80 M82 80 Q100 72 120 80 Q118 98 102 96 Q84 96 82 80 M78 82 L82 82\" fill=\"rgba(255,255,255,0.5)\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"80\" y=\"142\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">held draagt de bril</text><path d=\"M146 85 L196 85\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M197 80 L204 85 L197 90 Z\" fill=\"#ffd166\"></path><text x=\"174\" y=\"72\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1983</text><rect x=\"230\" y=\"50\" width=\"60\" height=\"95\" rx=\"2\" fill=\"rgba(6,214,160,0.35)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"10;95;95\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"135;50;50\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"260\" y=\"164\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">± 360.000 paar</text><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">50.000 dollar per jaar voor plaatsing in films</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hoeveel het er vooraf waren, is onzeker</text></svg>",
+   "quiz": {
+    "q": "Waarom werkt een product in een film vaak goed?",
+    "o": [
+     "Omdat het langer duurt dan een spot",
+     "Omdat filmreclame verplicht goedkoper is",
+     "Omdat je op dat moment niet op je hoede bent"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Wikipedia: Ray-Ban Wayfarer (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Ray-Ban_Wayfarer"
+    },
+    {
+     "t": "Mental Floss (via zoekuittreksel)",
+     "u": "https://www.mentalfloss.com/article/643575/tom-cruise-saved-ray-ban-brand"
+    },
+    {
+     "t": "Grailed (via zoekuittreksel)",
+     "u": "https://www.grailed.com/drycleanonly/aviator-sunglasses-top-gun-history"
+    }
+   ],
+   "date": "2026-12-28T05:49:29Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Bij de ramp met de Hindenburg overleefden de meesten",
+   "body": "Op 6 mei 1937 vloog de zeppelin Hindenburg bij New York in brand. Op de beelden lijkt niemand het te halen. Toch overleefden 62 van de 97 mensen aan boord. Het schip was ontworpen voor veilig helium, maar de Verenigde Staten voerden dat gas niet uit. Dus werd het brandbare waterstof.",
+   "take": "Onthoud bij schokkende beelden: zoek eerst het aantal overlevenden op voor je conclusies trekt.",
+   "deep": "## Hoe het werkt\n\nEen zeppelin zweeft omdat het gas erin lichter is dan lucht. Twee gassen komen in aanmerking. Helium is veilig, want het brandt niet. Waterstof is nog lichter en goedkoper, maar één vonk volstaat.\n\nHeet gas stijgt. Toen de Hindenburg vuur vatte, gingen de vlammen vooral omhoog, weg van de passagiers onderin. Het schip zakte bovendien snel naar de grond. Wie op het juiste moment kon springen of door een luik raakte, had een kans. Alles samen duurde het ruim een halve minuut.\n\n## Een voorbeeld\n\nDenk aan een kampvuur. Je kunt er naast zitten zonder je te verbranden, maar houd je hand erboven en je trekt ze meteen terug. Onderaan de Hindenburg zat je naast het vuur, niet erboven.\n\nWie bovenin aan het werk was, zoals een deel van de bemanning, had veel minder geluk.\n\n## Wat onderzoek zegt\n\nVan de 97 inzittenden stierven er 35: 13 passagiers en 22 bemanningsleden. Ook één man van de grondploeg kwam om. Dat brengt het totaal op 36.\n\nDe oorzaak werd nooit helemaal bewezen. De meest aanvaarde verklaring is een elektrostatische ontlading die gelekte waterstof deed ontbranden. Waarom er een lek was, weten we niet. De Amerikaanse heliumwet uit de jaren twintig wilde het zeldzame gas voor de eigen luchtschepen bewaren.\n\n## Nuance of misverstand\n\nVaak heet dit de dodelijkste luchtschipramp. Dat klopt niet. In 1933 kwamen bij het Amerikaanse marineluchtschip Akron 73 mensen om, en dat zat vol helium. Dat verging in een storm op zee.\n\nDe Hindenburg werd berucht omdat er camera's stonden en omdat radioman Herbert Morrison ter plaatse zijn emotie insprak. Beelden bepaalden wat we onthielden, niet het aantal slachtoffers.\n\n## Wat je ermee doet\n\nPas dat toe op het nieuws van vandaag. Een gefilmd ongeval voelt gevaarlijker dan tien ongefilmde. Vraag je bij een schokkend filmpje af: hoe vaak gebeurt dit, en hoeveel mensen komen er goed vanaf?\n\nEn in huis kun je de les van opstijgende hitte letterlijk gebruiken. Bij brand hangt rook bovenaan. Blijf laag, kruip naar buiten, sluit deuren achter je en bel 112. Test meteen even je rookmelder, want die kerstkaarsen branden nog.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Waarom velen het haalden</text><ellipse cx=\"180\" cy=\"85\" rx=\"135\" ry=\"32\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></ellipse><path d=\"M215 58 Q225 35 235 58 Q248 32 256 62\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"4\"><animate attributeName=\"opacity\" values=\"0.3;1;0.3\" dur=\"1.6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M280 66 Q290 40 300 72\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"4\"><animate attributeName=\"opacity\" values=\"1;0.3;1\" dur=\"1.6s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"118\" y=\"46\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vuur gaat omhoog</text><text x=\"130\" y=\"82\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">waterstof: brandbaar</text><rect x=\"110\" y=\"112\" width=\"60\" height=\"14\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"80\" y=\"140\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">passagiers onderin</text><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M140 126 L140 178\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><path d=\"M20 182 L340 182\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"262\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">62 van 97 overleefden</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">6 mei 1937, Lakehurst (New Jersey)</text></svg>",
+   "quiz": {
+    "q": "Waarom zat er waterstof in plaats van helium in?",
+    "o": [
+     "De VS voerden geen helium uit",
+     "Waterstof was veiliger",
+     "Helium was nog niet ontdekt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "History.com (via zoekuittreksel)",
+     "u": "https://www.history.com/articles/the-hindenburg-disaster-9-surprising-facts"
+    },
+    {
+     "t": "Airships.net (via zoekuittreksel)",
+     "u": "https://www.airships.net/hindenburg/hindenburg-design-technology/"
+    },
+    {
+     "t": "World History Encyclopedia (via zoekuittreksel)",
+     "u": "https://www.worldhistory.org/article/2755/the-hindenburg-disaster/"
+    }
+   ],
+   "date": "2026-12-28T05:49:29Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Poolse wiskundigen kraakten Enigma jaren voor Turing",
+   "body": "De Duitse codeermachine Enigma gold als onbreekbaar. Eind 1932 reconstrueerde de Poolse wiskundige Marian Rejewski haar binnenkant zonder er één gezien te hebben. In 1939 gaven de Polen hun kennis aan Britten en Fransen. Ook een ontwerpfout hielp: een letter werd nooit door zichzelf vervangen.",
+   "take": "Test je een beveiliging of plan? Zoek naar wat er nooit gebeurt. Ook dat is informatie.",
+   "deep": "## Hoe het werkt\n\nEnigma leek op een schrijfmachine. Je drukte op een letter, de stroom liep door draaiende wielen en er lichtte een andere letter op. Na elke aanslag draaide een wiel verder. Dezelfde letter gaf dus telkens iets anders.\n\nAan het einde zat een reflector die de stroom terugstuurde. Dat was handig, want zo kon dezelfde instelling coderen en decoderen. Maar het had een gevolg: een A kon nooit een A worden. Wie een stuk van de tekst kon raden, kon daardoor veel posities meteen schrappen.\n\n## Een voorbeeld\n\nVermoed je dat ergens 'WETTERBERICHT' staat, weerbericht dus, dan schuif je dat woord onder de geheime tekst. Staat er ergens twee keer dezelfde letter onder elkaar, dan kan het daar niet zitten. Volgende plaats.\n\nHet is zoals bij een kruiswoordraadsel. Weten wat er zeker niet past, brengt je sneller bij wat er wel past.\n\n## Wat onderzoek zegt\n\nRejewski werkte bij het Poolse Cijferbureau. Hij gebruikte wiskunde over permutaties, samen met documenten die een Duitse spion aan de Fransen had verkocht. De Amerikaanse geheime dienst NSA eert hem met een biografie en schrijft dat de geallieerden Enigma zonder zijn doorbraak misschien nooit hadden kunnen gebruiken.\n\nDe Polen bouwden ook een machine, de 'bomba'. In Bletchley Park ontwierp Alan Turing in 1939 een nieuwe, veel krachtiger versie. Gordon Welchman verbeterde die in 1940.\n\n## Nuance of misverstand\n\nFilms laten graag één eenzaam genie zien. In het echt was het een estafette: een spion, drie Poolse wiskundigen, daarna duizenden mensen in Bletchley, voor een groot deel vrouwen.\n\nDat maakt Turing niet minder belangrijk. De Duitsers maakten hun systeem steeds moeilijker en de Poolse methode volstond niet meer. Zijn aanpak werkte ook daarna nog. Allebei zijn waar.\n\n## Wat je ermee doet\n\nKijk bij een probleem ook naar wat er ontbreekt. Klaagt één klantengroep nooit? Komt er nooit een mail uit één filiaal? Dat kan goed nieuws zijn, of een teken dat daar niets doorkomt.\n\nEn leer van de Duitse fout: vaste zinnen maken een code zwak. Hetzelfde geldt voor je wachtwoorden. Een patroon zoals 'Zomer2026!' voelt slim, maar is net wat een aanvaller eerst probeert.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een letter wordt nooit zichzelf</text><rect x=\"20\" y=\"60\" width=\"34\" height=\"34\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"37\" y=\"82\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">A</text><circle cx=\"100\" cy=\"85\" r=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#8ecbff\" stroke-width=\"2\"></circle><g><path d=\"M100 68 L100 102\" stroke=\"#8ecbff\" stroke-width=\"2\"></path><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 100 85;360 100 85\" dur=\"3s\" repeatCount=\"indefinite\"/></g><circle cx=\"150\" cy=\"85\" r=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#8ecbff\" stroke-width=\"2\"></circle><g><path d=\"M150 68 L150 102\" stroke=\"#8ecbff\" stroke-width=\"2\"></path><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 150 85;360 150 85\" dur=\"5s\" repeatCount=\"indefinite\"/></g><circle cx=\"200\" cy=\"85\" r=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#8ecbff\" stroke-width=\"2\"></circle><g><path d=\"M200 68 L200 102\" stroke=\"#8ecbff\" stroke-width=\"2\"></path><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 200 85;360 200 85\" dur=\"7s\" repeatCount=\"indefinite\"/></g><text x=\"150\" y=\"56\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">draaiende wielen</text><path d=\"M255 65 Q285 85 255 105\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"4\"></path><text x=\"300\" y=\"88\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">reflector</text><path d=\"M54 72 L255 72\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M255 100 L54 112\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><rect x=\"20\" y=\"104\" width=\"34\" height=\"34\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"37\" y=\"126\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">K</text><text x=\"180\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">A kan alles worden, behalve A</text><text x=\"180\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">Polen 1932 → Bletchley Park 1939</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">die ene regel hielp de codekrakers enorm</text></svg>",
+   "quiz": {
+    "q": "Welke zwakte had Enigma?",
+    "o": [
+     "Ze kon geen cijfers sturen",
+     "Een letter werd nooit zichzelf",
+     "De wielen stonden stil"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "NSA, biografie Marian Rejewski (via zoekuittreksel)",
+     "u": "https://www.nsa.gov/Press-Room/Digital-Media-Center/Biographies/Biography-View-Page/Article/1621548/marian-rejewski/"
+    },
+    {
+     "t": "American Mathematical Society (via zoekuittreksel)",
+     "u": "https://www.ams.org/samplings/feature-column/fcarc-enigma"
+    },
+    {
+     "t": "Chalkdust (via zoekuittreksel)",
+     "u": "https://chalkdustmagazine.com/features/how-polish-cryptographers-first-broke-the-unbreakable-cipher/"
+    }
+   ],
+   "date": "2026-12-28T05:49:29Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "AI vond 303 vergeten woestijntekeningen in zes maanden",
+   "body": "In de Peruaanse woestijn liggen de beroemde Nazcalijnen: figuren die ontstonden door donkere stenen weg te halen tot de lichte bodem zichtbaar werd. In 2024 meldde een Japans team 303 nieuwe figuren na zes maanden veldwerk. Een AI had eerst luchtfoto's doorzocht en aangewezen waar ze moesten gaan kijken.",
+   "take": "Laat AI een grote stapel voorsorteren, maar controleer de treffers zelf. Zo deden deze archeologen het ook.",
+   "deep": "## Hoe het werkt\n\nDe bodem ligt er bezaaid met roodbruine stenen. Eronder is de grond lichter. Haal je de stenen weg langs een lijn, dan blijft er een bleek spoor over. Het regent er bijna nooit en er is weinig wind aan de grond, dus zo'n spoor blijft eeuwen liggen.\n\nKleinere figuren werden soms anders gemaakt: men stapelde of schikte de stenen, waardoor een soort reliëf ontstond. Die zijn van bovenaf veel moeilijker te zien. Daar komt de computer van pas.\n\n## Een voorbeeld\n\nZoek je op een strandfoto van De Panne één verloren rode emmer, dan word je na honderd foto's moe. Een computer niet. Die duidt dertien plekken aan waar iets roods ligt.\n\nTwaalf keer is het een handdoek. Maar jij hoeft nog maar dertien plekken te bekijken. Dat scheelt een week.\n\n## Wat onderzoek zegt\n\nHet onderzoek stond onder leiding van Masato Sakai van de Yamagata-universiteit, samen met IBM. Het verscheen in september 2024 in PNAS. De AI kwam met ruim 47.000 mogelijke plekken. Mensen hielden daar 1.309 veelbelovende van over.\n\nOp het terrein bleken er 303 echt. Daarmee was het aantal bekende figuren bijna verdubbeld. Grote lijntekeningen dateren vermoedelijk uit de Nazcatijd, van 100 voor tot 650 na Christus.\n\n## Nuance of misverstand\n\nDat je de tekeningen 'alleen uit een vliegtuig' kunt zien, klopt niet helemaal. Sommige zijn zichtbaar vanaf heuvels en uitkijkpunten. Je hebt er dus geen buitenaardse piloten voor nodig. Met touwen en paaltjes kun je zulke figuren groot uitzetten.\n\nEn de AI 'ontdekte' niets op eigen houtje. Van de vele aanwijzingen bleef na menselijke controle minder dan één procent over. Waarvoor de figuren precies dienden, weten we nog altijd niet zeker.\n\n## Wat je ermee doet\n\nGebruik dezelfde trechter bij saai zoekwerk. Laat software honderden mails, foto's of facturen voorsorteren. Bekijk daarna zelf de kortere lijst. Laat de laatste stap nooit weg, want daar zitten de fouten.\n\nEn kom je ooit in Peru, blijf dan op de paden. Een voetstap laat er sporen na die er over honderd jaar nog liggen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van heel veel naar 303</text><path d=\"M40 45 L320 45 L230 110 L130 110 Z\" fill=\"rgba(142,203,255,0.12)\" stroke=\"#8ecbff\" stroke-width=\"2\"></path><path d=\"M130 115 L230 115 L200 160 L160 160 Z\" fill=\"rgba(255,209,102,0.15)\" stroke=\"#ffd166\" stroke-width=\"2\"></path><text x=\"180\" y=\"68\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">AI: 47.410 plekken</text><text x=\"180\" y=\"135\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1.309 goede</text><rect x=\"150\" y=\"166\" width=\"60\" height=\"24\" rx=\"4\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"180\" y=\"183\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"14\" text-anchor=\"middle\">303</text><circle r=\"4\" fill=\"#fff\"><animateMotion path=\"M80 40 Q150 90 165 165\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#fff\"><animateMotion path=\"M280 40 Q210 90 195 165\" dur=\"4s\" begin=\"-2s\" repeatCount=\"indefinite\"/></circle><text x=\"290\" y=\"140\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mensen kijken na</text><text x=\"65\" y=\"183\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ter plaatse</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">studie in PNAS, september 2024</text></svg>",
+   "quiz": {
+    "q": "Hoe werden de grote lijnen gemaakt?",
+    "o": [
+     "Door verf op de rotsen te gieten",
+     "Door greppels met water te vullen",
+     "Door donkere stenen weg te halen"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "PNAS via PubMed Central (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208"
+    },
+    {
+     "t": "Smithsonian Magazine (via zoekuittreksel)",
+     "u": "https://www.smithsonianmag.com/smart-news/see-newly-discovered-nazca-drawings-depict-llamas-human-sacrifices-more-180985133/"
+    },
+    {
+     "t": "National Geographic (via zoekuittreksel)",
+     "u": "https://www.nationalgeographic.com/history/article/nasca-glyphs"
+    }
+   ],
+   "date": "2026-12-28T05:49:29Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "De dodo was niet dom, hij kende geen vijanden",
+   "body": "Nederlandse zeelui beschreven de dodo in 1598 op Mauritius. Nog geen eeuw later was hij weg. Zijn slechte naam is onterecht: zijn brein was in verhouding ongeveer even groot als dat van een duif. Niet alleen de jacht nekte hem. Ook ratten, varkens en apen aten zijn eieren van de grond.",
+   "take": "Noem iemand niet dom die een regel nog nooit nodig had. Leg eerst uit wat er veranderd is.",
+   "deep": "## Hoe het werkt\n\nAngst is een gereedschap. Ze kost energie, dus op een eiland zonder roofdieren verdwijnt ze. De voorouders van de dodo waren duiven die ooit naar Mauritius vlogen. Daar was geen kat, geen vos en geen mens.\n\nVliegen was niet meer nodig. De vogel werd groter, zijn vleugels werden klein en hij legde zijn ei gewoon op de grond. Dat ging heel lang goed. Tot er schepen kwamen met dieren die overal eten zochten.\n\n## Een voorbeeld\n\nStel je een dorp voor waar niemand ooit iets stal. Alle deuren staan open. Op een dag komt er een bende langs en is alles weg.\n\nWaren de bewoners dom? Nee. Sloten hadden er geen zin tot die dag. Alleen ging het zo snel dat niemand tijd had om er een te plaatsen.\n\n## Wat onderzoek zegt\n\nEugenia Gold van het American Museum of Natural History scande in 2016 een dodoschedel en maakte een afdruk van de hersenruimte. In verhouding tot zijn lichaam was het brein niet klein. Opvallend was wel het grote deel voor reuk, wat zeldzaam is bij vogels.\n\nBirdLife noemt naast jacht ook ingevoerde ratten, varkens, geiten en mogelijk apen als oorzaken. Zijn dichtste levende verwant is de manenduif, die in Zuidoost-Azië leeft.\n\n## Nuance of misverstand\n\nDe laatste betrouwbare waarneming wordt vaak op 1662 gezet, maar schattingen lopen door tot ongeveer 1690. De laatste dodo heeft niemand opgemerkt.\n\nDe grootte van een brein zegt ook niet alles over slimheid. Gold noemt haar resultaten zelf voorzichtig, want er bestaat geen bewaard dodobrein. Wel mag je schrappen dat hij uitstierf omdat hij te dom was. Een slimme vogel met een ei op de grond had tegen ratten evenmin een kans.\n\n## Wat je ermee doet\n\nEilanden zijn nog altijd kwetsbaar voor meegereisde dieren en planten. Neem van vakantie geen zaden, fruit of schelpen met een levend dier mee. Borstel je wandelschoenen af voor je naar een natuurgebied in een ander land gaat.\n\nEn kijk op je werk naar regels en gewoontes die nog uit een vreedzame tijd stammen. Een gedeeld wachtwoord was vroeger misschien geen probleem. Wat is sindsdien aan land gekomen?",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Wat veranderde er in 1598?</text><path d=\"M20 150 Q90 120 180 140 Q270 120 340 150 L340 175 L20 175 Z\" fill=\"rgba(6,214,160,0.15)\" stroke=\"#06d6a0\" stroke-width=\"2\"></path><ellipse cx=\"110\" cy=\"120\" rx=\"20\" ry=\"16\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#8ecbff\" stroke-width=\"2\"></ellipse><circle cx=\"130\" cy=\"98\" r=\"9\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#8ecbff\" stroke-width=\"2\"></circle><path d=\"M138 98 L150 103\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"4\"></path><ellipse cx=\"82\" cy=\"140\" rx=\"8\" ry=\"5\" fill=\"rgba(255,255,255,0.7)\" stroke=\"#fff\" stroke-width=\"2\"></ellipse><text x=\"112\" y=\"78\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">dodo</text><text x=\"72\" y=\"162\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ei op de grond</text><path d=\"M280 60 L330 60 L320 76 L290 76 Z M305 60 L305 36 L322 52 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"300\" y=\"94\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">schepen</text><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M295 78 Q230 110 95 138\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M305 78 Q240 120 95 142\" dur=\"5s\" begin=\"-2s\" repeatCount=\"indefinite\"/></circle><text x=\"240\" y=\"163\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ratten, varkens, apen</text><text x=\"180\" y=\"195\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">jacht én geroofde eieren</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">binnen een eeuw was de vogel verdwenen</text></svg>",
+   "quiz": {
+    "q": "Wat zegt de studie van 2016 over de dodo?",
+    "o": [
+     "Zijn brein was niet uitzonderlijk klein",
+     "Hij kon goed vliegen",
+     "Hij stierf uit door de kou"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "American Museum of Natural History (via zoekuittreksel)",
+     "u": "https://www.amnh.org/explore/news-blogs/research-posts/dodo-intelligent"
+    },
+    {
+     "t": "BirdLife (via zoekuittreksel)",
+     "u": "https://datazone.birdlife.org/species/factsheet/dodo-raphus-cucullatus/text"
+    },
+    {
+     "t": "Natural History Museum (via zoekuittreksel)",
+     "u": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
+    }
+   ],
+   "date": "2026-12-28T05:49:29Z"
   }
  ],
  "dives": []
