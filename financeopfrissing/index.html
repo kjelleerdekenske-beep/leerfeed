@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Finance opfrissing</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#06222e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Finance">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="claude:search" content="Een leerapp om corporate finance en beleggingsleer op masterniveau op te frissen. Veertien modules met lessen en afleidingen, formules, rekentools, quizvragen met uitleg, oefeningen met telkens nieuwe getallen en uitgewerkte cases, met voortgang per les en per module. Vergelijkbaar met een cursus of studieplatform in finance.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e3f2f7);--card:light-dark(#ffffff,#0c3242);--soft:light-dark(#c9e6ef,#11404f);--mute:light-dark(#3d5d69,#9cc0cc);--acc:#ff2e7e;--ok:light-dark(#0b7a55,#4fd6a2);--bad:light-dark(#c4123f,#ff6b97);--line:light-dark(#b5d8e3,#1d5466)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);padding:8px 16px}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+input,textarea{font-size:16px;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);width:100%}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:#06222e;color:#e3f2f7;padding:calc(18px + env(safe-area-inset-top)) 0 18px}
+header .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+header a{color:inherit;text-decoration:none}
+.brand{font-family:'Space Grotesk';font-weight:700;font-size:22px}
+.brand b{color:var(--acc)}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{padding:10px 14px;border-radius:10px;font-weight:600;font-size:15px}
+nav a.on{background:#ff2e7e;color:#fff}
+</style>
+<header><div class="wrap"><a class="brand" href="#home">Finance <b>opfrissing</b></a>
+<nav><a href="#home" data-n="home">Modules</a><a href="#formules" data-n="formules">Formuleblad</a><a href="#mix" data-n="mix">Mix-training</a></nav></div></header>
+
+<style>
+main{padding:28px 0 60px}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:24px}
+.hero h1{font-size:clamp(32px,6vw,50px)}
+.hero p{color:var(--mute);max-width:60ch;margin:0}
+.big{font-family:'Space Grotesk';font-size:44px;font-weight:700;line-height:1}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px}
+.stats small{display:block;color:var(--mute);font-size:14px}
+.stats .s{font-family:'Space Grotesk';font-size:24px;font-weight:700}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}}
+.cont{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--ink);color:var(--bg);border-radius:16px;padding:16px 18px;margin-bottom:20px;text-decoration:none}
+.cont b{font-family:'Space Grotesk';font-size:19px}
+.cont span{flex:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.mod{display:block;text-decoration:none;color:inherit;background:var(--card);border-radius:16px;padding:18px;border:1.5px solid transparent}
+.mod:hover{border-color:var(--acc)}
+.mod .n{font-family:'Space Grotesk';color:var(--acc);font-weight:700;font-size:14px}
+.mod h3{font-size:21px;margin:.2em 0 .3em}
+.mod p{font-size:14.5px;color:var(--mute);margin:0 0 12px}
+.bar{height:8px;background:var(--soft);border-radius:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:8px}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute);margin-top:6px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:16px 0 20px;padding-bottom:4px}
+.tabs button{flex:none;font-weight:600}
+.tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.back{color:var(--mute);text-decoration:none;font-size:15px}
+.mh h1{font-size:clamp(30px,5vw,44px);margin-top:8px}
+.mh p{color:var(--mute);max-width:65ch}
+.mprog{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px;font-size:13px;color:var(--mute)}
+.mprog b{display:block;font-family:'Space Grotesk';font-size:18px;color:var(--ink)}
+@media(max-width:500px){.mprog{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.panel{background:var(--card);border-radius:16px;padding:22px}
+@media(max-width:500px){.panel{padding:16px}}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px}
+.chips button{flex:none;font-size:14px;min-height:40px;padding:6px 12px}
+.chips button.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--card))}
+.chips button.d::before{content:'✓ ';color:var(--ok);font-weight:700}
+.lesson h3{font-size:24px}
+.lesson h4{font-size:18px;margin-top:1.2em}
+.lesson p,.lesson li{max-width:70ch}
+.f{font-family:'Space Grotesk';background:var(--soft);border-radius:10px;padding:12px 14px;margin:10px 0;font-size:17px;overflow-x:auto;white-space:nowrap}
+.box{border-left:4px solid var(--acc);background:var(--soft);padding:10px 14px;border-radius:0 10px 10px 0;margin:12px 0}
+.box.v{border-color:var(--ok)}
+.box.a{border-color:var(--mute)}
+.box b:first-child{display:block;margin-bottom:2px}
+.lesson table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+.lesson td,.lesson th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right}
+.lesson td:first-child,.lesson th:first-child{text-align:left}
+.fl{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:4px 16px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}
+.fl .f{margin:0}
+@media(max-width:600px){.fl{grid-template-columns:minmax(0,1fr)}}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+@media(max-width:700px){.calc{grid-template-columns:minmax(0,1fr)}}
+.calc label{display:block;font-size:14px;font-weight:600;margin-bottom:10px}
+.calc label input{margin-top:4px}
+.out div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.out b{font-family:'Space Grotesk';font-size:20px;text-align:right}
+.q{font-size:18px;font-weight:600;margin-bottom:14px}
+.opts{display:grid;gap:8px}
+.opts button{text-align:left;padding:12px 16px}
+.opts button.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--card))}
+.opts button.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--card))}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.row input{max-width:220px}
+.pri{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:600}
+.fb{margin-top:14px;padding:12px 14px;border-radius:10px}
+.fb.ok{background:color-mix(in srgb,var(--ok) 15%,var(--card));border:1.5px solid var(--ok)}
+.fb.no{background:color-mix(in srgb,var(--bad) 12%,var(--card));border:1.5px solid var(--bad)}
+.sol{margin-top:10px;font-size:15px}
+.tag{display:inline-block;font-size:13px;color:var(--mute);margin-bottom:6px}
+.prog{color:var(--mute);font-size:14px;margin-bottom:10px}
+.fsec{margin-bottom:28px}
+.fsec h2{font-size:24px}
+.clist{display:grid;gap:10px}
+.clist button{text-align:left;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 16px}
+.clist small{color:var(--mute)}
+.step{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.step .n{font-family:'Space Grotesk';color:var(--acc);font-weight:700;font-size:14px}
+.tools{margin-top:40px}
+.tools h2{font-size:22px}
+.tools p{color:var(--mute);font-size:15px;max-width:65ch}
+.tools textarea{min-height:80px;font-size:14px;margin-top:10px}
+.dbtn{border-color:var(--bad);color:var(--bad)}
+</style>
+<main class="wrap" id="app"><p>Modules laden…</p></main>
+
+<script src="core.js"></script>
+<script src="01-tvm.js"></script>
+<script src="02-inv.js"></script>
+<script src="03-bond.js"></script>
+<script src="04-eq.js"></script>
+<script src="05-port.js"></script>
+<script src="06-capm.js"></script>
+<script src="07-wacc.js"></script>
+<script src="08-ratio.js"></script>
+<script src="09-deriv.js"></script>
+<script src="10-emh.js"></script>
+<script src="11-ma.js"></script>
+<script src="12-ro.js"></script>
+<script src="13-fx.js"></script>
+<script src="14-credit.js"></script>
+<script>
+{
+const KEY='fin-opfris-v1';
+let S={v:2,r:{},q:{},x:{},k:{},last:null};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)S=Object.assign(S,s)}catch(e){}
+const fix=()=>{for(const k of ['r','q','x','k'])if(!S[k]||typeof S[k]!=='object')S[k]={};for(const m of M){if(S.r[m.id]===true)S.r[m.id]=m.L.map((_,i)=>i);if(!Array.isArray(S.r[m.id]))S.r[m.id]=[]}S.v=2};
+fix();
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const kTot=m=>(m.K||[]).reduce((s,c)=>s+c.s.length,0);
+const kDone=m=>(m.K||[]).reduce((s,c,i)=>s+Math.min((S.k[m.id]||{})[i]||0,c.s.length),0);
+const parts=m=>{const p=[S.r[m.id].length/m.L.length,(S.q[m.id]||0)/m.Q.length,Math.min(S.x[m.id]||0,10)/10];if(kTot(m))p.push(kDone(m)/kTot(m));return p};
+const prog=m=>{const p=parts(m);return Math.round(p.reduce((a,b)=>a+b,0)/p.length*100)};
+const parseA=v=>{let s=String(v).trim().replace(/\s|€|%|x|×/gi,'');if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');return parseFloat(s)};
+const okA=(x,a,dp)=>Math.abs(x-a)<=Math.max(Math.abs(a)*.01,dp===0?.5:.015);
+const fmtA=(a,u,dp)=>u==='€'?eur(a,dp??2):u==='%'?pc(a,dp??2):f(a,dp??2)+(u?' '+u:'');
+const unitHint=u=>u==='%'?'in %':u==='€'?'in €':u||'';
+
+const app=document.getElementById('app');
+let st={};
+const reset=id=>{st={cur:id,tab:'uitleg',li:0,qi:0,qs:0,qa:null,done:false,order:[],ex:null,exm:null,res:null,streak:0,ci:null,kv:0,kres:null}};
+
+function home(){
+const tl=M.reduce((s,m)=>s+m.L.length,0),rl=M.reduce((s,m)=>s+S.r[m.id].length,0),tq=M.reduce((s,m)=>s+m.Q.length,0),bq=M.reduce((s,m)=>s+(S.q[m.id]||0),0),tk=M.reduce((s,m)=>s+kTot(m),0),dk=M.reduce((s,m)=>s+kDone(m),0),ex=Object.values(S.x).reduce((s,x)=>s+x,0),tot=Math.round(M.reduce((s,m)=>s+prog(m),0)/M.length);
+const L=S.last&&M.find(m=>m.id===S.last.id);
+app.innerHTML=`<section class="hero"><div><h1>Alles uit je master finance, opnieuw scherp</h1><p>${M.length} modules van tijdswaarde tot kredietrisico. Elke module heeft lessen met afleidingen en voorbeelden, een formuleblad, een rekentool, een quiz, oefeningen met telkens nieuwe getallen en uitgewerkte cases.</p></div>
+<div><div class="big">${tot}%</div><small style="color:var(--mute)">totale voortgang</small><div class="stats" style="margin-top:14px"><div><span class="s">${rl}/${tl}</span><small>lessen gelezen</small></div><div><span class="s">${bq}/${tq}</span><small>quizvragen juist (beste)</small></div><div><span class="s">${ex}</span><small>oefeningen juist</small></div><div><span class="s">${dk}/${tk}</span><small>case-stappen gemaakt</small></div></div></div></section>
+${L?`<a class="cont" href="#${L.id}"><span>Verder waar je was<br><b>${L.t}</b></span><b>→</b></a>`:''}
+<div class="grid">${M.map((m,i)=>{const p=parts(m);return`<a class="mod" href="#${m.id}"><span class="n">Module ${i+1}${m.nw?' · nieuw':''}</span><h3>${m.t}</h3><p>${m.d}</p><div class="bar"><i style="width:${prog(m)}%"></i></div><div class="meta"><span>Lessen ${S.r[m.id].length}/${m.L.length} · quiz ${S.q[m.id]||0}/${m.Q.length}</span><span>${prog(m)}%</span></div></a>`}).join('')}</div>
+<section class="tools"><h2>Voortgang meenemen</h2><p>Je voortgang staat in deze browser. Wil je verder op een ander toestel? Kopieer je voortgangscode hier en plak ze daar.</p>
+<div class="row"><button data-a="exp">Kopieer voortgangscode</button><button class="dbtn" data-a="wipe">Voortgang wissen</button></div>
+<textarea id="code" placeholder="Plak hier een voortgangscode van een ander toestel"></textarea><div class="row"><button data-a="imp">Voortgang laden</button><span id="cmsg" class="prog"></span></div></section>`}
+
+const TABS=[['uitleg','Lessen'],['formules','Formules'],['tool','Rekentool'],['quiz','Quiz'],['oefen','Oefenen'],['cases','Cases']];
+function mod(m){const i=M.indexOf(m),p=parts(m);let body='';
+S.last={id:m.id};save();
+if(st.tab==='uitleg'){const l=m.L[st.li],rd=S.r[m.id].includes(st.li);
+body=`<div class="chips">${m.L.map((x,j)=>`<button data-a="li" data-j="${j}" class="${j===st.li?'on':''} ${S.r[m.id].includes(j)?'d':''}">${j+1}. ${x[0]}</button>`).join('')}</div>
+<div class="panel lesson"><div class="prog">Les ${st.li+1} van ${m.L.length}</div><h3>${l[0]}</h3>${l[1]}
+<div class="row">${st.li>0?'<button data-a="lp">← Vorige</button>':''}<button class="pri" data-a="lr">${rd?(st.li+1<m.L.length?'Volgende les →':'Naar de quiz →'):(st.li+1<m.L.length?'Gelezen, volgende les →':'Gelezen, naar de quiz →')}</button></div></div>`}
+else if(st.tab==='formules')body=`<div class="panel">${m.F.map(x=>`<div class="fl"><span>${x[0]}</span><div class="f">${x[1]}</div></div>`).join('')}</div>`;
+else if(st.tab==='tool')body=`<div class="panel calc"><form id="cf">${m.C.i.map(x=>`<label>${x[1]}<input id="c-${x[0]}" type="text" ${x[3]?'':'inputmode="decimal"'} value="${x[3]?x[2]:String(x[2]).replace('.',',')}"></label>`).join('')}</form><div class="out" id="co"></div></div><p class="prog">${m.C.n||'Pas de waarden aan; de resultaten rekenen live mee. Decimalen mag je met komma of punt typen.'}</p>`;
+else if(st.tab==='quiz')body=quiz(m);
+else if(st.tab==='oefen')body=`<div class="panel" id="exp">${exHtml(false)}</div>`;
+else body=cases(m);
+app.innerHTML=`<a class="back" href="#home">← Alle modules</a><div class="mh"><h1>${i+1}. ${m.t}</h1><p>${m.d}</p>
+<div class="bar"><i style="width:${prog(m)}%"></i></div><div class="mprog"><div><b>${S.r[m.id].length}/${m.L.length}</b>lessen</div><div><b>${S.q[m.id]||0}/${m.Q.length}</b>quiz (beste)</div><div><b>${Math.min(S.x[m.id]||0,10)}/10</b>oefeningen</div><div><b>${kDone(m)}/${kTot(m)}</b>case-stappen</div></div></div>
+<div class="tabs">${TABS.map(t=>`<button data-a="tab" data-t="${t[0]}" class="${st.tab===t[0]?'on':''}">${t[1]}</button>`).join('')}</div>${body}`;
+if(st.tab==='tool'){const run=()=>{const v={};m.C.i.forEach(x=>{const el=document.getElementById('c-'+x[0]);v[x[0]]=x[3]?el.value:parseA(el.value)||0});let o;try{o=m.C.f(v)}catch(e){o=[['Fout','Controleer de invoer']]}document.getElementById('co').innerHTML=o.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('')};const fm=document.getElementById('cf');fm.addEventListener('input',run);fm.addEventListener('submit',e=>e.preventDefault());run()}
+if(st.tab==='oefen')bindEx();
+if(st.tab==='cases')bindCase(m)}
+
+function quiz(m){if(!st.order.length){st.order=m.Q.map((_,j)=>j).sort(()=>Math.random()-.5)}
+if(st.done)return`<div class="panel"><h3>Score: ${st.qs} / ${m.Q.length}</h3><p>Beste score tot nu toe: ${S.q[m.id]||0}/${m.Q.length}. De vragen komen elke ronde in een andere volgorde.</p><div class="row"><button class="pri" data-a="qre">Opnieuw</button><button data-a="tab" data-t="oefen">Naar de oefeningen</button></div></div>`;
+const q=m.Q[st.order[st.qi]];return`<div class="panel"><div class="prog">Vraag ${st.qi+1} van ${m.Q.length} · score ${st.qs}</div><div class="q">${q[0]}</div><div class="opts">${q[1].map((o,j)=>`<button data-a="qa" data-j="${j}" class="${st.qa===null?'':j===q[2]?'ok':j===st.qa?'no':''}" ${st.qa!==null?'disabled':''}>${o}</button>`).join('')}</div>${st.qa!==null?`<div class="fb ${st.qa===q[2]?'ok':'no'}"><b>${st.qa===q[2]?'Juist.':'Niet juist.'}</b> ${q[3]}</div><div class="row"><button class="pri" data-a="qn">${st.qi+1<m.Q.length?'Volgende vraag':'Bekijk score'}</button></div>`:''}</div>`}
+
+function newEx(pool){const m=pick(pool);st.exm=m;st.ex=pick(m.G)();st.res=null}
+function exHtml(mix){const e=st.ex,m=st.exm;return`${mix?`<span class="tag">${m.t}</span>`:''}<div class="prog" id="stk">Reeks juist op rij: ${st.streak}</div><div class="q">${e.q}</div><form id="ef" class="row"><input id="ein" inputmode="decimal" autocomplete="off" placeholder="Antwoord ${unitHint(e.u)?'('+unitHint(e.u)+')':''}"><button class="pri">Controleer</button><button type="button" data-a="enew">Nieuwe oefening</button></form><div id="eres"></div>`}
+function bindEx(){const fm=document.getElementById('ef');if(!fm)return;fm.addEventListener('submit',ev=>{ev.preventDefault();const x=parseA(document.getElementById('ein').value),e=st.ex,out=document.getElementById('eres');if(isNaN(x)){out.innerHTML='<div class="fb no">Geef een getal in.</div>';return}
+const ok=okA(x,e.a,e.dp);if(st.res===null){if(ok){S.x[st.exm.id]=(S.x[st.exm.id]||0)+1;st.streak++;save()}else st.streak=0;st.res=ok}
+out.innerHTML=`<div class="fb ${ok?'ok':'no'}"><b>${ok?'Juist!':'Niet juist.'}</b> Het antwoord is ${fmtA(e.a,e.u,e.dp)}.<div class="sol">${e.s}</div></div><div class="row"><button class="pri" data-a="enew">Volgende oefening</button></div>`;
+document.getElementById('stk').textContent='Reeks juist op rij: '+st.streak})}
+
+function cases(m){const K=m.K||[];if(!K.length)return'<div class="panel">Deze module heeft geen cases.</div>';
+if(st.ci===null)return`<div class="panel"><p>Een case bouwt stap voor stap een volledig probleem op, zoals op een examen of in de praktijk. Na elke stap zie je de uitwerking; daarna gaat de volgende stap open.</p><div class="clist">${K.map((c,j)=>{const d=Math.min((S.k[m.id]||{})[j]||0,c.s.length);return`<button data-a="copen" data-j="${j}"><span><b>${c.t}</b><br><small>${c.s.length} stappen</small></span><small>${d===c.s.length?'✓ klaar':d+'/'+c.s.length}</small></button>`}).join('')}</div></div>`;
+const c=K[st.ci];let h=`<div class="panel"><button data-a="cback">← Alle cases</button><h3 style="margin-top:14px">${c.t}</h3>${c.i}`;
+for(let j=0;j<Math.min(st.kv+1,c.s.length);j++){const s=c.s[j];h+=`<div class="step"><span class="n">Stap ${j+1} van ${c.s.length}</span><div class="q" style="margin-top:4px">${s[0]}</div>`;
+if(j<st.kv)h+=`<div class="fb ok"><b>Antwoord: ${fmtA(s[1],s[2],s[4])}</b><div class="sol">${s[3]}</div></div>`;
+else h+=`<form id="kf" class="row"><input id="kin" inputmode="decimal" autocomplete="off" placeholder="Antwoord ${unitHint(s[2])?'('+unitHint(s[2])+')':''}"><button class="pri">Controleer</button><button type="button" data-a="kshow">Toon oplossing</button></form><div id="kres"></div>`;
+h+='</div>'}
+if(st.kv>=c.s.length)h+=`<div class="fb ok" style="margin-top:16px"><b>Case afgerond.</b>${c.e?' '+c.e:''}</div><div class="row"><button data-a="crestart">Opnieuw maken</button><button class="pri" data-a="cback">Andere case</button></div>`;
+return h+'</div>'}
+function stepDone(m){const c=m.K[st.ci];st.kv++;const o=S.k[m.id]||(S.k[m.id]={});o[st.ci]=Math.max(o[st.ci]||0,st.kv);save();const y=window.scrollY;mod(m);window.scrollTo(0,y)}
+function bindCase(m){const fm=document.getElementById('kf');if(!fm)return;fm.addEventListener('submit',ev=>{ev.preventDefault();const s=m.K[st.ci].s[st.kv],x=parseA(document.getElementById('kin').value),out=document.getElementById('kres');if(isNaN(x)){out.innerHTML='<div class="fb no">Geef een getal in.</div>';return}
+if(okA(x,s[1],s[4]))stepDone(m);else out.innerHTML=`<div class="fb no"><b>Nog niet juist.</b> Probeer opnieuw of tik op Toon oplossing.</div>`})}
+
+function formules(){app.innerHTML=`<div class="mh"><h1>Formuleblad</h1><p>Alle kernformules op één plek. Tik op een moduletitel om naar de lessen te gaan.</p></div>${M.map((m,i)=>`<section class="fsec"><h2><a href="#${m.id}" style="color:inherit">${i+1}. ${m.t}</a></h2><div class="panel">${m.F.map(x=>`<div class="fl"><span>${x[0]}</span><div class="f">${x[1]}</div></div>`).join('')}</div></section>`).join('')}`}
+
+function mix(){if(!st.ex||!st.mixOn){newEx(M);st.mixOn=true}app.innerHTML=`<div class="mh"><h1>Mix-training</h1><p>Willekeurige rekenoefeningen uit alle modules door elkaar, zoals op een examen. Elke juiste oplossing telt mee voor de voortgang van die module.</p></div><div class="panel" id="exp">${exHtml(true)}</div>`;bindEx()}
+
+function route(){const h=location.hash.slice(1)||'home',m=M.find(x=>x.id===h);
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.n===h));
+if(m){if(st.cur!==h){reset(h);newEx([m])}mod(m)}
+else{const keep=st.streak||0;if(st.cur!=='mix'||h!=='mix'){reset(h);st.streak=h==='mix'?0:keep}if(h==='formules')formules();else if(h==='mix')mix();else home()}
+window.scrollTo(0,0)}
+
+let wipeArm=false;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,m=M.find(x=>x.id===st.cur);
+const top=()=>document.querySelector('.tabs')?.scrollIntoView({block:'start'});
+if(a==='tab'){st.tab=b.dataset.t;mod(m);top()}
+else if(a==='li'){st.li=+b.dataset.j;mod(m);top()}
+else if(a==='lp'){st.li--;mod(m);top()}
+else if(a==='lr'){if(!S.r[m.id].includes(st.li)){S.r[m.id].push(st.li);save()}if(st.li+1<m.L.length)st.li++;else st.tab='quiz';mod(m);top()}
+else if(a==='qa'&&st.qa===null){st.qa=+b.dataset.j;if(st.qa===m.Q[st.order[st.qi]][2])st.qs++;mod(m)}
+else if(a==='qn'){st.qa=null;if(st.qi+1<m.Q.length)st.qi++;else{st.done=true;S.q[m.id]=Math.max(S.q[m.id]||0,st.qs);save()}mod(m)}
+else if(a==='qre'){st.qi=0;st.qs=0;st.qa=null;st.done=false;st.order=[];mod(m)}
+else if(a==='enew'){if(st.cur==='mix'){newEx(M);mix()}else{newEx([m]);mod(m)}}
+else if(a==='copen'){st.ci=+b.dataset.j;st.kv=Math.min((S.k[m.id]||{})[st.ci]||0,m.K[st.ci].s.length);mod(m);top()}
+else if(a==='cback'){st.ci=null;mod(m);top()}
+else if(a==='crestart'){st.kv=0;mod(m);top()}
+else if(a==='kshow')stepDone(m);
+else if(a==='exp'){const code=btoa(unescape(encodeURIComponent(JSON.stringify(S))));const t=document.getElementById('code');t.value=code;t.select();const msg=document.getElementById('cmsg');navigator.clipboard?.writeText(code).then(()=>msg.textContent='Gekopieerd.',()=>msg.textContent='Kopieer de code uit het vak hierboven.')}
+else if(a==='imp'){const msg=document.getElementById('cmsg');try{const o=JSON.parse(decodeURIComponent(escape(atob(document.getElementById('code').value.trim()))));if(!o||typeof o!=='object'||!o.r)throw 0;S=Object.assign({v:2,r:{},q:{},x:{},k:{},last:null},o);fix();save();home();document.getElementById('cmsg').textContent='Voortgang geladen.'}catch(err){msg.textContent='Deze code is ongeldig.'}}
+else if(a==='wipe'){if(!wipeArm){wipeArm=true;b.textContent='Zeker? Tik nogmaals om alles te wissen';return}S={v:2,r:{},q:{},x:{},k:{},last:null};fix();save();wipeArm=false;home()}});
+
+window.addEventListener('hashchange',route);route();
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
