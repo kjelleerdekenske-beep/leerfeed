@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tijdreis</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f1216">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tijdreis">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1216;--ink:#f4f1ea;--mute:#aab1b9;--acc:#ff5a3c;--line:#ffffff22;--hd:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#0a0c0f;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{font-family:var(--hd);line-height:1.08;margin:0}
+button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;z-index:20;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:560px;padding:calc(10px + env(safe-area-inset-top)) 16px 14px;background:linear-gradient(#000c,#0000);display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font:800 22px/1 var(--hd);margin-right:auto}
+.brand svg{width:30px;height:30px;flex:none}
+.brand b{color:var(--acc)}
+.tabs{display:flex;gap:4px;background:#ffffff1a;border-radius:99px;padding:3px;backdrop-filter:blur(8px)}
+.tabs button{border:0;background:none;border-radius:99px;padding:7px 13px;font-size:14px;font-weight:600;min-height:38px}
+.tabs button[aria-selected=true]{background:var(--ink);color:#111}
+.streak{font-size:13px;font-weight:700;background:#ffffff1a;border-radius:99px;padding:9px 11px;white-space:nowrap}
+.bar{position:fixed;z-index:21;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:560px;height:3px;background:#ffffff14}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+@media(max-width:380px){.streak{display:none}}
+</style>
+<div class="bar"><i id="bar"></i></div>
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#1b2230"/><circle cx="32" cy="32" r="21" fill="url(#lg)"/><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff483c"/><stop offset="1" stop-color="#ffa046"/></linearGradient></defs><path d="M22 19h20l-8 13 8 13H22l8-13z" fill="#0f1216"/><path d="M25 24h14l-7 7zM24 45l8-7 8 7z" fill="#f4f1ea"/><rect x="20" y="16" width="24" height="3.4" rx="1.7" fill="#f4f1ea"/><rect x="20" y="44.6" width="24" height="3.4" rx="1.7" fill="#f4f1ea"/></svg><span>Tijd<b>reis</b></span></div>
+  <span class="streak" id="streak">1 dag</span>
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tFeed" aria-selected="true">Vandaag</button>
+    <button role="tab" id="tSaved" aria-selected="false">Bewaard</button>
+  </nav>
+</header>
+
+<style>
+.feed{position:fixed;inset:0;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none}
+.feed::-webkit-scrollbar{display:none}
+.card{height:100vh;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;position:relative;overflow:hidden;display:flex;flex-direction:column;max-width:560px;margin:0 auto;background:var(--bg)}
+.cover{justify-content:flex-end;padding:90px 22px calc(26px + env(safe-area-inset-bottom));background:radial-gradient(90% 60% at 80% 10%,#ff5a3c55,#0000 60%),radial-gradient(80% 60% at 0% 100%,#2a6fdb44,#0000 60%),var(--bg)}
+.cover .day{font-size:15px;color:var(--mute);margin-bottom:6px}
+.cover .day::first-letter{text-transform:uppercase}
+.cover h1{font-size:clamp(40px,12vw,58px);margin-bottom:18px}
+.cover h1 em{font-style:normal;color:var(--acc)}
+.plan{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
+.plan li{display:flex;gap:12px;align-items:center;background:#ffffff0d;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:600}
+.plan li i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.plan li small{margin-left:auto;color:var(--mute);font-weight:500;white-space:nowrap}
+.plan li.busy small::after{content:"";display:inline-block;width:10px;height:10px;margin-left:6px;border:2px solid var(--mute);border-top-color:transparent;border-radius:50%;animation:spin .8s linear infinite;vertical-align:-1px}
+@keyframes spin{to{transform:rotate(1turn)}}
+.hint{color:var(--mute);font-size:14px;display:flex;align-items:center;gap:8px;margin:0}
+.hint b{display:inline-block;animation:up 1.6s ease-in-out infinite}
+@keyframes up{50%{transform:translateY(-6px)}}
+.note{font-size:12px;color:#8a929b;margin:12px 0 0}
+.big{min-height:52px;border:0;border-radius:99px;background:var(--acc);color:#fff;font-weight:700;font-size:16px;padding:0 24px;margin-bottom:14px}
+.big:disabled{opacity:.6}
+.err{color:#ffb4a6;font-size:14px;margin:0 0 12px}
+</style>
+<main class="feed" id="feed" aria-live="polite">
+  <section class="card cover" id="cover">
+    <div class="day" id="dayLbl">Vandaag</div>
+    <h1 id="coverTitle">Je <em>tijdreis</em> van vandaag</h1>
+    <ul class="plan" id="plan"></ul>
+    <div id="coverAct"><p class="hint">Verhalen laden…</p></div>
+        <p class="note">Elke ochtend geschreven door Claude op basis van algemene historische kennis. Twijfel je aan een detail? Check het even na.</p>
+  </section>
+</main>
+
+<style>
+.vis{flex:1 1 auto;min-height:36%;position:relative;overflow:hidden;background:radial-gradient(110% 80% at 50% 35%,var(--c) 0%,color-mix(in srgb,var(--c) 35%,#0f1216) 45%,#0f1216 85%)}
+.vis .yr{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);font:800 clamp(110px,40vw,210px)/.8 var(--hd);color:transparent;-webkit-text-stroke:2px #ffffff30;white-space:nowrap;letter-spacing:-2px}
+.vis .ring{position:absolute;left:50%;top:56%;width:min(62vw,300px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1.5px solid #ffffff38}
+.vis .ring::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--ink);left:8%;top:18%}
+.vis svg{position:absolute;left:50%;top:56%;width:min(34vw,170px);height:auto;transform:translate(-50%,-50%);fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 6px 24px #0008)}
+.vis .tag{position:absolute;left:18px;bottom:14px;font:800 clamp(44px,13vw,64px)/1 var(--hd);color:#fff;text-shadow:0 4px 30px #000c}
+.body{flex:0 0 auto;padding:16px 20px calc(18px + env(safe-area-inset-bottom));background:var(--bg);border-top:3px solid var(--c,var(--acc))}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mute);margin-bottom:8px}
+.chip{background:var(--c,var(--acc));color:#fff;font-weight:700;font-size:12px;border-radius:99px;padding:3px 10px}
+.body h2{font-size:clamp(26px,7.4vw,34px);margin-bottom:8px}
+.body .hk{font-weight:600;margin:0 0 6px;color:#fff}
+.body .st{margin:0;color:#d9d6cf;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.acts{display:flex;gap:8px;margin-top:14px}
+.acts button{min-height:44px;border:1px solid var(--line);background:#ffffff10;border-radius:99px;padding:0 16px;display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:15px}
+.acts .more{background:var(--ink);color:#111;border-color:var(--ink);margin-right:auto}
+.acts svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+.acts [aria-pressed=true]{color:var(--acc);border-color:var(--acc)}
+.acts [aria-pressed=true] svg{fill:currentColor}
+@media(max-height:700px){.body .st{-webkit-line-clamp:2}.vis{min-height:30%}}
+</style>
+
+<style>
+.theme{justify-content:flex-end;padding:96px 22px calc(28px + env(safe-area-inset-bottom));background:linear-gradient(160deg,var(--c) 0%,#0f1216 78%)}
+.theme .n{font-size:14px;font-weight:700;opacity:.85;margin-bottom:10px}
+.theme h2{font-size:clamp(38px,11vw,56px);margin-bottom:14px}
+.theme .hook{font-size:19px;line-height:1.45;margin:0 0 22px;max-width:30em}
+.theme ol{margin:0 0 22px;padding:0;list-style:none;counter-reset:s}
+.theme li{counter-increment:s;display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-weight:500}
+.theme li::before{content:counter(s);font:800 15px/1.5 var(--hd);color:#ffffffaa;width:16px;flex:none}
+.theme li span{margin-left:auto;color:#ffffffaa;font-size:13px;white-space:nowrap;padding-left:10px}
+.wait{display:flex;gap:10px;align-items:center;color:#fff;font-weight:600;margin:0 0 18px}
+.wait i{width:16px;height:16px;border:2.5px solid #fff;border-top-color:transparent;border-radius:50%;animation:spin .8s linear infinite}
+.quiz{justify-content:center;padding:90px 20px calc(24px + env(safe-area-inset-bottom));background:radial-gradient(100% 70% at 50% 0%,color-mix(in srgb,var(--c) 45%,#0000),#0000 70%),var(--bg)}
+.quiz .n{color:var(--acc);font-weight:700;font-size:14px;margin-bottom:8px}
+.quiz h2{font-size:clamp(26px,7.5vw,36px);margin-bottom:18px}
+.opts{display:grid;gap:10px}
+.opts.y{grid-template-columns:1fr 1fr}
+.opts button{min-height:54px;border-radius:14px;border:1px solid var(--line);background:#ffffff10;font-weight:600;font-size:16px;text-align:left;padding:10px 16px}
+.opts.y button{font:800 22px var(--hd);text-align:center}
+.opts .ok{background:#1f8a70;border-color:#1f8a70}
+.opts .no{background:#8a3324;border-color:#8a3324;opacity:.85}
+.fb{min-height:24px;margin-top:14px;font-weight:500;color:#e4e1da}
+.fb b{color:#fff}
+.end{justify-content:center;align-items:flex-start;padding:90px 24px calc(30px + env(safe-area-inset-bottom));background:radial-gradient(90% 60% at 50% 100%,#ff5a3c40,#0000 70%),var(--bg)}
+.end h2{font-size:clamp(36px,10vw,52px);margin-bottom:12px}
+.end p{color:var(--mute);margin:0 0 18px;max-width:28em}
+.days{display:flex;flex-direction:column;gap:8px;width:100%}
+.days a{color:var(--ink);text-decoration:none;border:1px solid var(--line);background:#ffffff0d;border-radius:14px;padding:12px 14px;font-weight:600}
+.days a::first-letter{text-transform:uppercase}
+</style>
+
+<style>
+.saved{position:fixed;inset:0;z-index:10;overflow-y:auto;background:var(--bg);display:none}
+.saved.on{display:block}
+.saved .in{max-width:560px;margin:0 auto;padding:calc(84px + env(safe-area-inset-top)) 16px 40px}
+.saved h1{font-size:36px;margin-bottom:6px}
+.saved .sub{color:var(--mute);margin:0 0 18px}
+.row{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.row .ic{width:60px;height:60px;border-radius:14px;flex:none;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,var(--c),#0f1216 90%)}
+.row .ic svg{width:34px;height:34px;fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.row .tx{flex:1;text-align:left;border:0;background:none;padding:0;min-height:44px}
+.row .tx b{display:block;font-family:var(--hd);font-size:18px;line-height:1.2}
+.row .tx small{color:var(--mute)}
+.row .x{border:0;background:#ffffff10;border-radius:50%;width:44px;height:44px;flex:none;font-size:20px}
+.sheet{position:fixed;inset:0;z-index:30;display:none}
+.sheet.on{display:block}
+.sheet .back{position:absolute;inset:0;background:#000a}
+.sheet .pan{position:absolute;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:560px;max-height:92dvh;overflow-y:auto;background:#161a20;border-radius:22px 22px 0 0;padding:22px 22px calc(30px + env(safe-area-inset-bottom));animation:sl .25s ease-out}
+@keyframes sl{from{transform:translate(-50%,40px);opacity:0}}
+.sheet .cl{position:sticky;top:0;float:right;margin:-6px -6px 0 10px;width:44px;height:44px;border-radius:50%;border:0;background:#ffffff14;font-size:22px}
+.sheet .meta{margin-top:4px}
+.sheet h2{font-size:clamp(28px,8vw,38px);margin:6px 0 12px}
+.sheet .hk{font-size:19px;font-weight:600;color:#fff;margin:0 0 14px;line-height:1.45}
+.sheet p{margin:0 0 14px;color:#e4e1da;font-size:17px;line-height:1.7}
+.fact{background:color-mix(in srgb,var(--c) 22%,#161a20);border-left:4px solid var(--c);border-radius:12px;padding:14px 16px;margin-top:8px}
+.fact b{display:block;font-size:13px;margin-bottom:4px;color:#fff}
+.fact p{margin:0;font-size:16px}
+.toast{position:fixed;z-index:40;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:#111;border-radius:99px;padding:10px 18px;font-weight:600;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+</style>
+<section class="saved" id="saved" aria-label="Bewaarde verhalen"><div class="in" id="savedIn"></div></section>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Volledig verhaal"><div class="back" data-close></div><div class="pan" id="pan"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const COL={Politiek:'#c8323c','België':'#c99a06',Oorlog:'#5f7048',Oudheid:'#b5683a',Middeleeuwen:'#6a4c93',Revolutie:'#d9482b',Spionage:'#33607a',Wetenschap:'#2a6fdb',Uitvinding:'#1f8a70',Ontdekking:'#0e7c86',Mysterie:'#5a4a8a',Ramp:'#9a3b2b',Cultuur:'#c2407a',Avontuur:'#a8651e',Vandaag:'#ff5a3c'};
+const MO={
+crown:'M10 46h44M12 46 9 22l12 10 11-16 11 16 12-10-3 24M10 54h44',
+sword:'M50 8h6v6L28 42M18 32l14 14M24 42l-10 10M12 50l-4 4',
+ship:'M6 42h52l-7 12H13zM32 42V8M32 11c11 6 15 15 15 27H32M32 15c-8 6-12 13-12 23h12M32 8l7 2-7 2',
+scroll:'M18 8h30v40a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8v-4h34v4a8 8 0 0 0 8 8M18 8a6 6 0 0 0-6 6v4h6M26 20h14M26 28h14M26 36h8',
+temple:'M6 22 32 8l26 14zM12 22v26M22 22v26M32 22v26M42 22v26M52 22v26M6 48h52M3 55h58',
+castle:'M8 56V20h6v5h5v-5h6v36M39 56V20h6v5h5v-5h6v36M25 56V32h14v24M28 56V46a4 4 0 0 1 8 0v10M3 56h58',
+globe:'M32 8a24 24 0 1 0 0 48 24 24 0 1 0 0-48M8 32h48M12 20h40M12 44h40M32 8c-9 8-9 40 0 48M32 8c9 8 9 40 0 48',
+rocket:'M32 4c11 9 13 24 8 38H24C19 28 21 13 32 4zM24 42l-9 11 11-2M40 42l9 11-11-2M28 50l4 9 4-9M32 18a5 5 0 1 0 0 10 5 5 0 1 0 0-10',
+flask:'M25 6h14M27 6v18L12 50a5 5 0 0 0 4 7h32a5 5 0 0 0 4-7L37 24V6M19 42h26M28 34h4',
+ballot:'M10 30h44v26H10zM24 40h16M20 30V8h24v22M26 19l5 5 8-9',
+flag:'M14 60V6M14 9h36l-9 11 9 11H14',
+train:'M14 12h36v32H14zM14 28h36M20 17h8v6h-8zM36 17h8v6h-8zM22 44a5 5 0 1 0 0 10 5 5 0 1 0 0-10M42 44a5 5 0 1 0 0 10 5 5 0 1 0 0-10M6 58h52',
+gear:'M32 20a12 12 0 1 0 0 24 12 12 0 1 0 0-24M32 6v8M32 50v8M6 32h8M50 32h8M13.6 13.6l5.6 5.6M44.8 44.8l5.6 5.6M13.6 50.4l5.6-5.6M44.8 19.2l5.6-5.6M32 28a4 4 0 1 0 0 8 4 4 0 1 0 0-8',
+eye:'M4 32c8-12 18-19 28-19s20 7 28 19c-8 12-18 19-28 19S12 44 4 32zM32 23a9 9 0 1 0 0 18 9 9 0 1 0 0-18M32 30a2 2 0 1 0 0 4',
+fire:'M32 60c-13 0-19-9-19-19 0-13 11-17 13-30 6 6 4 13 8 15 2-7 7-9 7-9 4 9 10 13 10 24 0 11-7 19-19 19zM32 60c-5 0-9-4-9-10 0-6 5-9 9-14 4 5 9 8 9 14 0 6-4 10-9 10z',
+wave:'M4 38c6-8 12-8 18 0s12 8 18 0 12-8 18 0M4 50c6-8 12-8 18 0s12 8 18 0 12-8 18 0M14 28C16 16 26 8 38 10c-7 3-10 9-8 16',
+book:'M32 16c-8-6-18-6-25-4v40c7-2 17-2 25 4 8-6 18-6 25-4V12c-7-2-17-2-25 4zM32 16v40',
+camera:'M6 20h13l5-7h16l5 7h13v34H6zM32 26a10 10 0 1 0 0 20 10 10 0 1 0 0-20',
+music:'M24 48V14l28-6v34M24 48a6 6 0 1 1-12 0 6 6 0 0 1 12 0M52 42a6 6 0 1 1-12 0 6 6 0 0 1 12 0M24 24l28-6',
+plane:'M32 4c3 0 4 4 4 9v12l22 13v6l-22-7v13l7 6v4l-11-3-11 3v-4l7-6V37l-22 7v-6l22-13V13c0-5 1-9 4-9z',
+pyramid:'M3 56 26 16l23 40zM26 16l8 40M42 56l10-17 10 17',
+coin:'M32 8a24 24 0 1 0 0 48 24 24 0 1 0 0-48M41 22c-9-5-18 0-18 10s9 15 18 10M18 28h15M18 36h15',
+shield:'M32 5l23 8v17c0 15-10 25-23 30C19 55 9 45 9 30V13zM32 5v55M9 28h46',
+megaphone:'M8 26v12h9l26 13V13L17 26zM48 24c5 3 5 13 0 16M17 38l5 16h7l-4-14'};
+const MK=Object.keys(MO);
+const DEF={Politiek:'ballot','België':'flag',Oorlog:'shield',Oudheid:'temple',Middeleeuwen:'castle',Revolutie:'megaphone',Spionage:'eye',Wetenschap:'flask',Uitvinding:'gear',Ontdekking:'globe',Mysterie:'eye',Ramp:'fire',Cultuur:'music',Avontuur:'ship',Vandaag:'scroll'};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const svg=(m,cls='')=>`<svg viewBox="0 0 64 64" aria-hidden="true" class="${cls}"><path d="${MO[m]||MO.scroll}"/></svg>`;
+const pad=n=>String(n).padStart(2,'0');
+const now=new Date(),todayKey=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const parseKey=k=>{const[a,b,c]=k.split('-').map(Number);return new Date(a,b-1,c)};
+const fmtDay=k=>new Intl.DateTimeFormat('nl-BE',{weekday:'long',day:'numeric',month:'long'}).format(parseKey(k));
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+
+/* reeks */
+{const s=store.get('tj_streak',{last:'',n:0});const y=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1),yk=`${y.getFullYear()}-${pad(y.getMonth()+1)}-${pad(y.getDate())}`;if(s.last!==todayKey){s.n=s.last===yk?s.n+1:1;s.last=todayKey;store.set('tj_streak',s)}$('#streak').textContent=s.n+(s.n===1?' dag':' dagen')}
+
+let DAYS=[],dayKey=todayKey,SLOTS=[],D=now.getDate(),MAAND='',dayNum=0;
+const paras=t=>String(t).split(/\n\s*\n|\n/).map(x=>x.trim()).filter(Boolean);
+const key=it=>(it.title+'|'+it.year).toLowerCase();
+
+/* bewaard (op dit toestel) */
+let saved=store.get('tj_saved',[]);
+const isSaved=it=>saved.some(s=>s.k===key(it));
+function toggleSave(it,btn){const k=key(it),was=isSaved(it);
+  if(was)saved=saved.filter(s=>s.k!==k);else saved.unshift({k,at:Date.now(),title:it.title,year:it.year,place:it.place,hook:it.hook,story:it.story,fact:it.fact,motif:it.motif,cat:it.cat,from:it.from});
+  store.set('tj_saved',saved);btn?.setAttribute('aria-pressed',!was);toast(was?'Verwijderd uit bewaard':'Bewaard')}
+
+/* render */
+const ITEMS=[];
+const heart='<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-8.6C1.2 8.3 3 5 6.3 5c2 0 3.2 1 3.9 2.1h3.6C14.5 6 15.7 5 17.7 5 21 5 22.8 8.3 21.2 11.4 19 15.6 12 20 12 20z" stroke-linejoin="round"/></svg>';
+const copyI='<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>';
+function storyCard(it,s,n,tot){
+  const cat=s.c,c=COL[cat]||'#ff5a3c',from=s.kind==='ev'?'Vandaag in de geschiedenis':`${s.t} · ${n}/${tot}`;
+  const i=ITEMS.push({...it,cat,from})-1,yr=String(it.year).replace(/^ca\.\s*/,'').slice(0,9);
+  return `<article class="card story" data-i="${i}" style="--c:${c}">
+  <div class="vis"><div class="yr">${esc(yr)}</div><div class="ring"></div>${svg(MO[it.motif]?it.motif:DEF[cat])}${s.kind==='ev'?`<div class="tag">${esc(it.year)}</div>`:''}</div>
+  <div class="body">
+    <div class="meta"><span class="chip">${esc(cat)}</span><span>${esc(from)}</span></div>
+    <h2>${esc(it.title)}</h2>
+    <div class="meta">${esc([s.kind==='ev'?`${D} ${MAAND} ${it.year}`:it.year,it.place].filter(Boolean).join(' · '))}</div>
+    <p class="hk">${esc(it.hook)}</p>
+    <p class="st">${esc(paras(it.story)[0]||'')}</p>
+    <div class="acts"><button class="more" data-act="more">Lees het hele verhaal</button><button data-act="save" aria-label="Bewaar" aria-pressed="${isSaved(it)}">${heart}</button><button data-act="copy" aria-label="Kopieer">${copyI}</button></div>
+  </div></article>`;
+}
+function introCard(s,label){
+  const c=COL[s.c]||'#ff5a3c';
+  return `<section class="card theme" style="--c:${c}"><div class="n">${esc(label)} · ${esc(s.c==='Vandaag'?'Op deze dag':s.c)}</div><h2>${esc(s.t)}</h2><p class="hook">${esc(s.h)}</p><ol>${s.stories.map(x=>`<li>${esc(x.title)}<span>${esc(s.kind==='ev'?(x.y??x.year):x.year)}</span></li>`).join('')}</ol><p class="hint"><b>↑</b> Swipe omhoog om te beginnen</p></section>`;
+}
+function quizCards(s){
+  const c=COL[s.c]||'#ff5a3c';
+  if(s.kind==='ev'){
+    const r=rng(dayNum),pool=s.stories.filter(e=>+(e.y??e.year)>0).map(e=>({...e,y:+(e.y??e.year)})),qs=[];
+    while(qs.length<2&&pool.length){const e=pool.splice(Math.floor(r()*pool.length),1)[0],set=new Set([e.y]);const st=[3,6,11,17,24,38,55,80];let g=0;while(set.size<4&&g++<50){const y=e.y+st[Math.floor(r()*st.length)]*(r()<.5?-1:1);if(y>0&&y<=now.getFullYear())set.add(y)}e._o=[...set].sort((a,b)=>a-b);qs.push(e)}
+    return qs.map((e,k)=>`<section class="card quiz" style="--c:${c}" data-qa="${e.y}"><div class="n">Raad het jaar · ${k+1}/${qs.length}</div><h2>${esc(e.title)}</h2><div class="opts y">${e._o.map(o=>`<button data-y="${o}">${o}</button>`).join('')}</div><div class="fb" aria-live="polite"></div></section>`).join('');
+  }
+  const q=s.quiz;if(!q||!Array.isArray(q.options))return'';
+  return `<section class="card quiz" style="--c:${c}" data-qa="${+q.answer}"><div class="n">Quiz · ${esc(s.t)}</div><h2>${esc(q.q)}</h2><div class="opts">${q.options.map((o,j)=>`<button data-y="${j}">${esc(o)}</button>`).join('')}</div><div class="fb" aria-live="polite" data-ex="${esc(q.explain||'')}"></div></section>`;
+}
+function renderAll(){
+  ITEMS.length=0;let n=0;const th=SLOTS.filter(s=>s.kind==='th').length;
+  const html=SLOTS.map(s=>{const label=s.kind==='ev'?'Start':`Thema ${++n} van ${th}`;return introCard(s,label)+s.stories.map((x,k)=>storyCard(x,s,k+1,s.stories.length)).join('')+quizCards(s)}).join('');
+  document.querySelectorAll('.blk,#end').forEach(e=>e.remove());
+  const prev=DAYS.filter(d=>d!==dayKey).slice(0,7);
+  $('#cover').insertAdjacentHTML('afterend',`<div class="blk" style="display:contents">${html}</div><section class="card end" id="end"><h2>Klaar voor vandaag</h2><p>Morgenvroeg staan er nieuwe thema's klaar.${prev.length?' Nog niet genoeg? Lees een eerdere dag:':''}</p><div class="days">${prev.map(d=>`<a href="#${d}">${esc(fmtDay(d))}</a>`).join('')}</div></section>`);
+  $('#plan').innerHTML=SLOTS.map(s=>`<li style="--c:${COL[s.c]||'#888'}"><i></i>${esc(s.t)}<small>${s.stories.length}${s.kind==='ev'?' feiten':' verhalen'}</small></li>`).join('');
+  observe();
+}
+
+/* voortgang */
+let read=new Set(),io=null;
+function observe(){
+  io?.disconnect();
+  io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const it=ITEMS[e.target.dataset.i];if(it){read.add(key(it));store.set('tj_read_'+dayKey,[...read])}progress()}},{root:$('#feed'),threshold:.6});
+  document.querySelectorAll('.card.story').forEach(c=>io.observe(c));progress();
+}
+function progress(){const all=new Set(ITEMS.map(key));const r=[...all].filter(k=>read.has(k)).length;$('#bar').style.width=(all.size?Math.round(r/all.size*100):0)+'%'}
+
+/* leesblad */
+function openMore(it){
+  const c=COL[it.cat]||'#ff5a3c';
+  $('#pan').style.setProperty('--c',c);
+  $('#pan').innerHTML=`<button class="cl" data-close aria-label="Sluiten">×</button><div class="meta"><span class="chip" style="--c:${c}">${esc(it.cat||'')}</span><span>${esc([it.year,it.place].filter(Boolean).join(' · '))}</span></div><h2>${esc(it.title)}</h2><p class="hk">${esc(it.hook)}</p>${paras(it.story).map(p=>`<p>${esc(p)}</p>`).join('')}${it.fact?`<div class="fact"><b>Wist je dat</b><p>${esc(it.fact)}</p></div>`:''}`;
+  $('#sheet').classList.add('on');$('#pan').scrollTop=0;$('#pan .cl').focus();
+}
+const closeSheet=()=>$('#sheet').classList.remove('on');
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1800)}
+async function copy(it){const t=`${it.title} (${it.year})\n\n${it.hook}\n\n${paras(it.story).join('\n\n')}${it.fact?'\n\nWist je dat: '+it.fact:''}`;try{await navigator.clipboard.writeText(t);toast('Verhaal gekopieerd')}catch(e){toast('Kopiëren lukt hier niet')}}
+function renderSaved(){
+  $('#savedIn').innerHTML=`<h1>Bewaard</h1><p class="sub">${saved.length?saved.length+(saved.length===1?' verhaal':' verhalen')+' om te herlezen':'Tik op het hartje bij een verhaal om het hier te bewaren.'}</p>`+
+    saved.map((s,i)=>`<div class="row"><div class="ic" style="--c:${COL[s.cat]||'#888'}">${svg(s.motif)}</div><button class="tx" data-open="${i}"><b>${esc(s.title)}</b><small>${esc([s.year,s.from].filter(Boolean).join(' · '))}</small></button><button class="x" data-del="${i}" aria-label="Verwijder">×</button></div>`).join('');
+}
+function tab(w){const s=w==='saved';$('#tFeed').setAttribute('aria-selected',!s);$('#tSaved').setAttribute('aria-selected',s);$('#saved').classList.toggle('on',s);if(s)renderSaved()}
+$('#tFeed').onclick=()=>tab('feed');$('#tSaved').onclick=()=>tab('saved');
+
+document.addEventListener('click',e=>{
+  const t=e.target;
+  if(t.closest('[data-close]')){closeSheet();return}
+  const a=t.closest('[data-act]');
+  if(a){const it=ITEMS[a.closest('[data-i]').dataset.i];if(a.dataset.act==='more')openMore(it);else if(a.dataset.act==='save')toggleSave(it,a);else copy(it);return}
+  const y=t.closest('[data-y]');
+  if(y){const card=y.closest('.quiz');if(card.dataset.done)return;card.dataset.done=1;const ans=card.dataset.qa,ok=y.dataset.y===ans,fb=card.querySelector('.fb');
+    card.querySelectorAll('[data-y]').forEach(b=>{if(b.dataset.y===ans)b.classList.add('ok');else if(b===y)b.classList.add('no')});
+    const yr=card.querySelector('.opts.y');fb.innerHTML=`<b>${ok?'Juist!':yr?'Bijna: het was '+esc(ans)+'.':'Niet helemaal.'}</b> ${esc(fb.dataset.ex||'')}`;return}
+  const o=t.closest('[data-open]');if(o){openMore(saved[o.dataset.open]);return}
+  const d=t.closest('[data-del]');if(d){toggleSave(saved[+d.dataset.del],null);renderSaved()}
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closeSheet();return}
+  if($('#sheet').classList.contains('on')||$('#saved').classList.contains('on'))return;
+  const f=$('#feed');
+  if(e.key==='ArrowDown'){e.preventDefault();f.scrollBy({top:f.clientHeight,behavior:'smooth'})}
+  if(e.key==='ArrowUp'){e.preventDefault();f.scrollBy({top:-f.clientHeight,behavior:'smooth'})}
+});
+
+/* laden */
+async function getJSON(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);return r.json()}
+async function load(){
+  tab('feed');
+  const want=/^\d{4}-\d\d-\d\d$/.test(location.hash.slice(1))?location.hash.slice(1):null;
+  try{DAYS=(await getJSON('content/index.json')).days||[]}catch(e){DAYS=[]}
+  if(!DAYS.length){$('#coverAct').innerHTML='<p class="err">Er staan nog geen verhalen klaar. Probeer later opnieuw.</p>';return}
+  dayKey=want&&DAYS.includes(want)?want:DAYS.includes(todayKey)?todayKey:DAYS[0];
+  let day;try{day=await getJSON(`content/days/${dayKey}.json`)}catch(e){$('#coverAct').innerHTML='<p class="err">Deze dag kon niet geladen worden. Ben je offline?</p>';return}
+  const dt=parseKey(dayKey);D=dt.getDate();MAAND=new Intl.DateTimeFormat('nl-BE',{month:'long'}).format(dt);dayNum=Math.round(Date.UTC(dt.getFullYear(),dt.getMonth(),D)/864e5);
+  SLOTS=(day.slots||[]).filter(s=>Array.isArray(s.stories)&&s.stories.length).map(s=>s.kind==='ev'?{...s,h:s.h||`Wat er ooit op ${D} ${MAAND} gebeurde, van oud naar nieuw. Let op de jaartallen: straks volgt een quiz.`}:s);
+  read=new Set(store.get('tj_read_'+dayKey,[]));
+  $('#dayLbl').textContent=fmtDay(dayKey);
+  $('#coverTitle').innerHTML=dayKey===todayKey?'Je <em>tijdreis</em> van vandaag':'Je <em>tijdreis</em> van '+esc(fmtDay(dayKey).replace(/^\w+ /,''));
+  $('#coverAct').innerHTML=(dayKey!==todayKey&&!want?'<p class="note">De verhalen van vandaag staan nog niet klaar (meestal rond 7 uur). Dit is de vorige dag.</p>':'')+'<p class="hint"><b>↑</b> Swipe omhoog om te beginnen</p>';
+  renderAll();$('#feed').scrollTo(0,0);
+}
+window.addEventListener('hashchange',load);
+load();
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
