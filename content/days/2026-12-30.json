@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:46:08Z",
+ "updated": "2026-12-30T05:51:05Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -920,6 +920,326 @@
     }
    ],
    "date": "2026-12-30T05:46:08Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Een marathon is 42,195 kilometer dankzij een kasteel",
+   "body": "De eerste olympische marathon in 1896 was ongeveer 40 kilometer. In 1908 startten de lopers in Londen aan Windsor Castle en eindigden ze voor de koninklijke loge in het stadion. Dat was 26 mijl en 385 yard: 42,195 kilometer. In 1921 maakte de atletiekbond die toevallige afstand officieel. Waarom net die? Dat staat nergens.",
+   "take": "Vraag bij een vreemde regel op je werk eens: wie besliste dit, en geldt die reden nog?",
+   "deep": "## Hoe het werkt\n\nVroeger was een marathon gewoon 'een lange loop van zo'n 40 kilometer'. De organisatoren tekenden een route die uitkwam: van een mooi vertrekpunt naar een stadion.\n\nIn Londen lag het vertrek bij het kasteel van Windsor en de aankomst voor de loge van de koning. De afstand daartussen werd precies opgemeten en opgeschreven. Later moest de atletiekbond één standaard kiezen, zodat tijden vergelijkbaar werden. Ze koos die van 1908. Zo werd een toevallige route een wereldwijde regel.\n\n## Een voorbeeld\n\nStel dat de eerste kerstloop in jouw dorp van de kerk tot de frituur ging. Iemand mat het: 4,37 kilometer. Vijftig jaar later lopen mensen in Japan een 'officiële' kerstloop van 4,37 kilometer.\n\nNiemand daar kent de frituur. Maar wie 4,4 loopt, krijgt geen erkende tijd. Zo hard kan een toeval worden zodra het in een reglement staat.\n\n## Wat onderzoek zegt\n\nVolgens de databank Olympedia was de afstand in Londen 26 mijl en 385 yard. De internationale atletiekbond nam die in 1921 over, en sinds de Spelen van 1924 loopt men ze altijd. In de verslagen van 1921 staat volgens historici geen reden.\n\nDe race van 1908 was ook om iets anders beroemd. De Italiaan Dorando Pietri kwam als eerste het stadion binnen, viel meermaals en werd over de streep geholpen. Hij werd gediskwalificeerd, maar was de held van de dag.\n\n## Nuance of misverstand\n\nJe hoort vaak dat het vertrek verlegd werd zodat de koninklijke kinderen vanuit hun kinderkamer konden kijken. Dat wordt veel verteld, maar de bronnen verschillen. Sommigen noemen het terras, anderen de kinderkamer.\n\nOok het verhaal van de Griekse boodschapper die van Marathon naar Athene rende en stierf, is wellicht een legende. De oudste geschiedschrijver, Herodotus, vermeldt die loop niet. Hij schrijft wel over een loper naar Sparta.\n\n## Wat je ermee doet\n\nLoop je zelf, dan kun je lachen met die laatste 2,195 kilometer. Lopers noemen ze vaak de zwaarste. Je hebt ze te danken aan een parcours van meer dan honderd jaar geleden.\n\nDe bredere les: veel standaarden zijn bevroren toevalligheden. Papierformaten, vergaderuren, schooltijden. Sommige zijn handig net omdat iedereen ze volgt, ook zonder goede reden. Vraag je dus eerst af of je een regel wilt veranderen, of alleen wilt begrijpen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van een ronde afstand naar een vreemde</text><path d=\"M35 130 C90 60 150 170 210 110 S300 90 325 120\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"></path><circle r=\"7\" fill=\"#ff6b9d\"><animateMotion path=\"M35 130 C90 60 150 170 210 110 S300 90 325 120\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><rect x=\"18\" y=\"132\" width=\"40\" height=\"26\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><path d=\"M18 132 L18 124 L26 124 L26 132 M34 132 L34 124 L42 124 L42 132 M50 132 L50 124 L58 124 L58 132\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"60\" y=\"175\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Windsor</text><ellipse cx=\"322\" cy=\"135\" rx=\"24\" ry=\"12\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></ellipse><text x=\"300\" y=\"175\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">koninklijke loge</text><text x=\"180\" y=\"60\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">42,195 km</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1908: route, 1921: regel</text></svg>",
+   "quiz": {
+    "q": "Waarop steunt de afstand van 42,195 kilometer?",
+    "o": [
+     "Op metingen in Griekenland",
+     "Op de olympische route van Londen in 1908",
+     "Op onderzoek naar uithouding"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Olympedia (via zoekuittreksel)",
+     "u": "https://www.olympedia.org/results/56369"
+    },
+    {
+     "t": "Olympics.com (via zoekuittreksel)",
+     "u": "https://www.olympics.com/ioc/news/olympic-marathon-innovations"
+    },
+    {
+     "t": "History.com (via zoekuittreksel)",
+     "u": "https://www.history.com/articles/why-is-a-marathon-26-2-miles"
+    }
+   ],
+   "date": "2026-12-30T05:51:05Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "AI las een verkoolde boekrol zonder ze te openen",
+   "body": "Toen de Vesuvius in 79 uitbarstte, verkoolden honderden boekrollen in Herculaneum. Openrollen maakt ze tot gruis. Onderzoekers scannen ze daarom met röntgenstralen en laten AI de inkt zoeken. In juni 2026 meldde het project Vesuvius Challenge dat de rol PHerc. 1667 van begin tot einde virtueel is uitgerold en gelezen.",
+   "take": "Gooi een beschadigde foto of harde schijf niet meteen weg. Bewaar ze droog: techniek van morgen kan soms meer redden.",
+   "deep": "## Hoe het werkt\n\nEen verkoolde rol ziet eruit als een stuk houtskool. Binnenin zitten tientallen flinterdunne lagen papyrus, tegen elkaar geplet.\n\nEerst maakt een krachtige röntgenscanner een 3D-beeld, zoals een CT-scan in het ziekenhuis. Dan zoekt software elke laag en strijkt die digitaal plat. Nu komt het moeilijkste: de inkt is ook koolstof en valt dus niet op. Een getraind model herkent wel minuscule verschillen in het oppervlak, waar ooit een pen passeerde. Punt voor punt verschijnen er letters.\n\n## Een voorbeeld\n\nLeg een krant in de regen, laat haar drogen en duw ze samen tot een prop. Bladeren lukt niet meer, dan scheurt alles.\n\nMaar stel dat je door de prop kunt kijken en in de computer elke bladzijde apart kunt gladstrijken. Je raakt het papier nooit aan. Dan hoef je enkel nog te raden waar de drukinkt zat, op zwart papier met zwarte letters.\n\n## Wat onderzoek zegt\n\nComputerwetenschapper Brent Seales van de universiteit van Kentucky werkte hier jarenlang aan. In 2023 begon de Vesuvius Challenge, een wedstrijd met prijzengeld. Youssef Nader, Luke Farritor en Julian Schilliger wonnen de grote prijs. Ze maakten passages leesbaar uit een filosofische tekst.\n\nOp 25 juni 2026 volgde het nieuws over PHerc. 1667: volledig virtueel uitgerold. Uit een tweede rol kwam tekst van de filosoof Philodemus, over de goden. Het project zegt al ruim 2,2 miljoen dollar aan prijzen te hebben uitgedeeld.\n\n## Nuance of misverstand\n\nAI 'leest' de tekst niet in de betekenis van begrijpen. Ze toont waar inkt zit. Kenners van oud-Grieks lezen de letters, vullen gaten aan en discussiëren over woorden.\n\nEr is ook een gevaar: een model kan letters zien die er niet zijn. Daarom controleren verschillende teams elkaar en staan data en code openbaar. De nieuwste resultaten staan in een voorpublicatie. En er blijven nog honderden rollen gesloten.\n\n## Wat je ermee doet\n\nTwee dingen om mee te nemen. Eén: iets onleesbaars is niet altijd verloren. Bewaar oude cassettes, dia's en brieven droog, donker en uit de hitte, en laat ze digitaliseren zolang er toestellen voor zijn.\n\nTwee: een open wedstrijd kan een vastgelopen probleem losmaken. Hier losten vooral studenten op waar experts op vastzaten. Heb jij iets waar je al maanden niet uit raakt, leg het dan eens voor aan iemand buiten je vak.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Openen zonder aan te raken</text><text x=\"65\" y=\"48\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">scan</text><circle cx=\"65\" cy=\"95\" r=\"34\" fill=\"rgba(0,0,0,0.35)\" stroke=\"#fff\" stroke-width=\"2\"></circle><path d=\"M65 95 m0 -4 a6 6 0 1 1 -6 6 a12 12 0 1 0 12 -14 a18 18 0 1 0 14 22 a24 24 0 1 0 -30 18\" fill=\"none\" stroke=\"#8ecbff\" stroke-width=\"2\"></path><path d=\"M22 65 L108 65\" fill=\"none\" stroke=\"#8ecbff\" stroke-width=\"3\"><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 62;0 0\" dur=\"4s\" repeatCount=\"indefinite\"/></path><path d=\"M125 95 l-8 -5 v10 Z\" fill=\"#fff\"/><text x=\"210\" y=\"48\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">platstrijken</text><path d=\"M140 95 C165 70 190 120 215 95 S260 95 270 95\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M282 95 l-8 -5 v10 Z\" fill=\"#fff\"/><text x=\"322\" y=\"48\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">inkt</text><g><text x=\"305\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Θ</text><animate attributeName=\"opacity\" values=\"1;1;0.35;0.35\" dur=\"5s\" begin=\"0s\" keyTimes=\"0.00;0.33;0.37;1.00\" repeatCount=\"indefinite\"/></g><g><text x=\"322\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Ε</text><animate attributeName=\"opacity\" values=\"0.35;0.35;1;1;0.35;0.35\" dur=\"5s\" begin=\"0s\" keyTimes=\"0.00;0.33;0.37;0.67;0.71;1.00\" repeatCount=\"indefinite\"/></g><g><text x=\"339\" y=\"100\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Ο</text><animate attributeName=\"opacity\" values=\"0.35;0.35;1;1\" dur=\"5s\" begin=\"0s\" keyTimes=\"0.00;0.67;0.71;1.00\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">inkt en papyrus zijn allebei koolstof</text><text x=\"180\" y=\"184\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">AI zoekt piepkleine verschillen</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">mensen lezen en vertalen daarna de tekst</text></svg>",
+   "quiz": {
+    "q": "Wat doet de AI precies?",
+    "o": [
+     "Ze vertaalt het Grieks foutloos",
+     "Ze rolt het papier open met een robot",
+     "Ze toont waar er inkt op de lagen zit"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Vesuvius Challenge (via zoekuittreksel)",
+     "u": "https://scrollprize.org/firstscroll"
+    },
+    {
+     "t": "Universiteit van Kentucky (via zoekuittreksel)",
+     "u": "https://uknow.uky.edu/research/day-herculaneum-scrolls-began-speaking-again"
+    },
+    {
+     "t": "Gizmodo (via zoekuittreksel)",
+     "u": "https://gizmodo.com/a-volcano-toasted-this-scroll-2000-years-ago-heres-how-scientists-read-it-without-ever-opening-it-2000803940"
+    }
+   ],
+   "date": "2026-12-30T05:51:05Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Studenten pompten met de hand, en intensieve zorg ontstond",
+   "body": "In 1952 trof polio Kopenhagen zwaar. Het ziekenhuis had amper beademingstoestellen, en van 31 zwaar zieke patiënten stierven er 27. Dokter Bjørn Ibsen stelde voor om lucht rechtstreeks in de longen te duwen, met een ballon. Ongeveer 1.500 studenten knepen om beurten, dag en nacht. De sterfte daalde sterk.",
+   "take": "Volg een cursus reanimatie bij het Rode Kruis. Ook nu begint redden vaak met iemands handen.",
+   "deep": "## Hoe het werkt\n\nPolio kan de zenuwen van de ademspieren uitschakelen. De longen zelf zijn gezond, maar niemand trekt er nog lucht in.\n\nDe ijzeren long loste dat op door de borstkas van buiten uit te zuigen. Ibsen, een anesthesist, kende een andere manier van tijdens operaties. Maak een opening in de luchtpijp, steek er een buisje in en duw lucht naar binnen. Slijm kun je dan ook wegzuigen. Er waren alleen geen machines voor. Dus kneep iemand in een rubberen ballon, urenlang, adem na adem.\n\n## Een voorbeeld\n\nStel je voor dat je op een kruk zit naast een meisje van twaalf dat je niet kent. Je knijpt. Zij kan niet praten, maar volgt je met haar ogen. Je leest een strip voor en knijpt.\n\nNa zes of acht uur neemt een medestudent je plaats in. Val je in slaap, dan stopt haar adem. Zo zaten er tientallen studenten tegelijk, wekenlang.\n\n## Wat onderzoek zegt\n\nVan augustus tot december werden zo'n 3.000 poliopatiënten opgenomen, vooral in het Blegdam-ziekenhuis. Ongeveer 1.250 van hen hadden verlammingen. Het ziekenhuis had bij het begin één ijzeren long en zes kleinere toestellen.\n\nDe twaalfjarige Vivi Ebert was de eerste die zo beademd werd. Volgens Smithsonian zakte de sterfte bij ernstige polio van 79 naar 17 procent. In totaal pompten studenten naar schatting 165.000 uur. In december 1953 opende Ibsen een afdeling waar zwaar zieke patiënten voortdurend bewaakt werden.\n\n## Nuance of misverstand\n\nOf dat echt 'de eerste intensive care ter wereld' was, daarover twisten historici. Elders bestonden al zalen voor patiënten na een operatie. Kopenhagen is wel een duidelijk keerpunt.\n\nDe sterftecijfers verschillen licht per bron, en de zorg verbeterde op meerdere punten tegelijk. Sinds de vaccins van de jaren vijftig en zestig is polio in Europa zo goed als verdwenen. In België is het zelfs het enige vaccin dat wettelijk verplicht is voor kinderen.\n\n## Wat je ermee doet\n\nEen beademingstoestel doet vandaag wat die studenten deden, met sensoren erbij. Denk daaraan als je het gesis op een ziekenhuisafdeling hoort.\n\nWil je zelf iets kunnen? Leer reanimeren. Het duurt een paar uur. En onthoud Ibsens aanpak: hij vond niets nieuws uit, maar bracht een oude techniek van de ene afdeling naar de andere. Vraag bij je volgende probleem eens hoe een ander vak het oplost.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een hand als ademspier</text><ellipse cx=\"70\" cy=\"105\" rx=\"34\" ry=\"24\" fill=\"rgba(255,209,102,0.3)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"rx\" values=\"34;22;34\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"ry\" values=\"24;17;24\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></ellipse><text x=\"70\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ballon</text><path d=\"M108 105 L215 105\" fill=\"none\" stroke=\"#8ecbff\" stroke-width=\"3\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M224 105 l-8 -5 v10 Z\" fill=\"#8ecbff\"/><text x=\"165\" y=\"92\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lucht</text><ellipse cx=\"255\" cy=\"110\" rx=\"20\" ry=\"38\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"rx\" values=\"17;23;17\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></ellipse><ellipse cx=\"303\" cy=\"110\" rx=\"20\" ry=\"38\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"rx\" values=\"17;23;17\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></ellipse><text x=\"280\" y=\"165\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">longen</text><text x=\"180\" y=\"188\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">sterfte: van 79% naar 17%</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1952, Kopenhagen, cijfers via Smithsonian</text></svg>",
+   "quiz": {
+    "q": "Wat was nieuw aan de aanpak van Ibsen?",
+    "o": [
+     "Hij duwde lucht in de longen via de luchtpijp",
+     "Hij gaf patiënten antibiotica",
+     "Hij gebruikte grotere ijzeren longen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "PubMed Central, overzicht (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1351016"
+    },
+    {
+     "t": "Smithsonian Magazine (via zoekuittreksel)",
+     "u": "https://www.smithsonianmag.com/innovation/how-polio-outbreak-copenhagen-led-to-invention-ventilator-180975045/"
+    },
+    {
+     "t": "WHYY (via zoekuittreksel)",
+     "u": "https://whyy.org/segments/how-one-doctors-risky-experiment-paved-the-way-for-modern-intensive-care"
+    }
+   ],
+   "date": "2026-12-30T05:51:05Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Eén koppige keurder hield een rampmedicijn tegen",
+   "body": "Thalidomide, bij ons bekend als Softenon, werd rond 1960 verkocht als slaapmiddel en tegen zwangerschapsmisselijkheid. Frances Kelsey van de Amerikaanse FDA vond het bewijs te mager en weigerde goedkeuring, ondanks druk van de producent. Wereldwijd werden meer dan 10.000 kinderen met zware afwijkingen geboren. In de VS telde men er 17.",
+   "take": "Zwanger, of wil je het worden? Overleg elk middel met je arts of apotheker, ook als je het zonder voorschrift koopt.",
+   "deep": "## Hoe het werkt\n\nEen zwangere vrouw deelt via de moederkoek veel stoffen met haar kind. In de eerste weken worden armen, benen en organen aangelegd. Verstoort een middel dat proces, dan is de schade blijvend.\n\nDe fabrikant had thalidomide getest en noemde het heel veilig. Maar niemand had goed gekeken naar zwangerschap. Kelsey las het dossier en zag verhalen in plaats van gegevens. Toen ze las over zenuwklachten bij volwassenen, stelde ze een extra vraag: wat doet het dan met een ongeboren kind?\n\n## Een voorbeeld\n\nEen keurder controleert een nieuwe brug. De aannemer zegt: in twintig landen rijden er al auto's over ons model. De keurder vraagt: hoe zwaar was de zwaarste vrachtwagen? Er volgt een stilte.\n\n'U houdt alles op', zegt de aannemer. De keurder tekent niet. Dat is geen pesterij. Dat is het moment waarop zijn beroep bestaansrecht heeft.\n\n## Wat onderzoek zegt\n\nKelsey was in 1960 nog maar net begonnen bij de FDA. Volgens de dienst diende producent Merrell de aanvraag meermaals opnieuw in, onder de naam Kevadon. Telkens vroeg ze meer bewijs. Eind 1961 werd in Europa het verband met de afwijkingen duidelijk.\n\nPresident Kennedy gaf haar in augustus 1962 een hoge onderscheiding. In oktober 1962 kwam er een nieuwe wet. Voortaan moesten producenten bewijzen dat een middel niet alleen veilig is, maar ook werkt.\n\n## Nuance of misverstand\n\nZeventien Amerikaanse kinderen is niet nul. Artsen hadden het middel daar al als proef uitgedeeld aan zo'n 20.000 patiënten, vaak zonder duidelijke uitleg.\n\nOok in België werden kinderen getroffen. En thalidomide bestaat nog: onder strenge voorwaarden helpt het bij onder meer een vorm van beenmergkanker. Hetzelfde molecuul kan dus een ramp zijn en een behandeling, naargelang wie het krijgt en hoe goed het bewaakt wordt.\n\n## Wat je ermee doet\n\nVoor jezelf: stop nooit op eigen houtje met een voorgeschreven middel omdat je zwanger bent. Bel wel meteen je arts. Voor de meeste middelen bestaat er een veilig advies.\n\nVoor je werk: gun iemand het recht om 'nog niet' te zeggen. Vraag bij een grote beslissing niet alleen wat er voor pleit, maar ook welke vraag nog niemand gesteld heeft. En is dat niet welkom, schrijf je twijfel dan toch op.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Geen bewijs, geen stempel</text><rect x=\"25\" y=\"70\" width=\"90\" height=\"60\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#8ecbff\" stroke-width=\"2\"></rect><text x=\"70\" y=\"97\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aanvraag</text><text x=\"70\" y=\"114\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Kevadon</text><path d=\"M120 88 L225 88\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><rect x=\"232\" y=\"60\" width=\"16\" height=\"80\" rx=\"6\" fill=\"rgba(255,107,157,0.45)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"240\" y=\"50\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">FDA</text><path d=\"M225 118 L120 118\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M122 118 l8 -5 v10 Z\" fill=\"#ff6b9d\"/><text x=\"172\" y=\"136\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">meer bewijs?</text><rect x=\"275\" y=\"75\" width=\"65\" height=\"50\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"stroke-opacity\" values=\"1;0.4;1\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"307\" y=\"104\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">publiek</text><text x=\"95\" y=\"170\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">wereld: 10.000+</text><text x=\"265\" y=\"170\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">VS: 17</text><text x=\"180\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">getroffen kinderen</text></svg>",
+   "quiz": {
+    "q": "Waarom keurde Kelsey het middel niet goed?",
+    "o": [
+     "Het was te duur",
+     "Het bewijs voor de veiligheid was onvoldoende",
+     "De verpakking klopte niet"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "FDA (via zoekuittreksel)",
+     "u": "https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy"
+    },
+    {
+     "t": "Embryo Project, Arizona State University (via zoekuittreksel)",
+     "u": "https://embryo.asu.edu/pages/us-regulatory-response-thalidomide-1950-2000"
+    },
+    {
+     "t": "Smithsonian Magazine (via zoekuittreksel)",
+     "u": "https://www.smithsonianmag.com/science-nature/woman-who-stood-between-america-and-epidemic-birth-defects-180963165/"
+    }
+   ],
+   "date": "2026-12-30T05:51:05Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Je eerste examen duurde één minuut",
+   "body": "Bijna elke baby krijgt vlak na de geboorte een score op tien. Anesthesiste Virginia Apgar stelde ze voor in 1952. Je kijkt naar vijf dingen: hartslag, ademhaling, spierspanning, reflexen en kleur. Elk krijgt 0, 1 of 2 punten. Zo ziet een team in één oogopslag of een kind meteen hulp nodig heeft.",
+   "take": "Moet je snel iets beoordelen? Kies vooraf vijf punten en geef elk 0, 1 of 2. Dat werkt beter dan een buikgevoel.",
+   "deep": "## Hoe het werkt\n\nVlak na een bevalling gebeurt er veel tegelijk. Vroeger keek iedereen vooral naar de moeder. Was de baby stil of blauw, dan was er geen afspraak over wat dat betekende.\n\nApgar maakte er vijf simpele vragen van. Klopt het hart, en sneller dan honderd keer per minuut? Ademt of huilt het kind? Bewegen de armpjes? Reageert het op een prikkel? Is de huid roze? Alles wat goed is, krijgt twee punten. Niemand heeft er een toestel voor nodig. En een vroedvrouw in Genk telt hetzelfde als een dokter in New York.\n\n## Een voorbeeld\n\nEen baby in Roeselare huilt luid en trappelt, maar heeft nog blauwe voetjes. Voor kleur krijgt hij één punt, voor de rest telkens twee. Samen negen.\n\nDat is heel gewoon. Bijna geen enkele baby haalt na één minuut een tien, want handen en voeten worden pas wat later roze. Ouders die een negen horen, hoeven dus niet te vragen waar het tiende punt gebleven is.\n\n## Wat onderzoek zegt\n\nApgar was professor anesthesie aan Columbia University. Ze toonde haar systeem in 1952 aan vakgenoten en publiceerde het in 1953. Eerst was de score bedoeld voor één minuut na de geboorte. Een tweede meting na vijf minuten kwam er later standaard bij.\n\nDe Amerikaanse medische bibliotheek NLM bewaart haar archief. Daar staat de bekende uitspraak dat elke baby in een modern ziekenhuis eerst bekeken wordt door de ogen van Virginia Apgar. Pas in 1962 maakten anderen van haar naam een geheugensteun: Appearance, Pulse, Grimace, Activity, Respiration.\n\n## Nuance of misverstand\n\nDe score voorspelt niet hoe slim of gezond je later wordt. Ze is gemaakt om nu te beslissen: extra hulp of niet. Een lage score na één minuut herstelt vaak snel. Te vroeg geboren baby's scoren lager omdat ze nog niet rijp zijn.\n\nDe kleur beoordelen is ook lastiger bij een donkere huid. Artsen kijken dan naar de mond en de handpalmen, en gebruiken vaak een zuurstofmeter.\n\n## Wat je ermee doet\n\nHet geniale zit niet in de vijf punten, maar in de afspraak. Iedereen kijkt naar hetzelfde, op hetzelfde moment. Dat kun je kopiëren.\n\nBeoordeel je kandidaten, huurhuizen of offertes, bepaal dan vooraf vijf criteria en geef 0, 1 of 2. Vul de score in voor je met anderen praat. En ben je benieuwd naar je eigen cijfer? Kijk eens in je oude kindboekje. Vaak staat het er nog in.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Vijf vragen, telkens nul, één of twee</text><g><rect x=\"14\" y=\"55\" width=\"60\" height=\"62\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"44\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hartslag</text><text x=\"44\" y=\"104\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2</text><animate attributeName=\"opacity\" values=\"1;1;0.35;0.35\" dur=\"8.0s\" begin=\"0s\" keyTimes=\"0.00;0.20;0.24;1.00\" repeatCount=\"indefinite\"/></g><g><rect x=\"82\" y=\"55\" width=\"60\" height=\"62\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#8ecbff\" stroke-width=\"2\"></rect><text x=\"112\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">adem</text><text x=\"112\" y=\"104\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2</text><animate attributeName=\"opacity\" values=\"0.35;0.35;1;1;0.35;0.35\" dur=\"8.0s\" begin=\"0s\" keyTimes=\"0.00;0.20;0.24;0.40;0.44;1.00\" repeatCount=\"indefinite\"/></g><g><rect x=\"150\" y=\"55\" width=\"60\" height=\"62\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"180\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">spieren</text><text x=\"180\" y=\"104\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2</text><animate attributeName=\"opacity\" values=\"0.35;0.35;1;1;0.35;0.35\" dur=\"8.0s\" begin=\"0s\" keyTimes=\"0.00;0.40;0.44;0.60;0.64;1.00\" repeatCount=\"indefinite\"/></g><g><rect x=\"218\" y=\"55\" width=\"60\" height=\"62\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"248\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">reflex</text><text x=\"248\" y=\"104\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">2</text><animate attributeName=\"opacity\" values=\"0.35;0.35;1;1;0.35;0.35\" dur=\"8.0s\" begin=\"0s\" keyTimes=\"0.00;0.60;0.64;0.80;0.84;1.00\" repeatCount=\"indefinite\"/></g><g><rect x=\"286\" y=\"55\" width=\"60\" height=\"62\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"316\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">kleur</text><text x=\"316\" y=\"104\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">1</text><animate attributeName=\"opacity\" values=\"0.35;0.35;1;1\" dur=\"8.0s\" begin=\"0s\" keyTimes=\"0.00;0.80;0.84;1.00\" repeatCount=\"indefinite\"/></g><rect x=\"60\" y=\"145\" width=\"240\" height=\"20\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"60\" y=\"145\" width=\"216\" height=\"20\" rx=\"6\" fill=\"rgba(6,214,160,0.4)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"width\" values=\"0;216;216\" dur=\"8s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"180\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">9 op 10</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">blauwe voetjes kosten vaak een punt, dat is gewoon</text></svg>",
+   "quiz": {
+    "q": "Waarvoor dient de score?",
+    "o": [
+     "Om te voorspellen hoe slim een kind wordt",
+     "Om de geboortedatum te bepalen",
+     "Om te zien of een baby nu hulp nodig heeft"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "National Library of Medicine (via zoekuittreksel)",
+     "u": "https://profiles.nlm.nih.gov/spotlight/cp/feature/biographical"
+    },
+    {
+     "t": "NewYork-Presbyterian (via zoekuittreksel)",
+     "u": "https://www.nyp.org/healthmatters/apgar-score"
+    },
+    {
+     "t": "Embryo Project (via zoekuittreksel)",
+     "u": "https://embryo.asu.edu/pages/virginia-apgar-1909-1974"
+    }
+   ],
+   "date": "2026-12-30T05:51:05Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Een knijper op je vinger leest zuurstof met licht",
+   "body": "Bloed met veel zuurstof is helderrood, bloed met weinig donkerder. Een saturatiemeter schijnt twee kleuren licht door je vinger en meet wat erdoor komt. De Japanse ingenieur Takuo Aoyagi toonde in 1974 hoe je enkel het kloppende bloed eruit haalt. Bij een donkere huid meet het toestel soms te hoog.",
+   "take": "Meet je thuis je zuurstof? Doe het met warme handen, zonder nagellak, en kijk ook naar hoe iemand zich voelt.",
+   "deep": "## Hoe het werkt\n\nIn je bloed vervoert hemoglobine de zuurstof. Met zuurstof erop neemt het vooral infrarood licht op, zonder zuurstof vooral rood licht. Vergelijk je die twee, dan kun je de verhouding schatten.\n\nHet probleem: licht wordt ook tegengehouden door huid, bot en nagel. Aoyagi zag dat het signaal een heel klein beetje klopt met je hartslag. Alleen het verse slagaderlijke bloed verandert bij elke slag. Trek je het vaste deel af, dan blijft precies het bloed over dat je wilt meten. Zo werd een storing de oplossing.\n\n## Een voorbeeld\n\nJe staat op een lawaaierige kermis in Tielt en iemand roept je. Je hoort hem niet boven de botsauto's. Maar zwaait hij met een lamp, dan pik je hem er zo uit, want de rest van de lichten staat stil.\n\nJe hartslag is die zwaaiende lamp. Al het andere in je vinger staat stil.\n\n## Wat onderzoek zegt\n\nAoyagi werkte bij het bedrijf Nihon Kohden en stelde zijn vondst in 1974 voor op een congres in Osaka. Een ander Japans bedrijf, Minolta, bracht in 1977 een model voor de vingertop uit. Vandaag hangt er bij bijna elke operatie een saturatiemeter aan.\n\nIn 2020 vergeleken Michael Sjoding en collega's in The New England Journal of Medicine de meter met echte bloedafnames. Bij zwarte patiënten miste het toestel een verborgen zuurstoftekort bijna drie keer zo vaak als bij witte patiënten.\n\n## Nuance of misverstand\n\nDat komt omdat pigment ook licht opneemt en toestellen vooral op lichte huid getest werden. De studie gebruikte wel de geregistreerde afkomst en niet de gemeten huidskleur. Toch is de waarschuwing ernstig genomen.\n\nOok koude vingers, beweging en nagellak storen. En bij koolmonoxidevergiftiging kan de meter een perfecte waarde tonen terwijl iemand stikt. Hij ziet het verschil tussen koolmonoxide en zuurstof niet.\n\n## Wat je ermee doet\n\nEen smartwatch of goedkope vingermeter is een hulpmiddel, geen dokter. Kijk naar de trend, niet naar één cijfer. Is iemand kortademig, suf of blauw rond de lippen, bel dan 112, wat het schermpje ook zegt.\n\nDe les van Aoyagi werkt breder. Heb je last van ruis, kijk dan of er een patroon in zit. Klachten die altijd op maandag komen, vertellen je meer dan het gemiddelde van de week.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Twee kleuren licht, één kloppend signaal</text><rect x=\"40\" y=\"42\" width=\"20\" height=\"14\" rx=\"6\" fill=\"#ff6b9d\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><rect x=\"72\" y=\"42\" width=\"20\" height=\"14\" rx=\"6\" fill=\"rgba(255,255,255,0.4)\" stroke=\"#fff\" stroke-width=\"2\"></rect><path d=\"M50 58 L50 140\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M82 58 L82 140\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"1.5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><rect x=\"20\" y=\"80\" width=\"110\" height=\"36\" rx=\"18\" fill=\"rgba(255,209,102,0.3)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"160\" y=\"102\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vinger</text><rect x=\"38\" y=\"142\" width=\"56\" height=\"14\" rx=\"6\" fill=\"#06d6a0\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"66\" y=\"174\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sensor</text><text x=\"155\" y=\"54\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rood + infrarood</text><path d=\"M195 120 L215 120 L222 95 L230 135 L238 120 L260 120 L267 95 L275 135 L283 120 L305 120 L312 95 L320 135 L328 120 L345 120\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M195 120 L215 120 L222 95 L230 135 L238 120 L260 120 L267 95 L275 135 L283 120 L305 120 L312 95 L320 135 L328 120 L345 120\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"270\" y=\"160\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alleen dit klopt</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">huid en bot staan stil, vers bloed niet</text></svg>",
+   "quiz": {
+    "q": "Hoe weet het toestel wat slagaderlijk bloed is?",
+    "o": [
+     "Alleen dat deel klopt mee met je hartslag",
+     "Het prikt heel fijn in de huid",
+     "Het meet de temperatuur"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "IEEE Spectrum (via zoekuittreksel)",
+     "u": "https://spectrum.ieee.org/news-from-around-ieee/the-institute/ieee-member-news/takuo-aoyagi-inventor-of-the-pulse-oximeter-dies-at-age-84"
+    },
+    {
+     "t": "PubMed Central, overzicht 2024 (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11330276"
+    },
+    {
+     "t": "PubMed Central, Sjoding 2020 (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808260"
+    }
+   ],
+   "date": "2026-12-30T05:51:05Z"
+  },
+  {
+   "cat": "gezondheid",
+   "title": "Pompelmoes kan je medicijn plots veel sterker maken",
+   "body": "Een onderzoeker gaf proefpersonen pompelmoessap om de smaak van alcohol te verbergen. Hun bloeddrukmiddel werd onverwacht veel sterker. Pompelmoes schakelt in je darm een enzym uit dat medicijnen afbreekt. Volgens een overzicht uit 2013 kan het met meer dan 85 middelen reageren, waarvan 43 mogelijk ernstig.",
+   "take": "Neem je dagelijks medicatie? Zoek 'pompelmoes' of 'grapefruit' in de bijsluiter, of vraag het aan je apotheker.",
+   "deep": "## Hoe het werkt\n\nIn je darmwand zit het enzym CYP3A4. Dat breekt vreemde stoffen af, nog voor ze in je bloed komen. Bij sommige medicijnen verdwijnt zo het grootste deel. De fabrikant weet dat en stemt de dosis erop af.\n\nPompelmoes bevat stoffen met de naam furanocoumarines. Die zetten het enzym definitief buiten werking. Je lichaam moet eerst nieuw enzym maken, en dat duurt een dag of langer. Intussen komt er veel meer van je pil in je bloed. Je nam één tablet, maar je lichaam merkt er meerdere.\n\n## Een voorbeeld\n\nEen portier bij een discotheek in Gent laat normaal één op de zeven mensen binnen. De zaal is daarop berekend. Dan stuurt iemand de portier naar huis.\n\nDe rij is niet langer geworden. Toch zit de zaal overvol. Zo gaat het met een middel waarvan normaal maar 15 procent door de darm raakt, zoals felodipine. En sap om acht uur stuurt de portier ook 's avonds nog weg.\n\n## Wat onderzoek zegt\n\nDavid Bailey ontdekte het bij toeval, tijdens een proef over alcohol en felodipine. De eerste publicatie dateert van 1989. In 2013 vatte hij met collega's de kennis samen in het Canadese artsenblad CMAJ.\n\nEén hele pompelmoes of 200 milliliter sap kan al genoeg zijn. Bij de cholesterolpil simvastatine leverde een glas per dag, drie dagen lang, een blootstelling op van 330 procent, vergeleken met water.\n\n## Nuance of misverstand\n\nNiet elk middel reageert, ook niet binnen dezelfde familie. Sommige cholesterolpillen hebben er bijvoorbeeld nauwelijks last van. In hetzelfde vakblad schreven twee andere onderzoekers dat de lijst vooral mogelijke risico's toont. Bewezen ongelukken zijn zeldzaam.\n\nGewone sinaasappels geven dit probleem niet. Bittere sinaasappels, zoals in marmelade, en pomelo kunnen het wel. In Vlaanderen zeggen we vaak pompelmoes tegen wat in de winkel grapefruit heet.\n\n## Wat je ermee doet\n\nNeem je niets in, dan is pompelmoes gewoon gezond fruit. Neem je wel medicatie, stop dan niet zelf met je pillen. Laat liever de pompelmoes staan tot je het hebt nagevraagd.\n\nJe apotheker heeft je medicatielijst en ziet het in enkele seconden. Vraag meteen ook naar sint-janskruid. Dat doet vaak het omgekeerde: het laat je lichaam medicijnen sneller afbreken, waardoor ze te zwak werken. 'Natuurlijk' is dus niet hetzelfde als 'zonder effect'.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zonder portier raakt er te veel binnen</text><text x=\"90\" y=\"45\" fill=\"#8ecbff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met water</text><text x=\"270\" y=\"45\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met pompelmoes</text><path d=\"M20 115 L160 115 M200 115 L340 115\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"></path><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M40 60 L40 108\" dur=\"3s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M65 60 L65 108\" dur=\"3s\" begin=\"0.4s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M90 60 L90 108\" dur=\"3s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M115 60 L115 108\" dur=\"3s\" begin=\"1.2s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M140 60 L140 165\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M220 60 L220 165\" dur=\"3s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M245 60 L245 165\" dur=\"3s\" begin=\"0.4s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M270 60 L270 165\" dur=\"3s\" begin=\"0.8s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M295 60 L295 165\" dur=\"3s\" begin=\"1.2s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ffd166\"><animateMotion path=\"M320 60 L320 165\" dur=\"3s\" begin=\"1.6s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"132\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">enzym breekt af</text><text x=\"90\" y=\"184\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bloed: gewone dosis</text><text x=\"270\" y=\"184\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bloed: veel meer</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de witte lijn is je darmwand</text></svg>",
+   "quiz": {
+    "q": "Wat doet pompelmoes met het enzym CYP3A4?",
+    "o": [
+     "Het maakt er extra van",
+     "Het schakelt het uit",
+     "Niets, het werkt op de maag"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "CMAJ 2013 (via zoekuittreksel)",
+     "u": "https://www.cmaj.ca/content/185/4/309"
+    },
+    {
+     "t": "PubMed Central (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3589309"
+    },
+    {
+     "t": "CMAJ, reactie (via zoekuittreksel)",
+     "u": "https://cmaj.ca/content/cmaj/185/6/507.1.full-text.pdf"
+    }
+   ],
+   "date": "2026-12-30T05:51:05Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Waarom baby’s overal ter wereld iets als mama zeggen",
+   "body": "Mama, mamá, mãe: het woord klinkt in talloze talen gelijk, ook als die geen familie zijn. Baby's maken klanken als m, p en b het makkelijkst: gewoon je lippen sluiten. Ouders horen er dan hun eigen naam in. In het Georgisch loopt het grappig anders: daar betekent 'mama' vader.",
+   "take": "Brabbelt je kleintje? Herhaal de klank en wijs aan wat je bedoelt. Zo krijgt ze stilaan betekenis.",
+   "deep": "## Hoe het werkt\n\nEen baby oefent eerst met wat makkelijk is. Mond open geeft een a. Lippen dicht en weer open geeft ma, pa of ba. Achter elkaar wordt dat mamama.\n\nDe baby bedoelt nog niemand. Maar er staat een ouder bij die dolblij is en zegt: 'Ja, mama!' Dat gebeurt tientallen keren per dag. Zo leert het kind welke klank bij wie hoort. Het woord komt dus van twee kanten: de baby levert de klank, de ouder de betekenis. Omdat baby's overal dezelfde mond hebben, komt overal ongeveer hetzelfde uit.\n\n## Een voorbeeld\n\nIn een woonkamer in Sint-Niklaas zegt een kind van negen maanden 'bababa'. Papa roept triomfantelijk dat hij het eerste woordje is. Mama is ervan overtuigd dat ze gisteren al 'mama' hoorde.\n\nAllebei hebben ze ongelijk én gelijk. Het was nog geen woord. Maar door hun enthousiasme wordt het er wel een. Tegen de eerste verjaardag klopt het vaak echt.\n\n## Wat onderzoek zegt\n\nTaalkundige Roman Jakobson schreef er in 1962 een beroemd stuk over: 'Why Mama and Papa?'. Hij dacht dat de m ontstaat doordat een drinkende baby alleen door de neus kan neuriën.\n\nIn 2023 onderzochten Passmore en collega's 3.068 woorden voor ouders in 1.022 talen. Vergelijkbare klanken doken inderdaad vaak op. Maar de m hoorde niet duidelijk vaker bij moeders dan bij vaders. Het is dus een neiging, geen wet.\n\n## Nuance of misverstand\n\nDaarom is Georgisch zo'n mooi voorbeeld: vader is er 'mama' en moeder 'deda'. De makkelijke klanken zijn er dezelfde, de rollen zijn omgedraaid.\n\nTrek er ook geen conclusie uit over een oertaal. Omdat mama telkens opnieuw kan ontstaan, bewijst de gelijkenis geen verwantschap. Taalkundigen kijken daarvoor naar regelmatige klankverschuivingen in gewone woorden, zoals pater en vader.\n\n## Wat je ermee doet\n\nJe hoeft een baby niets aan te leren met kaartjes. Praat, wacht en reageer op de klanken die komen. Die heen-en-weerbeurten zijn het nuttigst.\n\nThuis twee talen? Geen probleem. Een kind kan mama en papa in beide talen leren en ze later uit elkaar houden. En ben je grootouder: probeer eens welke klank je kleinkind makkelijk maakt. Veel koosnamen voor opa en oma zijn zo ontstaan.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De baby geeft de klank, jij de betekenis</text><circle cx=\"80\" cy=\"95\" r=\"34\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><circle cx=\"69\" cy=\"88\" r=\"3\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"91\" cy=\"88\" r=\"3\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"2\"></circle><ellipse cx=\"80\" cy=\"108\" rx=\"10\" ry=\"4\" fill=\"rgba(255,107,157,0.5)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"ry\" values=\"1;7;1;7;1\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></ellipse><text x=\"80\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lippen dicht, open</text><path d=\"M120 82 L225 82\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"172\" y=\"72\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ma-ma-ma</text><path d=\"M225 110 L120 110\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"172\" y=\"130\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">ja, mama!</text><circle cx=\"270\" cy=\"95\" r=\"38\" fill=\"rgba(6,214,160,0.2)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><circle cx=\"258\" cy=\"88\" r=\"3\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"282\" cy=\"88\" r=\"3\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"2\"></circle><path d=\"M256 106 Q270 120 284 106\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"270\" y=\"150\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">blije ouder</text><text x=\"180\" y=\"184\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Georgisch: mama = vader, deda = moeder</text></svg>",
+   "quiz": {
+    "q": "Waarom lijken woorden voor ouders wereldwijd op elkaar?",
+    "o": [
+     "Alle talen stammen van het Latijn",
+     "Televisie verspreidde ze",
+     "Baby's maken overal dezelfde makkelijke klanken"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Psychology Today (via zoekuittreksel)",
+     "u": "https://www.psychologytoday.com/us/blog/language-in-the-wild/202405/mama-the-name-that-started-it-all"
+    },
+    {
+     "t": "Dictionary.com (via zoekuittreksel)",
+     "u": "https://www.dictionary.com/articles/mama"
+    },
+    {
+     "t": "Wiktionary, Kartveelse woordenlijst (via zoekuittreksel)",
+     "u": "https://en.wiktionary.org/wiki/Appendix:Swadesh_lists_for_Kartvelian_languages"
+    }
+   ],
+   "date": "2026-12-30T05:51:05Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Dit schrift werd alleen door vrouwen geschreven",
+   "body": "In Jiangyong, in de Chinese provincie Hunan, gebruikten vrouwen eeuwenlang hun eigen schrift: Nüshu. Meisjes mochten zelden naar school, dus leerden ze het van elkaar. Elk teken staat voor een klank, niet voor een idee zoals bij gewone Chinese tekens. De laatste vrouw die er vlot mee opgroeide, Yang Huanyi, stierf in 2004.",
+   "take": "Schrijf iemand deze week een brief met de hand. Het hoeft niet lang te zijn, wel echt voor die ene persoon.",
+   "deep": "## Hoe het werkt\n\nGewoon Chinees schrift heeft duizenden tekens, elk met een betekenis. Dat leren kost jaren school. Die school was er voor jongens.\n\nNüshu is veel zuiniger. De tekens zijn afgeleid van Chinese karakters, maar dunner en schuiner. Elk teken staat voor een lettergreep in het plaatselijke dialect. Schrijf je de klanken op, dan staat er wat je zegt. Met enkele honderden tekens kom je al ver. Moeders, tantes en vriendinnen gaven het door, op papier, op waaiers en in borduurwerk.\n\n## Een voorbeeld\n\nJe zus trouwt en verhuist naar een dorp drie dagen verder. Er is geen telefoon en je ziet haar misschien nooit meer. Je borduurt daarom een doekje met je verhaal erop, in tekens die haar nieuwe schoonfamilie niet kan lezen.\n\nZo'n verbondenheid tussen gezworen zussen speelde een grote rol. In veel teksten gaat het over afscheid, verdriet en heimwee, vaak op rijm om te zingen.\n\n## Wat onderzoek zegt\n\nDe precieze ouderdom is onbekend, want vaak werden de teksten mee verbrand of begraven met hun eigenares. Weinig oude stukken bleven bewaard.\n\nOnderzoekers kregen er pas in de twintigste eeuw oog voor. Yang Huanyi overleed op 20 september 2004, volgens de bronnen ergens tussen 96 en 98 jaar oud. De streek kreeg een museum en stelde officiële doorgevers aan. Volgens persbureau AP leren jonge Chinese vrouwen het vandaag opnieuw.\n\n## Nuance of misverstand\n\nJe leest vaak 'geheimschrift'. Dat is wat romantisch. Mannen wisten meestal dat het bestond, maar vonden het onbelangrijk en konden het niet lezen. Ook hoorden mannen de liederen wel.\n\nHet was evenmin een aparte taal. Het schreef het dialect op dat iedereen er sprak. En vandaag wordt het ook verkocht aan toeristen, wat sommige kenners jammer vinden. Zonder die aandacht was het misschien helemaal verdwenen.\n\n## Wat je ermee doet\n\nZoek online een afbeelding van Nüshu: de ranke, schuine lijntjes zijn meteen herkenbaar. Sinds 2017 zitten de tekens zelfs in Unicode, de lijst waarmee je telefoon letters toont.\n\nDenk ook even aan wat bij ons verloren gaat. Recepten, bijnamen, liedjes van je grootmoeder staan zelden in een archief. Neem één gesprek op met je telefoon. Dat is het Nüshu van je eigen familie.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van vrouw tot vrouw doorgegeven</text><circle cx=\"55\" cy=\"75\" r=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle><text x=\"55\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">moeder</text><circle cx=\"138\" cy=\"75\" r=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><text x=\"138\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">dochter</text><circle cx=\"221\" cy=\"75\" r=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#06d6a0\" stroke-width=\"2\"></circle><text x=\"221\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vriendin</text><circle cx=\"304\" cy=\"75\" r=\"20\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#8ecbff\" stroke-width=\"2\"></circle><text x=\"304\" y=\"112\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nicht</text><path d=\"M78 75 L114 75\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M161 75 L197 75\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M244 75 L280 75\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-dasharray=\"7 5\"><animate attributeName=\"stroke-dashoffset\" values=\"24;0\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><g><path d=\"M90 135 L80 180 M84 150 L104 142 M100 140 L94 178\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2.5\"></path><animate attributeName=\"opacity\" values=\"1;1;0.35;0.35\" dur=\"6.4s\" begin=\"0s\" keyTimes=\"0.00;0.25;0.29;1.00\" repeatCount=\"indefinite\"/></g><g><path d=\"M140 135 L130 180 M134 150 L154 142 M150 140 L144 178\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2.5\"></path><animate attributeName=\"opacity\" values=\"0.35;0.35;1;1;0.35;0.35\" dur=\"6.4s\" begin=\"0s\" keyTimes=\"0.00;0.25;0.29;0.50;0.54;1.00\" repeatCount=\"indefinite\"/></g><g><path d=\"M190 135 L180 180 M184 150 L204 142 M200 140 L194 178\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2.5\"></path><animate attributeName=\"opacity\" values=\"0.35;0.35;1;1;0.35;0.35\" dur=\"6.4s\" begin=\"0s\" keyTimes=\"0.00;0.50;0.54;0.75;0.79;1.00\" repeatCount=\"indefinite\"/></g><g><path d=\"M240 135 L230 180 M234 150 L254 142 M250 140 L244 178\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2.5\"></path><animate attributeName=\"opacity\" values=\"0.35;0.35;1;1\" dur=\"6.4s\" begin=\"0s\" keyTimes=\"0.00;0.75;0.79;1.00\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">elk teken is een klank (tekens hier verzonnen)</text></svg>",
+   "quiz": {
+    "q": "Waarin verschilt Nüshu van gewoon Chinees schrift?",
+    "o": [
+     "Elk teken staat voor een klank",
+     "Het heeft meer tekens",
+     "Het werd alleen gedrukt"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Omniglot (via zoekuittreksel)",
+     "u": "https://omniglot.com/writing/nushu.htm"
+    },
+    {
+     "t": "AP, via ABC News (via zoekuittreksel)",
+     "u": "https://abcnews.go.com/Lifestyle/wireStory/centuries-secret-script-called-nshu-empowering-young-chinese-112427442"
+    },
+    {
+     "t": "Tate Papers (via zoekuittreksel)",
+     "u": "https://www.tate.org.uk/research/tate-papers/tate-papers-no37-mother-lines/nushu-and-the-quiet-transmission-of-memory"
+    }
+   ],
+   "date": "2026-12-30T05:51:05Z"
+  },
+  {
+   "cat": "taal",
+   "title": "Een jongetje groeide op als enige Hebreeuwse moedertaalspreker",
+   "body": "Hebreeuws werd eeuwenlang gelezen en gebeden, maar niet meer aan de keukentafel gesproken. In 1882 kreeg Eliezer Ben-Yehuda in Jeruzalem een zoon. Hij besliste dat het kind enkel Hebreeuws zou horen. Itamar geldt als de eerste moedertaalspreker in moderne tijden. Zijn vader bedacht ontbrekende woorden en begon een enorm woordenboek.",
+   "take": "Wil je thuis een taal doorgeven? Kies een vast moment of een vaste persoon, zoals: met oma altijd Italiaans.",
+   "deep": "## Hoe het werkt\n\nEen taal leeft als kinderen ze van hun ouders leren. Hebreeuws miste dat al zo'n 1.700 jaar. Geleerden schreven het wel, en handelaars uit verschillende landen gebruikten het soms onder elkaar.\n\nBen-Yehuda wilde dat joden uit de hele wereld opnieuw één dagelijkse taal deelden. Daar waren twee dingen voor nodig: kinderen die het vanzelf spraken, en woorden voor gewone dingen. De Bijbel heeft geen woord voor woordenboek of fiets. Hij haalde oude stammen op en maakte er nieuwe woorden mee.\n\n## Een voorbeeld\n\nBeeld je in dat jij je baby in het Latijn opvoedt. 'Eet je pap' lukt nog. Maar hoe zeg je luier, trein of gsm? Je moet het ter plekke verzinnen.\n\nEn op het speelplein verstaat niemand je kind. Zo eenzaam was het voor de kleine Itamar in het begin. Pas toen scholen de taal overnamen, kreeg hij gesprekspartners.\n\n## Wat onderzoek zegt\n\nItamar werd geboren als Ben-Zion Ben-Yehuda en noemde zich later Itamar Ben-Avi. Hij werd journalist. Zijn vader zou bezoekers die geen Hebreeuws spraken bij hem weggehouden hebben.\n\nHet eerste deel van het woordenboek verscheen in 1908. Eliezer stierf in 1922, en zijn vrouw Hemda en een zoon werkten verder. Het laatste deel kwam pas uit in 1958. Vandaag spreken miljoenen mensen Hebreeuws in het dagelijks leven. Taalkundigen noemen het een zeldzaam geval.\n\n## Nuance of misverstand\n\nEén man bracht de taal niet alleen terug. Leraren, kleuterjuffen en migranten deden het echte werk, want zij hadden een gemeenschappelijke taal nodig. Dat maakt het verhaal minder romantisch, maar logischer.\n\nOok bestaat er discussie over hoe 'oud' modern Hebreeuws is. Klank en zinsbouw kregen veel mee van Jiddisch en andere talen. En niet al zijn nieuwe woorden sloegen aan. Sprekers kozen zelf wat bleef.\n\n## Wat je ermee doet\n\nDezelfde regel geldt voor dialect en voor een tweede taal thuis: ze overleeft als ze ergens de gewoonste keuze is. Eén uurtje les per week volstaat zelden.\n\nKoppel de taal daarom aan een persoon, een plaats of een activiteit. Lees het bedverhaaltje in die taal, of kook er samen in. Verbeter niet elke fout, maar herhaal de zin gewoon juist. En mis je een woord, verzin er dan samen een.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van leestaal terug naar spreektaal</text><path d=\"M25 130 L335 130\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"65\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">oudheid</text><text x=\"180\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">eeuwen gebed en boek</text><text x=\"300\" y=\"152\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nu</text><path d=\"M30 70 C70 70 80 122 110 122 L235 122 C265 122 275 75 330 65\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\"></path><circle r=\"6\" fill=\"#ff6b9d\"><animateMotion path=\"M30 70 C70 70 80 122 110 122 L235 122 C265 122 275 75 330 65\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"247\" cy=\"120\" r=\"7\" fill=\"#ffd166\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"6;10;6\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"222\" y=\"108\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"12\" text-anchor=\"middle\">1882</text><text x=\"70\" y=\"58\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gesproken</text><text x=\"295\" y=\"52\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">miljoenen sprekers</text><rect x=\"65\" y=\"168\" width=\"230\" height=\"24\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"180\" y=\"184\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nieuwe woorden uit oude stammen</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">groen: hoeveel mensen het thuis spreken (schematisch)</text></svg>",
+   "quiz": {
+    "q": "Wat was nodig om de taal weer levend te maken?",
+    "o": [
+     "Een koninklijk bevel",
+     "Kinderen die ze thuis leerden en woorden voor alledaagse dingen",
+     "Een nieuw alfabet"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Academie voor de Hebreeuwse Taal (via zoekuittreksel)",
+     "u": "https://hebrew-academy.org.il/wp-content/uploads/BY-UNESCO.pdf"
+    },
+    {
+     "t": "Wikipedia, Itamar Ben-Avi (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Itamar_Ben-Avi"
+    },
+    {
+     "t": "Jewish Virtual Library (via zoekuittreksel)",
+     "u": "https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0003_0_02570.html"
+    }
+   ],
+   "date": "2026-12-30T05:51:05Z"
   }
  ],
  "dives": []
