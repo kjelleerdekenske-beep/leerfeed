@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:41:20Z",
+ "updated": "2027-01-01T05:44:30Z",
  "cards": [
   {
    "cat": "tech",
@@ -280,6 +280,286 @@
     }
    ],
    "date": "2027-01-01T05:41:20Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Stenen die vanzelf over een woestijnmeer schuiven",
+   "body": "Op een droog meer in Death Valley liggen stenen met lange sporen achter zich, alsof iemand ze versleept heeft. Pas in de winter van 2013 zagen onderzoekers hoe het gaat. Flinterdun ijs van 3 tot 6 millimeter breekt in grote platen, en een zachte wind duwt die tegen de stenen. Snelheid: 2 tot 5 meter per minuut.",
+   "take": "Lijkt iets onmogelijk? Zoek naar een zeldzame combinatie van gewone omstandigheden in plaats van één grote kracht.",
+   "deep": "## Hoe het werkt\n\nEerst moet er water op de vlakte staan, een paar centimeter. 's Nachts bevriest de bovenlaag tot een dun vel, zo dun als een ruit. In de ochtendzon breekt dat vel in platen van soms tientallen meters.\n\nEen plaat is dun maar heel breed, dus de wind en het stromende water krijgen er veel vat op. De plaat drijft tegen de steen en duwt hem over de gladde modder. Daarna droogt alles op en blijft enkel het spoor over.\n\n## Een voorbeeld\n\nLeg een zwaar boek op een natte keukenvloer en blaas ertegen. Er gebeurt niets. Zet er nu een groot stuk karton tegen en laat een ventilator op dat karton blazen. De kans is groot dat het boek begint te schuiven.\n\nJe hebt geen sterkere wind nodig, wel een groter zeil en een gladde ondergrond. Het ijs is dat karton, de modder is de natte vloer.\n\n## Wat onderzoek zegt\n\nRichard Norris en zijn neef James plaatsten stenen met gps op de vlakte, naast een weerstation en camera's. In december 2013 zagen ze de stenen met eigen ogen bewegen. De studie verscheen in 2014 in PLOS ONE.\n\nDe wind was licht, ongeveer 3 tot 5 meter per seconde. Zonder ijs had je voor een steen van drie kilo meer dan 50 meter per seconde nodig, en dat is orkaankracht.\n\n## Nuance of misverstand\n\nLang dacht men aan stormwind, of aan dik ijs dat de stenen optilt. Dat laatste kan hier niet: het ijs is te dun om grote stenen vast te pakken. Ook magnetisme en grappenmakers zijn ooit genoemd.\n\nHelemaal klaar is het verhaal niet. De allergrootste rotsblokken zagen de onderzoekers niet bewegen. En misschien gebeurt het nu minder vaak dan vroeger, omdat vriesnachten er zeldzamer worden.\n\n## Wat je ermee doet\n\nOnthoud hoe lang dit duurde. De sporen waren al tientallen jaren bekend, maar niemand had ooit een steen zien schuiven. Meten terwijl het gebeurt, was de oplossing, niet een slimmere theorie.\n\nHeb je thuis een probleem dat \"soms\" optreedt, zoals een vochtplek of een haperende wifi? Noteer dan elke keer tijdstip, weer en wat er aanstond. Vaak blijkt dat er drie gewone dingen samen nodig zijn, net zoals hier.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Dun ijs als duwplaat</text><rect x=\"15\" y=\"150\" width=\"330\" height=\"14\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"300\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gladde modder</text><g><rect x=\"40\" y=\"138\" width=\"150\" height=\"7\" rx=\"1\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><path d=\"M195 150 L200 120 L222 112 L240 126 L243 150 Z\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></path><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;85 0;85 0;0 0\" dur=\"8s\" repeatCount=\"indefinite\"/></g><text x=\"110\" y=\"128\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ijsplaat, 3-6 mm</text><path d=\"M25 70 L150 70\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"8 4\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M25 86 L120 86\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"8 4\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"85\" y=\"58\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lichte wind</text><text x=\"270\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2 tot 5 meter</text><text x=\"270\" y=\"95\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">per minuut</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">breed ijs vangt veel wind, de steen vangt er weinig</text></svg>",
+   "quiz": {
+    "q": "Wat duwt de stenen vooruit?",
+    "o": [
+     "Dunne ijsplaten die door lichte wind drijven",
+     "Orkaanwind recht op de steen",
+     "Magnetisme in de bodem"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "PLOS ONE, Norris e.a. (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146553"
+    },
+    {
+     "t": "UC San Diego (via zoekuittreksel)",
+     "u": "https://today.ucsd.edu/story/mystery_solved_sailing_stones_of_death_valley_seen_in_action_for_the_first"
+    }
+   ],
+   "date": "2027-01-01T05:44:30Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "In Antarctica stroomt een bloedrode waterval uit het ijs",
+   "body": "Aan de rand van de Taylorgletsjer in Antarctica sijpelt rood water naar buiten. Ontdekker Griffith Taylor zag het in 1911, en men dacht eerst aan rode algen. Het blijkt extreem zout water van onder zo'n 400 meter ijs, vol ijzer. Zodra het de lucht raakt, oxideert dat ijzer en kleurt het roestrood.",
+   "take": "Strooi in de winter zout vóór het vriest: zout water bevriest pas bij een lagere temperatuur.",
+   "deep": "## Hoe het werkt\n\nOnder de gletsjer zit een reservoir met pekel, water dat veel zouter is dan de zee. Dat zout verlaagt het vriespunt, zodat het vloeibaar blijft waar gewoon water al lang ijs is.\n\nEr zit ook veel opgelost ijzer in. Onder het ijs is er nauwelijks zuurstof, dus daar gebeurt niets. Via spleten komt de pekel buiten. Daar reageert het ijzer met zuurstof, net als bij een fiets die in de regen staat. Het resultaat is roest.\n\n## Een voorbeeld\n\nKen je het bruine randje onder een oude druppelende kraan? Het water dat eruit komt, is helder. Pas als het op het email opdroogt en met lucht in contact komt, zie je kleur.\n\nHier gebeurt hetzelfde, maar dan op de schaal van een gebouw en tegen een witte achtergrond. Het water vertrekt helder en komt rood aan op de foto.\n\n## Wat onderzoek zegt\n\nIn 2017 brachten Jessica Badgeley en collega's de route van de pekel in kaart met radar. Ze vonden waterwegen door ijs dat volgens de boeken te koud was om vloeibaar water te bevatten.\n\nHun uitleg: als een deel van de pekel bevriest, komt er warmte vrij. Die warmte houdt, samen met het zout, de rest vloeibaar. Eerder nam een sonde, de IceMole, al rechtstreeks stalen uit de gletsjer.\n\n## Nuance of misverstand\n\nHet is geen bloed en ook geen waterval die altijd stroomt. De pekel komt met tussenpozen naar buiten en laat een rode vlek op het ijs achter. De spectaculaire foto's tonen vooral die vlek.\n\nOok de rode algen uit de eerste verklaring bleken niet de oorzaak. Wel leven er in de donkere pekel microben, zonder zonlicht. Daarom kijken ook onderzoekers naar leven op andere planeten met belangstelling mee.\n\n## Wat je ermee doet\n\nJe kunt het proefje thuis doen. Leg een stukje staalwol in een potje water met wat zout en laat het een dag open staan. Het water wordt geelbruin. Sluit een tweede potje luchtdicht af, tot de rand gevuld, en vergelijk.\n\nZo zie je twee dingen die hier samenkomen: zout houdt water vloeibaar en maakt roesten makkelijker. Om die reden spoel je na een winterrit met strooizout ook best je auto of fiets af.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van heldere pekel naar rood</text><rect x=\"20\" y=\"45\" width=\"240\" height=\"70\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"140\" y=\"75\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gletsjer</text><text x=\"140\" y=\"91\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">± 400 m ijs</text><path d=\"M30 150 Q70 120 150 128 L165 150 Z\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></path><text x=\"95\" y=\"168\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zoute pekel met ijzer</text><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M130 135 Q190 125 225 112 T262 120\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"5\" fill=\"#06d6a0\"><animateMotion path=\"M130 135 Q190 125 225 112 T262 120\" dur=\"4s\" begin=\"-2s\" repeatCount=\"indefinite\"/></circle><path d=\"M262 118 Q275 140 268 185 L300 185 Q292 140 270 114 Z\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.4;1;0.4\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"312\" y=\"100\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zuurstof</text><path d=\"M312 106 L290 135 M298.8 131.6 L290 135 L290.9 125.6\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"/><text x=\"325\" y=\"160\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">roest</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">helder onder het ijs, rood aan de lucht</text></svg>",
+   "quiz": {
+    "q": "Waardoor wordt het water rood?",
+    "o": [
+     "Door rode algen",
+     "Door ijzer dat met zuurstof reageert",
+     "Door kleurstof in het ijs"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "National Geographic (via zoekuittreksel)",
+     "u": "https://www.nationalgeographic.com/science/article/blood-falls-antarctica-explained"
+    },
+    {
+     "t": "Scientific American (via zoekuittreksel)",
+     "u": "https://scientificamerican.com/article/how-antarcticas-blood-falls-came-to-be"
+    }
+   ],
+   "date": "2027-01-01T05:44:30Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Deze kikker verstopt zijn bloed om onzichtbaar te slapen",
+   "body": "Een glaskikker heeft een doorzichtige buik, maar rood bloed verraadt je. Overdag, als hij slaapt, haalt hij daarom zo'n 89 procent van zijn rode bloedcellen uit de omloop en stopt ze in zijn lever. Zo wordt hij twee tot drie keer doorzichtiger. Wordt hij wakker, dan stroomt alles gewoon terug.",
+   "take": "Wat je wilt verbergen, hoef je niet altijd weg te doen. Op één plek samenbrengen kan ook volstaan.",
+   "deep": "## Hoe het werkt\n\nSpieren en huid kunnen vrij goed licht doorlaten, maar rode bloedcellen niet. Ze slorpen licht op, dat is net waarom bloed rood is. Een doorzichtig dier met bloed in al zijn vaten lijkt daarom op een roodachtige vlek.\n\nDe slapende kikker pompt verder met bijna alleen plasma, het heldere deel van bloed. De rode cellen zitten opeengepakt in de lever. Die is bekleed met een laagje kristallen dat licht weerkaatst, waardoor hij minder opvalt.\n\n## Een voorbeeld\n\nJe krijgt onverwacht bezoek en de living ligt vol speelgoed. Opruimen lukt niet op tijd. Dus gooi je alles in één kast en doe je de deur dicht. De kamer oogt leeg, en morgen haal je het er weer uit.\n\nDe kikker doet dat elke dag. Hij slaapt op een groen blad, met de zon erboven. Zonder dat rood werpt hij amper een schaduw.\n\n## Wat onderzoek zegt\n\nCarlos Taboada, Jesse Delia en collega's publiceerden dit in december 2022 in Science. Ze werkten met de soort Hyalinobatrachium fleischmanni.\n\nZe volgden de bloedcellen met een techniek die licht en geluid combineert, zodat ze de dieren niet moesten verdoven. Dat was nodig, want onder verdoving verdwijnt het effect. In rust werd de kikker twee tot drie keer doorzichtiger.\n\n## Nuance of misverstand\n\nHelemaal onzichtbaar wordt hij niet. Je ziet nog altijd zijn ogen en een groene rug. De truc maakt hem moeilijker te vinden, en voor een slapend dier van een paar centimeter is dat genoeg.\n\nOpvallend is wat er níét gebeurt. Als bij een mens zoveel bloedcellen op elkaar zitten, ontstaan er snel klonters. Bij de kikker niet. Waarom, dat is nog niet opgehelderd.\n\n## Wat je ermee doet\n\nNet dat laatste maakt artsen nieuwsgierig. Wie begrijpt hoe de kikker klonters vermijdt, vindt misschien ideeën voor mensen met trombose. Voorlopig is dat een hoop, geen behandeling.\n\nWat je er nu al aan hebt: kijk eens anders naar camouflage. Het gaat niet alleen om de juiste kleur, maar ook om weghalen wat opvalt. Dat geldt evengoed voor een drukke presentatie. Schrap eerst wat de aandacht trekt, en voeg dan pas iets toe.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Waar zit het bloed?</text><text x=\"95\" y=\"46\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wakker</text><text x=\"265\" y=\"46\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">slapend</text><path d=\"M95 60 Q140 70 138 115 Q130 165 95 168 Q60 165 52 115 Q50 70 95 60 Z\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></path><path d=\"M265 60 Q310 70 308 115 Q300 165 265 168 Q230 165 222 115 Q220 70 265 60 Z\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"></path><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M95 75 Q128 85 124 118 Q118 155 95 157 Q70 155 66 118 Q62 85 95 75\" dur=\"5s\" begin=\"-0.0s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M95 75 Q128 85 124 118 Q118 155 95 157 Q70 155 66 118 Q62 85 95 75\" dur=\"5s\" begin=\"-0.8s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M95 75 Q128 85 124 118 Q118 155 95 157 Q70 155 66 118 Q62 85 95 75\" dur=\"5s\" begin=\"-1.6s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M95 75 Q128 85 124 118 Q118 155 95 157 Q70 155 66 118 Q62 85 95 75\" dur=\"5s\" begin=\"-2.4000000000000004s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M95 75 Q128 85 124 118 Q118 155 95 157 Q70 155 66 118 Q62 85 95 75\" dur=\"5s\" begin=\"-3.2s\" repeatCount=\"indefinite\"/></circle><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M95 75 Q128 85 124 118 Q118 155 95 157 Q70 155 66 118 Q62 85 95 75\" dur=\"5s\" begin=\"-4.0s\" repeatCount=\"indefinite\"/></circle><circle cx=\"265\" cy=\"110\" r=\"16\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"8;18;18;8\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"265\" y=\"145\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lever</text><text x=\"95\" y=\"188\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bloed overal</text><text x=\"265\" y=\"188\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">± 89% in de lever</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zonder rode cellen laat het lijf meer licht door</text></svg>",
+   "quiz": {
+    "q": "Waar gaan de rode bloedcellen heen als de kikker slaapt?",
+    "o": [
+     "Naar de huid",
+     "Naar het hart",
+     "Naar de lever"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Science-paper via NSF (via zoekuittreksel)",
+     "u": "https://par.nsf.gov/servlets/purl/10400211"
+    },
+    {
+     "t": "NPR (via zoekuittreksel)",
+     "u": "https://www.npr.org/2022/12/26/1145523973/glassfrog-hides-its-blood-glass-frogs"
+    }
+   ],
+   "date": "2027-01-01T05:44:30Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Uitgestorven vis lag in 1938 gewoon tussen de vangst",
+   "body": "Op 22 december 1938 kreeg museumconservator Marjorie Courtenay-Latimer in Zuid-Afrika telefoon: er lag een vreemde blauwe vis bij de vangst. Het bleek een coelacant, een groep die men alleen van fossielen kende en die zo'n 70 miljoen jaar uitgestorven leek. Pas in 1952 dook een tweede exemplaar op, bij de Comoren.",
+   "take": "Zie je iets dat er niet zou mogen zijn? Neem een foto en noteer plaats en datum, vóór je het wegredeneert.",
+   "deep": "## Hoe het werkt\n\nEen dier wordt een fossiel als het snel bedekt raakt door slib en daarna miljoenen jaren met rust gelaten wordt. Dat is zeldzaam. Dieren uit diep water, in gebieden met weinig geschikt gesteente, laten bijna nooit iets na.\n\nVerdwijnt een groep uit de fossielen, dan betekent dat dus niet altijd dat ze uitgestorven is. Soms leeft ze verder op een plek waar niemand kijkt. De coelacant deed dat in diep water, overdag vaak in grotten.\n\n## Een voorbeeld\n\nJe vond je oude schoolvriend jarenlang niet op Facebook en besloot dat hij verhuisd was. Tot je hem in de Colruyt tegenkomt. Hij woonde al die tijd twee dorpen verder, alleen had hij geen account.\n\nZo zat het ook hier. De lokale vissers van de Comoren kenden de vis wel degelijk. Alleen had nooit iemand hen ernaar gevraagd.\n\n## Wat onderzoek zegt\n\nCourtenay-Latimer vond de vis in geen enkel boek en stuurde een tekening naar J.L.B. Smith, een viskenner aan de universiteit in Grahamstown. Hij herkende de vorm van een fossiel.\n\nSmith beschreef het dier in 1939 en noemde het naar haar: Latimeria chalumnae. Hij loofde een beloning uit voor een tweede exemplaar. Dat duurde veertien jaar. In december 1952 reisde hij naar de Comoren om het op te halen.\n\n## Nuance of misverstand\n\nMen noemt de coelacant vaak een levend fossiel, alsof hij nooit veranderd is. Dat klopt niet helemaal. De huidige soort is niet dezelfde als de fossiele soorten, ze lijkt er alleen sterk op.\n\nOok de vinnen zorgden voor misverstanden. Ze zitten op stevige stompjes en bewegen wat als poten. Toch wandelt de vis niet over de bodem. Hij zweeft en stuurt ermee.\n\n## Wat je ermee doet\n\nDe les zit in het gedrag van Courtenay-Latimer. Ze wist niet wat het was, kreeg te horen dat het waarschijnlijk een gewone zeebaars was, en bewaarde het toch. Ze tekende, mat en vroeg het na.\n\nDoe hetzelfde met een raar cijfer in een rapport of een vreemde plant in je tuin. Gooi de uitzondering niet meteen weg. Voor planten en dieren kun je een foto op waarnemingen.be zetten, waar kenners meekijken.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Het gat in de fossielen</text><rect x=\"30\" y=\"112\" width=\"120\" height=\"36\" rx=\"6\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"90\" y=\"134\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">fossielen</text><path d=\"M150 130 L300 130\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"4\"><animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"225\" y=\"118\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">70 miljoen jaar stilte</text><rect x=\"300\" y=\"112\" width=\"35\" height=\"36\" rx=\"6\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"317\" y=\"134\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1938</text><g><path d=\"M0 0 Q20 -16 50 -6 L66 -16 L62 0 L66 14 L50 6 Q20 14 0 0 Z\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></path><circle cx=\"12\" cy=\"-2\" r=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><animateTransform attributeName=\"transform\" type=\"translate\" values=\"30 75;270 75;30 75\" dur=\"8s\" repeatCount=\"indefinite\"/></g><text x=\"225\" y=\"168\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hij leefde wel, maar liet geen sporen na</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen fossielen is geen bewijs van uitsterven</text></svg>",
+   "quiz": {
+    "q": "Waarom dacht men dat de coelacant uitgestorven was?",
+    "o": [
+     "Er waren geen jongere fossielen",
+     "Vissers hadden de laatste opgegeten",
+     "Het water was te warm geworden"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Natural History Museum (via zoekuittreksel)",
+     "u": "https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html"
+    },
+    {
+     "t": "Linda Hall Library (via zoekuittreksel)",
+     "u": "https://www.lindahall.org/about/news/scientist-of-the-day/marjorie-courtenay-latimer/"
+    }
+   ],
+   "date": "2027-01-01T05:44:30Z"
+  },
+  {
+   "cat": "wetenschap",
+   "title": "Het diepste gat ter wereld is 23 centimeter breed",
+   "body": "Op het schiereiland Kola boorde de Sovjet-Unie vanaf 1970 zo diep mogelijk in de aardkorst. Het record: 12.262 meter, in een gat zo breed als een bord. Verder lukte niet. Beneden was het ongeveer 180 graden in plaats van de verwachte 100, en het gesteente vervormde. Ter vergelijking: tot het middelpunt is het 6.371 kilometer.",
+   "take": "Plan je iets wat nog nooit gedaan is? Reken erop dat je aannames over het onbekende stuk fout zijn.",
+   "deep": "## Hoe het werkt\n\nHoe dieper, hoe warmer. De binnenkant van de aarde is heet, en die warmte lekt langzaam naar buiten. In veel gebieden stijgt de temperatuur met ongeveer 25 tot 30 graden per kilometer, maar dat verschilt sterk van plek tot plek.\n\nHeet gesteente onder hoge druk gedraagt zich minder als steen en meer als taaie klei. Haal je de boorkop omhoog om hem te vervangen, dan kruipt het gat langzaam weer dicht.\n\n## Een voorbeeld\n\nSteek een rietje in een pot koude honing en trek het eruit. Het gat blijft even staan. Doe hetzelfde in warme honing en het vloeit meteen dicht.\n\nDat was het probleem in Kola, met een boorstang van twaalf kilometer. Bij elke versleten boorkop moest die hele stang in stukken naar boven en daarna weer naar beneden. Het is alsof je een gloeilamp vervangt via een ladder van Gent tot bijna in Deinze.\n\n## Wat onderzoek zegt\n\nHet diepste boorgat, SG-3, bereikte 12.262 meter in 1989. Daarna liep een poging om dieper te gaan vast. Begin jaren negentig viel met de Sovjet-Unie ook het geld weg. De plek is verlaten en het gat zit onder een metalen deksel.\n\nBronnen verschillen over details: Guinness noemt bijvoorbeeld 210 graden in plaats van 180. Maar iedereen is het eens dat hitte de grote tegenstander was.\n\n## Nuance of misverstand\n\nOnline hoor je dat ze in het gat het gekrijs van de hel opnamen. Dat is een verzonnen verhaal dat in de jaren negentig rondging. Er hing geen microfoon.\n\nOok \"door de aardkorst geboord\" klopt niet. De korst is er tientallen kilometers dik, dus ze kwamen hooguit tot ongeveer een derde. Sommige oliebronnen zijn intussen langer, maar die lopen grotendeels schuin of horizontaal.\n\n## Wat je ermee doet\n\nGebruik dit als maatstaf voor wat we over de aarde weten. We kunnen naar andere planeten vliegen, maar onder onze voeten kwamen we nog geen 0,2 procent ver. Alles daaronder kennen we onrechtstreeks, vooral door aardbevingsgolven.\n\nEn voor je eigen projecten: het moeilijkste stuk zit vaak achteraan. Bewaar tijd en geld voor de laatste kilometers, want daar gedraagt alles zich anders dan in het begin.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zo diep, en toch amper een kras</text><rect x=\"40\" y=\"45\" width=\"80\" height=\"150\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><path d=\"M80 45 L80 165\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"></path><g><path d=\"M73 0 L87 0 L80 10 Z\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></path><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 45;0 155;0 155;0 45\" dur=\"7s\" repeatCount=\"indefinite\"/></g><text x=\"132\" y=\"58\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">0 km: oppervlak</text><text x=\"132\" y=\"105\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">heter en heter</text><text x=\"132\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">12,262 km</text><text x=\"132\" y=\"166\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"start\">± 180 °C</text><circle cx=\"290\" cy=\"95\" r=\"48\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"290\" cy=\"95\" r=\"3\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></circle><path d=\"M290 47 L290 49\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"4\"></path><text x=\"290\" y=\"160\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">middelpunt</text><text x=\"290\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">op 6.371 km</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">nog geen 0,2% van de weg naar het midden</text></svg>",
+   "quiz": {
+    "q": "Wat hield de boring uiteindelijk vooral tegen?",
+    "o": [
+     "Grondwater dat bevroor",
+     "De hitte in de diepte",
+     "Een ondergrondse grot"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Wikipedia, Kola Superdeep Borehole (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+    },
+    {
+     "t": "Damn Interesting (via zoekuittreksel)",
+     "u": "https://www.damninteresting.com/the-deepest-hole/"
+    }
+   ],
+   "date": "2027-01-01T05:44:30Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Waarom een stilstaande roltrap je doet wankelen",
+   "body": "Stap op een roltrap die stilstaat en je struikelt bijna, ook al zie je dat hij niet beweegt. Dat heet het kapotteroltrapeffect. Je lichaam zet automatisch het programma voor \"bewegende trap\" klaar: iets sneller stappen en naar voren leunen. Weten dat hij stuk is, schakelt dat programma niet uit.",
+   "take": "Staat de roltrap stil? Hou de leuning vast bij de eerste stap. Je lichaam gelooft je ogen pas daarna.",
+   "deep": "## Hoe het werkt\n\nBewegen doe je grotendeels zonder nadenken. Je brein bewaart voor vaste situaties een kant-en-klaar programma. Bij een roltrap is dat: versnel een beetje en leun naar voren, want straks trekt de tree je voeten mee.\n\nHet beeld van de metalen treden is genoeg om dat programma te starten. Staat de trap stil, dan blijft de ruk uit waar je op rekende. Je romp schiet door en je voelt die rare zwaai.\n\n## Een voorbeeld\n\nIn het station Antwerpen-Centraal is een roltrap buiten dienst. Er hangt een lint bij de andere, dus iedereen gaat te voet over de stilstaande. Kijk eens naar de eerste stap van de mensen: bijna allemaal een klein hikje.\n\nOp de gewone stenen trap ernaast gebeurt dat niet. Zelfde hoogte, zelfde mensen, maar een ander beeld en dus een ander programma.\n\n## Wat onderzoek zegt\n\nHet effect kreeg naam in een studie uit 2003 in Experimental Brain Research, over de nawerking van stappen op een bewegend platform.\n\nIn een latere proef stapten zeven mannen op een bewegende roltrap, op een stilstaande en op een houten trap met even hoge treden. Alleen bij de stilstaande roltrap kwam de onterechte aanpassing naar boven. Het lag dus aan het uitzicht, niet aan de hoogte van de treden.\n\n## Nuance of misverstand\n\nZeven deelnemers is weinig, dus de precieze cijfers zeggen niet alles. Het verschijnsel zelf is wel vlot na te voelen.\n\nHet is ook geen teken van een slecht evenwicht of van ouderdom. Integendeel: het toont dat je brein goed vooruitkijkt. Dat vooruitkijken is meestal nuttig. Alleen past het hier bij een situatie die er niet is. Na een paar stappen heeft je lichaam het door.\n\n## Wat je ermee doet\n\nJe leert hier iets over gewoontes in het algemeen. Weten en doen zijn twee verschillende systemen. Je kunt perfect weten dat je nieuwe auto een automaat is, en toch met je linkervoet naar de koppeling zoeken.\n\nVerwacht dus niet dat uitleg alleen een gewoonte verandert. Verander liever wat je ziet of oefen het nieuwe gedrag vaak genoeg. En neem bij ongewone treden even de leuning, zeker met een koffie in de hand.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Het verkeerde programma start</text><path d=\"M60 175 L95 175 L95 155 L130 155 L130 135 L165 135 L165 115 L200 115\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"130\" y=\"196\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stilstaande roltrap</text><g><circle cx=\"78\" cy=\"112\" r=\"8\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><path d=\"M78 120 L78 150 M78 150 L69 174 M78 150 L88 174 M78 128 L91 138\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 78 174;14 78 174;-6 78 174;0 78 174;0 78 174\" dur=\"4s\" repeatCount=\"indefinite\"/></g><g><rect x=\"225\" y=\"45\" width=\"120\" height=\"34\" rx=\"6\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"285.0\" y=\"66.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ogen: roltrap!</text><animate attributeName=\"opacity\" values=\"1;1;1;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"225\" y=\"95\" width=\"120\" height=\"34\" rx=\"6\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"285.0\" y=\"116.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">leun naar voren</text><animate attributeName=\"opacity\" values=\"0.25;1;1;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"225\" y=\"145\" width=\"120\" height=\"34\" rx=\"6\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"285.0\" y=\"166.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen ruk: zwaai</text><animate attributeName=\"opacity\" values=\"0.25;0.25;1;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">je hoofd weet het, je benen nog niet</text></svg>",
+   "quiz": {
+    "q": "Waarom wankel je op een stilstaande roltrap?",
+    "o": [
+     "De treden zijn gladder",
+     "Je hebt een slecht evenwicht",
+     "Je brein start het programma voor een bewegende trap"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Wikipedia, met verwijzing naar de studies (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Broken_escalator_phenomenon"
+    },
+    {
+     "t": "Discover Magazine (via zoekuittreksel)",
+     "u": "https://www.discovermagazine.com/your-inner-robot-4476"
+    }
+   ],
+   "date": "2027-01-01T05:44:30Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Van twee even zware dozen voelt de kleine zwaarder",
+   "body": "Til een grote en een kleine doos op die exact evenveel wegen. De kleine voelt duidelijk zwaarder. De Franse arts Augustin Charpentier toonde dat al in 1891 aan. Het gekke: na enkele keren tillen gebruiken je vingers wel precies de juiste kracht, maar het gevoel blijft fout. Je hand weet het, jij niet.",
+   "take": "Twijfel je aan een gewicht, bijvoorbeeld van je handbagage? Vertrouw op een weegschaal, niet op je arm.",
+   "deep": "## Hoe het werkt\n\nVoor je iets optilt, schat je brein het gewicht op basis van grootte en materiaal. Groot betekent meestal zwaar. Het zet alvast de passende kracht klaar.\n\nBij de grote doos komt er minder gewicht dan verwacht, bij de kleine meer. Dat verschil met de verwachting kleurt je gevoel. De oude uitleg was dat je gewoon te hard of te zacht trekt. Maar dat kan niet het hele verhaal zijn, zoals later onderzoek liet zien.\n\n## Een voorbeeld\n\nPak een kilo suiker in de ene hand en een grote zak chips van hetzelfde gewicht in de andere. Nou ja, zo'n zak chips bestaat niet, maar een kussen van een kilo wel. De suiker lijkt gegarandeerd zwaarder.\n\nVerkopers kennen dat gevoel. Een klein toestel dat zwaar in de hand ligt, voelt degelijk. Een groot toestel met hetzelfde gewicht voelt goedkoop en hol.\n\n## Wat onderzoek zegt\n\nRandall Flanagan en Michael Beltzner lieten in 2000 mensen herhaaldelijk een grote en een kleine doos van gelijk gewicht optillen. Hun studie verscheen in Nature Neuroscience.\n\nNa een aantal keer pasten de deelnemers hun vingerkracht netjes aan het echte gewicht aan. Toch bleef de kleine doos zwaarder lijken. Het systeem dat beweegt en het systeem dat voelt, trekken hier dus elk hun eigen conclusie.\n\n## Nuance of misverstand\n\nOver de verklaring wordt na meer dan een eeuw nog gediscussieerd. Een studie uit 2024 vond bijvoorbeeld dat de tilkracht zich niet altijd zo netjes aanpast als in 2000.\n\nDe illusie zelf staat niet ter discussie. Ze werkt zelfs als je weet dat de dozen even zwaar zijn. Weten helpt dus niet, net als bij veel gezichtsbedrog. Je brein vraagt je mening niet.\n\n## Wat je ermee doet\n\nDoe de proef met kinderen. Neem een groot en een klein doosje, vul ze tot ze op de keukenweegschaal evenveel wegen en laat raden. Zet ze daarna op de weegschaal. De verbaasde gezichten zijn gegarandeerd.\n\nLet verder op bij zaken waar gewicht telt: postpakketten, valiezen, halters zonder opdruk. Schat je ze op gevoel, dan onderschat je vooral het grote, lichte pak. Wegen kost tien seconden.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Even zwaar, toch anders</text><rect x=\"45\" y=\"75\" width=\"90\" height=\"80\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"90\" y=\"119\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">500 g</text><rect x=\"240\" y=\"115\" width=\"40\" height=\"40\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"260\" y=\"139\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">500 g</text><path d=\"M25 158 L335 158\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"90\" y=\"178\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voelt licht</text><text x=\"260\" y=\"178\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voelt zwaar</text><path d=\"M90 70 L90 45 M85.0 53.0 L90 45 L95.0 53.0\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M260 110 L260 60\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"4\"><animate attributeName=\"stroke-width\" values=\"2;8;2\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"180\" y=\"100\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verwacht:</text><text x=\"180\" y=\"115\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">groot = zwaar</text><text x=\"315\" y=\"80\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">meer dan</text><text x=\"315\" y=\"94\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">verwacht</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">je hand past zich aan, je gevoel niet</text></svg>",
+   "quiz": {
+    "q": "Wat ontdekten Flanagan en Beltzner?",
+    "o": [
+     "De kracht past zich aan, maar de illusie blijft",
+     "De illusie verdwijnt na één keer tillen",
+     "Alleen kinderen hebben de illusie"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Nature Neuroscience 2000 (via zoekuittreksel)",
+     "u": "https://link.springer.com/article/10.1038/76701"
+    },
+    {
+     "t": "Charpentier 1891, heruitgave (via zoekuittreksel)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/10598479/"
+    }
+   ],
+   "date": "2027-01-01T05:44:30Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Een lichtje dat niet beweegt, en toch beweegt het",
+   "body": "Kijk in een pikdonkere kamer naar één stilstaand lichtpuntje en na een tijdje zie je het dwalen. Psycholoog Muzafer Sherif gebruikte dat in 1935 voor een slimme proef. Alleen schatte iedereen een andere afstand. Samen schoven de schattingen naar elkaar toe. En daarna, weer alleen, bleven mensen bij het groepsantwoord.",
+   "take": "Laat iedereen zijn schatting eerst apart opschrijven voor jullie overleggen. Anders krijg je het groepsantwoord, niet tien meningen.",
+   "deep": "## Hoe het werkt\n\nJe brein bepaalt of iets beweegt door het met de omgeving te vergelijken. In het volledige donker is er geen omgeving. Je ogen maken altijd kleine bewegingen, en zonder houvast kan je brein die niet goed wegrekenen. Dus lijkt het licht te dwalen.\n\nOmdat er geen juist antwoord is, ben je onzeker over de afstand. Net dan worden de antwoorden van anderen interessant. Je gebruikt ze als meetlat.\n\n## Een voorbeeld\n\nJe staat met vrienden op een terras in Gent en iemand vraagt hoeveel volk er op het plein staat. Jij dacht vierhonderd. De eerste zegt duizend, de tweede negenhonderd. Plots hoor je jezelf \"zeker achthonderd\" zeggen.\n\nNiemand dwong je. Je vindt het zelfs een eerlijke schatting. Vraagt iemand je een week later hetzelfde, dan is de kans groot dat je weer bij achthonderd uitkomt.\n\n## Wat onderzoek zegt\n\nSherif zag dat mensen die alleen begonnen, een eigen vaste marge ontwikkelden. In groep kropen die marges naar elkaar toe tot een gedeelde norm. Die norm namen ze mee als ze later weer alleen zaten.\n\nIn later onderzoek plantte men via een handlanger een overdreven norm en verving daarna stap voor stap de deelnemers. De norm bleef nog een tijd hangen bij mensen die de handlanger nooit ontmoet hadden.\n\n## Nuance of misverstand\n\nDit is iets anders dan de bekende lijntjesproef van Asch. Daar was het juiste antwoord duidelijk en gaf een deel toch toe. Bij Sherif was er geen duidelijk antwoord, en zochten mensen echt naar informatie.\n\nBlind volgen is het dus niet. Later onderzoek toonde ook dat een norm minder goed blijft plakken naarmate ze vreemder en willekeuriger is. Onzin slijt, alleen trager dan je zou hopen.\n\n## Wat je ermee doet\n\nWil je weten wat een groep echt denkt, verzamel dan eerst los van elkaar. Bij een sollicitatie: iedere interviewer schrijft zijn oordeel op voor het gesprek erover begint. Bij een raming: cijfers op een briefje, daarna pas praten.\n\nVraag je ook af waar jouw idee van normaal vandaan komt. Hoe lang een vergadering duurt of hoe laat je nog mails beantwoordt, heeft misschien ooit iemand zomaar voorgedaan.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Schattingen kruipen naar elkaar</text><text x=\"60\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alleen</text><text x=\"180\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">samen</text><text x=\"300\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">weer alleen</text><path d=\"M110 55 L110 185\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"></path><path d=\"M250 55 L250 185\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"></path><path d=\"M20 70 L110 70 Q170 115 340 118\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"8 4\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"3s\" repeatCount=\"indefinite\"/></path><path d=\"M20 125 L110 125 L340 125\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\" stroke-dasharray=\"8 4\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"3s\" repeatCount=\"indefinite\"/></path><path d=\"M20 175 L110 175 Q170 135 340 132\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" stroke-dasharray=\"8 4\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"3s\" repeatCount=\"indefinite\"/></path><text x=\"40\" y=\"64\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">20 cm</text><text x=\"40\" y=\"119\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">10 cm</text><text x=\"40\" y=\"169\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3 cm</text><text x=\"300\" y=\"155\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">groepsnorm</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">fictieve cijfers, het patroon is van Sherif</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er toen mensen na de groep weer alleen schatten?",
+    "o": [
+     "Ze zagen geen beweging meer",
+     "Ze hielden vast aan de groepsnorm",
+     "Ze keerden terug naar hun eerste schatting"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Sherif 1935, Brock University (via zoekuittreksel)",
+     "u": "https://brocku.ca/MeadProject/Sherif/Sherif_1935a/Sherif_1935a_2.html"
+    },
+    {
+     "t": "Encyclopedia.com (via zoekuittreksel)",
+     "u": "https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/autokinetic-effect"
+    }
+   ],
+   "date": "2027-01-01T05:44:30Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Met een vriend lijkt de heuvel minder steil",
+   "body": "Onderzoekers vroegen mensen onderaan een heuvel hoe steil hij was. Wie een vriend bij zich had, schatte de helling lager dan wie alleen stond. Zelfs denken aan iemand die je steunt, had dat effect. De studie uit 2008 suggereert dat steun meespeelt in hoe zwaar een inspanning eruitziet.",
+   "take": "Zie je op tegen een klus? Spreek af met iemand die meegaat, ook als die niets hoeft te doen.",
+   "deep": "## Hoe het werkt\n\nJe ziet de wereld niet als een landmeter. Volgens deze onderzoekers weegt je brein mee wat een inspanning je gaat kosten en wat je daarvoor in huis hebt. Ben je moe of draag je een zware rugzak, dan zou een helling steiler lijken.\n\nEen goede vriend telt in die redenering als een hulpbron, net als energie. Met meer hulpbronnen oogt dezelfde heuvel haalbaarder. Het is dus geen meetfout, maar een inschatting van moeite.\n\n## Een voorbeeld\n\nJe staat met je fiets onderaan de Muur van Geraardsbergen. Alleen zie je een muur van kasseien. Met je beste maat naast je, die een flauwe grap maakt, zie je vooral een klim die je straks samen gedaan hebt.\n\nDe helling is geen graad veranderd. Je hoeft ook niet geduwd te worden. Dat er iemand staat, lijkt al iets te doen.\n\n## Wat onderzoek zegt\n\nSimone Schnall, Kent Harber, Jeanine Stefanucci en Dennis Proffitt publiceerden dit in het Journal of Experimental Social Psychology. In de eerste studie stond er een vriend naast de deelnemer. In de tweede dacht de deelnemer aan iemand.\n\nDenken aan een steunende vriend gaf een lagere schatting dan denken aan een neutraal of onaangenaam persoon. Hoe hechter en warmer de band, hoe sterker het effect.\n\n## Nuance of misverstand\n\nWees hier voorzichtig. Het gaat om twee studies. Of mensen de heuvel écht anders zien, of alleen een ander antwoord geven, daarover ruziën psychologen al jaren.\n\nCritici merken op dat deelnemers soms raden wat de onderzoeker wil horen. Het verhaal klinkt ook zo mooi dat het makkelijk gedeeld wordt. Beschouw het dus als een aanwijzing, niet als een natuurwet.\n\n## Wat je ermee doet\n\nDe praktische kant werkt ook zonder de theorie. Samen sporten of samen de belastingaangifte doen maakt beginnen makkelijker, al was het maar omdat je een afspraak hebt.\n\nBel bij iets waar je tegenop ziet dus eerst iemand. Je hoeft geen hulp te vragen, \"ik ga er nu aan beginnen\" is genoeg. En andersom: als iemand voor een steile periode staat, kan gewoon aanwezig zijn al iets betekenen. Je hoeft het niet op te lossen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zelfde heuvel, andere schatting</text><text x=\"95\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">alleen</text><text x=\"265\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met een vriend</text><path d=\"M25 165 L165 165 L165 95 Z\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"d\" values=\"M25 165 L165 165 L165 110 Z;M25 165 L165 165 L165 70 Z;M25 165 L165 165 L165 70 Z\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M195 165 L335 165 L335 110 Z\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></path><circle cx=\"40\" cy=\"128\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><path d=\"M40 134 L40 152\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><circle cx=\"206\" cy=\"128\" r=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><path d=\"M206 134 L206 152\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><circle cx=\"224\" cy=\"122\" r=\"6\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><path d=\"M224 128 L224 148\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"></path><text x=\"95\" y=\"185\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lijkt steiler</text><text x=\"265\" y=\"185\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lijkt haalbaarder</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">sterk overdreven getekend</text></svg>",
+   "quiz": {
+    "q": "Wat verlaagde de geschatte steilheid?",
+    "o": [
+     "Een lichtere rugzak",
+     "Muziek onderweg",
+     "Een steunende vriend, zelfs in gedachten"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Schnall e.a. 2008 (via zoekuittreksel)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3291107"
+    },
+    {
+     "t": "Universiteit van Virginia (via zoekuittreksel)",
+     "u": "https://uva.theopenscholar.com/dennis-proffitt/publications/social-support-and-perception-geographical-slant"
+    }
+   ],
+   "date": "2027-01-01T05:44:30Z"
+  },
+  {
+   "cat": "psychologie",
+   "title": "Maakt een doktersjas je slimmer? De herhaling mislukte",
+   "body": "In 2012 beweerde een studie dat mensen minder fouten maken als ze een witte jas dragen. Het idee dat kleren je denken sturen, ging de wereld rond. In 2019 deed een ander team de proef zorgvuldig over, en het effect was weg. De oorspronkelijke auteurs gaven toe dat hun resultaat daardoor twijfelachtig werd.",
+   "take": "Lees je een verrassend psychologieweetje? Zoek de naam samen met het woord \"replication\" voor je het doorvertelt.",
+   "deep": "## Hoe het werkt\n\nHet idee heet \"enclothed cognition\". Kleren dragen betekenis. Een witte jas staat voor zorgvuldig werken. Wie hem draagt, zou zich die betekenis eigen maken en dus aandachtiger worden.\n\nDat klinkt logisch, en net daarom is toetsen nodig. Bij een kleine groep kan toeval een mooi verschil opleveren. Tijdschriften publiceren vooral mooie verschillen. Wie daarna opnieuw meet, met een plan dat vooraf vastligt, ziet of er iets overblijft.\n\n## Een voorbeeld\n\nJe draagt op een sollicitatie je beste hemd en het gesprek loopt goed. Was het het hemd? Misschien. Misschien was je ook beter voorbereid of zat de interviewer in een goede bui.\n\nEén keer zegt niets. Draag je het hemd twintig keer en laat je het twintig keer in de kast, willekeurig gekozen, dan pas leer je iets. De meeste \"geluksbroeken\" overleven die test niet.\n\n## Wat onderzoek zegt\n\nHajo Adam en Adam Galinsky publiceerden het origineel. Burns en collega's legden hun plan vooraf vast en vonden in 2019 geen effect op de Strooptest, waarbij je de kleur van een woord moet noemen.\n\nAdam en Galinsky noemden die herhaling vakkundig uitgevoerd. Later bekeken ze met een collega 105 effecten uit 40 studies. De vroege studies bleken wankel, die van na 2015 gaven wel degelijk aanwijzingen dat kleding iets doet.\n\n## Nuance of misverstand\n\nMislukt betekent hier niet dat kleren nooit iets uitmaken. Het betekent dat deze ene proef met die ene jas niet standhoudt. Het bredere idee leeft nog, met een vraagteken.\n\nLet wel op wie de samenvatting schrijft. De auteurs van het overzicht zijn deels dezelfde mensen als die van het oorspronkelijke idee. Dat is geen bedrog, maar wel een reden om ook andere stemmen te zoeken.\n\n## Wat je ermee doet\n\nWat je vooral mag overnemen, is de houding van de auteurs. Ze zeiden: dit resultaat van ons staat nu op losse schroeven. Dat is moeilijk, en het is hoe wetenschap hoort te werken.\n\nTrek intussen gerust aan waar je je goed in voelt. Dat heeft geen studie nodig. Maar koop geen dure outfit omdat iemand beweert dat je er productiever van wordt. Het bewijs daarvoor is dun.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eerste meting en herhaling</text><text x=\"95\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2012</text><text x=\"265\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2019, vooraf vastgelegd</text><path d=\"M30 165 L160 165 M200 165 L330 165\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><rect x=\"50\" y=\"95\" width=\"35\" height=\"70\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"105\" y=\"125\" width=\"35\" height=\"40\" rx=\"2\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"70;40;40\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"95;125;125\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><rect x=\"220\" y=\"95\" width=\"35\" height=\"70\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"275\" y=\"94\" width=\"35\" height=\"71\" rx=\"2\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"67\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zonder</text><text x=\"122\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met jas</text><text x=\"237\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zonder</text><text x=\"292\" y=\"182\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">met jas</text><text x=\"95\" y=\"78\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">minder fouten?</text><text x=\"265\" y=\"78\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">geen verschil</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">schematisch: hoogte staat voor het aantal fouten</text></svg>",
+   "quiz": {
+    "q": "Wat deden de oorspronkelijke auteurs na de mislukte herhaling?",
+    "o": [
+     "Ze erkenden dat hun resultaat twijfelachtig werd",
+     "Ze beschuldigden het andere team van fraude",
+     "Ze trokken al hun werk in"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Burns e.a. 2019 (via zoekuittreksel)",
+     "u": "https://scholarsmine.mst.edu/psysci_facwork/178"
+    },
+    {
+     "t": "Reactie van Adam en Galinsky (via zoekuittreksel)",
+     "u": "https://researchportal.bath.ac.uk/en/publications/reflections-on-enclothed-cognition-commentary-on-burns-et-al/"
+    }
+   ],
+   "date": "2027-01-01T05:44:30Z"
   }
  ],
  "dives": []
