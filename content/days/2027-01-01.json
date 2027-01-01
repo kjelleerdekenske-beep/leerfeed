@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:54:15Z",
+ "updated": "2027-01-01T05:54:34Z",
  "cards": [
   {
    "cat": "tech",
@@ -1402,5 +1402,91 @@
    "date": "2027-01-01T05:54:15Z"
   }
  ],
- "dives": []
+ "dives": [
+  {
+   "id": "2027-01-01",
+   "title": "Hoe werkt een piano? Van toets tot concertzaal",
+   "emoji": "🎹",
+   "cat": "tech",
+   "date": "2027-01-01T05:54:34Z",
+   "chapters": [
+    {
+     "h": "Een hamer die loslaat",
+     "text": "Druk een pianotoets in en er klinkt een snaar. Het lijkt alsof je die snaar zelf aanraakt, maar dat is niet zo. Je gooit een hamertje.\n\n## Een wip met een verrassing\n\nDe toets is een lange wip. Duw je het witte uiteinde naar beneden, dan gaat de achterkant omhoog. Daar staat een klein houten stokje, de stoter, dat het hamertje naar boven duwt.\n\nMaar vlak voor de hamer de snaar raakt, tikt de stoter tegen een nokje en klapt weg. De hamer vliegt het laatste stukje op eigen kracht verder. Hij raakt de snaar, botst terug en valt neer.\n\n## Waarom dat nodig is\n\nZou de hamer vastzitten aan de toets, dan bleef hij tegen de snaar gedrukt zolang je vinger beneden is. Het geluid zou meteen doodvallen, zoals wanneer je een hand op een bel legt. Dit loslaten heet het echappement.\n\n## Wat je vinger dus echt regelt\n\nOp het moment dat de toon ontstaat, heb je geen contact meer met de hamer. Je kunt alleen bepalen hoe snel hij vertrekt. Snel geeft een luide, heldere toon. Traag geeft een zachte, rondere toon. Al de rest van het pianospel, hoe gevoelig ook, loopt langs die ene snelheid.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De toets gooit de hamer</text><g><rect x=\"20\" y=\"150\" width=\"190\" height=\"14\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 115 157;-4 115 157;-4 115 157;0 115 157\" dur=\"3s\" repeatCount=\"indefinite\"/></g><path d=\"M105 180 L115 166 L125 180 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"55\" y=\"188\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">toets</text><path d=\"M40 70 L340 70\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"></path><text x=\"310\" y=\"62\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">snaar</text><g><path d=\"M0 0 L80 -12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"></path><rect x=\"72\" y=\"-34\" width=\"18\" height=\"24\" rx=\"5\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><animateTransform attributeName=\"transform\" type=\"translate\" values=\"170 135;170 120;170 106;170 128;170 135\" dur=\"3s\" repeatCount=\"indefinite\"/></g><text x=\"316\" y=\"112\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">hamer vliegt</text><text x=\"316\" y=\"126\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">los verder</text><path d=\"M50 125 L50 145\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"8 4\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"1s\" repeatCount=\"indefinite\"/></path><text x=\"50\" y=\"118\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vinger</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">vlak voor de snaar laat de stoter los</text></svg>"
+    },
+    {
+     "h": "Hoe één man zacht én hard mogelijk maakte",
+     "text": "Voor de piano was er het klavecimbel. Dat ziet er vanbuiten hetzelfde uit, maar vanbinnen plukt een pennetje aan de snaar. Hoe hard je ook drukt, de toon is altijd ongeveer even luid.\n\n## Florence, rond 1700\n\nInstrumentmaker Bartolomeo Cristofori werkte in Italië als bouwer van klavecimbels. Rond 1700 verving hij het plukken door slaan met hamertjes. Tegen 1720 had hij een echappement dat de hamer losliet voor hij de snaar raakte.\n\nZijn vinding kreeg een naam die meteen de kern vertelt: een klavier met piano en forte, met zacht en luid. Later bleef daar \"pianoforte\" van over, en nog later gewoon \"piano\".\n\n## Sneller herhalen\n\nEr was nog een probleem. Je moest de toets helemaal laten opkomen voor je dezelfde noot opnieuw kon spelen. In 1821 kreeg de Parijse bouwer Sébastien Érard een patent op het dubbele echappement.\n\nEen extra hefboom vangt de hamer halverwege op. De stoter kruipt er weer onder en is klaar voor een nieuwe slag, terwijl de toets nog half beneden is. Volgens Yamaha kun je dezelfde noot daardoor op een vleugel tot zo'n 15 keer per seconde spelen. Zonder die hefboom zou heel wat virtuoze muziek onspeelbaar zijn.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Drie stappen naar de moderne piano</text><g><rect x=\"15\" y=\"55\" width=\"100\" height=\"56\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"65.0\" y=\"73.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">klavecimbel</text><text x=\"65.0\" y=\"87.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">plukt</text><text x=\"65.0\" y=\"101.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">één volume</text><animate attributeName=\"opacity\" values=\"1;1;1;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"130\" y=\"55\" width=\"100\" height=\"56\" rx=\"6\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"180.0\" y=\"73.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">± 1700</text><text x=\"180.0\" y=\"87.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Cristofori</text><text x=\"180.0\" y=\"101.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">slaat</text><animate attributeName=\"opacity\" values=\"0.25;1;1;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><g><rect x=\"245\" y=\"55\" width=\"100\" height=\"56\" rx=\"6\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"295.0\" y=\"73.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1821, Érard</text><text x=\"295.0\" y=\"87.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">snel</text><text x=\"295.0\" y=\"101.0\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">herhalen</text><animate attributeName=\"opacity\" values=\"0.25;0.25;1;1\" dur=\"6s\" repeatCount=\"indefinite\"/></g><path d=\"M116 83 L128 83 M120.0 78.0 L128 83 L120.0 88.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M231 83 L243 83 M235.0 78.0 L243 83 L235.0 88.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M30 170 L330 170\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"></path><text x=\"55\" y=\"150\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">piano</text><text x=\"305\" y=\"150\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">forte</text><circle cx=\"180\" cy=\"170\" r=\"6\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"><animate attributeName=\"r\" values=\"3;16;3\" dur=\"4s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"140\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zacht en luid</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de naam vertelt wat er nieuw was</text></svg>"
+    },
+    {
+     "h": "Twintig ton in je living",
+     "text": "Een piano heeft 88 toetsen, maar veel meer snaren. De laagste noten hebben er één, dik en omwonden met koper. De volgende achttien noten hebben er twee. De hoogste zestig hebben er telkens drie.\n\n## Waarom drie snaren?\n\nEen korte, dunne snaar maakt weinig geluid. Drie samen, op precies dezelfde toon, klinken voller. De hamer raakt ze alle drie tegelijk. Tel je alles op, dan kom je aan ruim tweehonderd snaren.\n\n## Een kracht die je niet ziet\n\nElke snaar staat strak gespannen. Samen trekken ze met ongeveer twintig ton aan het instrument. Bij grote concertvleugels noemen bronnen zelfs dertig ton. Dat is alsof er enkele volwassen olifanten aan je kast hangen, dag en nacht.\n\nHout alleen houdt dat niet vol. Vroege piano's met een houten frame trokken vaak krom. Daarom zit er nu een gietijzeren raam in, meestal goudkleurig geverfd. Dat ijzer maakt een piano zo zwaar.\n\n## Koper om de bassen\n\nEen lage toon vraagt een lange of een zware snaar. Een bassnaar die alleen door haar lengte laag genoeg klonk, zou niet in je huis passen. Door er koperdraad rond te wikkelen, wordt ze zwaarder en trilt ze trager, maar blijft ze soepel.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eén, twee of drie snaren</text><text x=\"70\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">laag</text><text x=\"180\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">midden-laag</text><text x=\"290\" y=\"48\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">midden en hoog</text><path d=\"M70 58 L70 140\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"8\"></path><path d=\"M174 58 L174 140 M186 58 L186 140\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"4\"></path><path d=\"M282 58 L282 140 M290 58 L290 140 M298 58 L298 140\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"2\"></path><text x=\"70\" y=\"160\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1 snaar</text><text x=\"180\" y=\"160\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">2 snaren</text><text x=\"290\" y=\"160\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">3 snaren</text><text x=\"70\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">10 noten</text><text x=\"180\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">18 noten</text><text x=\"290\" y=\"176\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">60 noten</text><g><rect x=\"-18\" y=\"0\" width=\"36\" height=\"12\" rx=\"4\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><animateTransform attributeName=\"transform\" type=\"translate\" values=\"70 120;70 96;70 120;180 120;180 96;180 120;290 120;290 96;290 120\" dur=\"9s\" repeatCount=\"indefinite\"/></g><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">samen trekken ze met ongeveer 20 ton aan het frame</text></svg>"
+    },
+    {
+     "h": "Een plank die de zaal vult",
+     "text": "Span een snaar tussen twee spijkers in de muur en tokkel eraan. Je hoort bijna niets. Een snaar is zo dun dat ze door de lucht snijdt zonder er veel van in beweging te brengen. Hoe vult een piano dan een concertzaal?\n\n## De brug en de klankbodem\n\nAlle snaren lopen over een houten richel, de brug. Die zit vast op een grote, dunne plaat: de klankbodem. Trilt de snaar, dan trilt de brug mee, en daarna de hele plaat. Die is groot genoeg om veel lucht te verplaatsen.\n\nHet is geen versterker zoals in een radio. Er komt geen energie bij. De plaat geeft de energie van de snaar alleen veel vlotter aan de lucht door.\n\n## Waarom sparrenhout\n\nVoor de klankbodem gebruikt men meestal spar. Dat hout is licht en toch stijf en veerkrachtig. Zwaar hout zou de trilling smoren.\n\n## Stilte maken\n\nEven belangrijk als klank is stoppen. Op de snaren liggen viltblokjes, de dempers. Bij het indrukken van een toets gaat de demper omhoog. Laat je los, dan valt hij terug en zwijgt de snaar. Met het rechterpedaal til je alle dempers samen op. Dan zingt de noot door, en trillen andere snaren mee.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Van snaar naar lucht</text><path d=\"M30 80 Q180 80 330 80\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"><animate attributeName=\"d\" values=\"M30 80 Q180 62 330 80;M30 80 Q180 98 330 80;M30 80 Q180 62 330 80\" dur=\"1s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"70\" y=\"62\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">snaar</text><rect x=\"215\" y=\"82\" width=\"16\" height=\"34\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"262\" y=\"104\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">brug</text><rect x=\"40\" y=\"117\" width=\"280\" height=\"10\" rx=\"2\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"95\" y=\"112\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">klankbodem</text><path d=\"M90 145 Q180 160 270 145\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"1;0.15;0.15;0.15\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M80 161 Q180 178 280 161\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.15;1;0.15;0.15\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><path d=\"M70 177 Q180 196 290 177\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"opacity\" values=\"0.15;0.15;1;0.15\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></path><text x=\"325\" y=\"172\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lucht</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">een grote plaat verplaatst veel meer lucht dan een draad</text></svg>"
+    },
+    {
+     "h": "Stemmen is een kunst van kleine foutjes",
+     "text": "Een pianostemmer draait aan de stempennen waar de snaren omheen zitten. Hij begint bij de la boven de midden-do. Die moet 440 keer per seconde trillen. Van daaruit stemt hij de rest.\n\n## Luisteren naar zwevingen\n\nKlinken twee snaren bijna gelijk, dan hoor je het geluid aanzwellen en wegzakken: wauw, wauw, wauw. Hoe dichter ze bij elkaar komen, hoe trager dat gaat. Staat het stil, dan zijn ze gelijk. De stemmer hoort dus geen toonhoogte, hij telt golven.\n\n## Niets is helemaal zuiver\n\nZuivere kwinten en zuivere octaven passen wiskundig niet samen op één klavier. Daarom verdeelt men het verschil over alle twaalf noten. Elke kwint is een heel klein beetje vals, maar je kunt in elke toonaard spelen.\n\n## Uitgerekte octaven\n\nEchte snaren zijn bovendien stijf. Hun boventonen liggen daardoor iets te hoog. Een stemmer maakt de hoogste noten daarom een tikje hoger en de laagste een tikje lager dan de rekenmachine voorschrijft. Zo klinkt het voor ons oor juist.\n\n## Wat je ermee doet\n\nLuister vandaag eens naar één lange pianotoon, tot hij helemaal weg is. Je hoort een hamer, een snaar, een plank en een compromis van driehonderd jaar oud.",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zwevingen: bijna gelijk</text><text x=\"95\" y=\"52\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">440 en 444 keer/s</text><path d=\"M30 90 Q37 82 42 90 T46 90 Q53 60 58 90 T62 90 Q69 40 74 90 T78 90 Q85 60 90 90 T94 90 Q101 82 106 90 T110 90 Q117 60 122 90 T126 90 Q133 40 138 90 T142 90 Q149 60 154 90 T158 90\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"></path><text x=\"95\" y=\"135\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">wauw, wauw, wauw<animate attributeName=\"opacity\" values=\"0.2;1;0.2\" dur=\"1s\" begin=\"0s\" repeatCount=\"indefinite\"/></text><text x=\"265\" y=\"52\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">440 en 440 keer/s</text><path d=\"M200 90 Q207 55 212 90 T216 90 Q223 55 228 90 T232 90 Q239 55 244 90 T248 90 Q255 55 260 90 T264 90 Q271 55 276 90 T280 90 Q287 55 292 90 T296 90 Q303 55 308 90 T312 90 Q319 55 324 90 T328 90\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"></path><text x=\"265\" y=\"135\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rustige toon</text><circle cx=\"180\" cy=\"165\" r=\"14\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></circle><g><path d=\"M180 165 L180 145\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"4\"></path><animateTransform attributeName=\"transform\" type=\"rotate\" values=\"0 180 165;25 180 165;40 180 165;0 180 165\" dur=\"5s\" repeatCount=\"indefinite\"/></g><text x=\"245\" y=\"169\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">stempen draaien</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de stemmer luistert tot het golven stopt</text></svg>"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Waarom laat de hamer los voor hij de snaar raakt?",
+     "o": [
+      "Anders smoort hij de toon",
+      "Om stroom te sparen",
+      "Zodat de toets lichter weegt"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Wat doet de klankbodem?",
+     "o": [
+      "Extra energie toevoegen",
+      "De trilling van de snaar vlot aan de lucht doorgeven",
+      "De snaren op spanning houden"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Waarnaar luistert een stemmer vooral?",
+     "o": [
+      "Naar hoe luid de toon is",
+      "Naar het tikken van de hamer",
+      "Naar zwevingen tussen twee tonen"
+     ],
+     "a": 2
+    }
+   ],
+   "src": [
+    {
+     "t": "KTH Stockholm, pianomechaniek (via zoekuittreksel)",
+     "u": "https://www.speech.kth.se/music/5_lectures/askenflt/timing.html"
+    },
+    {
+     "t": "Yamaha, How does a piano work (via zoekuittreksel)",
+     "u": "https://hub.yamaha.com/pianos/p-acoustic/how-does-a-piano-work"
+    },
+    {
+     "t": "HyperPhysics, piano (via zoekuittreksel)",
+     "u": "https://hyperphysics.gsu.edu/hbase/Music/pianof.html"
+    },
+    {
+     "t": "Explain that Stuff, Pianos (via zoekuittreksel)",
+     "u": "https://www.explainthatstuff.com/piano.html"
+    },
+    {
+     "t": "Wikipedia, Piano tuning (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Piano_tuning"
+    }
+   ]
+  }
+ ]
 }
