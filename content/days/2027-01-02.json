@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:47:28Z",
+ "updated": "2027-01-02T05:50:42Z",
  "cards": [
   {
    "cat": "wetenschap",
@@ -584,6 +584,306 @@
     }
    ],
    "date": "2027-01-02T05:47:28Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Zes maanden zonder banken: Ierland redde zich met cheques",
+   "body": "In mei 1970 gingen de Ierse banken dicht door een staking. Pas op 17 november openden ze opnieuw. Toch viel de handel niet stil. Mensen bleven elkaar cheques schrijven, en die cheques gingen van hand tot hand. Cafébazen en winkeliers wisten wie te vertrouwen was. Zo werden pubs een soort bank.",
+   "take": "Zorg dat je een paar dagen zonder bankkaart kunt. Een kleine reserve cash thuis volstaat.",
+   "deep": "## Hoe het werkt\n\nEen cheque is een belofte: mijn bank betaalt jou dit bedrag. Normaal breng je die naar de bank en is de zaak snel rond. Zijn de banken dicht, dan kun je niets innen.\n\nMaar je kunt de cheque wel doorgeven. De slager neemt jouw cheque aan, en betaalt er zijn leverancier mee. Zolang iedereen gelooft dat jij later zult betalen, werkt dat papiertje als geld. Het draait dus niet om de bank, maar om vertrouwen.\n\n## Een voorbeeld\n\nStel dat alle bankkaarten in je dorp morgen maandenlang uitvallen. De bakker kent je al tien jaar. Hij schrijft je brood op en jij tekent. De cafébaas kent iedereen, want hij ziet wie zijn rekening betaalt en wie altijd \"morgen\" zegt.\n\nIn Ierland gebeurde dat op grote schaal. De pub was de plek waar de informatie over betrouwbaarheid vanzelf samenkwam.\n\n## Wat onderzoek zegt\n\nEconoom Antoin Murphy schreef in 1978 de bekendste studie erover. Volgens hem werkte het omdat Ieren veel wisten over elkaars kredietwaardigheid. Het land was klein en de contacten waren persoonlijk.\n\nOp het einde lag er voor ongeveer 5 miljard pond aan cheques te wachten op verwerking. De schade voor de economie als geheel bleef volgens de meeste bronnen beperkt.\n\n## Nuance of misverstand\n\nHet romantische beeld van een land zonder banken klopt niet helemaal. Mensen verwachtten dat de banken terug zouden komen, en de cheques waren nog altijd op een bankrekening getrokken. Zonder dat vooruitzicht was het vertrouwen sneller op.\n\nOver de schade is ook discussie. Een nieuwere studie over de Ierse bankstaking van 1966 vond wel degelijk een merkbare terugval van de productie. En niet iedereen kreeg zijn geld.\n\n## Wat je ermee doet\n\nGeld is een afspraak. Dat merk je pas als het systeem hapert. Zorg dus voor een kleine buffer: wat cash in huis en, als je kunt, een rekening bij een tweede bank.\n\nHeb je een zaak, denk dan na over een storing van de betaalterminal. Wie mag op krediet kopen, tot welk bedrag, en waar schrijf je het op? Die regels bedenk je beter op een rustige dinsdag dan op een volle zaterdag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Een cheque gaat van hand tot hand</text><rect x=\"130\" y=\"35\" width=\"100\" height=\"32\" rx=\"6\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"></rect><text x=\"180\" y=\"55\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bank: gesloten</text><rect x=\"20\" y=\"110\" width=\"80\" height=\"36\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"60\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">jij</text><rect x=\"140\" y=\"110\" width=\"80\" height=\"36\" rx=\"6\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"180\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pub</text><rect x=\"260\" y=\"110\" width=\"80\" height=\"36\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"300\" y=\"132\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">brouwer</text><path d=\"M102 128 L136 128 M129.1 132.1 L136 128 L129.1 123.9\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><path d=\"M222 128 L256 128 M249.1 132.1 L256 128 L249.1 123.9\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><circle r=\"6\" fill=\"#06d6a0\"><animateMotion path=\"M60 100 L180 100 L300 100\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><path d=\"M300 150 Q180 200 60 150\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"180\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ooit komt de rekening terug bij jou</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Vertrouwen deed het werk van de bank</text></svg>",
+   "quiz": {
+    "q": "Waarom bleven cheques bruikbaar zonder banken?",
+    "o": [
+     "De overheid garandeerde elke cheque",
+     "Ze waren gedekt door goud",
+     "Mensen wisten wie te vertrouwen was"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Bank Underground (Bank of England) (via zoekuittreksel)",
+     "u": "https://bankunderground.co.uk/2016/01/20/the-cheque-republic-money-in-a-modern-economy-with-no-banks/"
+    },
+    {
+     "t": "LSE, werkdocument over de stakingen (via zoekuittreksel)",
+     "u": "https://www.lse.ac.uk/asset-library/Economic-History/WP365.pdf"
+    },
+    {
+     "t": "Wikipedia (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Irish_bank_strikes_(1966%E2%80%931976)"
+    }
+   ],
+   "date": "2027-01-02T05:50:42Z"
+  },
+  {
+   "cat": "geld",
+   "title": "De dag waarop speculanten het Britse pond kelderden",
+   "body": "Op 16 september 1992 probeerde de Britse regering haar munt te redden. Ze kocht massaal ponden en trok de rente op één dag op van 10 naar 12 en dan naar 15 procent. Het hielp niet. 's Avonds stapte het land uit het Europese wisselkoerssysteem. George Soros verdiende er ongeveer een miljard aan.",
+   "take": "Lees je \"de koers ligt vast\"? Vraag wie hem moet verdedigen en hoeveel reserves die heeft.",
+   "deep": "## Hoe het werkt\n\nIn het Europese wisselkoerssysteem spraken landen af dat hun munten maar een beetje mochten schommelen. Zakte het pond te diep, dan moest de Bank of England ponden kopen. Daarvoor gebruikte ze haar voorraad vreemde munten.\n\nEen speculant leent ponden en verkoopt ze meteen. Zakt de koers, dan koopt hij ze goedkoper terug en houdt het verschil. Als genoeg mensen dat tegelijk doen, moet de centrale bank steeds meer kopen. Tot haar voorraad opraakt of de politiek het opgeeft.\n\n## Een voorbeeld\n\nJe belooft op een rommelmarkt dat je elk oud fototoestel koopt voor 50 euro. Ze zijn er eigenlijk 30 waard. In het begin komt er één verkoper. Dan gaat het rond, en staat er een rij tot aan de straat.\n\nJe belofte maakt de rij langer. Iedereen weet dat je portefeuille een bodem heeft. Hoe harder je roept dat je zult blijven kopen, hoe minder men je gelooft.\n\n## Wat onderzoek zegt\n\nHet Britse ministerie van Financiën schatte de kosten later op 3,3 miljard pond. De rente ging 's morgens van 10 naar 12 procent, en daarna werd 15 procent aangekondigd. Om 19.40 uur kwam het nieuws dat het land uit het systeem stapte.\n\nDe volgende dag stond de rente weer op 10 procent. De winst van Soros wordt meestal op ongeveer een miljard dollar geschat. Sommige bronnen schrijven pond.\n\n## Nuance of misverstand\n\nSoros brak de bank niet alleen. Hij was een van velen, al was zijn positie groot. Het echte probleem was dat de koers te hoog lag voor een economie in recessie, terwijl Duitsland zijn rente hoog hield.\n\nIn Engeland heet het Zwarte Woensdag. Toch groeide de economie in de jaren daarna goed, met een goedkoper pond en een lagere rente. Sommigen spreken daarom van Witte Woensdag.\n\n## Wat je ermee doet\n\nDit gaat over meer dan valuta. Een belofte is maar zo sterk als de middelen erachter. \"Altijd de laagste prijs\" of \"binnen het uur antwoord\" trekt net de klanten aan die het willen testen.\n\nBeloof dus iets wat je ook op een slechte dag kunt volhouden. En speculeer zelf niet met geleend geld op munten. Voor elke Soros zijn er veel verliezers over wie niemand een boek schrijft.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De bodem die niet hield</text><path d=\"M30 45 L30 175 L335 175\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M30 120 L230 120\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"110\" y=\"137\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">afgesproken bodem</text><path d=\"M35 70 L90 85 L140 105 L180 118 L230 118 L255 155 L325 165\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"/><circle r=\"6\" fill=\"#fff\"><animateMotion path=\"M35 70 L90 85 L140 105 L180 118 L230 118 L255 155 L325 165\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><path d=\"M160 45 L160 80 M155.9 73.1 L160 80 L164.1 73.1\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M195 45 L195 80 M190.9 73.1 L195 80 L199.1 73.1\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M230 45 L230 80 M225.9 73.1 L230 80 L234.1 73.1\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"292\" y=\"62\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">iedereen verkoopt</text><text x=\"290\" y=\"145\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">pond zakt</text><text x=\"180\" y=\"192\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">16 september 1992</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Rente van 10 naar 12 naar 15 procent: tevergeefs</text></svg>",
+   "quiz": {
+    "q": "Waarom moest de Bank of England ponden kopen?",
+    "o": [
+     "Om de afgesproken koers te verdedigen",
+     "Om nieuwe biljetten te sparen",
+     "Om Soros terug te betalen"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "MoneyWeek (via zoekuittreksel)",
+     "u": "https://moneyweek.com/408262/16-september-1992-sterling-crashes-out-of-the-erm-on-black-wednesday"
+    },
+    {
+     "t": "Cambridge University Press (via zoekuittreksel)",
+     "u": "https://www.cambridge.org/core/product/6FD5886C9916AB79D66EFEE6A22381B7/core-reader"
+    },
+    {
+     "t": "Economics Help (via zoekuittreksel)",
+     "u": "https://www.economicshelp.org/blog/glossary/black-wednesday/"
+    }
+   ],
+   "date": "2027-01-02T05:50:42Z"
+  },
+  {
+   "cat": "geld",
+   "title": "Stijgt de lippenstiftverkoop echt bij een crisis?",
+   "body": "In slechte tijden koop je geen auto, maar wel een lippenstift. Dat is het idee achter de lippenstiftindex van Leonard Lauder, topman van Estée Lauder, na 2001. Als voorspeller is hij zwak: in 2009, midden in de crisis, daalde de Amerikaanse verkoop met 5,3 procent. Maar de behoefte aan kleine luxe is wel aangetoond.",
+   "take": "Ga je besparen? Kies vooraf één kleine luxe die blijft. Dan houd je de rest makkelijker vol.",
+   "deep": "## Hoe het werkt\n\nAls geld krap wordt, schrap je eerst grote dingen: een reis, nieuwe meubels. Je zin in iets leuks verdwijnt niet mee. Die zoekt een goedkopere uitweg.\n\nEen lippenstift van een duur merk kost een fractie van een handtas van hetzelfde merk. Je krijgt een stukje van dezelfde wereld voor een haalbaar bedrag. Zulke producten heten betaalbare luxe. In andere tijden kan het een goede koffie zijn, of een mooie kaars.\n\n## Een voorbeeld\n\nJe gezin besluit dit jaar niet te gaan skiën. Dat spaart een paar duizend euro uit. Op vrijdag bestel je wel sushi voor vijftig euro, want \"we gaan al niet op reis\".\n\nEén keer is dat slim. Elke week is het 2.600 euro per jaar, en dan is je besparing bijna weg. De kleine luxe werkt dus alleen als ze klein blijft.\n\n## Wat onderzoek zegt\n\nPsychologe Sarah Hill en collega's lieten vrouwen nadenken over een recessie. Daarna hadden ze meer zin in schoonheidsproducten van luxemerken. Economen zagen in gegevens van de crisis rond 2008 dat vrouwen vooral minder aan kleren uitgaven en een deel naar cosmetica verschoven.\n\nDe index zelf doet het minder goed. Volgens Kline & Company zakte de verkoop van lippenstift en lipgloss in 2009 met 5,3 procent.\n\n## Nuance of misverstand\n\nVaak hoor je dat de lippenstiftverkoop na 11 september 2001 verdubbelde. Lauder zei dat niet. Hij zag een stijging bij zijn eigen bedrijf, geen verdubbeling in de hele markt.\n\nIn de coronajaren werkte het idee ook niet. Met een mondmasker op heeft niemand lippenstift nodig. Een index die van één product afhangt, struikelt over de kleinste verandering in gewoontes.\n\n## Wat je ermee doet\n\nVerkoop je iets, vraag je dan af wat jouw lippenstift is. Een kleine versie, een proefset, een cadeaubon. Dat helpt klanten om bij je te blijven als hun budget krimpt.\n\nLees je over een grappige economische index, zoals de lengte van rokken of de verkoop van herenondergoed, geniet dan van het verhaal. Maar bouw er geen beslissing op. Vraag altijd hoeveel crisissen hij echt heeft voorspeld.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Grote luxe weg, kleine luxe blijft</text><rect x=\"40\" y=\"60\" width=\"90\" height=\"90\" rx=\"4\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"90;90;30;30\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"60;60;120;120\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"85\" y=\"168\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">reis, auto, meubels</text><g><rect x=\"252\" y=\"110\" width=\"26\" height=\"40\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><path d=\"M256 110 L256 85 L274 72 L274 110 Z\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"/><animateTransform attributeName=\"transform\" type=\"translate\" values=\"0 0;0 -6;0 0\" dur=\"3s\" repeatCount=\"indefinite\"/></g><text x=\"265\" y=\"168\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">lippenstift</text><path d=\"M145 105 L235 105 M228.1 109.1 L235 105 L228.1 100.9\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"190\" y=\"95\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zin in iets leuks</text><text x=\"180\" y=\"192\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Maar in 2009 daalde ook lippenstift: -5,3%</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Een echt gevoel, maar een slechte voorspeller</text></svg>",
+   "quiz": {
+    "q": "Wat gebeurde er in 2009 met de Amerikaanse lippenstiftverkoop?",
+    "o": [
+     "Ze verdubbelde",
+     "Ze daalde met 5,3 procent",
+     "Ze bleef exact gelijk"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Scientific American (via zoekuittreksel)",
+     "u": "https://www.scientificamerican.com/blog/guest-blog/lipstick-the-recession-and-evolutionary-psychology/"
+    },
+    {
+     "t": "TCU Magazine (via zoekuittreksel)",
+     "u": "https://magazine.tcu.edu/fall-2012/lip-service/"
+    },
+    {
+     "t": "Wikipedia (via zoekuittreksel)",
+     "u": "https://en.wikipedia.org/wiki/Lipstick_effect"
+    }
+   ],
+   "date": "2027-01-02T05:50:42Z"
+  },
+  {
+   "cat": "geld",
+   "title": "In de Grote Oorlog drukte je gemeente zelf geld",
+   "body": "Na de Duitse inval in 1914 was er plots te weinig geld in omloop. Mensen hielden munten thuis en de Nationale Bank kon niet volgen. Daarom drukten Belgische gemeenten, hulporganisaties en zelfs bedrijven hun eigen biljetten. In Izegem gebeurde dat met een lithosteen, die nu in het museum van de Nationale Bank staat.",
+   "take": "Vraag oudere familieleden naar een doos met oude biljetten. Zoek je gemeente op in de online noodgeldcatalogus.",
+   "deep": "## Hoe het werkt\n\nIn een crisis potten mensen munten op. Metaal voelt veilig. Maar elke munt in een kous onder de matras is er een minder voor de bakker en de boer.\n\nZonder klein geld stokt de handel, ook als er genoeg brood is. Een gemeente kan dat oplossen met papieren bonnen. Op zo'n bon staat: wij beloven dit later om te wisselen voor echt geld. Omdat iedereen zijn gemeentehuis kent en er belastingen betaalt, geloven ze dat.\n\n## Een voorbeeld\n\nJe kent het van een festival. Je wisselt euro's voor drankbonnetjes. Buiten de wei zijn ze niets waard, maar binnen betaal je er vlot mee. Iedereen weet wie erachter staat.\n\nNoodgeld werkte ook zo, maar voor een heel dorp en voor jaren. Je kocht er aardappelen en kolen mee. Een dorp verder wilde de winkelier het soms niet, want daar kende men jouw burgemeester niet.\n\n## Wat onderzoek zegt\n\nHet museum van de Nationale Bank van België bewaart een grote verzameling. Er is een biljet van 1 frank uit Bernissart in Henegouwen en een van 100 frank uit Izegem uit 1917.\n\nOok de Nationale Bank zelf zat in de problemen. Ze gaf op 27 augustus 1914 zogenaamde rekeningbiljetten uit. Later mocht de Société Générale tijdelijk biljetten uitgeven. Muntenkenner Hugo Vanhoudt beschreef hoe het in Herent verliep.\n\n## Nuance of misverstand\n\nNoodgeld wordt vaak verward met het Duitse Notgeld van rond 1923. Dat hoort bij de hyperinflatie, met biljetten van miljoenen mark. Hier ging het niet om te veel geld, maar om te weinig.\n\nHet was ook geen teken dat gemeenten rijk waren. Het was een schuld. Na de oorlog moest het worden ingewisseld, en dat kostte de gemeenten echt geld.\n\n## Wat je ermee doet\n\nNoodgeld toont hoe lokaal vertrouwen kan zijn. Vandaag bestaan er nog altijd lokale bonnen, zoals een cadeaubon van je stad die alleen bij plaatselijke winkels geldt.\n\nVind je thuis een oud biljet, strijk of plak het dan niet. Steek het in een zuurvrij hoesje. De meeste zijn voor verzamelaars niet veel waard, maar voor je eigen familie- of dorpsgeschiedenis wel. De heemkring in je buurt helpt je graag verder.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Geld van het gemeentehuis</text><path d=\"M130 90 L180 55 L230 90 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"138\" y=\"90\" width=\"84\" height=\"55\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><path d=\"M172 145 L172 120 L188 120 L188 145\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gemeente</text><rect x=\"20\" y=\"150\" width=\"80\" height=\"32\" rx=\"6\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"60\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bakker</text><rect x=\"260\" y=\"150\" width=\"80\" height=\"32\" rx=\"6\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"></rect><text x=\"300\" y=\"170\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">boer</text><path d=\"M102 166 L258 166\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1\"/><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M180 140 L60 160 L300 160 L180 140\" dur=\"7s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><circle r=\"6\" fill=\"#ffd166\"><animateMotion path=\"M180 140 L60 160 L300 160 L180 140\" dur=\"7s\" begin=\"-3.5s\" repeatCount=\"indefinite\"/></circle><text x=\"60\" y=\"80\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">munten liggen</text><text x=\"60\" y=\"94\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">onder de matras</text><text x=\"298\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">biljet = belofte</text><text x=\"298\" y=\"94\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voor later</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Klein geld houdt het dorp draaiende</text></svg>",
+   "quiz": {
+    "q": "Waarom maakten gemeenten in 1914-1918 eigen geld?",
+    "o": [
+     "Ze wilden onafhankelijk worden",
+     "Er was te veel geld in omloop",
+     "Er was te weinig geld in omloop"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Museum van de Nationale Bank (via zoekuittreksel)",
+     "u": "https://museum.nbb.be/en/node/145"
+    },
+    {
+     "t": "Europees Genootschap voor Munt- en Penningkunde, jaarboek 2009 (via zoekuittreksel)",
+     "u": "https://egmp-vzw.be/Pdf/jaarboeken/2000%20-%202010/JEGMP_2009_9.pdf"
+    }
+   ],
+   "date": "2027-01-02T05:50:42Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een trage website kan soms beter voelen",
+   "body": "Wachten is vervelend, tenzij je ziet dat er voor je gewerkt wordt. Onderzoekers Ryan Buell en Michael Norton lieten mensen reizen zoeken op een nagebouwde website. Wie tijdens het wachten zag welke maatschappijen werden doorzocht, waardeerde de dienst meer. Soms verkozen ze zelfs de tragere site boven een die direct dezelfde resultaten gaf.",
+   "take": "Stuur bij je volgende offerte één regel mee over wat je ervoor deed. Zichtbaar werk voelt meer waard.",
+   "deep": "## Hoe het werkt\n\nAls je ziet dat iemand moeite voor je doet, wil je iets teruggeven. Dat is wederkerigheid. Je geeft een hogere waardering, een fooi of een tweede aankoop.\n\nEen computer doet ook moeite, maar die zie je niet. Een resultaat na een halve seconde lijkt gratis. Toon je wat er gebeurt, zoals \"we vergelijken nu 80 maatschappijen\", dan krijgt het wachten betekenis. De tijd is dezelfde, het gevoel niet.\n\n## Een voorbeeld\n\nEen slotenmaker komt langs en heeft je deur in dertig seconden open. Hij vraagt 90 euro. Je voelt je bekocht. Zijn leerling prutst een uur en vraagt hetzelfde. Dat vind je eerlijk, hoewel jij een uur in de kou stond.\n\nLogisch is het niet. Je betaalt de eerste voor tien jaar ervaring. Maar omdat je die jaren niet ziet, tellen ze niet mee.\n\n## Wat onderzoek zegt\n\nBuell en Norton publiceerden in 2011 in Management Science. Ze deden vijf experimenten met nagebouwde reis- en datingsites. Het effect liep via twee stappen: mensen zagen meer inspanning, en voelden daardoor dat de dienst iets voor hen deed.\n\nIn later onderzoek van Buell, Kim en Tsay zagen koks en klanten elkaar in een eetzaal. De klanten gaven de kwaliteit 22 procent hogere cijfers en de bediening verliep vlotter.\n\n## Nuance of misverstand\n\nDit is geen pleidooi om je site trager te maken. Laadt een webwinkel langzaam zonder uitleg, dan haken mensen af. Het effect vraagt dat de moeite echt is, zichtbaar is en iets oplevert.\n\nIs het resultaat slecht, dan keert het zich tegen je. Zoveel werk, en dan dit? Een nep-laadbalk is bovendien misleiding. Komt dat uit, dan ben je het vertrouwen kwijt.\n\n## Wat je ermee doet\n\nMaak echt werk zichtbaar. Een bakker zet zijn oven in het zicht. Een webbureau toont de drie schetsen die het niet haalden. Een garage stuurt een foto van het versleten onderdeel.\n\nLet er ook op als klant. Betaal je voor het resultaat of voor het toneel eromheen? Bij een vakman die het snel oplost, mag je denken: fijn, een uur gewonnen.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Zichtbaar werk voelt meer waard</text><rect x=\"20\" y=\"40\" width=\"145\" height=\"105\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"195\" y=\"40\" width=\"145\" height=\"105\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"92\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">site A</text><text x=\"267\" y=\"60\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">site B</text><rect x=\"35\" y=\"95\" width=\"115\" height=\"12\" rx=\"3\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><rect x=\"35\" y=\"95\" width=\"115\" height=\"12\" rx=\"3\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"width\" values=\"0;115;115\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"92\" y=\"128\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">laden...</text><g><text x=\"267\" y=\"85\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maatschappij 1 ✓</text><animate attributeName=\"opacity\" values=\"0.1;1;1;1;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><g><text x=\"267\" y=\"103\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maatschappij 2 ✓</text><animate attributeName=\"opacity\" values=\"0.1;0.1;1;1;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><g><text x=\"267\" y=\"121\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maatschappij 3 ✓</text><animate attributeName=\"opacity\" values=\"0.1;0.1;0.1;1;1\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></g><text x=\"92\" y=\"170\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">saai wachten</text><text x=\"267\" y=\"170\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ze werken voor mij!</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Zelfde wachttijd, ander gevoel</text></svg>",
+   "quiz": {
+    "q": "Waardoor steeg de waardering op de tragere site?",
+    "o": [
+     "De resultaten waren beter",
+     "Mensen zagen dat er moeite werd gedaan",
+     "De site was goedkoper"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Management Science (via zoekuittreksel)",
+     "u": "https://pubsonline.informs.org/doi/references/10.1287/mnsc.1110.1376"
+    },
+    {
+     "t": "Harvard DASH (via zoekuittreksel)",
+     "u": "https://dash.harvard.edu/server/api/core/bitstreams/7312037d-8844-6bd4-e053-0100007fdf3b/content"
+    }
+   ],
+   "date": "2027-01-02T05:50:42Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Zes mensen zagen de foto, tot de advocaat kwam",
+   "body": "In 2003 klaagde Barbra Streisand een fotograaf aan voor 50 miljoen dollar. Hij had de kust van Californië gefotografeerd tegen erosie, met haar huis erop. Tot dan was die foto zes keer gedownload. Na het nieuws kwamen er in een maand ruim 420.000 bezoekers. Ze verloor de zaak ook nog.",
+   "take": "Negatieve review of post? Vraag eerst hoeveel mensen die nu zien. Is het antwoord weinig, reageer dan klein en rustig.",
+   "deep": "## Hoe het werkt\n\nInformatie concurreert om aandacht. Het meeste op internet ziet bijna niemand. Zolang dat zo is, doet het weinig kwaad.\n\nProbeer je iets te laten verwijderen, dan maak je er nieuws van. Er is een conflict, er is een bekende naam en er is een geheim. Mensen willen zien wat ze niet mogen zien. Ze maken kopieën, en elke kopie moet je opnieuw bestrijden. Zo wordt het middel erger dan de kwaal.\n\n## Een voorbeeld\n\nEen restaurant krijgt één zure review: \"De frieten waren slap.\" Achttien mensen lazen ze. De eigenaar dreigt met een advocaat. De klant zet die brief online, een krant pikt het op.\n\nNu kent heel de provincie de slappe frieten. Een antwoord als \"Jammer, kom gerust terug, we trakteren op een verse portie\" had volstaan. Niemand had er ooit nog aan gedacht.\n\n## Wat onderzoek zegt\n\nFotograaf Kenneth Adelman had ongeveer 12.000 kustfoto's gemaakt om erosie te tonen. Die van het huis heette gewoon beeld 3850. Van de zes downloads kwamen er volgens bronnen twee van de advocaten van Streisand zelf.\n\nDe rechter verwierp de eis. Streisand moest de juridische kosten van Adelman betalen, ongeveer 177.000 dollar. Blogger Mike Masnick van Techdirt bedacht de term Streisandeffect in 2005, bij een andere zaak.\n\n## Nuance of misverstand\n\nWe kennen alleen de gevallen waarin het fout ging. Hoe vaak iets in stilte met succes werd verwijderd, weet je per definitie niet. Het effect is dus geen wet.\n\nSoms moet je wel optreden. Staan er privégegevens, naaktbeelden of bedreigingen online, meld dat dan altijd. In België kan dat bij het platform, bij de politie en bij organisaties zoals Child Focus. Dan gaat het niet om imago, maar om veiligheid.\n\n## Wat je ermee doet\n\nStel jezelf drie vragen voor je reageert. Hoeveel mensen zien dit nu? Is het onwaar, of enkel onaangenaam? Wat wordt de kop als mijn reactie uitlekt?\n\nIs het onwaar, zet het dan kort en feitelijk recht, op dezelfde plek. Is het enkel onaangenaam, bedank en ga verder. En schrijf je toch een boze mail, laat hem dan een nacht in je concepten staan.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Verbergen trekt kijkers</text><rect x=\"70\" y=\"171\" width=\"50\" height=\"4\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;4;4\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"175;171;171\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"95\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">voor de eis</text><text x=\"95\" y=\"165\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">6</text><rect x=\"230\" y=\"60\" width=\"50\" height=\"115\" rx=\"2\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;115;115\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"175;60;60\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"255\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">maand erna</text><text x=\"255\" y=\"54\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">420.000</text><path d=\"M40 175 L320 175\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"133\" y=\"85\" width=\"80\" height=\"34\" rx=\"6\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"173\" y=\"106\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">rechtszaak</text><circle r=\"5\" fill=\"#ffd166\"><animateMotion path=\"M95 165 Q170 125 230 100\" dur=\"3s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Downloads en bezoekers van dezelfde kustfoto</text></svg>",
+   "quiz": {
+    "q": "Hoe vaak was de foto gedownload voor de rechtszaak?",
+    "o": [
+     "Zes keer",
+     "420 keer",
+     "420.000 keer"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Techdirt (via zoekuittreksel)",
+     "u": "https://www.techdirt.com/2023/05/20/"
+    },
+    {
+     "t": "Word Origins (via zoekuittreksel)",
+     "u": "https://www.wordorigins.org/big-list-entries/streisand-effect"
+    },
+    {
+     "t": "Mental Floss (via zoekuittreksel)",
+     "u": "https://www.mentalfloss.com/entertainment/music/how-barbra-streisand-inspired-streisand-effect"
+    }
+   ],
+   "date": "2027-01-02T05:50:42Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Een zakje bakpoeder maakte van een apotheker een merk",
+   "body": "Bakpoeder bestond al, maar je moest het zelf afwegen en het resultaat was een gok. Apotheker August Oetker uit Bielefeld verkocht het in de jaren 1890 in kleine zakjes. Elk zakje was precies genoeg voor een pond bloem. Hij vond dus geen nieuw poeder uit, maar een portie waar je niet mee kon missen.",
+   "take": "Kijk naar wat jij verkoopt of uitlegt. Waar moet de klant nog zelf rekenen? Doe dat voor hem.",
+   "deep": "## Hoe het werkt\n\nBakpoeder is een mengsel van een zuur en een base. Komt er vocht en warmte bij, dan ontstaat er koolstofdioxide. Die belletjes doen je deeg rijzen. Te weinig geeft een baksteen, te veel geeft een zeepsmaak.\n\nDe chemie was bekend. Het probleem zat in de keuken: geen precieze weegschaal, en poeder dat vochtig werd en zijn kracht verloor. Een dicht zakje met één vaste dosis loste het allebei op.\n\n## Een voorbeeld\n\nDenk aan vaatwastabletten. Vroeger schudde je poeder in het bakje, op het zicht. Nu neem je één blokje. Je betaalt meer per gram en vindt het prima, want je kunt je niet vergissen.\n\nOok koffiepads, maaltijdboxen en een zakje gist voor één brood verkopen hetzelfde. Niet het product, maar de zekerheid dat de hoeveelheid klopt.\n\n## Wat onderzoek zegt\n\nOetker nam op 1 januari 1891 een apotheek over in Bielefeld. Dat geldt als de start van het bedrijf. Volgens de firma kwam zijn bakpoeder Backin in 1893 op de markt. Andere bronnen noemen een iets vroegere datum.\n\nIn 1903 kreeg hij een patent op een methode om het poeder lang goed te houden. Op de zakjes stonden ook recepten. Zo leerden mensen meteen waarvoor ze het nodig hadden, en kwamen ze terug voor een nieuw zakje.\n\n## Nuance of misverstand\n\nOetker wordt vaak de uitvinder van bakpoeder genoemd. Dat klopt niet. De Engelsman Alfred Bird en de Amerikaan Eben Horsford waren hem decennia voor.\n\nZijn verdienste was verpakking, betrouwbaarheid en reclame. Dat klinkt minder heldhaftig, maar het is wel waarom zijn naam nog in je kast staat. Het bedrijfsverleden heeft ook een donkere kant: de familie had nauwe banden met het naziregime. De firma liet dat later zelf door historici onderzoeken.\n\n## Wat je ermee doet\n\nZoek in je eigen werk naar de plek waar mensen twijfelen. Hoeveel verf heb ik nodig? Welk formulier? Hoe lang duurt dat? Elk antwoord dat je vooraf geeft, is een zakje bakpoeder.\n\nMaak één standaardportie. \"Dit pakket is genoeg voor een kamer van twaalf vierkante meter\" verkoopt beter dan een lijst met verbruikscijfers. En zet de handleiding op de verpakking, niet in een lade.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Eén zakje, één cake</text><rect x=\"20\" y=\"70\" width=\"70\" height=\"70\" rx=\"6\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></rect><text x=\"55\" y=\"102\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">500 g</text><text x=\"55\" y=\"116\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">bloem</text><text x=\"105\" y=\"110\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">+</text><rect x=\"120\" y=\"85\" width=\"40\" height=\"45\" rx=\"3\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></rect><text x=\"140\" y=\"111\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">zakje</text><path d=\"M170 107 L200 107 M193.1 111.1 L200 107 L193.1 102.9\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><g><path d=\"M215 140 L325 140\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/></g><rect x=\"220\" y=\"95\" width=\"100\" height=\"45\" rx=\"10\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"15;45;45\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"125;95;95\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><circle r=\"3\" fill=\"#fff\"><animateMotion path=\"M240 136 L240 102\" dur=\"2.5s\" begin=\"0.0s\" repeatCount=\"indefinite\"/></circle><circle r=\"3\" fill=\"#fff\"><animateMotion path=\"M260 136 L260 102\" dur=\"2.5s\" begin=\"-0.6s\" repeatCount=\"indefinite\"/></circle><circle r=\"3\" fill=\"#fff\"><animateMotion path=\"M280 136 L280 102\" dur=\"2.5s\" begin=\"-1.2s\" repeatCount=\"indefinite\"/></circle><circle r=\"3\" fill=\"#fff\"><animateMotion path=\"M300 136 L300 102\" dur=\"2.5s\" begin=\"-1.7999999999999998s\" repeatCount=\"indefinite\"/></circle><text x=\"270\" y=\"160\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">CO2-belletjes</text><text x=\"140\" y=\"160\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">altijd genoeg</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Niet het poeder was nieuw, wel de juiste portie</text></svg>",
+   "quiz": {
+    "q": "Wat was Oetkers belangrijkste vernieuwing?",
+    "o": [
+     "Hij vond bakpoeder uit",
+     "Hij maakte bloem goedkoper",
+     "Een vaste portie per pond bloem"
+    ],
+    "a": 2
+   },
+   "src": [
+    {
+     "t": "Oetker, bedrijfsgeschiedenis (via zoekuittreksel)",
+     "u": "https://www.oetker.com/stories/130-years-baking-powder"
+    },
+    {
+     "t": "Pharmazeutische Zeitung (via zoekuittreksel)",
+     "u": "https://www.pharmazeutische-zeitung.de/ausgabe-022012/dr-august-oetker-ndash-apotheker-und-lebensmittelfabrikant/"
+    }
+   ],
+   "date": "2027-01-02T05:50:42Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "Crocs werden groot doordat iedereen ze lelijk vond",
+   "body": "Crocs doken in 2002 op een botenbeurs in Florida op. In 2007 haalden ze ruim 800 miljoen dollar omzet, daarna stortte het in. Enkele jaren later vreesde men een faillissement. De redding kwam niet door mooier te worden. Crocs ging samenwerken met modehuizen als Christopher Kane en Balenciaga en maakte van de lelijke klomp juist het punt.",
+   "take": "Noem de eigenschap waar mensen je om plagen. Kun je er een voordeel van maken in plaats van ze te verstoppen?",
+   "deep": "## Hoe het werkt\n\nDe meeste producten proberen niemand te storen. Dat maakt ze ook makkelijk te vergeten. Een product waar de helft om lacht, krijgt gratis aandacht.\n\nWie Crocs draagt, zegt daarmee iets: ik kies voor gemak en het kan me niet schelen wat jij denkt. Zo wordt een schoen een teken. Voor dat publiek is een mooiere versie net minder interessant. Het merk hoeft dus niet iedereen te overtuigen, enkel de liefhebbers trots te maken.\n\n## Een voorbeeld\n\nDenk aan de bruine kroeg met het lelijke tapijt op tafel. Een adviseur zou alles wit schilderen. Dan is het een café zoals er honderd zijn, en blijven de stamgasten weg.\n\nOf neem een fluohesje. Niemand vindt het elegant. Toch weet iedereen meteen waarvoor het dient. Herkenbaar zijn is soms meer waard dan mooi zijn.\n\n## Wat onderzoek zegt\n\nDe klomp bestond al. Het Canadese Foam Creations maakte hem van een schuim met gesloten cellen. Crocs kocht dat bedrijf in 2004 en kreeg zo de rechten op het materiaal, Croslite.\n\nIn 2006 nam Crocs ook Jibbitz over, de versiersels die in de gaatjes passen. Die waren bedacht door een moeder uit Boulder. Vanaf 2016 stonden Crocs op de catwalk in Londen bij Christopher Kane. Later volgden onder andere Balenciaga en muzikanten.\n\n## Nuance of misverstand\n\nLelijk zijn is geen strategie op zich. Crocs zijn ook licht, afwasbaar en comfortabel. Zorgpersoneel en koks droegen ze lang voor de mode ze ontdekte. Zonder dat nut was de grap snel uitgewerkt.\n\nOok geluk speelde mee. In de coronajaren zat iedereen thuis en won gemak van stijl. Vergeet ook niet dat we vooral de overlevers zien. Veel lelijke producten zijn gewoon verdwenen.\n\n## Wat je ermee doet\n\nMaak een lijst van wat klanten raar vinden aan je product of zaak. Zet ernaast voor wie dat net een voordeel is. \"Wij hebben maar drie gerechten\" kan ook betekenen: die drie zijn altijd vers.\n\nKies dan bewust. Probeer je twijfelaars te overtuigen, dan word je vlakker. Maak je je fans enthousiaster, dan vertellen zij het verder. Dat laatste is meestal goedkoper.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Liever geliefd en gehaat dan vergeten</text><path d=\"M30 175 L335 175\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><rect x=\"50\" y=\"130\" width=\"60\" height=\"45\" rx=\"2\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;45;45\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"175;130;130\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"80\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">niemand stoort zich</text><rect x=\"240\" y=\"65\" width=\"60\" height=\"110\" rx=\"2\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"><animate attributeName=\"height\" values=\"0;110;110\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/><animate attributeName=\"y\" values=\"175;65;65\" dur=\"5s\" begin=\"0s\" repeatCount=\"indefinite\"/></rect><text x=\"270\" y=\"190\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">fans en haters</text><path d=\"M140 130 Q140 100 175 100 Q215 100 215 130 L215 140 L140 140 Z\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"/><circle cx=\"165\" cy=\"112\" r=\"3\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"178\" cy=\"110\" r=\"3\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"191\" cy=\"112\" r=\"3\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"172\" cy=\"122\" r=\"3\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><circle cx=\"185\" cy=\"122\" r=\"3\" fill=\"rgba(255,255,255,0.14)\" stroke=\"#fff\" stroke-width=\"2\"></circle><text x=\"178\" y=\"90\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">ha, lelijk!</text><circle r=\"4\" fill=\"#ff6b9d\"><animateMotion path=\"M178 80 L178 50\" dur=\"2s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"80\" y=\"120\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aandacht</text><text x=\"270\" y=\"55\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">aandacht</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Wie opvalt, krijgt gratis reclame</text></svg>",
+   "quiz": {
+    "q": "Wat hielp Crocs er weer bovenop?",
+    "o": [
+     "Een onopvallend nieuw ontwerp",
+     "Samenwerkingen die het uiterlijk omarmden",
+     "Stoppen met de klomp"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "Quartr (via zoekuittreksel)",
+     "u": "https://quartr.com/insights/edge/rise-of-the-clog-the-unexpected-success-of-crocs"
+    },
+    {
+     "t": "Canadian Business (via zoekuittreksel)",
+     "u": "https://canadianbusiness.com/ideas/crocs-collaborations/"
+    },
+    {
+     "t": "Wikipedia (via zoekuittreksel)",
+     "u": "https://en.wikipedia.com/wiki/Crocs"
+    }
+   ],
+   "date": "2027-01-02T05:50:42Z"
+  },
+  {
+   "cat": "marketing",
+   "title": "\"Hello Boys\": kreeg de affiche te veel applaus?",
+   "body": "In 1994 hing model Eva Herzigová levensgroot langs Britse wegen, met twee woorden erbij: \"Hello Boys\". De Wonderbra-affiche werd legendarisch. Maar tussen 1991 en 1993, dus vóór de campagne, was de Britse verkoop van dat type beha al verviervoudigd tot 21 miljoen pond. De reclame surfte op een golf die al rolde.",
+   "take": "Stijgt de verkoop na een campagne? Kijk altijd eerst naar de lijn van de twee jaar ervoor.",
+   "deep": "## Hoe het werkt\n\nEen campagne start op een bepaald moment. Daarna stijgt de verkoop. Ons brein trekt meteen een pijl: dit kwam door dat. Maar vaak steeg de lijn al.\n\nOm het effect te kennen, moet je weten wat er zonder campagne was gebeurd. Dat kun je schatten door de oude lijn door te trekken. Alleen wat erboven uitkomt, mag je aan de reclame toeschrijven. Dat verschil heet het incrementele effect, en het is bijna altijd kleiner dan het lijkt.\n\n## Een voorbeeld\n\nEen ijssalon start op 1 juni met advertenties. In juli verkoopt hij dubbel zoveel. Succes? Kijk naar vorig jaar: toen verdubbelde de verkoop in juli ook, zonder advertenties. Het was gewoon zomer.\n\nZet hij de advertenties alleen in één van zijn twee winkels aan, dan weet hij het wel. Verkoopt die winkel meer dan de andere, dan is dat verschil zijn antwoord.\n\n## Wat onderzoek zegt\n\nDe affiche kwam van bureau TBWA in Londen, met Trevor Beattie als bedenker. Ze is opgenomen in de collectie van het Victoria and Albert Museum. Ondergoed hing tot dan zelden zo groot in het straatbeeld.\n\nDe cijfers lopen uiteen. Eén bron noemt een stijging van 41 procent na twee weken. Vakblad Marketing Week wees later op de groei van de jaren ervoor. Ook concurrentie speelde mee: er was een strijd om de licentie en een rivaal met een gelijkaardig model.\n\n## Nuance of misverstand\n\nDat betekent niet dat de campagne niets deed. Ze maakte van een productnaam een begrip, en de media schreven er gratis over. Het merk verkocht wekelijks duizenden stuks meer.\n\nJe leest vaak dat automobilisten botsten omdat ze naar het bord staarden. Daar bestaat geen degelijk bewijs voor. Het was een gerucht, en voor het merk een heel handig gerucht.\n\n## Wat je ermee doet\n\nVraag bij elk succesverhaal naar de grafiek, niet naar het verhaal. Waar begint de lijn? Wat deed de rest van de markt? Was het seizoen?\n\nGeef je zelf geld uit aan reclame, houd dan een stukje apart als vergelijking: een regio, een week, een groep klanten zonder advertentie. Dat kost een klein beetje verkoop. Je krijgt er zekerheid voor terug, en die is meer waard dan applaus.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">De golf rolde al</text><path d=\"M35 45 L35 170 L335 170\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><path d=\"M40 160 L120 135 L200 85\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\"/><path d=\"M200 85 L320 45\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"3\"/><path d=\"M200 50 L200 170\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><text x=\"200\" y=\"42\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">affiche 1994</text><circle r=\"6\" fill=\"#fff\"><animateMotion path=\"M40 160 L120 135 L200 85 L320 45\" dur=\"6s\" begin=\"0s\" repeatCount=\"indefinite\"/></circle><text x=\"90\" y=\"120\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">x4 in twee jaar</text><text x=\"290\" y=\"80\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">erna: groei</text><text x=\"290\" y=\"94\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">gaat door</text><text x=\"70\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1991</text><text x=\"165\" y=\"186\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">1993</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Wat deed de reclame, en wat was al bezig?</text></svg>",
+   "quiz": {
+    "q": "Wat toont aan dat de affiche niet alle groei verklaart?",
+    "o": [
+     "De verkoop steeg al voor 1994 sterk",
+     "De affiche werd verboden",
+     "Het model was onbekend"
+    ],
+    "a": 0
+   },
+   "src": [
+    {
+     "t": "Marketing Week (via zoekuittreksel)",
+     "u": "https://marketingweek.com/helen-james-wonderbra-brave-marketing/"
+    },
+    {
+     "t": "Victoria and Albert Museum (via zoekuittreksel)",
+     "u": "https://collections.vam.ac.uk/item/O75499"
+    }
+   ],
+   "date": "2027-01-02T05:50:42Z"
+  },
+  {
+   "cat": "geschiedenis",
+   "title": "Een dood varken bracht twee landen bijna in oorlog",
+   "body": "Op 15 juni 1859 schoot de Amerikaan Lyman Cutlar op San Juan Island een varken dood dat zijn aardappelen opat. Het dier was van een Brits bedrijf. Beide landen eisten het eiland op en stuurden soldaten en oorlogsschepen. Er viel geen enkel schot meer. In 1872 wees de Duitse keizer het eiland toe aan Amerika.",
+   "take": "Loopt een klein conflict hoog op? Zoek de oude ruzie eronder. Het gaat zelden over het varken.",
+   "deep": "## Hoe het werkt\n\nIn 1846 trokken de Britten en de Amerikanen een grens in het westen van Noord-Amerika. In het verdrag stond dat ze door het midden van de zeestraat liep. Alleen zijn er twee straten, met eilanden ertussen.\n\nBeide landen kozen de straat die hun het best uitkwam. San Juan Island lag dus volgens allebei aan hun kant. Er woonden Britse schapenhoeders en Amerikaanse boeren door elkaar. Zo'n onduidelijkheid kan jaren slapen, tot er iets kleins gebeurt.\n\n## Een voorbeeld\n\nTwee buren hebben nooit afgesproken waar de haag precies hoort. Jarenlang geen probleem. Tot de hond van de ene het bloembed van de andere omwoelt.\n\nPlots komt er een landmeter, een advocaat en een aangetekende brief. Niemand denkt nog aan de hond. De echte vraag was er altijd al: van wie is deze strook grond?\n\n## Wat onderzoek zegt\n\nDe Amerikaanse National Park Service beheert de plek vandaag en vertelt het verhaal met bronnen. In de zomer van 1859 landden Amerikaanse troepen, en de Britten stuurden schepen. Tussen 27 juli en 31 oktober was de spanning het grootst.\n\nDe bevelhebbers kregen de opdracht om niet als eerste te schieten. Daarna bezetten beide legers samen het eiland, elk met een eigen kamp. Dat duurde tot na de uitspraak. In 1874 vertrokken de laatste Amerikaanse soldaten.\n\n## Nuance of misverstand\n\nHet heet de Varkensoorlog, maar het was er geen. Het enige slachtoffer van het conflict was het varken. Er groeiden zelfs vriendschappen. Britse soldaten vierden de Amerikaanse feestdag van 4 juli mee.\n\nOnschuldig was het ook niet. Honderden militairen stonden tegenover elkaar met geladen kanonnen. Eén zenuwachtige schutter was genoeg geweest. Dat het goed afliep, was te danken aan mensen die weigerden hun order te haastig uit te voeren.\n\n## Wat je ermee doet\n\nTwee dingen hielpen hier: niemand schoot eerst, en een buitenstaander mocht beslissen. Dat werkt ook bij een ruzie in de straat of op het werk. Spreek af dat er even niets onherroepelijks gebeurt, en zoek iemand die geen kant heeft.\n\nEn leer van het verdrag. \"Door het midden\" klonk duidelijk tot iemand naar de kaart keek. Leg afspraken dus vast met een tekening, een datum of een bedrag.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"180\" y=\"20\" fill=\"#ffd166\" font-family=\"Inter,sans-serif\" font-size=\"13\" text-anchor=\"middle\">Welke zeestraat is de grens?</text><path d=\"M20 40 L70 40 Q85 110 60 190 L20 190 Z\" fill=\"rgba(255,107,157,0.25)\" stroke=\"#ff6b9d\" stroke-width=\"2\"/><path d=\"M340 40 L290 40 Q275 110 300 190 L340 190 Z\" fill=\"rgba(6,214,160,0.25)\" stroke=\"#06d6a0\" stroke-width=\"2\"/><text x=\"45\" y=\"35\" fill=\"#ff6b9d\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Brits</text><text x=\"315\" y=\"35\" fill=\"#06d6a0\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Amerikaans</text><ellipse cx=\"180\" cy=\"115\" rx=\"45\" ry=\"38\" fill=\"rgba(255,209,102,0.25)\" stroke=\"#ffd166\" stroke-width=\"2\"></ellipse><text x=\"180\" y=\"108\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">San Juan</text><text x=\"180\" y=\"124\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">Island</text><path d=\"M105 45 Q115 115 100 190\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"3\" stroke-dasharray=\"8 4\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><path d=\"M255 45 Q245 115 260 190\" fill=\"none\" stroke=\"#ff6b9d\" stroke-width=\"3\" stroke-dasharray=\"8 4\"><animate attributeName=\"stroke-dashoffset\" from=\"24\" to=\"0\" dur=\"2s\" repeatCount=\"indefinite\"/></path><text x=\"166\" y=\"52\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">grens volgens</text><text x=\"166\" y=\"66\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de VS</text><text x=\"200\" y=\"173\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">grens volgens</text><text x=\"200\" y=\"187\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">de Britten</text><text x=\"180\" y=\"212\" fill=\"#fff\" font-family=\"Inter,sans-serif\" font-size=\"11\" text-anchor=\"middle\">In het verdrag stond: door het midden van de straat</text></svg>",
+   "quiz": {
+    "q": "Waarom eisten beide landen het eiland op?",
+    "o": [
+     "Er was goud gevonden",
+     "De grens stond onduidelijk in het verdrag",
+     "Het eiland was pas ontdekt"
+    ],
+    "a": 1
+   },
+   "src": [
+    {
+     "t": "National Park Service (via zoekuittreksel)",
+     "u": "https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm?hl=en-US"
+    },
+    {
+     "t": "National Park Service, veelgestelde vragen (via zoekuittreksel)",
+     "u": "https://www.nps.gov/sajh/frequently-asked-questions.htm"
+    }
+   ],
+   "date": "2027-01-02T05:50:42Z"
   }
  ],
  "dives": []
